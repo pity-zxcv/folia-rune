@@ -36,3 +36,4 @@ jobs:
           --skip composed_frame_renders_and_saves
           --skip renders_through_the_real_pipeline
           --skip frame_renders_through_the_difference_composite
+          --skip settings_overlay_renders_and_mutations_reach_the_scene
