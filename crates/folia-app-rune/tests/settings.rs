@@ -52,7 +52,11 @@ fn settings_overlay_renders_and_mutations_reach_the_scene() {
     // paints behind it. Mutations go through `update` — `state_mut` alone
     // never invalidates, and nothing is animating while playback is idle.
     stepper.update(|s, _tx| s.open_settings(SettingsSection::Appearance));
-    stepper.step_frame().expect("open frame");
+    // Let the open transition settle: on slow renderers (WARP on CI) one frame
+    // can still show the panel mid-fade.
+    for _ in 0..30 {
+        stepper.step_frame().expect("open frame");
+    }
     let open = stepper.read_rgba_buffer().expect("open readback").bytes;
     let diff = mean_abs_diff(&closed, &open);
     assert!(diff > 1.0, "opening the settings overlay changed almost nothing (mean abs diff {diff:.3})");
