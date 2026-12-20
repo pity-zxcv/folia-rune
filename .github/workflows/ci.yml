@@ -22,9 +22,17 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - name: Check workspace
         run: cargo check --locked --workspace
-      # GitHub-hosted runners have no hardware GPU (WARP software rendering).
-      # artwork_and_analysis_reach_visualizer_pixels compares frame-to-frame
-      # pixel motion, which WARP timing makes unmeasurable; run it locally on
-      # a GPU machine (cargo test -p folia-app-rune --test headless).
-      - name: Test workspace
-        run: cargo test --locked --workspace --no-fail-fast -- --skip artwork_and_analysis_reach_visualizer_pixels
+      # GitHub-hosted runners have no hardware GPU (WARP software rendering) and
+      # no ffmpeg. The skipped tests need one of those: frame-to-frame pixel
+      # checks, GPU readback render tests, the hardware-GPU style parity gate
+      # and the ffmpeg video export. Run the full suite locally on a GPU
+      # machine with ffmpeg on PATH: cargo test --workspace
+      - name: Test workspace (no-GPU subset)
+        run: >-
+          cargo test --locked --workspace --no-fail-fast --
+          --skip artwork_and_analysis_reach_visualizer_pixels
+          --skip shell_integrated_style_parity
+          --skip export_video_executes_end_to_end_through_ffmpeg
+          --skip composed_frame_renders_and_saves
+          --skip renders_through_the_real_pipeline
+          --skip frame_renders_through_the_difference_composite
