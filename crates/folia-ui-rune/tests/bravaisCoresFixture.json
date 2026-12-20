@@ -1,0 +1,3076 @@
+{
+ "scale": [
+  {
+   "w": 320,
+   "scale": 0.52
+  },
+  {
+   "w": 639,
+   "scale": 0.52
+  },
+  {
+   "w": 640,
+   "scale": 0.64
+  },
+  {
+   "w": 900,
+   "scale": 0.64
+  },
+  {
+   "w": 1099,
+   "scale": 0.64
+  },
+  {
+   "w": 1100,
+   "scale": 0.76
+  },
+  {
+   "w": 1600,
+   "scale": 0.76
+  }
+ ],
+ "panelWidth": [
+  {
+   "w": 100,
+   "width": 160
+  },
+  {
+   "w": 200,
+   "width": 160
+  },
+  {
+   "w": 300,
+   "width": 248
+  },
+  {
+   "w": 472,
+   "width": 420
+  },
+  {
+   "w": 500,
+   "width": 420
+  },
+  {
+   "w": 1000,
+   "width": 420
+  }
+ ],
+ "posterWidth": [
+  {
+   "w": 800,
+   "width": 520
+  },
+  {
+   "w": 1130,
+   "width": 520
+  },
+  {
+   "w": 1200,
+   "width": 552
+  },
+  {
+   "w": 1478,
+   "width": 680
+  },
+  {
+   "w": 2000,
+   "width": 680
+  }
+ ],
+ "seamAxis": [
+  {
+   "variant": "none",
+   "horizontal": false,
+   "axis": null
+  },
+  {
+   "variant": "none",
+   "horizontal": true,
+   "axis": null
+  },
+  {
+   "variant": "home",
+   "horizontal": false,
+   "axis": "x"
+  },
+  {
+   "variant": "home",
+   "horizontal": true,
+   "axis": "y"
+  },
+  {
+   "variant": "home-spine",
+   "horizontal": false,
+   "axis": "x"
+  },
+  {
+   "variant": "home-spine",
+   "horizontal": true,
+   "axis": "y"
+  },
+  {
+   "variant": "full",
+   "horizontal": false,
+   "axis": "x"
+  },
+  {
+   "variant": "full",
+   "horizontal": true,
+   "axis": "y"
+  },
+  {
+   "variant": "spine",
+   "horizontal": false,
+   "axis": "x"
+  },
+  {
+   "variant": "spine",
+   "horizontal": true,
+   "axis": "y"
+  },
+  {
+   "variant": "panel",
+   "horizontal": false,
+   "axis": "x"
+  },
+  {
+   "variant": "panel",
+   "horizontal": true,
+   "axis": "x"
+  },
+  {
+   "variant": "form",
+   "horizontal": false,
+   "axis": "x"
+  },
+  {
+   "variant": "form",
+   "horizontal": true,
+   "axis": "x"
+  },
+  {
+   "variant": "search",
+   "horizontal": false,
+   "axis": "x"
+  },
+  {
+   "variant": "search",
+   "horizontal": true,
+   "axis": "y"
+  },
+  {
+   "variant": "poster",
+   "horizontal": false,
+   "axis": "x"
+  },
+  {
+   "variant": "poster",
+   "horizontal": true,
+   "axis": "x"
+  }
+ ],
+ "tiltNonZero": [
+  {
+   "variant": "full",
+   "openWidth": 120,
+   "targetAxis": "x",
+   "renderedAxis": null,
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -4
+  },
+  {
+   "variant": "full",
+   "openWidth": 120,
+   "targetAxis": "x",
+   "renderedAxis": "x",
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -4
+  },
+  {
+   "variant": "full",
+   "openWidth": 300,
+   "targetAxis": "x",
+   "renderedAxis": null,
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -4
+  },
+  {
+   "variant": "full",
+   "openWidth": 300,
+   "targetAxis": "x",
+   "renderedAxis": "x",
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -4
+  },
+  {
+   "variant": "spine",
+   "openWidth": 120,
+   "targetAxis": "x",
+   "renderedAxis": null,
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -4
+  },
+  {
+   "variant": "spine",
+   "openWidth": 120,
+   "targetAxis": "x",
+   "renderedAxis": "x",
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -4
+  },
+  {
+   "variant": "spine",
+   "openWidth": 300,
+   "targetAxis": "x",
+   "renderedAxis": null,
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -4
+  },
+  {
+   "variant": "spine",
+   "openWidth": 300,
+   "targetAxis": "x",
+   "renderedAxis": "x",
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -4
+  },
+  {
+   "variant": "poster",
+   "openWidth": 120,
+   "targetAxis": "x",
+   "renderedAxis": null,
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": false,
+   "deg": -10
+  },
+  {
+   "variant": "poster",
+   "openWidth": 120,
+   "targetAxis": "x",
+   "renderedAxis": null,
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -10
+  },
+  {
+   "variant": "poster",
+   "openWidth": 120,
+   "targetAxis": "x",
+   "renderedAxis": "x",
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": false,
+   "deg": -10
+  },
+  {
+   "variant": "poster",
+   "openWidth": 120,
+   "targetAxis": "x",
+   "renderedAxis": "x",
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -10
+  },
+  {
+   "variant": "poster",
+   "openWidth": 300,
+   "targetAxis": "x",
+   "renderedAxis": null,
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": false,
+   "deg": -10
+  },
+  {
+   "variant": "poster",
+   "openWidth": 300,
+   "targetAxis": "x",
+   "renderedAxis": null,
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -10
+  },
+  {
+   "variant": "poster",
+   "openWidth": 300,
+   "targetAxis": "x",
+   "renderedAxis": "x",
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": false,
+   "deg": -10
+  },
+  {
+   "variant": "poster",
+   "openWidth": 300,
+   "targetAxis": "x",
+   "renderedAxis": "x",
+   "finite": false,
+   "reducedMotion": false,
+   "collectionTilt": true,
+   "deg": -10
+  }
+ ],
+ "tiltTotalMatrixSize": 1944,
+ "homeKeys": [
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "cycle-tab",
+    "delta": 1
+   }
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "cycle-tab",
+    "delta": -1
+   }
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "F6",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": {
+    "type": "batch-play",
+    "enqueue": false
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "batch-play",
+    "enqueue": false
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": {
+    "type": "batch-play",
+    "enqueue": false
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": {
+    "type": "batch-play",
+    "enqueue": true
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "batch-play",
+    "enqueue": true
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": {
+    "type": "batch-play",
+    "enqueue": true
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": {
+    "type": "batch-select-all"
+   }
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "batch-select-all"
+   }
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": {
+    "type": "batch-select-all"
+   }
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": {
+    "type": "batch-select-all"
+   }
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "batch-select-all"
+   }
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": {
+    "type": "batch-select-all"
+   }
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "A",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "open-search"
+   }
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "open-search"
+   }
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "/",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "batch-toggle"
+   }
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Insert",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "batch-remove"
+   }
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "x",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  }
+ ],
+ "anchors": [
+  {
+   "anchor": {
+    "x": null,
+    "y": null
+   },
+   "axis": null,
+   "point": {
+    "x": 5,
+    "y": 7
+   }
+  }
+ ],
+ "anchorOps": [
+  {
+   "op": "axis",
+   "anchor": {
+    "x": 10,
+    "y": null
+   },
+   "result": "x"
+  },
+  {
+   "op": "axis",
+   "anchor": {
+    "x": null,
+    "y": 20
+   },
+   "result": "y"
+  },
+  {
+   "op": "axis",
+   "anchor": {
+    "x": null,
+    "y": null
+   },
+   "result": null
+  },
+  {
+   "op": "axis",
+   "anchor": {
+    "x": 5,
+    "y": 6
+   },
+   "result": "y"
+  },
+  {
+   "op": "same",
+   "a": {
+    "x": 1,
+    "y": null
+   },
+   "b": {
+    "x": 1,
+    "y": null
+   },
+   "result": true
+  },
+  {
+   "op": "same",
+   "a": {
+    "x": 1,
+    "y": null
+   },
+   "b": {
+    "x": null,
+    "y": 1
+   },
+   "result": false
+  },
+  {
+   "op": "point",
+   "anchorX": null,
+   "anchorY": null,
+   "cx": 5,
+   "cy": 7,
+   "result": {
+    "x": 5,
+    "y": 7
+   }
+  },
+  {
+   "op": "point",
+   "anchorX": 10,
+   "cx": 5,
+   "cy": 7,
+   "result": {
+    "x": 10,
+    "y": 7
+   }
+  },
+  {
+   "op": "point",
+   "anchorX": null,
+   "anchorY": 20,
+   "cx": 5,
+   "cy": 7,
+   "result": {
+    "x": 5,
+    "y": 20
+   }
+  }
+ ]
+}

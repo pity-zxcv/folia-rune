@@ -1,0 +1,155 @@
+[
+  [
+    "initial-null",
+    null,
+    []
+  ],
+  [
+    "song-a-requested",
+    {
+      "id": "a",
+      "name": "song-a",
+      "album": {
+        "id": "album-a",
+        "name": "old",
+        "extra": "kept"
+      },
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "a"
+      },
+      "artist": "old-artist"
+    },
+    [
+      "a"
+    ]
+  ],
+  [
+    "song-a-resolved",
+    {
+      "id": "a",
+      "name": "song-a",
+      "album": {
+        "id": "album-a",
+        "name": "new",
+        "extra": "kept"
+      },
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "a"
+      },
+      "artist": "new-artist",
+      "hydrated": true
+    },
+    [
+      "a"
+    ]
+  ],
+  [
+    "same-key-no-repeat",
+    {
+      "id": "a",
+      "name": "song-a",
+      "album": {
+        "id": "album-a",
+        "name": "new",
+        "extra": "kept"
+      },
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "a"
+      },
+      "artist": "new-artist",
+      "hydrated": true
+    },
+    [
+      "a"
+    ]
+  ],
+  [
+    "song-b-requested",
+    {
+      "id": "b",
+      "name": "song-b",
+      "album": {
+        "id": "album-b",
+        "name": "album-b"
+      },
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "b"
+      }
+    },
+    [
+      "a",
+      "b"
+    ]
+  ],
+  [
+    "song-c-supersedes-b",
+    {
+      "id": "c",
+      "name": "song-c",
+      "album": {
+        "id": "album-c",
+        "name": "album-c"
+      },
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "c"
+      }
+    },
+    [
+      "a",
+      "b",
+      "c"
+    ]
+  ],
+  [
+    "stale-b-ignored",
+    {
+      "id": "c",
+      "name": "song-c",
+      "album": {
+        "id": "album-c",
+        "name": "album-c"
+      },
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "c"
+      }
+    },
+    [
+      "a",
+      "b",
+      "c"
+    ]
+  ],
+  [
+    "uncatalogable-d",
+    {
+      "id": "d",
+      "name": "song-d",
+      "album": {
+        "id": "album-d",
+        "name": "album-d"
+      },
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "d"
+      }
+    },
+    [
+      "a",
+      "b",
+      "c"
+    ]
+  ]
+]

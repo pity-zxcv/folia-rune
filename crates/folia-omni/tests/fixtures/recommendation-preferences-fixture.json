@@ -1,0 +1,325 @@
+{
+  "entriesConstant": [
+    "explore",
+    "personal-fm",
+    "daily"
+  ],
+  "normalize": {
+    "nullValue": {
+      "items": []
+    },
+    "array": {
+      "items": []
+    },
+    "empty": {
+      "items": []
+    },
+    "validChoice": {
+      "items": [
+        {
+          "kind": "choice",
+          "key": "tone",
+          "label": {
+            "labelKey": "tone.key",
+            "labelFallback": "Tone"
+          },
+          "options": [
+            {
+              "value": "warm",
+              "label": {
+                "labelFallback": "Warm"
+              }
+            },
+            {
+              "value": "cool",
+              "label": {
+                "labelKey": "cool.key",
+                "labelFallback": "Cool"
+              }
+            }
+          ],
+          "value": "cool",
+          "defaultValue": "warm"
+        }
+      ]
+    },
+    "choiceValueFallback": {
+      "items": [
+        {
+          "kind": "choice",
+          "key": "tone",
+          "label": {
+            "labelKey": "tone.key",
+            "labelFallback": "Tone"
+          },
+          "options": [
+            {
+              "value": "warm",
+              "label": {
+                "labelFallback": "Warm"
+              }
+            },
+            {
+              "value": "cool",
+              "label": {
+                "labelKey": "cool.key",
+                "labelFallback": "Cool"
+              }
+            }
+          ],
+          "value": "warm",
+          "defaultValue": "warm"
+        }
+      ]
+    },
+    "choiceNonStringValueFallback": {
+      "items": [
+        {
+          "kind": "choice",
+          "key": "tone",
+          "label": {
+            "labelKey": "tone.key",
+            "labelFallback": "Tone"
+          },
+          "options": [
+            {
+              "value": "warm",
+              "label": {
+                "labelFallback": "Warm"
+              }
+            },
+            {
+              "value": "cool",
+              "label": {
+                "labelKey": "cool.key",
+                "labelFallback": "Cool"
+              }
+            }
+          ],
+          "value": "warm",
+          "defaultValue": "warm"
+        }
+      ]
+    },
+    "choiceDuplicateOption": {
+      "items": [
+        {
+          "kind": "choice",
+          "key": "tone",
+          "label": {
+            "labelKey": "tone.key",
+            "labelFallback": "Tone"
+          },
+          "options": [
+            {
+              "value": "warm",
+              "label": {
+                "labelFallback": "Warm"
+              }
+            },
+            {
+              "value": "cool",
+              "label": {
+                "labelKey": "cool.key",
+                "labelFallback": "Cool"
+              }
+            }
+          ],
+          "value": "cool",
+          "defaultValue": "warm"
+        }
+      ]
+    },
+    "choiceBadOptionsDropped": {
+      "items": [
+        {
+          "kind": "choice",
+          "key": "tone",
+          "label": {
+            "labelKey": "tone.key",
+            "labelFallback": "Tone"
+          },
+          "options": [
+            {
+              "value": "warm",
+              "label": {
+                "labelFallback": "Warm"
+              }
+            },
+            {
+              "value": "cool",
+              "label": {
+                "labelKey": "cool.key",
+                "labelFallback": "Cool"
+              }
+            }
+          ],
+          "value": "cool",
+          "defaultValue": "warm"
+        }
+      ]
+    },
+    "choiceOneOption": {
+      "items": []
+    },
+    "choiceMissingDefault": {
+      "items": []
+    },
+    "ratioHighClamp": {
+      "items": [
+        {
+          "kind": "ratio",
+          "key": "energy",
+          "label": {
+            "labelFallback": "Energy"
+          },
+          "min": 0,
+          "max": 10,
+          "defaultValue": 5,
+          "snapWithin": 0.5,
+          "value": 10
+        }
+      ]
+    },
+    "ratioLowClamp": {
+      "items": [
+        {
+          "kind": "ratio",
+          "key": "energy",
+          "label": {
+            "labelFallback": "Energy"
+          },
+          "min": 0,
+          "max": 10,
+          "defaultValue": 5,
+          "value": 0
+        }
+      ]
+    },
+    "ratioDefault": {
+      "items": [
+        {
+          "kind": "ratio",
+          "key": "energy",
+          "label": {
+            "labelFallback": "Energy"
+          },
+          "min": 0,
+          "max": 10,
+          "defaultValue": 5,
+          "value": 5
+        }
+      ]
+    },
+    "ratioBadRange": {
+      "items": []
+    },
+    "unknownKind": {
+      "items": []
+    },
+    "duplicateKey": {
+      "items": [
+        {
+          "kind": "choice",
+          "key": "tone",
+          "label": {
+            "labelKey": "tone.key",
+            "labelFallback": "Tone"
+          },
+          "options": [
+            {
+              "value": "warm",
+              "label": {
+                "labelFallback": "Warm"
+              }
+            },
+            {
+              "value": "cool",
+              "label": {
+                "labelKey": "cool.key",
+                "labelFallback": "Cool"
+              }
+            }
+          ],
+          "value": "cool",
+          "defaultValue": "warm"
+        }
+      ]
+    },
+    "badItemsDropped": {
+      "items": [
+        {
+          "kind": "choice",
+          "key": "tone",
+          "label": {
+            "labelKey": "tone.key",
+            "labelFallback": "Tone"
+          },
+          "options": [
+            {
+              "value": "warm",
+              "label": {
+                "labelFallback": "Warm"
+              }
+            },
+            {
+              "value": "cool",
+              "label": {
+                "labelKey": "cool.key",
+                "labelFallback": "Cool"
+              }
+            }
+          ],
+          "value": "cool",
+          "defaultValue": "warm"
+        }
+      ]
+    },
+    "note": {
+      "items": [],
+      "note": {
+        "labelKey": "note.key",
+        "labelFallback": "Note"
+      }
+    },
+    "badNote": {
+      "items": []
+    }
+  },
+  "entries": [
+    [],
+    [
+      "explore",
+      "personal-fm",
+      "daily"
+    ],
+    []
+  ],
+  "changes": {
+    "valid": {
+      "value": {
+        "first": "x",
+        "second": 2,
+        "third": -0.5
+      }
+    },
+    "array": {
+      "error": "TypeError: Recommendation preference changes must be an object"
+    },
+    "nullValue": {
+      "error": "TypeError: Recommendation preference changes must be an object"
+    },
+    "emptyKey": {
+      "error": "TypeError: A recommendation preference change has no key"
+    },
+    "booleanValue": {
+      "error": "TypeError: Recommendation preference change x is neither a string nor a finite number"
+    },
+    "nanValue": {
+      "error": "TypeError: Recommendation preference change x is neither a string nor a finite number"
+    },
+    "infinityValue": {
+      "error": "TypeError: Recommendation preference change x is neither a string nor a finite number"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "album": {
+    "value": {
+      "kind": "album"
+    },
+    "calls": [
+      [
+        "album",
+        "cid",
+        7,
+        0,
+        "cid"
+      ]
+    ]
+  },
+  "cloud": {
+    "value": {
+      "kind": "cloud"
+    },
+    "calls": [
+      [
+        "cloud",
+        7,
+        0,
+        "cid"
+      ]
+    ]
+  },
+  "rank": {
+    "value": {
+      "kind": "rank"
+    },
+    "calls": [
+      [
+        "rank",
+        {
+          "span": 7
+        },
+        7,
+        0,
+        "cid"
+      ]
+    ]
+  },
+  "rankMissing": {
+    "value": {
+      "items": [],
+      "hasMore": false,
+      "nextOffset": 0
+    },
+    "calls": []
+  },
+  "playlist": {
+    "value": {
+      "kind": "playlist"
+    },
+    "calls": [
+      [
+        "playlist",
+        "cid",
+        7,
+        0,
+        "cid"
+      ]
+    ]
+  },
+  "artistCap": {
+    "value": {
+      "items": [],
+      "hasMore": false,
+      "nextOffset": 10000
+    },
+    "calls": []
+  },
+  "details": {
+    "album": {
+      "detail": "album"
+    },
+    "playlist": {
+      "detail": "playlist"
+    },
+    "cloud": {
+      "providerId": "cr-p",
+      "type": "cloud",
+      "id": "cid",
+      "name": "c"
+    },
+    "albumDirect": {
+      "detail": "album"
+    },
+    "artist": {
+      "detail": "artist"
+    }
+  },
+  "detailCalls": [
+    [
+      "albumDetail",
+      "cid",
+      "cid"
+    ],
+    [
+      "playlistDetail",
+      "cid",
+      "cid"
+    ],
+    [
+      "albumDetail",
+      "cid",
+      "cid"
+    ],
+    [
+      "artistDetail",
+      "cid"
+    ]
+  ],
+  "subscription": {
+    "playlist": true,
+    "album": true,
+    "cloud": true,
+    "rank": false
+  },
+  "subscriptionCalls": [
+    [
+      "sub",
+      "playlist",
+      "cid",
+      "cid"
+    ],
+    [
+      "sub",
+      "album",
+      "cid",
+      "cid"
+    ],
+    [
+      "sub",
+      "playlist",
+      "cid",
+      "cid"
+    ]
+  ]
+}

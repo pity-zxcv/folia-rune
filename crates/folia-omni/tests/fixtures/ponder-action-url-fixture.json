@@ -1,0 +1,11 @@
+[
+  [
+    "electron",
+    "https://a"
+  ],
+  [
+    "error",
+    "[ponder] Failed to open action url:",
+    "Error: denied"
+  ]
+]

@@ -1,0 +1,231 @@
+{
+  "nearMatrix": [
+    {
+      "durationMatched": true,
+      "titleMatched": true,
+      "artistMatched": true,
+      "out": false
+    },
+    {
+      "durationMatched": true,
+      "titleMatched": true,
+      "artistMatched": false,
+      "out": true
+    },
+    {
+      "durationMatched": true,
+      "titleMatched": false,
+      "artistMatched": true,
+      "out": false
+    },
+    {
+      "durationMatched": true,
+      "titleMatched": false,
+      "artistMatched": false,
+      "out": false
+    },
+    {
+      "durationMatched": false,
+      "titleMatched": true,
+      "artistMatched": true,
+      "out": false
+    },
+    {
+      "durationMatched": false,
+      "titleMatched": true,
+      "artistMatched": false,
+      "out": false
+    },
+    {
+      "durationMatched": false,
+      "titleMatched": false,
+      "artistMatched": true,
+      "out": false
+    },
+    {
+      "durationMatched": false,
+      "titleMatched": false,
+      "artistMatched": false,
+      "out": false
+    },
+    {
+      "durationMatched": null,
+      "titleMatched": true,
+      "artistMatched": true,
+      "out": false
+    },
+    {
+      "durationMatched": null,
+      "titleMatched": true,
+      "artistMatched": false,
+      "out": false
+    },
+    {
+      "durationMatched": null,
+      "titleMatched": false,
+      "artistMatched": true,
+      "out": false
+    },
+    {
+      "durationMatched": null,
+      "titleMatched": false,
+      "artistMatched": false,
+      "out": false
+    }
+  ],
+  "constants": {
+    "candidates": 10,
+    "keptMs": 86400000,
+    "noAliasesKeptMs": 3600000
+  },
+  "first": {
+    "out": {
+      "artists": [
+        [
+          "a",
+          [
+            "alias a"
+          ]
+        ]
+      ]
+    },
+    "calls": [
+      [
+        "a"
+      ]
+    ]
+  },
+  "cached": {
+    "out": {
+      "artists": [
+        [
+          "a",
+          [
+            "alias a"
+          ]
+        ]
+      ]
+    },
+    "calls": [
+      [
+        "a"
+      ]
+    ]
+  },
+  "limit": {
+    "out": {
+      "artists": [
+        [
+          "m0",
+          [
+            "alias m0"
+          ]
+        ],
+        [
+          "m1",
+          [
+            "alias m1"
+          ]
+        ],
+        [
+          "m2",
+          [
+            "alias m2"
+          ]
+        ],
+        [
+          "m3",
+          [
+            "alias m3"
+          ]
+        ],
+        [
+          "m4",
+          [
+            "alias m4"
+          ]
+        ],
+        [
+          "m5",
+          [
+            "alias m5"
+          ]
+        ],
+        [
+          "m6",
+          [
+            "alias m6"
+          ]
+        ],
+        [
+          "m7",
+          [
+            "alias m7"
+          ]
+        ],
+        [
+          "m8",
+          [
+            "alias m8"
+          ]
+        ],
+        [
+          "m9",
+          [
+            "alias m9"
+          ]
+        ]
+      ]
+    },
+    "calls": [
+      [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8",
+        "m9"
+      ]
+    ]
+  },
+  "negative": {
+    "first": null,
+    "second": null,
+    "calls": 1
+  },
+  "failure": {
+    "first": null,
+    "second": null,
+    "calls": 2
+  },
+  "inflightCallsBeforeRelease": 1,
+  "inflight": {
+    "first": {
+      "artists": [
+        [
+          "join",
+          [
+            "joined"
+          ]
+        ]
+      ]
+    },
+    "second": {
+      "artists": [
+        [
+          "join",
+          [
+            "joined"
+          ]
+        ]
+      ]
+    },
+    "calls": 1
+  },
+  "expiryBefore": 1,
+  "expiryAt": 2
+}

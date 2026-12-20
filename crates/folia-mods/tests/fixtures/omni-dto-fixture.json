@@ -1,0 +1,150 @@
+{
+  "album": {
+    "kind": "album",
+    "source": "p",
+    "id": "7",
+    "name": "Album",
+    "artist": "A / B",
+    "coverUrl": " cover ",
+    "description": " desc ",
+    "trackCount": 12,
+    "albumCount": null,
+    "publishedAt": 99,
+    "ref": "collection-1"
+  },
+  "albumRepeat": {
+    "kind": "album",
+    "source": "p",
+    "id": "7",
+    "name": "Album",
+    "artist": "A / B",
+    "coverUrl": " cover ",
+    "description": " desc ",
+    "trackCount": 12,
+    "albumCount": null,
+    "publishedAt": 99,
+    "ref": "collection-1"
+  },
+  "albumRefResolve": true,
+  "albumKind": "album",
+  "artist": {
+    "kind": "artist",
+    "source": "p",
+    "id": "artist",
+    "name": "Artist",
+    "artist": "",
+    "coverUrl": null,
+    "description": null,
+    "trackCount": null,
+    "albumCount": 4,
+    "publishedAt": null,
+    "ref": "collection-2"
+  },
+  "playlist": null,
+  "emptyName": null,
+  "counts": {
+    "kind": "album",
+    "source": "p",
+    "id": "x",
+    "name": "X",
+    "artist": "",
+    "coverUrl": null,
+    "description": null,
+    "trackCount": null,
+    "albumCount": null,
+    "publishedAt": null,
+    "ref": "collection-3"
+  },
+  "resolve": {
+    "playbackTrue": true,
+    "detailFalse": false,
+    "noPlayback": false
+  },
+  "provider": {
+    "providerId": "folium.x",
+    "displayName": "Display",
+    "shortName": "Short",
+    "origin": "mod",
+    "selected": true,
+    "configured": true,
+    "supports": {
+      "search": true,
+      "resolve": true,
+      "lyrics": false,
+      "albums": true,
+      "artists": true
+    }
+  },
+  "providerHost": {
+    "providerId": "host",
+    "displayName": "D",
+    "shortName": "S",
+    "origin": "host",
+    "selected": false,
+    "configured": false,
+    "supports": {
+      "search": false,
+      "resolve": false,
+      "lyrics": false,
+      "albums": false,
+      "artists": false
+    }
+  },
+  "details": {
+    "playable": {
+      "durationMs": 100,
+      "coverUrl": " c ",
+      "availability": "playable",
+      "pageUrl": " page "
+    },
+    "unavailable": {
+      "durationMs": null,
+      "coverUrl": null,
+      "availability": "taken-down",
+      "pageUrl": null
+    },
+    "restricted": {
+      "durationMs": null,
+      "coverUrl": null,
+      "availability": "restricted",
+      "pageUrl": null
+    },
+    "unknown": {
+      "durationMs": null,
+      "coverUrl": null,
+      "availability": "unknown",
+      "pageUrl": null
+    }
+  },
+  "lyrics": {
+    "lines": [
+      {
+        "words": [
+          {
+            "text": "la",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "startTime": 0,
+        "endTime": 1,
+        "fullText": "la",
+        "renderHints": {
+          "rawDuration": 1,
+          "timingClass": "normal",
+          "renderEndTime": 1.24,
+          "lineTransitionMode": "normal",
+          "wordRevealMode": "normal"
+        },
+        "isChorus": true
+      }
+    ],
+    "isWordByWord": true,
+    "isPureMusic": true
+  },
+  "lyricsEmpty": {
+    "lines": [],
+    "isWordByWord": false,
+    "isPureMusic": false
+  }
+}

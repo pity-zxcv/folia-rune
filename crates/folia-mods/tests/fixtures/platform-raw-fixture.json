@@ -1,0 +1,149 @@
+{
+  "describeKnown": {
+    "supported": true,
+    "backend": {
+      "name": "Backend",
+      "version": "1"
+    }
+  },
+  "describeUnknown": {
+    "supported": false
+  },
+  "invalidTypes": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: providerId and endpoint must be strings",
+      "code": null
+    },
+    "frozen": false
+  },
+  "unsupported": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "unsupported",
+      "code": "unsupported"
+    },
+    "frozen": false
+  },
+  "denied": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "endpoint-denied",
+      "code": "endpoint-denied"
+    },
+    "frozen": false
+  },
+  "unknownEndpoint": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "endpoint-denied",
+      "code": "endpoint-denied"
+    },
+    "frozen": false
+  },
+  "success": {
+    "value": {
+      "body": {
+        "echo": {
+          "ok": 1,
+          "nested": {
+            "x": [
+              true,
+              null,
+              "s"
+            ]
+          }
+        }
+      },
+      "accountKey": "acct"
+    },
+    "error": null,
+    "frozen": true
+  },
+  "writeSuccess": {
+    "value": {
+      "body": {
+        "echo": {}
+      },
+      "accountKey": "acct"
+    },
+    "error": null,
+    "frozen": true
+  },
+  "hostParam": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-params: \"host\" is set by the host",
+      "code": null
+    },
+    "frozen": false
+  },
+  "badName": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-params: \"1bad\" is no parameter name (letters, digits and _)",
+      "code": null
+    },
+    "frozen": false
+  },
+  "badJson": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-params: \"bad\" is not a JSON value",
+      "code": null
+    },
+    "frozen": false
+  },
+  "badProviderCheck": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-params: bad value",
+      "code": null
+    },
+    "frozen": false
+  },
+  "tooDeep": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-params: \"deep\" is not a JSON value",
+      "code": null
+    },
+    "frozen": false
+  },
+  "tooLarge": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-params: params are over 16 KB as JSON",
+      "code": null
+    },
+    "frozen": false
+  },
+  "writePermission": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "permission-denied:platform.raw-p.write",
+      "code": "permission-denied:platform.raw-p.write"
+    },
+    "frozen": false
+  },
+  "readPermission": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "permission-denied:platform.raw-p.read",
+      "code": "permission-denied:platform.raw-p.read"
+    },
+    "frozen": false
+  }
+}

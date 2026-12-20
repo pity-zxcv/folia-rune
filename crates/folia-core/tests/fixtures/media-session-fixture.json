@@ -1,0 +1,257 @@
+{
+  "artworkCases": [
+    {
+      "source": "",
+      "base": null,
+      "result": ""
+    },
+    {
+      "source": "   ",
+      "base": null,
+      "result": ""
+    },
+    {
+      "source": "https://a/x.png",
+      "base": null,
+      "result": "https://a/x.png"
+    },
+    {
+      "source": "http://a/x.png",
+      "base": null,
+      "result": "http://a/x.png"
+    },
+    {
+      "source": "data:image/png;base64,xx",
+      "base": null,
+      "result": "data:image/png;base64,xx"
+    },
+    {
+      "source": "blob:https://a/id",
+      "base": null,
+      "result": "blob:https://a/id"
+    },
+    {
+      "source": "ftp://a/x.png",
+      "base": null,
+      "result": ""
+    },
+    {
+      "source": "file:///x.png",
+      "base": null,
+      "result": ""
+    },
+    {
+      "source": "cover.png",
+      "base": null,
+      "result": "cover.png"
+    },
+    {
+      "source": " cover.png ",
+      "base": null,
+      "result": "cover.png"
+    },
+    {
+      "source": "cover.png",
+      "base": "https://base/app/",
+      "result": "https://base/app/cover.png"
+    },
+    {
+      "source": "../c.png",
+      "base": "https://base/app/index.html",
+      "result": "https://base/c.png"
+    },
+    {
+      "source": "http://",
+      "base": null,
+      "result": "http://"
+    },
+    {
+      "source": "cover.png",
+      "base": "not a base",
+      "result": ""
+    }
+  ],
+  "readyCases": [
+    {
+      "audio": {
+        "currentSrc": "https://cdn/a.mp3",
+        "readyState": 4,
+        "duration": 10
+      },
+      "expected": "https://cdn/a.mp3",
+      "base": null,
+      "result": true
+    },
+    {
+      "audio": {
+        "currentSrc": "https://cdn/a.mp3",
+        "readyState": 0,
+        "duration": 10
+      },
+      "expected": "https://cdn/a.mp3",
+      "base": null,
+      "result": false
+    },
+    {
+      "audio": {
+        "currentSrc": "https://cdn/a.mp3",
+        "readyState": 1,
+        "duration": null
+      },
+      "expected": "https://cdn/a.mp3",
+      "base": null,
+      "result": false
+    },
+    {
+      "audio": {
+        "currentSrc": "https://cdn/a.mp3",
+        "readyState": 1,
+        "duration": 0
+      },
+      "expected": "https://cdn/a.mp3",
+      "base": null,
+      "result": false
+    },
+    {
+      "audio": {
+        "currentSrc": "",
+        "readyState": 1,
+        "duration": 10
+      },
+      "expected": "x.mp3",
+      "base": null,
+      "result": false
+    },
+    {
+      "audio": {
+        "currentSrc": "https://host/dir/a.mp3",
+        "readyState": 1,
+        "duration": 10
+      },
+      "expected": "a.mp3",
+      "base": "https://host/dir/",
+      "result": true
+    },
+    {
+      "audio": {
+        "currentSrc": "https://host/dir/a.mp3",
+        "readyState": 1,
+        "duration": 10
+      },
+      "expected": "b.mp3",
+      "base": "https://host/dir/",
+      "result": false
+    }
+  ],
+  "positionCases": [
+    {
+      "audio": {
+        "currentTime": 5,
+        "duration": 10,
+        "playbackRate": 1.5
+      },
+      "result": {
+        "duration": 10,
+        "playbackRate": 1.5,
+        "position": 5
+      }
+    },
+    {
+      "audio": {
+        "currentTime": -1,
+        "duration": 10,
+        "playbackRate": 0
+      },
+      "result": {
+        "duration": 10,
+        "playbackRate": 1,
+        "position": 0
+      }
+    },
+    {
+      "audio": {
+        "currentTime": 20,
+        "duration": 10,
+        "playbackRate": null
+      },
+      "result": {
+        "duration": 10,
+        "playbackRate": 1,
+        "position": 10
+      }
+    },
+    {
+      "audio": {
+        "currentTime": null,
+        "duration": 10,
+        "playbackRate": 2
+      },
+      "result": {
+        "duration": 10,
+        "playbackRate": 2,
+        "position": 0
+      }
+    },
+    {
+      "audio": {
+        "currentTime": 5,
+        "duration": 0,
+        "playbackRate": 1
+      },
+      "result": null
+    },
+    {
+      "audio": {
+        "currentTime": 5,
+        "duration": null,
+        "playbackRate": 1
+      },
+      "result": null
+    }
+  ],
+  "publishCases": [
+    {
+      "valid": true,
+      "result": true,
+      "events": [
+        [
+          "position",
+          {
+            "duration": 10,
+            "playbackRate": 1.25,
+            "position": 5
+          }
+        ],
+        [
+          "metadata",
+          {
+            "title": "T",
+            "artist": "A",
+            "album": "B",
+            "artwork": [
+              {
+                "src": "cover.png"
+              }
+            ]
+          }
+        ]
+      ],
+      "metadata": {
+        "title": "T",
+        "artist": "A",
+        "album": "B",
+        "artwork": [
+          {
+            "src": "cover.png"
+          }
+        ]
+      }
+    },
+    {
+      "valid": false,
+      "result": false,
+      "events": [],
+      "metadata": null
+    }
+  ]
+}

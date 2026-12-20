@@ -1,0 +1,138 @@
+{
+  "texts": {
+    "title": "k:loginTexts.title:Sign in",
+    "note": "k:loginTexts.note:Note",
+    "caseNotes": {
+      "cookie": "k:loginTexts.caseNotes:Cookie note"
+    }
+  },
+  "methods": [
+    {
+      "id": "qr",
+      "labelKey": "k:loginMethod.label:QR",
+      "iconKey": "folia-mod://demo/icons/qr.png",
+      "noteKey": "k:loginMethod.note:Scan",
+      "preferred": true
+    },
+    {
+      "id": "web",
+      "labelKey": "k:loginMethod.label:Web",
+      "iconKey": "https://x.test/icon.png"
+    },
+    {
+      "id": "data",
+      "labelKey": "k:loginMethod.label:Data",
+      "iconKey": "data:image/png;base64,x"
+    },
+    {
+      "id": "bad",
+      "labelKey": "k:loginMethod.label:Bad",
+      "iconKey": ""
+    },
+    {
+      "id": "empty",
+      "labelKey": "k:loginMethod.label:Empty",
+      "iconKey": ""
+    }
+  ],
+  "form": {
+    "fields": [
+      {
+        "key": "u",
+        "type": "text",
+        "labelKey": "k:loginForm.label:User",
+        "placeholderKey": "k:loginForm.placeholder:Name",
+        "required": true
+      },
+      {
+        "key": "p",
+        "type": "password",
+        "labelKey": "k:loginForm.label:Password"
+      }
+    ],
+    "submitLabelKey": "k:loginForm.submitLabel:Submit",
+    "noteKey": "k:loginForm.note:Form note",
+    "errorKeys": {
+      "bad": "k:loginForm.errors:Bad login",
+      "empty": ""
+    }
+  },
+  "setup": {
+    "titleKey": "k:setup.title:Setup",
+    "noteKey": "k:setup.note:Setup note",
+    "steps": [
+      {
+        "id": "s1",
+        "titleKey": "k:setup.step.title:Step",
+        "noteKey": "k:setup.step.note:Step note",
+        "state": "done",
+        "detail": "detail",
+        "secret": {
+          "labelKey": "k:setup.step.secret:Secret",
+          "saved": true
+        },
+        "actions": [
+          {
+            "id": "a",
+            "labelKey": "k:setup.action.label:Action",
+            "kind": "run",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "titleKey": "k:setup.step.title:Todo",
+        "state": "todo"
+      }
+    ],
+    "complete": true,
+    "message": {
+      "key": "k:setup.message:Done",
+      "tone": "ok"
+    }
+  },
+  "diagnostics": [
+    {
+      "text": "one: value"
+    },
+    {
+      "text": "num: 2"
+    },
+    {
+      "text": "bool: true"
+    },
+    {
+      "text": "obj: -"
+    },
+    {
+      "text": ": -"
+    },
+    {
+      "text": ": x"
+    }
+  ],
+  "old": {
+    "user": {
+      "id": "7",
+      "nickname": "User"
+    },
+    "collections": [
+      {
+        "providerId": "host",
+        "id": "c",
+        "name": "C",
+        "type": "playlist"
+      }
+    ],
+    "likedSongIds": [
+      "a",
+      "2",
+      ""
+    ]
+  },
+  "flags": {
+    "showsKeptAccountAtStart": false,
+    "localService": null
+  }
+}

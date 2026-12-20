@@ -1,0 +1,48 @@
+{
+  "supported": [
+    [
+      "png-mime",
+      true,
+      true
+    ],
+    [
+      "png-ext",
+      true,
+      true
+    ],
+    [
+      "jpeg-ext",
+      true,
+      true
+    ],
+    [
+      "svg-ext",
+      true,
+      true
+    ],
+    [
+      "txt",
+      false,
+      false
+    ],
+    [
+      "noext-empty",
+      false,
+      false
+    ]
+  ],
+  "built": {
+    "id": "123456-portrait.webp",
+    "name": "portrait.webp",
+    "mimeType": "application/octet-stream",
+    "blobIsFile": true,
+    "blobSize": 2
+  },
+  "monet": {
+    "id": "123456-portrait.webp",
+    "name": "portrait.webp",
+    "mimeType": "application/octet-stream",
+    "blobIsFile": true,
+    "blobSize": 2
+  }
+}

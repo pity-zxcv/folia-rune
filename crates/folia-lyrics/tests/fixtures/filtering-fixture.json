@@ -1,0 +1,751 @@
+{
+  "example": "^(?=.*[：:（）()])(?=.*(?:词|曲|制作|发行)).*$",
+  "patterns": [
+    {
+      "error": null,
+      "has": false,
+      "compiles": false
+    },
+    {
+      "input": null,
+      "error": null,
+      "has": false,
+      "compiles": false
+    },
+    {
+      "input": "",
+      "error": null,
+      "has": false,
+      "compiles": false
+    },
+    {
+      "input": "  ",
+      "error": null,
+      "has": false,
+      "compiles": false
+    },
+    {
+      "input": "alpha",
+      "error": null,
+      "has": true,
+      "compiles": true
+    },
+    {
+      "input": "^(?=.*[：:（）()])(?=.*(?:词|曲|制作|发行)).*$",
+      "error": null,
+      "has": true,
+      "compiles": true
+    },
+    {
+      "input": "[",
+      "error": "Invalid regular expression: /[/: Unterminated character class",
+      "has": true,
+      "compiles": false
+    },
+    {
+      "input": "(?=x",
+      "error": "Invalid regular expression: /(?=x/: Unterminated group",
+      "has": true,
+      "compiles": false
+    },
+    {
+      "input": "*",
+      "error": "Invalid regular expression: /*/: Nothing to repeat",
+      "has": true,
+      "compiles": false
+    },
+    {
+      "input": "\\",
+      "error": "Invalid regular expression: /\\/: \\ at end of pattern",
+      "has": true,
+      "compiles": false
+    },
+    {
+      "input": "(?<bad",
+      "error": "Invalid regular expression: /(?<bad/: Invalid capture group name",
+      "has": true,
+      "compiles": false
+    }
+  ],
+  "options": [
+    {
+      "out": {
+        "includeInterludes": true
+      }
+    },
+    {
+      "input": {},
+      "out": {
+        "includeInterludes": true
+      }
+    },
+    {
+      "input": {
+        "includeInterludes": false
+      },
+      "out": {
+        "includeInterludes": false
+      }
+    },
+    {
+      "input": {
+        "includeInterludes": true,
+        "other": "x"
+      },
+      "out": {
+        "includeInterludes": true,
+        "other": "x"
+      }
+    }
+  ],
+  "previews": [
+    {
+      "input": null,
+      "pattern": "",
+      "out": {
+        "lines": [],
+        "removedCount": 0,
+        "totalCount": 0,
+        "error": null
+      }
+    },
+    {
+      "input": null,
+      "pattern": "alpha",
+      "out": {
+        "lines": [],
+        "removedCount": 0,
+        "totalCount": 0,
+        "error": null
+      }
+    },
+    {
+      "input": null,
+      "pattern": "^(?=.*[：:（）()])(?=.*(?:词|曲|制作|发行)).*$",
+      "out": {
+        "lines": [],
+        "removedCount": 0,
+        "totalCount": 0,
+        "error": null
+      }
+    },
+    {
+      "input": null,
+      "pattern": "[",
+      "out": {
+        "lines": [],
+        "removedCount": 0,
+        "totalCount": 0,
+        "error": "Invalid regular expression: /[/: Unterminated character class"
+      }
+    },
+    {
+      "input": {
+        "lines": []
+      },
+      "pattern": "",
+      "out": {
+        "lines": [],
+        "removedCount": 0,
+        "totalCount": 0,
+        "error": null
+      }
+    },
+    {
+      "input": {
+        "lines": []
+      },
+      "pattern": "alpha",
+      "out": {
+        "lines": [],
+        "removedCount": 0,
+        "totalCount": 0,
+        "error": null
+      }
+    },
+    {
+      "input": {
+        "lines": []
+      },
+      "pattern": "^(?=.*[：:（）()])(?=.*(?:词|曲|制作|发行)).*$",
+      "out": {
+        "lines": [],
+        "removedCount": 0,
+        "totalCount": 0,
+        "error": null
+      }
+    },
+    {
+      "input": {
+        "lines": []
+      },
+      "pattern": "[",
+      "out": {
+        "lines": [],
+        "removedCount": 0,
+        "totalCount": 0,
+        "error": "Invalid regular expression: /[/: Unterminated character class"
+      }
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "alpha",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [
+              {
+                "text": "......",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "......"
+          },
+          {
+            "words": [
+              {
+                "text": "词：someone",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "词：someone"
+          },
+          {
+            "words": [
+              {
+                "text": "作曲 test",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "作曲 test"
+          },
+          {
+            "words": [
+              {
+                "text": "plain",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "plain"
+          }
+        ],
+        "title": "T",
+        "artist": "A"
+      },
+      "pattern": "",
+      "out": {
+        "lines": [
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "alpha",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha"
+            },
+            "index": 0,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "词：someone",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "词：someone"
+            },
+            "index": 1,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "作曲 test",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "作曲 test"
+            },
+            "index": 2,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "plain",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "plain"
+            },
+            "index": 3,
+            "removed": false
+          }
+        ],
+        "removedCount": 0,
+        "totalCount": 4,
+        "error": null
+      }
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "alpha",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [
+              {
+                "text": "......",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "......"
+          },
+          {
+            "words": [
+              {
+                "text": "词：someone",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "词：someone"
+          },
+          {
+            "words": [
+              {
+                "text": "作曲 test",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "作曲 test"
+          },
+          {
+            "words": [
+              {
+                "text": "plain",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "plain"
+          }
+        ],
+        "title": "T",
+        "artist": "A"
+      },
+      "pattern": "alpha",
+      "out": {
+        "lines": [
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "alpha",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha"
+            },
+            "index": 0,
+            "removed": true
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "词：someone",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "词：someone"
+            },
+            "index": 1,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "作曲 test",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "作曲 test"
+            },
+            "index": 2,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "plain",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "plain"
+            },
+            "index": 3,
+            "removed": false
+          }
+        ],
+        "removedCount": 1,
+        "totalCount": 4,
+        "error": null
+      }
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "alpha",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [
+              {
+                "text": "......",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "......"
+          },
+          {
+            "words": [
+              {
+                "text": "词：someone",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "词：someone"
+          },
+          {
+            "words": [
+              {
+                "text": "作曲 test",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "作曲 test"
+          },
+          {
+            "words": [
+              {
+                "text": "plain",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "plain"
+          }
+        ],
+        "title": "T",
+        "artist": "A"
+      },
+      "pattern": "^(?=.*[：:（）()])(?=.*(?:词|曲|制作|发行)).*$",
+      "out": {
+        "lines": [
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "alpha",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha"
+            },
+            "index": 0,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "词：someone",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "词：someone"
+            },
+            "index": 1,
+            "removed": true
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "作曲 test",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "作曲 test"
+            },
+            "index": 2,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "plain",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "plain"
+            },
+            "index": 3,
+            "removed": false
+          }
+        ],
+        "removedCount": 1,
+        "totalCount": 4,
+        "error": null
+      }
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "alpha",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [
+              {
+                "text": "......",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "......"
+          },
+          {
+            "words": [
+              {
+                "text": "词：someone",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "词：someone"
+          },
+          {
+            "words": [
+              {
+                "text": "作曲 test",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "作曲 test"
+          },
+          {
+            "words": [
+              {
+                "text": "plain",
+                "startTime": 0,
+                "endTime": 1
+              }
+            ],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "plain"
+          }
+        ],
+        "title": "T",
+        "artist": "A"
+      },
+      "pattern": "[",
+      "out": {
+        "lines": [
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "alpha",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha"
+            },
+            "index": 0,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "词：someone",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "词：someone"
+            },
+            "index": 1,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "作曲 test",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "作曲 test"
+            },
+            "index": 2,
+            "removed": false
+          },
+          {
+            "line": {
+              "words": [
+                {
+                  "text": "plain",
+                  "startTime": 0,
+                  "endTime": 1
+                }
+              ],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "plain"
+            },
+            "index": 3,
+            "removed": false
+          }
+        ],
+        "removedCount": 0,
+        "totalCount": 4,
+        "error": "Invalid regular expression: /[/: Unterminated character class"
+      }
+    }
+  ]
+}

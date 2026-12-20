@@ -1,0 +1,282 @@
+{
+  "modErrors": [
+    {
+      "result": "mods.errors.fallback-code|fallback-code|fallback-code",
+      "calls": [
+        [
+          "mods.errors.fallback-code",
+          {
+            "value": "fallback-code",
+            "defaultValue": "fallback-code"
+          }
+        ]
+      ]
+    },
+    {
+      "result": "mods.errors.fallback-code|fallback-code|fallback-code",
+      "calls": [
+        [
+          "mods.errors.fallback-code",
+          {
+            "value": "fallback-code",
+            "defaultValue": "fallback-code"
+          }
+        ]
+      ]
+    },
+    {
+      "result": "",
+      "calls": []
+    },
+    {
+      "result": "mods.errors.install-invalid-manifest|missing name|install-invalid-manifest: missing name",
+      "calls": [
+        [
+          "mods.errors.install-invalid-manifest",
+          {
+            "value": "missing name",
+            "defaultValue": "install-invalid-manifest: missing name"
+          }
+        ]
+      ]
+    },
+    {
+      "result": "mods.errors.market-signature-invalid|bad sig|market-signature-invalid:bad sig",
+      "calls": [
+        [
+          "mods.errors.market-signature-invalid",
+          {
+            "value": "bad sig",
+            "defaultValue": "market-signature-invalid:bad sig",
+            "extra": "yes"
+          }
+        ]
+      ]
+    },
+    {
+      "result": "bad code: detail",
+      "calls": []
+    },
+    {
+      "result": "raw JavaScript failure",
+      "calls": []
+    },
+    {
+      "result": "mods.errors.unknown-code|override|overrideDefault",
+      "calls": [
+        [
+          "mods.errors.unknown-code",
+          {
+            "value": "override",
+            "defaultValue": "overrideDefault"
+          }
+        ]
+      ]
+    }
+  ],
+  "sourceErrorCodes": [
+    "auth-required",
+    "unsupported",
+    "not-public",
+    "unavailable",
+    "not-playable",
+    "preview-only",
+    "subscription-required",
+    "region-restricted",
+    "network",
+    "invalid-response"
+  ],
+  "sourceErrors": [
+    {
+      "value": {
+        "name": "OnlineProviderError",
+        "code": "network",
+        "message": "offline",
+        "providerId": null,
+        "cause": null,
+        "httpStatus": null,
+        "retryAfterMs": null
+      },
+      "own": true
+    },
+    {
+      "value": {
+        "name": "OnlineProviderError",
+        "code": "auth-required",
+        "message": "login",
+        "providerId": null,
+        "cause": "cause",
+        "httpStatus": 401,
+        "retryAfterMs": 30
+      },
+      "own": true
+    },
+    {
+      "value": {
+        "name": "OnlineProviderError",
+        "code": "network",
+        "message": "bad details",
+        "providerId": null,
+        "cause": null,
+        "httpStatus": null,
+        "retryAfterMs": null
+      },
+      "own": true
+    },
+    {
+      "value": {
+        "name": "OnlineProviderError",
+        "code": "network",
+        "message": "source error",
+        "providerId": null,
+        "cause": null,
+        "httpStatus": null,
+        "retryAfterMs": null
+      },
+      "own": true
+    },
+    {
+      "thrown": {
+        "name": "TypeError",
+        "message": "sources.error: code must be one of auth-required, unsupported, not-public, unavailable, not-playable, preview-only, subscription-required, region-restricted, network, invalid-response"
+      }
+    }
+  ],
+  "i18n": [
+    {
+      "value": "T:hello",
+      "calls": [
+        [
+          "hello",
+          null
+        ]
+      ]
+    },
+    {
+      "value": "T:hello.world-1",
+      "calls": [
+        [
+          "hello.world-1",
+          {
+            "a": "x",
+            "n": 2
+          }
+        ]
+      ]
+    },
+    {
+      "thrown": {
+        "name": "TypeError",
+        "message": "i18n.text requires a key of letters, digits, _, . and -"
+      },
+      "calls": []
+    },
+    {
+      "thrown": {
+        "name": "TypeError",
+        "message": "i18n.text requires a key of letters, digits, _, . and -"
+      },
+      "calls": []
+    },
+    {
+      "thrown": {
+        "name": "TypeError",
+        "message": "i18n.text: params must be an object of strings and numbers"
+      },
+      "calls": []
+    },
+    {
+      "value": {
+        "i18nKey": "hello"
+      },
+      "calls": []
+    },
+    {
+      "value": {
+        "i18nKey": "hello.world-1",
+        "params": {
+          "a": "x",
+          "n": 2
+        }
+      },
+      "calls": []
+    },
+    {
+      "thrown": {
+        "name": "TypeError",
+        "message": "i18n.key requires a key of letters, digits, _, . and -"
+      },
+      "calls": []
+    },
+    {
+      "thrown": {
+        "name": "TypeError",
+        "message": "i18n.key: params must be an object of strings and numbers"
+      },
+      "calls": []
+    }
+  ],
+  "shared": {
+    "FOLIUM_HOST_VERSION": {
+      "major": 2,
+      "minor": 2
+    },
+    "FOLIUM_ONE_VERSION": {
+      "major": 1,
+      "minor": 10
+    },
+    "FOLIUM_SHARED_LIMITS": {
+      "standard": {
+        "netFetch": {
+          "permission": true,
+          "defaultTimeoutMs": 15000,
+          "maxTimeoutMs": 60000,
+          "maxBodyBytes": 5242880
+        },
+        "storage": {
+          "permission": true,
+          "maxBytes": 1048576
+        },
+        "secrets": {
+          "maxBytes": 8192
+        },
+        "start": {
+          "firstScreenMs": 1500,
+          "slowMs": 5000
+        }
+      },
+      "source": {
+        "netFetch": {
+          "permission": false,
+          "defaultTimeoutMs": 15000,
+          "maxTimeoutMs": null,
+          "maxBodyBytes": null
+        },
+        "storage": {
+          "permission": false,
+          "maxBytes": 16777216
+        },
+        "secrets": {
+          "maxBytes": 65536
+        },
+        "start": {
+          "firstScreenMs": 3000,
+          "slowMs": 5000
+        },
+        "unload": {
+          "beforeUnloadMs": 3000,
+          "beforeQuitMs": 3000
+        }
+      }
+    },
+    "FOLIUM_MARKET_ORIGIN": "https://folium-compound.cielaniska.top",
+    "FOLIUM_EXPERIMENTAL": {
+      "omniProviders": "omni.providers",
+      "omniHooks": "omni.hooks",
+      "ponderTargets": "ponder.targets",
+      "playerLayout": "player.layout",
+      "remoteActions": "remote.actions",
+      "platformRaw": "platform.raw"
+    }
+  }
+}

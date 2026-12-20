@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "label": "hasMode:preset:flat",
+      "out": true
+    },
+    {
+      "label": "hasMode:preset:lofi",
+      "out": true
+    },
+    {
+      "label": "hasMode:preset:nope",
+      "out": false
+    },
+    {
+      "label": "hasMode:custom:custom1",
+      "out": true
+    },
+    {
+      "label": "hasMode:custom:custom2",
+      "out": true
+    },
+    {
+      "label": "hasMode:custom:custom3",
+      "out": false
+    },
+    {
+      "label": "hasMode:mod:flat",
+      "out": false
+    },
+    {
+      "label": "hasMode:preset:custom1",
+      "out": false
+    },
+    {
+      "label": "hostAudio:ordinary",
+      "out": true
+    },
+    {
+      "label": "hostAudio:stageNoAudio",
+      "out": false
+    },
+    {
+      "label": "hostAudio:stageWithAudio",
+      "out": true
+    },
+    {
+      "label": "hostAudio:externalRoute",
+      "out": false
+    }
+  ]
+}

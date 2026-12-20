@@ -1,0 +1,586 @@
+{
+  "inputs": {
+    "QRC_SIMPLE": "[0,4000]hello(0,1000) brave(1000,1000) new(2000,1000) world(3000,1000)\n[5000,2000]second(0,1000) line(1000,1000)",
+    "QRC_TAGS_FIRST": "[0,2000](0,1000)先(1000,1000)行\n[3000,2000]mix(0,500)ed(500,500) up(1000,1000)",
+    "QRC_PLAIN_LINE": "[0,2000]no word tags here\n[3000,2000]with(0,1000) tags(1000,1000)",
+    "QRC_UNSORTED": "[5000,2000]later(0,1000) line(1000,1000)\n[0,2000]first(0,1000) line(1000,1000)",
+    "QRC_THREE_PARAM": "[0,2000]one(0,500,0) two(500,500,0) three(1000,1000,0)",
+    "QRC_MALFORMED": "not a lyric line\n[0,2000]good(0,1000) line(1000,1000)\n[invalid]junk\n[6000]missing duration",
+    "QRC_TRANSLATION_QRC": "[0,2000]translation(0,1000) line(1000,1000)",
+    "QRC_TRANSLATION_LRC": "[00:00.00]lrc translation\n[00:05.00]lrc second",
+    "KRC_SIMPLE": "[0,4000]<0,1000,0>hello<1000,1000,0> brave<2000,1000,0> new<3000,1000,0> world\n[5000,2000]<0,1000,0>second<1000,1000,0> line",
+    "KRC_PLAIN": "[0,2000]plain karaoke line\n[3000,2000]<0,1000,0>tagged<1000,1000,0> line",
+    "KRC_LANGUAGE": "[language:eyJjb250ZW50IjpbeyJ0eXBlIjoxLCJseXJpY0NvbnRlbnQiOltbInRyYW5zbGF0aW9uIG9uZSJdLFsidHJhbnNsYXRpb24gdHdvIl1dfSx7InR5cGUiOjAsImx5cmljQ29udGVudCI6W1sicm9tYWppIG9uZSJdLFsicm9tYWppIHR3byJdXX1dfQ]\n[0,2000]<0,1000,0>first<1000,1000,0> line\n[3000,2000]<0,1000,0>second<1000,1000,0> line",
+    "KRC_UNSORTED": "[5000,2000]<0,1000,0>later<1000,1000,0> line\n[0,2000]<0,1000,0>first<1000,1000,0> line",
+    "YRC_SIMPLE": "[0,4000](0,1000,0)hello (1000,1000,0)brave (2000,1000,0)new (3000,1000,0)world\n[5000,2000](0,1000,0)second (1000,1000,0)line"
+  },
+  "cases": {
+    "qrc-simple": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 4,
+          "fullText": "hello brave new world",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " brave",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " new",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": " world",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ]
+        },
+        {
+          "startTime": 5,
+          "endTime": 7,
+          "fullText": "second line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "second",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    },
+    "qrc-tags-first": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "先行",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "先",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "行",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        },
+        {
+          "startTime": 3,
+          "endTime": 5,
+          "fullText": "mixed up",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "mix",
+              "startTime": 0,
+              "endTime": 0.5
+            },
+            {
+              "text": "ed",
+              "startTime": 0.5,
+              "endTime": 1
+            },
+            {
+              "text": " up",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    },
+    "qrc-plain-line": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 3,
+          "endTime": 5,
+          "fullText": "with tags",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "with",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " tags",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    },
+    "qrc-unsorted": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "first line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "first",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        },
+        {
+          "startTime": 5,
+          "endTime": 7,
+          "fullText": "later line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "later",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    },
+    "qrc-three-param": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "one two three",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 0.5
+            },
+            {
+              "text": " two",
+              "startTime": 0.5,
+              "endTime": 1
+            },
+            {
+              "text": " three",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    },
+    "qrc-malformed": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "good line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "good",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    },
+    "qrc-translation-qrc": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 4,
+          "fullText": "hello brave new world",
+          "translation": "translation line",
+          "romanization": null,
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " brave",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " new",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": " world",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ]
+        },
+        {
+          "startTime": 5,
+          "endTime": 7,
+          "fullText": "second line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "second",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    },
+    "qrc-translation-lrc": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 4,
+          "fullText": "hello brave new world",
+          "translation": "lrc translation",
+          "romanization": null,
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " brave",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " new",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": " world",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ]
+        },
+        {
+          "startTime": 5,
+          "endTime": 7,
+          "fullText": "second line",
+          "translation": "lrc second",
+          "romanization": null,
+          "words": [
+            {
+              "text": "second",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    },
+    "krc-simple": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 4,
+          "fullText": "hello brave new world",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " brave",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " new",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": " world",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ]
+        },
+        {
+          "startTime": 5,
+          "endTime": 7,
+          "fullText": "second line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "second",
+              "startTime": 5,
+              "endTime": 6
+            },
+            {
+              "text": " line",
+              "startTime": 6,
+              "endTime": 7
+            }
+          ]
+        }
+      ]
+    },
+    "krc-plain": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "plain karaoke line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "plain",
+              "startTime": 0,
+              "endTime": 0.5833333333333333
+            },
+            {
+              "text": "karaoke",
+              "startTime": 0.5833333333333333,
+              "endTime": 1.2666666666666666
+            },
+            {
+              "text": "line",
+              "startTime": 1.2666666666666666,
+              "endTime": 1.7999999999999998
+            }
+          ]
+        },
+        {
+          "startTime": 3,
+          "endTime": 5,
+          "fullText": "tagged line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "tagged",
+              "startTime": 3,
+              "endTime": 4
+            },
+            {
+              "text": " line",
+              "startTime": 4,
+              "endTime": 5
+            }
+          ]
+        }
+      ]
+    },
+    "krc-language": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "first line",
+          "translation": "translation one",
+          "romanization": "romaji one",
+          "words": [
+            {
+              "text": "first",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        },
+        {
+          "startTime": 3,
+          "endTime": 5,
+          "fullText": "second line",
+          "translation": "translation two",
+          "romanization": "romaji two",
+          "words": [
+            {
+              "text": "second",
+              "startTime": 3,
+              "endTime": 4
+            },
+            {
+              "text": " line",
+              "startTime": 4,
+              "endTime": 5
+            }
+          ]
+        }
+      ]
+    },
+    "krc-unsorted": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "first line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "first",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        },
+        {
+          "startTime": 5,
+          "endTime": 7,
+          "fullText": "later line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "later",
+              "startTime": 5,
+              "endTime": 6
+            },
+            {
+              "text": " line",
+              "startTime": 6,
+              "endTime": 7
+            }
+          ]
+        }
+      ]
+    },
+    "yrc-simple": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 4,
+          "fullText": "hello brave new world",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "hello ",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "brave ",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": "new ",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": "world",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ]
+        },
+        {
+          "startTime": 5,
+          "endTime": 7,
+          "fullText": "second line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "second ",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "line",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

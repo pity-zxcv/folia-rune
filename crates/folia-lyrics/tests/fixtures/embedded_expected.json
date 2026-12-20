@@ -1,0 +1,46 @@
+{
+ "lrc": {
+  "combined_no_tag": {
+   "mainText": "[00:01.00]原文\n[00:05.00]next",
+   "translationText": "[00:05.00]next trans",
+   "romanizationText": "[00:01.00]translation line"
+  },
+  "timed_tag": {
+   "mainText": "[00:01.00]main\n[00:05.00]two",
+   "translationText": "[00:01.00]tag translation\n[00:05.00]tag two",
+   "romanizationText": ""
+  },
+  "plain_tag_with_split": {
+   "mainText": "[00:01.00]main\n[00:05.00]two",
+   "translationText": "[00:01.00]split trans",
+   "romanizationText": ""
+  },
+  "plain_tag_no_split": {
+   "mainText": "[00:01.00]solo main\n[00:05.00]two",
+   "translationText": "plain untimed translation",
+   "romanizationText": ""
+  }
+ },
+ "uslt": {
+  "single": {
+   "mainText": "[00:01.00]only tag\n[00:05.00]x",
+   "translationText": "[00:01.00]its translation",
+   "romanizationText": ""
+  },
+  "chi_translation": {
+   "mainText": "[00:01.00]japanese main\n[00:05.00]x",
+   "translationText": "[00:01.00]chinese translation\n[00:05.00]y",
+   "romanizationText": ""
+  },
+  "descriptor_trans": {
+   "mainText": "[00:01.00]first\n[00:05.00]x",
+   "translationText": "[00:01.00]translated\n[00:05.00]y",
+   "romanizationText": ""
+  },
+  "no_marker_second_is_translation": {
+   "mainText": "[00:01.00]first tag\n[00:05.00]x",
+   "translationText": "[00:01.00]second tag\n[00:05.00]y",
+   "romanizationText": ""
+  }
+ }
+}

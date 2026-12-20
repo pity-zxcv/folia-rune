@@ -1,0 +1,1503 @@
+{
+  "dragPx": 4,
+  "quickPickCases": [
+    {
+      "count": 0,
+      "output": {
+        "promoted": [],
+        "rest": [
+          {
+            "id": "delete"
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "count": 1,
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "count": 2,
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          }
+        ]
+      }
+    },
+    {
+      "count": 3,
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          }
+        ]
+      }
+    },
+    {
+      "count": 5,
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          }
+        ]
+      }
+    },
+    {
+      "count": 10,
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          }
+        ]
+      }
+    }
+  ],
+  "quickPlanCases": [
+    {
+      "slots": null,
+      "fixed": 2,
+      "extraMenu": false,
+      "itemIds": [
+        "delete",
+        "rename",
+        "add-to-playlist",
+        "reload",
+        "resync-folder",
+        "save-to-folia"
+      ],
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          }
+        ],
+        "more": true
+      }
+    },
+    {
+      "slots": null,
+      "fixed": 2,
+      "extraMenu": true,
+      "itemIds": [
+        "delete",
+        "rename",
+        "add-to-playlist",
+        "reload",
+        "resync-folder",
+        "save-to-folia"
+      ],
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          }
+        ],
+        "more": true
+      }
+    },
+    {
+      "slots": 5,
+      "fixed": 2,
+      "extraMenu": false,
+      "itemIds": [
+        "delete",
+        "rename",
+        "add-to-playlist",
+        "reload",
+        "resync-folder",
+        "save-to-folia"
+      ],
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          }
+        ],
+        "more": true
+      }
+    },
+    {
+      "slots": 8,
+      "fixed": 2,
+      "extraMenu": false,
+      "itemIds": [
+        "delete",
+        "rename",
+        "add-to-playlist",
+        "reload",
+        "resync-folder",
+        "save-to-folia"
+      ],
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "save-to-folia",
+            "priority": 1.5
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          },
+          {
+            "id": "resync-folder",
+            "priority": 4
+          }
+        ],
+        "rest": [
+          {
+            "id": "delete"
+          }
+        ],
+        "more": true
+      }
+    },
+    {
+      "slots": 5,
+      "fixed": 2,
+      "extraMenu": false,
+      "itemIds": [
+        "rename",
+        "add-to-playlist",
+        "reload"
+      ],
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          }
+        ],
+        "rest": [],
+        "more": false
+      }
+    },
+    {
+      "slots": 5,
+      "fixed": 2,
+      "extraMenu": true,
+      "itemIds": [
+        "rename",
+        "add-to-playlist",
+        "reload"
+      ],
+      "output": {
+        "promoted": [
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "rename",
+            "priority": 2
+          }
+        ],
+        "rest": [
+          {
+            "id": "reload",
+            "priority": 4
+          }
+        ],
+        "more": true
+      }
+    },
+    {
+      "slots": 2,
+      "fixed": 2,
+      "extraMenu": false,
+      "itemIds": [
+        "rename",
+        "add-to-playlist",
+        "reload"
+      ],
+      "output": {
+        "promoted": [],
+        "rest": [
+          {
+            "id": "rename",
+            "priority": 2
+          },
+          {
+            "id": "add-to-playlist",
+            "priority": 0
+          },
+          {
+            "id": "reload",
+            "priority": 4
+          }
+        ],
+        "more": true
+      }
+    }
+  ],
+  "quickSlotWidthCases": [
+    {
+      "w": 0,
+      "cell": 32,
+      "gap": 4,
+      "output": 0
+    },
+    {
+      "w": 32,
+      "cell": 32,
+      "gap": 4,
+      "output": 1
+    },
+    {
+      "w": 67,
+      "cell": 32,
+      "gap": 4,
+      "output": 1
+    },
+    {
+      "w": 68,
+      "cell": 32,
+      "gap": 4,
+      "output": 2
+    },
+    {
+      "w": 140,
+      "cell": 32,
+      "gap": 4,
+      "output": 4
+    },
+    {
+      "w": 100,
+      "cell": 0,
+      "gap": 4,
+      "output": 0
+    }
+  ],
+  "quickPriorityCases": [
+    {
+      "id": "add-to-playlist",
+      "output": 0
+    },
+    {
+      "id": "collect-scratchpad",
+      "output": 1
+    },
+    {
+      "id": "save-to-folia",
+      "output": 1.5
+    },
+    {
+      "id": "refresh-from-origin",
+      "output": 1.5
+    },
+    {
+      "id": "rename",
+      "output": 2
+    },
+    {
+      "id": "set-cover",
+      "output": 3
+    },
+    {
+      "id": "resync-folder",
+      "output": 4
+    },
+    {
+      "id": "reload",
+      "output": 4
+    },
+    {
+      "id": "edit-entity",
+      "output": 5
+    },
+    {
+      "id": "export-playlist",
+      "output": 6
+    },
+    {
+      "id": "organize-song-info",
+      "output": 7
+    },
+    {
+      "id": "directory",
+      "output": 0
+    },
+    {
+      "id": "home-import-folder",
+      "output": 1
+    },
+    {
+      "id": "home-folia-open-scratchpad",
+      "output": 4
+    },
+    {
+      "id": "unknown-action",
+      "output": null
+    },
+    {
+      "id": "delete",
+      "output": null
+    }
+  ],
+  "tabLabelSingleCases": [
+    {
+      "label": "歌单",
+      "length": 1,
+      "output": "歌"
+    },
+    {
+      "label": "  playlists  ",
+      "length": 1,
+      "output": "P"
+    },
+    {
+      "label": "Albums",
+      "length": 2,
+      "output": "Al"
+    },
+    {
+      "label": "",
+      "length": 1,
+      "output": ""
+    },
+    {
+      "label": "Navi",
+      "length": 1,
+      "output": "N"
+    }
+  ],
+  "tabLabelGroupCases": [
+    {
+      "labels": [
+        "歌单",
+        "电台",
+        "专辑",
+        "本地",
+        "Navi"
+      ],
+      "output": [
+        "歌",
+        "电",
+        "专",
+        "本",
+        "N"
+      ]
+    },
+    {
+      "labels": [
+        "Playlists",
+        "Radio",
+        "Albums",
+        "Folder",
+        "Navi"
+      ],
+      "output": [
+        "P",
+        "R",
+        "A",
+        "F",
+        "N"
+      ]
+    },
+    {
+      "labels": [
+        "Folia",
+        "Folder",
+        "Radio"
+      ],
+      "output": [
+        "Fi",
+        "Fd",
+        "R"
+      ]
+    },
+    {
+      "labels": [
+        "Albums",
+        "Artists",
+        "All Songs"
+      ],
+      "output": [
+        "Ab",
+        "At",
+        "Al"
+      ]
+    },
+    {
+      "labels": [
+        "Same",
+        "Same"
+      ],
+      "output": [
+        "Sa",
+        "Sa"
+      ]
+    },
+    {
+      "labels": [
+        "abc",
+        "ab"
+      ],
+      "output": [
+        "Ac",
+        "A"
+      ]
+    }
+  ],
+  "titleClickCases": [
+    {
+      "input": {
+        "detail": 0,
+        "down": null,
+        "at": {
+          "x": 100,
+          "y": 100
+        },
+        "hasSelection": true
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "detail": 1,
+        "down": null,
+        "at": {
+          "x": 10,
+          "y": 10
+        },
+        "hasSelection": true
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "detail": 1,
+        "down": null,
+        "at": {
+          "x": 10,
+          "y": 10
+        },
+        "hasSelection": false
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "detail": 1,
+        "down": {
+          "x": 10,
+          "y": 10
+        },
+        "at": {
+          "x": 13,
+          "y": 10
+        },
+        "hasSelection": false
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "detail": 1,
+        "down": {
+          "x": 10,
+          "y": 10
+        },
+        "at": {
+          "x": 14,
+          "y": 10
+        },
+        "hasSelection": false
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "detail": 1,
+        "down": {
+          "x": 10,
+          "y": 10
+        },
+        "at": {
+          "x": 13,
+          "y": 13
+        },
+        "hasSelection": false
+      },
+      "output": false
+    }
+  ],
+  "formTrace": [
+    {
+      "kind": "rename",
+      "initial": "Old Name",
+      "error": null
+    },
+    {
+      "kind": "rename",
+      "initial": "Old Name",
+      "error": null
+    },
+    {
+      "kind": "rename",
+      "initial": "Old Name",
+      "error": "Renamed failed"
+    },
+    null,
+    {
+      "kind": "confirm-delete",
+      "error": null
+    },
+    {
+      "kind": "confirm-delete",
+      "error": "denied"
+    },
+    null,
+    {
+      "kind": "pick-playlist",
+      "scope": {
+        "kind": "entry",
+        "entryKey": "e1"
+      },
+      "creating": false,
+      "error": null
+    },
+    {
+      "kind": "pick-playlist",
+      "scope": {
+        "kind": "entry",
+        "entryKey": "e1"
+      },
+      "creating": true,
+      "error": null
+    },
+    {
+      "kind": "pick-playlist",
+      "scope": {
+        "kind": "entry",
+        "entryKey": "e1"
+      },
+      "creating": false,
+      "error": null
+    },
+    null,
+    {
+      "kind": "pick-daily-style",
+      "error": null
+    },
+    {
+      "kind": "pick-daily-style",
+      "error": null
+    },
+    null
+  ],
+  "localTabCases": [
+    {
+      "tabs": [
+        {
+          "key": "local",
+          "label": "本地",
+          "active": false,
+          "disabled": false
+        }
+      ],
+      "output": "本地"
+    },
+    {
+      "tabs": [
+        {
+          "key": "local",
+          "label": "本地",
+          "active": false,
+          "disabled": true
+        }
+      ],
+      "output": null
+    },
+    {
+      "tabs": [
+        {
+          "key": "folia",
+          "label": "Folia",
+          "active": true,
+          "disabled": false
+        }
+      ],
+      "output": null
+    }
+  ],
+  "deleteSession": {
+    "dsStep0": {
+      "active": false,
+      "hidden": []
+    },
+    "dsStep1": {
+      "active": true,
+      "panelWasOpen": true,
+      "removed": [
+        "k1",
+        "k2"
+      ],
+      "undone": [],
+      "hidden": [
+        "k1",
+        "k2"
+      ]
+    },
+    "dsStep2": {
+      "removed": [
+        "k1"
+      ],
+      "undone": [
+        "k2"
+      ],
+      "hidden": [
+        "k1"
+      ]
+    },
+    "dsStep3": {
+      "removed": [
+        "k1",
+        "k2"
+      ],
+      "undone": [],
+      "hidden": [
+        "k1",
+        "k2"
+      ]
+    },
+    "dsStep4": {
+      "active": false,
+      "batch": [
+        "k1",
+        "k2"
+      ],
+      "committing": [
+        [
+          "k1",
+          "k2"
+        ]
+      ],
+      "hidden": [
+        "k1",
+        "k2"
+      ]
+    },
+    "dsStep5": {
+      "removed": [
+        "k3"
+      ],
+      "hidden": [
+        "k3",
+        "k1",
+        "k2"
+      ]
+    },
+    "dsStep6": {
+      "removed": [
+        "k3"
+      ],
+      "committing": [],
+      "hidden": [
+        "k3"
+      ]
+    }
+  },
+  "homeKeyCases": [
+    {
+      "input": {
+        "key": "F6",
+        "shiftKey": false,
+        "altKey": false,
+        "ctrlKey": false,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": {
+        "type": "cycle-tab",
+        "delta": 1
+      }
+    },
+    {
+      "input": {
+        "key": "F6",
+        "shiftKey": true,
+        "altKey": false,
+        "ctrlKey": false,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": {
+        "type": "cycle-tab",
+        "delta": -1
+      }
+    },
+    {
+      "input": {
+        "key": "F6",
+        "shiftKey": false,
+        "altKey": false,
+        "ctrlKey": true,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "key": "Enter",
+        "shiftKey": false,
+        "altKey": false,
+        "ctrlKey": true,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": {
+        "type": "batch-play",
+        "enqueue": false
+      }
+    },
+    {
+      "input": {
+        "key": "Enter",
+        "shiftKey": true,
+        "altKey": false,
+        "ctrlKey": false,
+        "metaKey": true,
+        "repeat": false
+      },
+      "output": {
+        "type": "batch-play",
+        "enqueue": true
+      }
+    },
+    {
+      "input": {
+        "key": "a",
+        "shiftKey": false,
+        "altKey": false,
+        "ctrlKey": true,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": {
+        "type": "batch-select-all"
+      }
+    },
+    {
+      "input": {
+        "key": "A",
+        "shiftKey": true,
+        "altKey": false,
+        "ctrlKey": true,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "key": "/",
+        "shiftKey": false,
+        "altKey": false,
+        "ctrlKey": false,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": {
+        "type": "open-search"
+      }
+    },
+    {
+      "input": {
+        "key": "Insert",
+        "shiftKey": false,
+        "altKey": false,
+        "ctrlKey": false,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": {
+        "type": "batch-toggle"
+      }
+    },
+    {
+      "input": {
+        "key": "Delete",
+        "shiftKey": false,
+        "altKey": false,
+        "ctrlKey": false,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": {
+        "type": "batch-remove"
+      }
+    },
+    {
+      "input": {
+        "key": "Delete",
+        "shiftKey": true,
+        "altKey": false,
+        "ctrlKey": false,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "key": "F6",
+        "shiftKey": false,
+        "altKey": false,
+        "ctrlKey": false,
+        "metaKey": false,
+        "repeat": true
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "key": "/",
+        "shiftKey": false,
+        "altKey": true,
+        "ctrlKey": false,
+        "metaKey": false,
+        "repeat": false
+      },
+      "output": null
+    }
+  ],
+  "playingCardCases": [
+    {
+      "raw": null,
+      "output": null
+    },
+    {
+      "raw": "",
+      "output": null
+    },
+    {
+      "raw": "not json",
+      "output": null
+    },
+    {
+      "raw": "{}",
+      "output": null
+    },
+    {
+      "raw": "{\"layerKey\":\"home\",\"entryKey\":\"\"}",
+      "output": null
+    },
+    {
+      "raw": "{\"layerKey\":\"home:local\",\"entryKey\":\"track:123\"}",
+      "output": {
+        "layerKey": "home:local",
+        "entryKey": "track:123"
+      }
+    }
+  ],
+  "tabsFitCases": [
+    {
+      "input": {
+        "available": 600,
+        "pad": 20,
+        "titledHead": 120,
+        "bareHead": 80,
+        "withShortcuts": 300,
+        "withoutShortcuts": 180,
+        "pageHeights": [
+          0,
+          50,
+          90
+        ]
+      },
+      "output": {
+        "level": "titled",
+        "shortcuts": true,
+        "pageRows": 2
+      }
+    },
+    {
+      "input": {
+        "available": 500,
+        "pad": 20,
+        "titledHead": 120,
+        "bareHead": 80,
+        "withShortcuts": 300,
+        "withoutShortcuts": 180,
+        "pageHeights": [
+          0,
+          50,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": true,
+        "pageRows": 2
+      }
+    },
+    {
+      "input": {
+        "available": 460,
+        "pad": 20,
+        "titledHead": 120,
+        "bareHead": 80,
+        "withShortcuts": 300,
+        "withoutShortcuts": 180,
+        "pageHeights": [
+          0,
+          50,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": true,
+        "pageRows": 1
+      }
+    },
+    {
+      "input": {
+        "available": 380,
+        "pad": 20,
+        "titledHead": 120,
+        "bareHead": 80,
+        "withShortcuts": 300,
+        "withoutShortcuts": 180,
+        "pageHeights": [
+          0,
+          50,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": false,
+        "pageRows": 2
+      }
+    },
+    {
+      "input": {
+        "available": 330,
+        "pad": 20,
+        "titledHead": 120,
+        "bareHead": 80,
+        "withShortcuts": 300,
+        "withoutShortcuts": 180,
+        "pageHeights": [
+          0,
+          50,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": false,
+        "pageRows": 1
+      }
+    },
+    {
+      "input": {
+        "available": 280,
+        "pad": 20,
+        "titledHead": 120,
+        "bareHead": 80,
+        "withShortcuts": 300,
+        "withoutShortcuts": 180,
+        "pageHeights": [
+          0,
+          50,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": false,
+        "pageRows": 0
+      }
+    },
+    {
+      "input": {
+        "available": 200,
+        "pad": 20,
+        "titledHead": 120,
+        "bareHead": 80,
+        "withShortcuts": 300,
+        "withoutShortcuts": 180,
+        "pageHeights": [
+          0,
+          50,
+          90
+        ]
+      },
+      "output": {
+        "level": "short",
+        "shortcuts": false,
+        "pageRows": 0
+      }
+    },
+    {
+      "input": {
+        "available": 350,
+        "pad": 20,
+        "titledHead": 120,
+        "bareHead": 80,
+        "withShortcuts": 250,
+        "withoutShortcuts": 150,
+        "pageHeights": [
+          0
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": true,
+        "pageRows": 0
+      }
+    }
+  ],
+  "rowFitCases": [
+    {
+      "input": {
+        "available": 900,
+        "extras": 40,
+        "nav": {
+          "titled": 500,
+          "untitled": 420,
+          "noShortcuts": 320,
+          "short": 180
+        },
+        "account": {
+          "full": 140,
+          "compact": 44
+        },
+        "pageWidths": [
+          0,
+          55,
+          90
+        ]
+      },
+      "output": {
+        "level": "titled",
+        "shortcuts": true,
+        "accountCompact": false,
+        "pageRows": 2,
+        "overflowing": false
+      }
+    },
+    {
+      "input": {
+        "available": 700,
+        "extras": 40,
+        "nav": {
+          "titled": 500,
+          "untitled": 420,
+          "noShortcuts": 320,
+          "short": 180
+        },
+        "account": {
+          "full": 140,
+          "compact": 44
+        },
+        "pageWidths": [
+          0,
+          55,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": true,
+        "accountCompact": false,
+        "pageRows": 2,
+        "overflowing": false
+      }
+    },
+    {
+      "input": {
+        "available": 600,
+        "extras": 40,
+        "nav": {
+          "titled": 500,
+          "untitled": 420,
+          "noShortcuts": 320,
+          "short": 180
+        },
+        "account": {
+          "full": 140,
+          "compact": 44
+        },
+        "pageWidths": [
+          0,
+          55,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": false,
+        "accountCompact": false,
+        "pageRows": 2,
+        "overflowing": false
+      }
+    },
+    {
+      "input": {
+        "available": 500,
+        "extras": 40,
+        "nav": {
+          "titled": 500,
+          "untitled": 420,
+          "noShortcuts": 320,
+          "short": 180
+        },
+        "account": {
+          "full": 140,
+          "compact": 44
+        },
+        "pageWidths": [
+          0,
+          55,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": false,
+        "accountCompact": true,
+        "pageRows": 2,
+        "overflowing": false
+      }
+    },
+    {
+      "input": {
+        "available": 460,
+        "extras": 40,
+        "nav": {
+          "titled": 500,
+          "untitled": 420,
+          "noShortcuts": 320,
+          "short": 180
+        },
+        "account": {
+          "full": 140,
+          "compact": 44
+        },
+        "pageWidths": [
+          0,
+          55,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": false,
+        "accountCompact": true,
+        "pageRows": 1,
+        "overflowing": false
+      }
+    },
+    {
+      "input": {
+        "available": 410,
+        "extras": 40,
+        "nav": {
+          "titled": 500,
+          "untitled": 420,
+          "noShortcuts": 320,
+          "short": 180
+        },
+        "account": {
+          "full": 140,
+          "compact": 44
+        },
+        "pageWidths": [
+          0,
+          55,
+          90
+        ]
+      },
+      "output": {
+        "level": "untitled",
+        "shortcuts": false,
+        "accountCompact": true,
+        "pageRows": 0,
+        "overflowing": false
+      }
+    },
+    {
+      "input": {
+        "available": 300,
+        "extras": 40,
+        "nav": {
+          "titled": 500,
+          "untitled": 420,
+          "noShortcuts": 320,
+          "short": 180
+        },
+        "account": {
+          "full": 140,
+          "compact": 44
+        },
+        "pageWidths": [
+          0,
+          55,
+          90
+        ]
+      },
+      "output": {
+        "level": "short",
+        "shortcuts": false,
+        "accountCompact": true,
+        "pageRows": 0,
+        "overflowing": false
+      }
+    },
+    {
+      "input": {
+        "available": 200,
+        "extras": 40,
+        "nav": {
+          "titled": 500,
+          "untitled": 420,
+          "noShortcuts": 320,
+          "short": 180
+        },
+        "account": {
+          "full": 140,
+          "compact": 44
+        },
+        "pageWidths": [
+          0,
+          55,
+          90
+        ]
+      },
+      "output": {
+        "level": "short",
+        "shortcuts": false,
+        "accountCompact": true,
+        "pageRows": 0,
+        "overflowing": true
+      }
+    }
+  ]
+}

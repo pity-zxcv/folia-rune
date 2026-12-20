@@ -1,0 +1,148 @@
+{
+  "normal": {
+    "frames": [
+      {
+        "position": 10.5,
+        "paused": false,
+        "prefetch": true,
+        "playerState": "PLAYING"
+      },
+      {
+        "position": 40,
+        "paused": true,
+        "prefetch": false,
+        "playerState": "PAUSED"
+      },
+      {
+        "position": 200,
+        "paused": true,
+        "prefetch": false,
+        "playerState": "PAUSED"
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "status",
+      "status",
+      "ended",
+      "status"
+    ],
+    "playCalls": 1,
+    "pauseCalls": 0,
+    "route": "external"
+  },
+  "foreign": {
+    "frames": [
+      {
+        "position": 10,
+        "paused": true,
+        "prefetch": false,
+        "playerState": "PAUSED"
+      },
+      {
+        "position": 10,
+        "paused": true,
+        "prefetch": false,
+        "playerState": "PAUSED"
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "status",
+      "foreign-track"
+    ],
+    "playCalls": 1,
+    "pauseCalls": 1,
+    "route": "external"
+  },
+  "loopEnd": {
+    "frames": [
+      {
+        "position": 10.5,
+        "paused": false,
+        "prefetch": true,
+        "playerState": "PLAYING"
+      },
+      {
+        "position": 0,
+        "paused": false,
+        "prefetch": false,
+        "playerState": "PLAYING"
+      },
+      {
+        "position": 1,
+        "paused": false,
+        "prefetch": false,
+        "playerState": "PLAYING"
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "status",
+      "status"
+    ],
+    "playCalls": 2,
+    "pauseCalls": 0,
+    "route": "external"
+  },
+  "wrap": {
+    "frames": [
+      {
+        "position": 10.5,
+        "paused": false,
+        "prefetch": true,
+        "playerState": "PLAYING"
+      },
+      {
+        "position": 199,
+        "paused": false,
+        "prefetch": true,
+        "playerState": "PLAYING"
+      },
+      {
+        "position": 0.5,
+        "paused": false,
+        "prefetch": true,
+        "playerState": "PLAYING"
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "status",
+      "status",
+      "status"
+    ],
+    "playCalls": 1,
+    "pauseCalls": 0,
+    "route": "external"
+  },
+  "starting": {
+    "frames": [
+      {
+        "position": 0,
+        "paused": true,
+        "prefetch": false,
+        "playerState": "IDLE"
+      },
+      {
+        "position": 1,
+        "paused": false,
+        "prefetch": false,
+        "playerState": "PLAYING"
+      }
+    ],
+    "events": [
+      "status",
+      "status",
+      "status",
+      "status"
+    ],
+    "playCalls": 1,
+    "pauseCalls": 0,
+    "route": "external"
+  }
+}

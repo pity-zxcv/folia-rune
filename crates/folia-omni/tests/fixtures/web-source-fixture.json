@@ -1,0 +1,178 @@
+{
+  "env": {
+    "modId": "ku",
+    "text": {
+      "key": "hello"
+    },
+    "translate": "text:hello",
+    "pure": true,
+    "pageStore": {
+      "id": "ku"
+    }
+  },
+  "out": [
+    "host:ku",
+    "host:alt"
+  ],
+  "register": [
+    [
+      {
+        "id": "ku",
+        "name": "Kugou",
+        "version": "1.2",
+        "author": null,
+        "description": null,
+        "permissions": [],
+        "status": "loaded",
+        "error": null,
+        "enabled": true,
+        "trustStale": false,
+        "signature": {
+          "status": "builtin",
+          "reason": null,
+          "keyId": null,
+          "keyLabel": null,
+          "signedAt": null
+        },
+        "devSource": false,
+        "experimental": [],
+        "embedOrigins": [],
+        "folia": null,
+        "hasMain": false,
+        "clientUrl": null,
+        "folium": 2,
+        "tier": "builtin",
+        "kind": "source",
+        "contexts": null,
+        "locales": "locales",
+        "sources": [
+          {
+            "id": "ku",
+            "localId": "ku",
+            "name": "酷狗",
+            "state": "enabled",
+            "keepForMatching": true,
+            "takeover": false,
+            "requires": [
+              "lyrics"
+            ]
+          },
+          {
+            "id": "alt",
+            "localId": "alt",
+            "name": {
+              "en": "Alt"
+            },
+            "state": "enabled",
+            "keepForMatching": false,
+            "takeover": false,
+            "requires": []
+          }
+        ]
+      },
+      {
+        "id": "ku"
+      }
+    ],
+    [
+      {
+        "id": "ku",
+        "name": "Kugou",
+        "version": "1.2",
+        "author": null,
+        "description": null,
+        "permissions": [],
+        "status": "loaded",
+        "error": null,
+        "enabled": true,
+        "trustStale": false,
+        "signature": {
+          "status": "builtin",
+          "reason": null,
+          "keyId": null,
+          "keyLabel": null,
+          "signedAt": null
+        },
+        "devSource": false,
+        "experimental": [],
+        "embedOrigins": [],
+        "folia": null,
+        "hasMain": false,
+        "clientUrl": null,
+        "folium": 2,
+        "tier": "builtin",
+        "kind": "source",
+        "contexts": null,
+        "locales": "locales",
+        "sources": [
+          {
+            "id": "ku",
+            "localId": "ku",
+            "name": "酷狗",
+            "state": "enabled",
+            "keepForMatching": true,
+            "takeover": false,
+            "requires": [
+              "lyrics"
+            ]
+          },
+          {
+            "id": "alt",
+            "localId": "alt",
+            "name": {
+              "en": "Alt"
+            },
+            "state": "enabled",
+            "keepForMatching": false,
+            "takeover": false,
+            "requires": []
+          }
+        ]
+      },
+      {
+        "id": "alt"
+      }
+    ]
+  ],
+  "bundles": [
+    [
+      "en",
+      "folium-mod/ku",
+      {
+        "hello": "Hello"
+      },
+      true,
+      true
+    ],
+    [
+      "zh-CN",
+      "folium-mod/ku",
+      {
+        "hello": "你好"
+      },
+      true,
+      true
+    ]
+  ],
+  "marked": [
+    [
+      "ku",
+      true
+    ]
+  ],
+  "coverMatches": {
+    "exact": true,
+    "caseExact": true,
+    "subExact": false,
+    "wild": true,
+    "wildRoot": false,
+    "other": false
+  },
+  "coverRuleFields": {
+    "provider": "ku",
+    "sized": null,
+    "identity": null,
+    "original": null
+  },
+  "callError": "[web] ku: no main entry on the web for x"
+}

@@ -1,0 +1,61 @@
+{
+  "ids": [
+    "amll",
+    "qq",
+    "kugou",
+    "spotify",
+    "appleMusic"
+  ],
+  "anonymous": {
+    "appleMusic": {
+      "first": "appleMusic",
+      "asks": false,
+      "settles": true
+    },
+    "kugou": {
+      "first": "kugou",
+      "asks": true,
+      "settles": false
+    },
+    "qq": {
+      "first": "qq",
+      "asks": true,
+      "settles": false
+    },
+    "spotify": {
+      "first": "qq",
+      "asks": true,
+      "settles": false
+    }
+  },
+  "spotifySignedIn": {
+    "appleMusic": {
+      "first": "appleMusic",
+      "asks": false,
+      "settles": true
+    },
+    "spotify": {
+      "first": "spotify",
+      "asks": false,
+      "settles": true
+    }
+  },
+  "matrix": [
+    {
+      "label": "keepOff",
+      "out": false
+    },
+    {
+      "label": "lineLevel",
+      "out": false
+    },
+    {
+      "label": "prefersOff",
+      "out": false
+    },
+    {
+      "label": "noOwnSource",
+      "out": false
+    }
+  ]
+}

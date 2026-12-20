@@ -1,0 +1,105 @@
+{
+  "items": [
+    {
+      "key": "online:qq:a",
+      "title": "Song A",
+      "artist": "Artist a",
+      "tag": "Source not enabled",
+      "searchText": "1 song a artist a album a"
+    },
+    {
+      "key": "online:qq:b",
+      "title": "Song B",
+      "artist": "Artist b",
+      "tag": "Source not enabled",
+      "searchText": "2 song b artist b album b"
+    },
+    {
+      "key": "online:qq:c",
+      "title": "Song C",
+      "artist": "Artist c",
+      "tag": "Source not enabled",
+      "searchText": "3 song c artist c album c"
+    }
+  ],
+  "commandTypes": [
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "resolve": [
+    1,
+    1,
+    -1
+  ],
+  "plans": [
+    {
+      "type": "queue-play",
+      "key": "online:qq:a",
+      "out": 0
+    },
+    {
+      "type": "queue-play",
+      "key": "online:qq:b",
+      "out": 1
+    },
+    {
+      "type": "queue-play",
+      "key": "online:qq:c",
+      "out": 2
+    },
+    {
+      "type": "queue-play-next",
+      "key": "online:qq:a",
+      "out": 0
+    },
+    {
+      "type": "queue-play-next",
+      "key": "online:qq:b",
+      "out": -1
+    },
+    {
+      "type": "queue-play-next",
+      "key": "online:qq:c",
+      "out": -1
+    },
+    {
+      "type": "queue-move-to-end",
+      "key": "online:qq:a",
+      "out": 0
+    },
+    {
+      "type": "queue-move-to-end",
+      "key": "online:qq:b",
+      "out": 1
+    },
+    {
+      "type": "queue-move-to-end",
+      "key": "online:qq:c",
+      "out": 2
+    },
+    {
+      "type": "queue-remove",
+      "key": "online:qq:a",
+      "out": 0
+    },
+    {
+      "type": "queue-remove",
+      "key": "online:qq:b",
+      "out": -1
+    },
+    {
+      "type": "queue-remove",
+      "key": "online:qq:c",
+      "out": -1
+    }
+  ],
+  "readOnlyPlans": [
+    0,
+    -1,
+    -1,
+    -1
+  ]
+}

@@ -1,0 +1,27 @@
+[package]
+name = "folia-visualizer-rune"
+description = "Rune compositor bridge for the Folia visualizer core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "AGPL-3.0-only"
+
+
+[dependencies]
+bytemuck = { version = "1.25.2", features = ["derive"] }
+folia-core = { path = "../folia-core" }
+folia-lyrics = { path = "../folia-lyrics" }
+folia-render-text = { path = "../folia-render-text" }
+folia-shell-rune = { path = "../folia-shell-rune" }
+folia-ui-rune = { path = "../folia-ui-rune" }
+folia-visualizer = { path = "../folia-visualizer", default-features = false, features = ["style-cadenza", "style-cappella", "style-claddagh", "style-classic", "style-diorama", "style-fume", "style-hanabi", "style-lumiere", "style-machi", "style-metaphor", "style-monet", "style-nebbia", "style-partita", "style-pendolo", "style-sonnet", "style-still", "style-tempera", "style-tilt", "style-tune"] }
+rune.workspace = true
+tracing = "0.1.44"
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+
+[dev-dependencies]
+folia-render = { path = "../folia-render", default-features = false, features = ["dev"] }
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+pollster = "0.4"
+naga = "30.0.0"
+

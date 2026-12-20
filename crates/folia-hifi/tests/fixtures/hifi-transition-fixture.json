@@ -1,0 +1,126 @@
+{
+  "rows": [
+    {
+      "label": "hifiWebSource",
+      "before": {
+        "route": "hifi",
+        "audioSrc": null,
+        "current": "mine"
+      },
+      "next": {
+        "route": "hifi",
+        "audioSrc": "blob:x"
+      },
+      "own": false,
+      "effects": {
+        "stop": 1,
+        "clear": 1,
+        "current": null,
+        "route": "web",
+        "audioSrc": "blob:x"
+      }
+    },
+    {
+      "label": "hifiStage",
+      "before": {
+        "route": "hifi",
+        "audioSrc": null,
+        "current": "mine2",
+        "context": "main"
+      },
+      "next": {
+        "route": "hifi",
+        "audioSrc": null,
+        "context": "stage"
+      },
+      "own": false,
+      "effects": {
+        "stop": 1,
+        "clear": 1,
+        "current": null,
+        "route": "web",
+        "audioSrc": null
+      }
+    },
+    {
+      "label": "hifiQuiet",
+      "before": {
+        "route": "hifi",
+        "audioSrc": null,
+        "current": "mine3"
+      },
+      "next": {
+        "route": "hifi",
+        "audioSrc": null
+      },
+      "own": false,
+      "effects": {
+        "stop": 0,
+        "clear": 0,
+        "current": "mine3",
+        "route": "hifi",
+        "audioSrc": null
+      }
+    },
+    {
+      "label": "externalRouteWeb",
+      "before": {
+        "route": "hifi",
+        "audioSrc": null,
+        "current": "mine4"
+      },
+      "next": {
+        "route": "web",
+        "audioSrc": null
+      },
+      "own": false,
+      "effects": {
+        "stop": 1,
+        "clear": 1,
+        "current": null,
+        "route": "web",
+        "audioSrc": null
+      }
+    },
+    {
+      "label": "webSourceReleasesOrphan",
+      "before": {
+        "route": "web",
+        "audioSrc": null,
+        "engineKey": "orphan"
+      },
+      "next": {
+        "route": "web",
+        "audioSrc": "blob:new"
+      },
+      "own": false,
+      "effects": {
+        "stop": 1,
+        "clear": 0,
+        "current": null,
+        "route": "web",
+        "audioSrc": "blob:new"
+      }
+    },
+    {
+      "label": "ownWriteSuppressed",
+      "before": {
+        "route": "hifi",
+        "audioSrc": null,
+        "current": "mine5"
+      },
+      "next": {
+        "route": "web",
+        "audioSrc": null
+      },
+      "own": true,
+      "effects": {
+        "stop": 0,
+        "clear": 0,
+        "current": "mine5",
+        "route": "web",
+        "audioSrc": null
+      }
+    }
+  ]
+}

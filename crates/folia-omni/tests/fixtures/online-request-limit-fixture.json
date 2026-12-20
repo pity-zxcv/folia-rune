@@ -1,0 +1,26 @@
+{
+  "immediateSuccess": {
+    "state": "resolved",
+    "value": "ok"
+  },
+  "immediateFailure": {
+    "state": "rejected",
+    "name": "Error",
+    "message": "inner failed"
+  },
+  "timedOut": {
+    "state": "rejected",
+    "name": "OnlineRequestTimeout",
+    "message": "The request was not answered in 0.001 s",
+    "signalAborted": true
+  },
+  "thrownSync": {
+    "state": "rejected",
+    "name": "Error",
+    "message": "sync throw"
+  },
+  "timeoutProbe": {
+    "name": "OnlineRequestTimeout",
+    "message": "The request was not answered in 2.5 s"
+  }
+}

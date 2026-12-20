@@ -1,0 +1,1514 @@
+{
+  "modes": [
+    {
+      "id": "tune",
+      "labelKey": "ui.visualizerTune",
+      "order": 5,
+      "tuning": {
+        "character": {
+          "type": "choice",
+          "options": [
+            "original",
+            "chatgpt",
+            "claude",
+            "deepseek",
+            "gemini",
+            "folia",
+            "kimi",
+            "glm"
+          ],
+          "defaultValue": "original"
+        },
+        "scene": {
+          "type": "choice",
+          "options": [
+            "auto",
+            "flight",
+            "hills",
+            "room",
+            "snow"
+          ],
+          "defaultValue": "auto"
+        },
+        "keywordColors": {
+          "type": "boolean",
+          "defaultValue": true
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "tune.actorBeat",
+          "nameKey": "options.beatEffect_tuneActorBeat",
+          "descKey": "options.beatEffect_tuneActorBeatDesc",
+          "source": "beats",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "sonnet",
+      "labelKey": "ui.visualizerSonnet",
+      "order": 10,
+      "tuning": {
+        "cameraIntensity": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "typographyMotion": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "mgDensity": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "showOnlyText": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "showGuide": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "showBackgroundMg": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "showFixedGeo": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "showGiantDecorativeText": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "showBackgroundDecor": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "enableTransitions": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "outerFrameMode": {
+          "type": "choice",
+          "options": [
+            "none",
+            "frame",
+            "full"
+          ],
+          "defaultValue": "full"
+        },
+        "postProcessEnabled": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "postProcessGrain": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.2
+        },
+        "postProcessContrast": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0
+        },
+        "postProcessRgbShift": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0
+        },
+        "postProcessHalftone": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0
+        },
+        "postProcessVignette": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 0.85
+        },
+        "postProcessLensDistortion": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 0.3
+        },
+        "postProcessLensDispersion": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.6
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "sonnet.lensTear",
+          "nameKey": "options.beatEffect_sonnetLensTear",
+          "descKey": "options.beatEffect_sonnetLensTearDesc",
+          "source": "beats",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "tempera",
+      "labelKey": "ui.visualizerTempera",
+      "order": 20,
+      "tuning": {
+        "cameraIntensity": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "glyphMotion": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "wholeLineLyrics": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "glyphSettleStretch": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.5
+        },
+        "depthOfField": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "depthPan": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "glyphDepth": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "colorMode": {
+          "type": "choice",
+          "options": [
+            "duo",
+            "mono",
+            "gradient"
+          ],
+          "defaultValue": "duo"
+        },
+        "showBlocks": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "showDecor": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "showCornerMarks": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "textInversion": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "layerImageDepth": {
+          "type": "choice",
+          "options": [
+            "back",
+            "front"
+          ],
+          "defaultValue": "back"
+        },
+        "layerImageFrequency": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.6
+        },
+        "enableTransitions": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "postProcessEnabled": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "postProcessGrain": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.2
+        },
+        "postProcessContrast": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0
+        },
+        "postProcessRgbShift": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0
+        },
+        "postProcessVignette": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 0.85
+        },
+        "postProcessLensDistortion": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 0.3
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "tempera.inkFlash",
+          "nameKey": "options.beatEffect_temperaInkFlash",
+          "descKey": "options.beatEffect_temperaInkFlashDesc",
+          "source": "drums",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "lumiere",
+      "labelKey": "ui.visualizerLumiere",
+      "order": 25,
+      "tuning": {
+        "lightIntensity": {
+          "type": "number",
+          "min": 0.3,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "audioResponse": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "fogDensity": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "darkField": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.75
+        },
+        "moteAmount": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "bloom": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "textBloom": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "unlitOpacity": {
+          "type": "number",
+          "min": 0.05,
+          "max": 0.6,
+          "defaultValue": 0.22
+        },
+        "windowNeighbors": {
+          "type": "number",
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "defaultValue": 2
+        },
+        "decay": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "echo": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "lineArt": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "frontBokeh": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "trails": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "hideTrails": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "seamlessTransitions": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "overlayFrame": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "textOnly": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "keywordColors": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "themeIcons": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "themeColorMix": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.3
+        }
+      },
+      "beatEffects": []
+    },
+    {
+      "id": "hanabi",
+      "labelKey": "ui.visualizerHanabi",
+      "order": 26,
+      "tuning": {
+        "colorMode": {
+          "type": "choice",
+          "options": [
+            "theme",
+            "vivid",
+            "mixed"
+          ],
+          "defaultValue": "mixed"
+        },
+        "sparkAmount": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "ornamentAmount": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "textMotion": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "blockOpacity": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 1
+        },
+        "riseSpeed": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "spin": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "ambient": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "glow": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "bloom": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 0.8
+        },
+        "chorusBloom": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1.3
+        },
+        "launches": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "overlayFrame": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "textOnly": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "sky": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.85
+        },
+        "collage": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "hanabi.beatBursts",
+          "nameKey": "options.beatEffect_hanabiBeatBursts",
+          "descKey": "options.beatEffect_hanabiBeatBurstsDesc",
+          "source": "beats",
+          "parts": []
+        },
+        {
+          "id": "hanabi.beatPulse",
+          "nameKey": "options.beatEffect_hanabiBeatPulse",
+          "descKey": "options.beatEffect_hanabiBeatPulseDesc",
+          "source": "beats",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "machi",
+      "labelKey": "ui.visualizerMachi",
+      "order": 27,
+      "tuning": {
+        "scene": {
+          "type": "choice",
+          "options": [
+            "auto",
+            "konbini",
+            "station",
+            "kowloon"
+          ],
+          "defaultValue": "auto"
+        },
+        "timeOfDay": {
+          "type": "choice",
+          "options": [
+            "auto",
+            "day",
+            "dusk",
+            "night"
+          ],
+          "defaultValue": "auto"
+        },
+        "weather": {
+          "type": "choice",
+          "options": [
+            "auto",
+            "clear",
+            "rain",
+            "snow",
+            "fog"
+          ],
+          "defaultValue": "auto"
+        },
+        "camera": {
+          "type": "choice",
+          "options": [
+            "default",
+            "custom"
+          ],
+          "defaultValue": "default"
+        },
+        "motion": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "motionSpeed": {
+          "type": "number",
+          "min": 0.25,
+          "max": 3,
+          "defaultValue": 1
+        },
+        "aperture": {
+          "type": "number",
+          "min": 1.4,
+          "max": 16,
+          "defaultValue": 8
+        },
+        "dof": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "dofRange": {
+          "type": "number",
+          "min": 0.3,
+          "max": 3,
+          "defaultValue": 1
+        },
+        "tiltShift": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.3
+        },
+        "focus": {
+          "type": "choice",
+          "options": [
+            "center",
+            "lyrics",
+            "manual"
+          ],
+          "defaultValue": "center"
+        },
+        "focusOffset": {
+          "type": "number",
+          "min": -10,
+          "max": 10,
+          "defaultValue": 0
+        },
+        "simulatedBeat": {
+          "type": "boolean",
+          "defaultValue": true
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "machi.neonPulse",
+          "nameKey": "options.beatEffect_machiNeonPulse",
+          "descKey": "options.beatEffect_machiNeonPulseDesc",
+          "source": "beats",
+          "parts": []
+        },
+        {
+          "id": "machi.drumRipple",
+          "nameKey": "options.beatEffect_machiDrumRipple",
+          "descKey": "options.beatEffect_machiDrumRippleDesc",
+          "source": "drums",
+          "parts": []
+        },
+        {
+          "id": "machi.screenFlash",
+          "nameKey": "options.beatEffect_machiScreenFlash",
+          "descKey": "options.beatEffect_machiScreenFlashDesc",
+          "source": "drums",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "nebbia",
+      "labelKey": "ui.visualizerNebbia",
+      "order": 29,
+      "tuning": {
+        "behind": {
+          "type": "choice",
+          "options": [
+            "night",
+            "aquarium",
+            "backdrop"
+          ],
+          "defaultValue": "night"
+        },
+        "glass": {
+          "type": "choice",
+          "options": [
+            "rain",
+            "dew",
+            "snow"
+          ],
+          "defaultValue": "rain"
+        },
+        "rain": {
+          "type": "choice",
+          "options": [
+            "slant",
+            "straight",
+            "off"
+          ],
+          "defaultValue": "slant"
+        },
+        "credits": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "jitter": {
+          "type": "number",
+          "min": 0,
+          "max": 1.5,
+          "defaultValue": 0.6
+        },
+        "warp": {
+          "type": "number",
+          "min": 0,
+          "max": 1.5,
+          "defaultValue": 0.6
+        },
+        "mist": {
+          "type": "number",
+          "min": 0.2,
+          "max": 1,
+          "defaultValue": 0.75
+        },
+        "hold": {
+          "type": "number",
+          "min": 0,
+          "max": 6,
+          "defaultValue": 1.2
+        },
+        "refog": {
+          "type": "number",
+          "min": 0.5,
+          "max": 12,
+          "defaultValue": 4
+        },
+        "strokeWidth": {
+          "type": "number",
+          "min": 0.04,
+          "max": 0.16,
+          "defaultValue": 0.09
+        },
+        "writeSpeed": {
+          "type": "number",
+          "min": 0.4,
+          "max": 2.5,
+          "defaultValue": 1
+        },
+        "doodle": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.3
+        },
+        "busSpeed": {
+          "type": "number",
+          "min": 0,
+          "max": 3,
+          "defaultValue": 1
+        },
+        "neon": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "spot": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 0.5
+        },
+        "spotX": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.8
+        },
+        "rainHit": {
+          "type": "number",
+          "min": 0,
+          "max": 3,
+          "defaultValue": 1
+        },
+        "rainBig": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "bump": {
+          "type": "number",
+          "min": 0,
+          "max": 2.5,
+          "defaultValue": 1
+        },
+        "jellies": {
+          "type": "number",
+          "min": 0,
+          "max": 24,
+          "step": 1,
+          "defaultValue": 16
+        },
+        "jellySize": {
+          "type": "number",
+          "min": 0.5,
+          "max": 1.8,
+          "defaultValue": 1
+        },
+        "bubbles": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.6
+        },
+        "dew": {
+          "type": "number",
+          "min": 0,
+          "max": 1.5,
+          "defaultValue": 1
+        },
+        "dewSize": {
+          "type": "number",
+          "min": 0.5,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "dewGlint": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "snow": {
+          "type": "number",
+          "min": 0,
+          "max": 3,
+          "defaultValue": 1
+        },
+        "snowSize": {
+          "type": "number",
+          "min": 0.5,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "snowMelt": {
+          "type": "number",
+          "min": 0.25,
+          "max": 3,
+          "defaultValue": 1
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "nebbia.drizzleRide",
+          "nameKey": "options.beatEffect_nebbiaDrizzleRide",
+          "descKey": "options.beatEffect_nebbiaDrizzleRideDesc",
+          "source": "stems",
+          "parts": [
+            {
+              "key": "rain",
+              "nameKey": "options.beatEffectPart_nebbiaRain"
+            },
+            {
+              "key": "bump",
+              "nameKey": "options.beatEffectPart_nebbiaBump"
+            }
+          ]
+        },
+        {
+          "id": "nebbia.aquaBeat",
+          "nameKey": "options.beatEffect_nebbiaAquaBeat",
+          "descKey": "options.beatEffect_nebbiaAquaBeatDesc",
+          "source": "beats",
+          "parts": [
+            {
+              "key": "jelly",
+              "nameKey": "options.beatEffectPart_nebbiaJelly"
+            },
+            {
+              "key": "weed",
+              "nameKey": "options.beatEffectPart_nebbiaWeed"
+            },
+            {
+              "key": "bubble",
+              "nameKey": "options.beatEffectPart_nebbiaBubble"
+            },
+            {
+              "key": "spot",
+              "nameKey": "options.beatEffectPart_nebbiaSpot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metaphor",
+      "labelKey": "ui.visualizerMetaphor",
+      "order": 29.5,
+      "tuning": {
+        "cutPace": {
+          "type": "number",
+          "min": 0.4,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "cameraMotion": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "flow": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "blobs": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "halftone": {
+          "type": "number",
+          "min": 0.5,
+          "max": 2.5,
+          "defaultValue": 1
+        },
+        "grain": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "negative": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "flip": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "keywordColors": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "transitions": {
+          "type": "boolean",
+          "defaultValue": true
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "metaphor.annihilation",
+          "nameKey": "options.beatEffect_metaphorAnnihilation",
+          "descKey": "options.beatEffect_metaphorAnnihilationDesc",
+          "source": "beats",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "classic",
+      "labelKey": "ui.visualizerClassic",
+      "order": 30,
+      "tuning": {
+        "enableWordRotation": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "useLegacyLayout": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "breathingFloatMultiplier": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "wordSpacing": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 0.7
+        },
+        "avoidOverlap": {
+          "type": "boolean",
+          "defaultValue": false
+        }
+      },
+      "beatEffects": []
+    },
+    {
+      "id": "cadenza",
+      "labelKey": "ui.visualizerCadenze",
+      "order": 40,
+      "tuning": {},
+      "beatEffects": []
+    },
+    {
+      "id": "partita",
+      "labelKey": "ui.visualizerPartita",
+      "order": 50,
+      "tuning": {
+        "showGuideLines": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "useSemanticLayout": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "staggerMin": {
+          "type": "number",
+          "min": 0,
+          "max": 180,
+          "defaultValue": 20
+        },
+        "staggerMax": {
+          "type": "number",
+          "min": 0,
+          "max": 180,
+          "defaultValue": 100
+        },
+        "avoidOverlap": {
+          "type": "boolean",
+          "defaultValue": false
+        }
+      },
+      "beatEffects": []
+    },
+    {
+      "id": "fume",
+      "labelKey": "ui.visualizerFume",
+      "order": 60,
+      "tuning": {
+        "hidePrintSymbols": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "disableGeometricBackground": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "backgroundObjectOpacity": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.5
+        },
+        "textHoldRatio": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 1
+        },
+        "cameraSpeed": {
+          "type": "number",
+          "min": 0.55,
+          "max": 1.85,
+          "defaultValue": 1
+        },
+        "cameraTrackingMode": {
+          "type": "choice",
+          "options": [
+            "stepped",
+            "smooth"
+          ],
+          "defaultValue": "smooth"
+        },
+        "glowIntensity": {
+          "type": "number",
+          "min": 0,
+          "max": 1.8,
+          "defaultValue": 1
+        },
+        "heroScale": {
+          "type": "number",
+          "min": 0.82,
+          "max": 1.32,
+          "defaultValue": 1
+        }
+      },
+      "beatEffects": []
+    },
+    {
+      "id": "tilt",
+      "labelKey": "ui.visualizerTilt",
+      "order": 70,
+      "tuning": {
+        "splitProbability": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.75
+        },
+        "tiltStyleProbability": {
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "defaultValue": 0.35
+        },
+        "colorScheme": {
+          "type": "choice",
+          "options": [
+            "default",
+            "swap",
+            "accentAll",
+            "primaryAll"
+          ],
+          "defaultValue": "default"
+        }
+      },
+      "beatEffects": []
+    },
+    {
+      "id": "claddagh",
+      "labelKey": "ui.visualizerCladdagh",
+      "order": 80,
+      "tuning": {
+        "focusScaleRatio": {
+          "type": "number",
+          "min": 0,
+          "max": 1.5,
+          "defaultValue": 0.65
+        },
+        "radiusScale": {
+          "type": "number",
+          "min": 0.5,
+          "max": 1.5,
+          "defaultValue": 1
+        },
+        "ellipseTiltDeg": {
+          "type": "number",
+          "min": 0,
+          "max": 60,
+          "defaultValue": 45
+        },
+        "showAxisLine": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "letterSpacingOffset": {
+          "type": "number",
+          "min": -5,
+          "max": 20,
+          "defaultValue": 0
+        },
+        "positionX": {
+          "type": "number",
+          "min": -40,
+          "max": 40,
+          "defaultValue": 0
+        },
+        "positionY": {
+          "type": "number",
+          "min": -40,
+          "max": 40,
+          "defaultValue": 0
+        },
+        "showTranslation": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "translationScale": {
+          "type": "number",
+          "min": 0.5,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "translationLetterSpacingOffset": {
+          "type": "number",
+          "min": -5,
+          "max": 20,
+          "defaultValue": 0
+        }
+      },
+      "beatEffects": []
+    },
+    {
+      "id": "monet",
+      "labelKey": "ui.visualizerMonet",
+      "order": 90,
+      "tuning": {
+        "keywordColoringEnabled": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "showDescription": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "descriptionVisibility": {
+          "type": "choice",
+          "options": [
+            "auto",
+            "always",
+            "hidden"
+          ],
+          "defaultValue": "auto"
+        },
+        "portraitHangerVisibility": {
+          "type": "choice",
+          "options": [
+            "auto",
+            "always",
+            "hidden"
+          ],
+          "defaultValue": "auto"
+        },
+        "showAudioVisualization": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "audioStyle": {
+          "type": "choice",
+          "options": [
+            "bar",
+            "line"
+          ],
+          "defaultValue": "bar"
+        },
+        "fontScale": {
+          "type": "number",
+          "min": 0.7,
+          "max": 1.5,
+          "defaultValue": 1.2
+        },
+        "portraitStyle": {
+          "type": "choice",
+          "options": [
+            "square",
+            "rectangular"
+          ],
+          "defaultValue": "square"
+        },
+        "mirrorLayout": {
+          "type": "boolean",
+          "defaultValue": false
+        }
+      },
+      "beatEffects": []
+    },
+    {
+      "id": "pendolo",
+      "labelKey": "ui.visualizerPendolo",
+      "order": 100,
+      "tuning": {
+        "wheelCenterX": {
+          "type": "number",
+          "min": -0.2,
+          "max": 0.4,
+          "defaultValue": 0
+        },
+        "arcRadius": {
+          "type": "number",
+          "min": 0.25,
+          "max": 0.8,
+          "defaultValue": 0.42
+        },
+        "arcAngleDeg": {
+          "type": "number",
+          "min": 40,
+          "max": 160,
+          "defaultValue": 100
+        },
+        "tickSnappiness": {
+          "type": "number",
+          "min": 0.5,
+          "max": 2,
+          "defaultValue": 2
+        },
+        "activeScale": {
+          "type": "number",
+          "min": 1,
+          "max": 1.6,
+          "defaultValue": 1.25
+        },
+        "showGearDecor": {
+          "type": "choice",
+          "options": [
+            "none",
+            "subtle",
+            "full"
+          ],
+          "defaultValue": "subtle"
+        },
+        "showCenterGradient": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "showCoverOnWatchFace": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "enableLineGlow": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "mirrorLayout": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "tiltDeg": {
+          "type": "number",
+          "min": -70,
+          "max": 70,
+          "defaultValue": 0
+        },
+        "tiltAxisDeg": {
+          "type": "number",
+          "min": -90,
+          "max": 90,
+          "defaultValue": 0
+        },
+        "parallaxDepth": {
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "defaultValue": 1
+        },
+        "hubView": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "hubViewHeight": {
+          "type": "number",
+          "min": 0.4,
+          "max": 3,
+          "defaultValue": 1.4
+        },
+        "hubViewBack": {
+          "type": "number",
+          "min": 0.2,
+          "max": 3,
+          "defaultValue": 1.2
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "pendolo.drumhead",
+          "nameKey": "options.beatEffect_pendoloDrumhead",
+          "descKey": "options.beatEffect_pendoloDrumheadDesc",
+          "source": "drums",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "cappella",
+      "labelKey": "ui.visualizerCappella",
+      "order": 110,
+      "tuning": {
+        "showEmoMessages": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "avatarSource": {
+          "type": "choice",
+          "options": [
+            "cover",
+            "builtin",
+            "color"
+          ],
+          "defaultValue": "cover"
+        }
+      },
+      "beatEffects": []
+    },
+    {
+      "id": "diorama",
+      "labelKey": "ui.visualizerDiorama",
+      "order": 120,
+      "tuning": {
+        "cameraSpeed": {
+          "type": "number",
+          "min": 0.55,
+          "max": 1.85,
+          "defaultValue": 1
+        },
+        "motionAmount": {
+          "type": "number",
+          "min": 0.4,
+          "max": 1.6,
+          "defaultValue": 1
+        },
+        "audioReactivity": {
+          "type": "number",
+          "min": 0,
+          "max": 1.5,
+          "defaultValue": 1
+        },
+        "particleDensity": {
+          "type": "number",
+          "min": 96,
+          "max": 1536,
+          "step": 24,
+          "defaultValue": 576
+        },
+        "particleScale": {
+          "type": "number",
+          "min": 0.65,
+          "max": 1.6,
+          "defaultValue": 1
+        },
+        "particleGlowEnabled": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "particleGlowIntensity": {
+          "type": "number",
+          "min": 0.1,
+          "max": 1.5,
+          "defaultValue": 0.65
+        },
+        "showParticles": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "backgroundParticleCircumference": {
+          "type": "number",
+          "min": 4,
+          "max": 48,
+          "step": 2,
+          "defaultValue": 28
+        },
+        "backgroundParticleRadial": {
+          "type": "number",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "defaultValue": 2
+        },
+        "glowEnabled": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "glowIntensity": {
+          "type": "number",
+          "min": 0.1,
+          "max": 1.5,
+          "defaultValue": 1
+        },
+        "soulEnabled": {
+          "type": "boolean",
+          "defaultValue": true
+        },
+        "soulIntensity": {
+          "type": "number",
+          "min": 0.1,
+          "max": 1.5,
+          "defaultValue": 1
+        },
+        "soulActiveEnabled": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "gradientEnabled": {
+          "type": "boolean",
+          "defaultValue": false
+        },
+        "gradientIntensity": {
+          "type": "number",
+          "min": 0.1,
+          "max": 1.5,
+          "defaultValue": 1
+        },
+        "keywordColoringEnabled": {
+          "type": "boolean",
+          "defaultValue": true
+        }
+      },
+      "beatEffects": [
+        {
+          "id": "diorama.ripple",
+          "nameKey": "options.beatEffect_dioramaRipple",
+          "descKey": "options.beatEffect_dioramaRippleDesc",
+          "source": "beats",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "labelKey": "ui.visualizerStill",
+      "order": 130,
+      "tuning": {},
+      "beatEffects": []
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "common",
+      "labelKey": "options.visualizerBackgroundModeCommon",
+      "labelFallback": "Common",
+      "order": 10
+    },
+    {
+      "id": "monet",
+      "labelKey": "options.visualizerBackgroundModeMonet",
+      "labelFallback": "Monet",
+      "order": 20
+    },
+    {
+      "id": "nomand",
+      "labelKey": "options.visualizerBackgroundModeNomand",
+      "labelFallback": "Nomand",
+      "order": 30
+    },
+    {
+      "id": "latent",
+      "labelKey": "options.visualizerBackgroundModeLatent",
+      "labelFallback": "Latent",
+      "order": 35
+    },
+    {
+      "id": "url",
+      "labelKey": "options.visualizerBackgroundModeUrl",
+      "labelFallback": "Embed",
+      "order": 40
+    },
+    {
+      "id": "sora",
+      "labelKey": "options.visualizerBackgroundModeSora",
+      "labelFallback": "Sora",
+      "order": 50
+    }
+  ]
+}

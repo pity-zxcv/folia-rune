@@ -1,0 +1,345 @@
+{
+  "model": {
+    "activePlaybackContext": "main",
+    "currentSong": {
+      "id": 42,
+      "name": "Online Song",
+      "sourceType": "online",
+      "providerId": "netease",
+      "artists": [
+        {
+          "name": "A1"
+        },
+        {
+          "name": "A2"
+        }
+      ],
+      "album": {
+        "name": "Album",
+        "coverUrl": "cover"
+      },
+      "durationMs": 123000
+    },
+    "playQueue": [
+      {
+        "id": 42,
+        "name": "Online Song",
+        "sourceType": "online",
+        "providerId": "netease",
+        "artists": [
+          {
+            "name": "A1"
+          },
+          {
+            "name": "A2"
+          }
+        ],
+        "album": {
+          "name": "Album",
+          "coverUrl": "cover"
+        },
+        "durationMs": 123000
+      },
+      {
+        "id": 43,
+        "name": "Next Song",
+        "sourceType": "online",
+        "providerId": "netease",
+        "artists": [
+          {
+            "name": "N1"
+          }
+        ],
+        "album": {
+          "name": "Next Album",
+          "coverUrl": "next-cover"
+        },
+        "durationMs": 1000
+      }
+    ],
+    "hasTrack": true,
+    "title": "Online Song",
+    "artist": "A1, A2",
+    "coverUrl": "cached",
+    "currentIndex": 0,
+    "currentTimeSec": 0,
+    "stagePositionSec": 0,
+    "durationSec": 0,
+    "stageDurationSec": 0,
+    "playerState": "PLAYING",
+    "loopMode": "all",
+    "isFmMode": false,
+    "canGoPrevious": true,
+    "canGoNext": true,
+    "controlsDisabled": false,
+    "isStageActive": false,
+    "transparentModeEnabled": true,
+    "mainWindowClickThroughEnabled": false,
+    "mainWindowAlwaysOnTop": false,
+    "mainWindowBorderVisible": true,
+    "playerChromeHidden": false,
+    "exportState": {
+      "phase": "idle"
+    },
+    "isDaylight": true,
+    "isLiked": false,
+    "mainWindowWidth": 1000,
+    "mainWindowHeight": 700,
+    "lyricOffsetMs": 20,
+    "sampledAt": 123456
+  },
+  "remote": {
+    "hasTrack": true,
+    "trackKey": "online:netease:42",
+    "title": "Online Song",
+    "artist": "A1, A2",
+    "coverUrl": "cached",
+    "currentTime": 0,
+    "duration": 0,
+    "playerState": "PLAYING",
+    "loopMode": "all",
+    "canGoPrevious": true,
+    "canGoNext": true,
+    "prevTrackKey": "online:netease:43",
+    "prevTrackTitle": "Next Song",
+    "prevTrackArtist": "N1",
+    "prevTrackCoverUrl": "next-cover",
+    "nextTrackKey": "online:netease:43",
+    "nextTrackTitle": "Next Song",
+    "nextTrackArtist": "N1",
+    "nextTrackCoverUrl": "next-cover",
+    "trackTransition": {
+      "kind": "next"
+    },
+    "controlsDisabled": false,
+    "isStageActive": false,
+    "transparentModeEnabled": true,
+    "mainWindowClickThroughEnabled": false,
+    "mainWindowAlwaysOnTop": false,
+    "mainWindowBorderVisible": true,
+    "playerChromeHidden": false,
+    "playerChromeVisibilityMode": "auto",
+    "exportState": {
+      "phase": "idle"
+    },
+    "isDaylight": true,
+    "lyrics": {
+      "lines": [
+        {
+          "time": 0,
+          "text": "la"
+        }
+      ]
+    },
+    "lyricOffsetMs": 20,
+    "subtitleContentMode": "translated",
+    "isLiked": false,
+    "updatedAt": 123456,
+    "mainWindowWidth": 1000,
+    "mainWindowHeight": 700
+  },
+  "noLyricsRemote": {
+    "hasTrack": true,
+    "trackKey": "online:netease:42",
+    "title": "Online Song",
+    "artist": "A1, A2",
+    "coverUrl": "cached",
+    "currentTime": 0,
+    "duration": 0,
+    "playerState": "PLAYING",
+    "loopMode": "all",
+    "canGoPrevious": true,
+    "canGoNext": true,
+    "prevTrackKey": "online:netease:43",
+    "prevTrackTitle": "Next Song",
+    "prevTrackArtist": "N1",
+    "prevTrackCoverUrl": "next-cover",
+    "nextTrackKey": "online:netease:43",
+    "nextTrackTitle": "Next Song",
+    "nextTrackArtist": "N1",
+    "nextTrackCoverUrl": "next-cover",
+    "trackTransition": null,
+    "controlsDisabled": false,
+    "isStageActive": false,
+    "transparentModeEnabled": true,
+    "mainWindowClickThroughEnabled": false,
+    "mainWindowAlwaysOnTop": false,
+    "mainWindowBorderVisible": true,
+    "playerChromeHidden": false,
+    "playerChromeVisibilityMode": "shown",
+    "exportState": {
+      "phase": "idle"
+    },
+    "isDaylight": true,
+    "lyricOffsetMs": 20,
+    "subtitleContentMode": "original",
+    "isLiked": false,
+    "updatedAt": 123456,
+    "mainWindowWidth": 1000,
+    "mainWindowHeight": 700
+  },
+  "stage": {
+    "playbackContext": "normal-playback",
+    "current": {
+      "id": "42",
+      "source": "netease",
+      "title": "Online Song",
+      "artist": "A1, A2",
+      "album": "Album",
+      "durationMs": 123000,
+      "coverUrl": "cached"
+    },
+    "playerState": "PLAYING",
+    "positionMs": 0,
+    "durationMs": 123000,
+    "sampledAtMs": 123456,
+    "updatedAt": 123456,
+    "controlCapabilities": {
+      "play": true,
+      "pause": true,
+      "resume": true,
+      "seek": true,
+      "previous": true,
+      "next": true
+    },
+    "queueCapabilities": {
+      "append": true,
+      "insertNext": true,
+      "remove": true,
+      "move": true,
+      "select": true,
+      "clear": true
+    },
+    "queue": {
+      "items": [
+        {
+          "queueItemId": "netease:42:0",
+          "id": "42",
+          "source": "netease",
+          "title": "Online Song",
+          "artist": "A1, A2",
+          "album": "Album",
+          "durationMs": 123000,
+          "coverUrl": "cover"
+        },
+        {
+          "queueItemId": "netease:43:1",
+          "id": "43",
+          "source": "netease",
+          "title": "Next Song",
+          "artist": "N1",
+          "album": "Next Album",
+          "durationMs": 1000,
+          "coverUrl": "next-cover"
+        }
+      ],
+      "currentIndex": 0,
+      "length": 2
+    }
+  },
+  "discord": {
+    "hasTrack": true,
+    "title": "Online Song",
+    "artist": "A1, A2",
+    "coverUrl": "cached",
+    "currentTime": 0,
+    "duration": 0,
+    "playerState": "PLAYING",
+    "updatedAt": 123456
+  },
+  "taskbar": {
+    "hasActiveTrack": true,
+    "canGoPrevious": true,
+    "canGoNext": true,
+    "isPlaying": true
+  },
+  "stageModel": {
+    "activePlaybackContext": "main",
+    "currentSong": {
+      "id": 42,
+      "name": "Online Song",
+      "sourceType": "online",
+      "providerId": "netease",
+      "artists": [
+        {
+          "name": "A1"
+        },
+        {
+          "name": "A2"
+        }
+      ],
+      "album": {
+        "name": "Album",
+        "coverUrl": "cover"
+      },
+      "durationMs": 123000
+    },
+    "playQueue": [
+      {
+        "id": 42,
+        "name": "Online Song",
+        "sourceType": "online",
+        "providerId": "netease",
+        "artists": [
+          {
+            "name": "A1"
+          },
+          {
+            "name": "A2"
+          }
+        ],
+        "album": {
+          "name": "Album",
+          "coverUrl": "cover"
+        },
+        "durationMs": 123000
+      },
+      {
+        "id": 43,
+        "name": "Next Song",
+        "sourceType": "online",
+        "providerId": "netease",
+        "artists": [
+          {
+            "name": "N1"
+          }
+        ],
+        "album": {
+          "name": "Next Album",
+          "coverUrl": "next-cover"
+        },
+        "durationMs": 1000
+      }
+    ],
+    "hasTrack": false,
+    "title": "Online Song",
+    "artist": "A1, A2",
+    "coverUrl": "cached",
+    "currentIndex": 0,
+    "currentTimeSec": 0,
+    "stagePositionSec": 0,
+    "durationSec": 0,
+    "stageDurationSec": 0,
+    "playerState": "PLAYING",
+    "loopMode": "all",
+    "isFmMode": false,
+    "canGoPrevious": false,
+    "canGoNext": false,
+    "controlsDisabled": true,
+    "isStageActive": true,
+    "transparentModeEnabled": true,
+    "mainWindowClickThroughEnabled": false,
+    "mainWindowAlwaysOnTop": false,
+    "mainWindowBorderVisible": true,
+    "playerChromeHidden": false,
+    "exportState": {
+      "phase": "idle"
+    },
+    "isDaylight": true,
+    "isLiked": false,
+    "mainWindowWidth": 1000,
+    "mainWindowHeight": 700,
+    "lyricOffsetMs": 20,
+    "sampledAt": 123456
+  }
+}

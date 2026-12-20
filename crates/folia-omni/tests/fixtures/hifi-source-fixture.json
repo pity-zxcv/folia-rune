@@ -1,0 +1,178 @@
+[
+  {
+    "input": {
+      "suffix": "flac",
+      "contentType": "audio/x-flac",
+      "bitRate": 900,
+      "bitDepth": 16,
+      "samplingRate": 44100,
+      "channelCount": 2
+    },
+    "out": {
+      "origin": "navidrome",
+      "codec": "FLAC",
+      "container": "flac",
+      "bitDepth": 16,
+      "sampleRate": 44100,
+      "channels": 2,
+      "lossless": true,
+      "isDsd": false,
+      "dsdRate": null,
+      "bitrate": 900000
+    }
+  },
+  {
+    "input": {
+      "suffix": "mp3",
+      "contentType": "audio/mpeg",
+      "bitRate": 320,
+      "bitDepth": 0,
+      "samplingRate": 44100,
+      "channelCount": 2
+    },
+    "out": {
+      "origin": "navidrome",
+      "codec": "MPEG 1 Layer 3",
+      "container": "mp3",
+      "bitDepth": null,
+      "sampleRate": 44100,
+      "channels": 2,
+      "lossless": false,
+      "isDsd": false,
+      "dsdRate": null,
+      "bitrate": 320000
+    }
+  },
+  {
+    "input": {
+      "suffix": ".OPUS",
+      "contentType": "audio/ogg",
+      "bitRate": 128,
+      "bitDepth": 0,
+      "samplingRate": 48000,
+      "channelCount": 2
+    },
+    "out": {
+      "origin": "navidrome",
+      "codec": "Opus",
+      "container": "opus",
+      "bitDepth": null,
+      "sampleRate": 48000,
+      "channels": 2,
+      "lossless": false,
+      "isDsd": false,
+      "dsdRate": null,
+      "bitrate": 128000
+    }
+  },
+  {
+    "input": {
+      "suffix": null,
+      "contentType": "audio/x-flac; charset=binary",
+      "bitRate": 900,
+      "bitDepth": 24,
+      "samplingRate": 96000,
+      "channelCount": 2
+    },
+    "out": {
+      "origin": "navidrome",
+      "codec": "FLAC",
+      "container": "flac",
+      "bitDepth": 24,
+      "sampleRate": 96000,
+      "channels": 2,
+      "lossless": true,
+      "isDsd": false,
+      "dsdRate": null,
+      "bitrate": 900000
+    }
+  },
+  {
+    "input": {
+      "suffix": "dsf",
+      "contentType": "audio/dsd",
+      "bitRate": 2822,
+      "bitDepth": 0,
+      "samplingRate": 2822400,
+      "channelCount": 2
+    },
+    "out": {
+      "origin": "navidrome",
+      "codec": "DSD",
+      "container": "dsf",
+      "bitDepth": 1,
+      "sampleRate": 2822400,
+      "channels": 2,
+      "lossless": true,
+      "isDsd": true,
+      "dsdRate": 2822400,
+      "bitrate": 2822000
+    }
+  },
+  {
+    "input": {
+      "suffix": "dff",
+      "contentType": "audio/x-dff",
+      "bitRate": 5644,
+      "bitDepth": 1,
+      "samplingRate": 352800,
+      "channelCount": 2
+    },
+    "out": {
+      "origin": "navidrome",
+      "codec": "DSD",
+      "container": "dff",
+      "bitDepth": 1,
+      "sampleRate": 352800,
+      "channels": 2,
+      "lossless": true,
+      "isDsd": true,
+      "dsdRate": 2822400,
+      "bitrate": 5644000
+    }
+  },
+  {
+    "input": {
+      "suffix": "xyz",
+      "contentType": "bad",
+      "bitRate": -1,
+      "bitDepth": 0,
+      "samplingRate": 0,
+      "channelCount": 0
+    },
+    "out": {
+      "origin": "navidrome",
+      "codec": null,
+      "container": "xyz",
+      "bitDepth": null,
+      "sampleRate": null,
+      "channels": null,
+      "lossless": null,
+      "isDsd": false,
+      "dsdRate": null,
+      "bitrate": null
+    }
+  },
+  {
+    "input": {
+      "suffix": null,
+      "contentType": null,
+      "bitRate": null,
+      "bitDepth": null,
+      "samplingRate": null,
+      "channelCount": null
+    },
+    "out": {
+      "origin": "navidrome",
+      "codec": null,
+      "container": null,
+      "bitDepth": null,
+      "sampleRate": null,
+      "channels": null,
+      "lossless": null,
+      "isDsd": false,
+      "dsdRate": null,
+      "bitrate": null
+    }
+  }
+]

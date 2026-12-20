@@ -1,0 +1,50 @@
+[
+  {
+    "label": "initial",
+    "read": null
+  },
+  {
+    "label": "real",
+    "read": {
+      "startedAtMs": 100000,
+      "durationSec": 8,
+      "crossover": 0.4
+    }
+  },
+  {
+    "label": "blockedRead",
+    "read": null
+  },
+  {
+    "label": "blockedCue",
+    "read": null
+  },
+  {
+    "label": "unblockedRead",
+    "read": null
+  },
+  {
+    "label": "preview",
+    "read": null
+  },
+  {
+    "label": "ended",
+    "read": null
+  },
+  {
+    "label": "plain",
+    "read": {
+      "startedAtMs": 200000,
+      "durationSec": 5,
+      "crossover": 0.2
+    }
+  },
+  {
+    "label": "disposed",
+    "read": {
+      "startedAtMs": 200000,
+      "durationSec": 5,
+      "crossover": 0.2
+    }
+  }
+]

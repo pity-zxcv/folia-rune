@@ -1,0 +1,30 @@
+{
+  "events": [
+    "b",
+    "a",
+    "between",
+    "c"
+  ],
+  "errors": {
+    "1": {
+      "name": "TypeError",
+      "message": "fixture scope every: ms must be a number"
+    },
+    "NaN": {
+      "name": "TypeError",
+      "message": "fixture scope every: ms must be a number"
+    },
+    "Infinity": {
+      "name": "TypeError",
+      "message": "fixture scope every: ms must be a number"
+    },
+    "disposer": {
+      "name": "TypeError",
+      "message": "fixture scope onDispose: disposer must be a function"
+    }
+  },
+  "mountEvents": [
+    "adopted",
+    "helper"
+  ]
+}

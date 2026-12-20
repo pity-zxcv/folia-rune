@@ -1,0 +1,68 @@
+{
+  "register": {
+    "value": {
+      "id": "folium:sm:local"
+    },
+    "error": null
+  },
+  "pageLocal": {
+    "value": {
+      "id": "folium:sm:local",
+      "key": "store:folium:sm:local"
+    },
+    "error": null
+  },
+  "pageHost": {
+    "value": {
+      "id": "folium:sm:local",
+      "key": "store:folium:sm:local"
+    },
+    "error": null
+  },
+  "sameStore": true,
+  "pageUnknown": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "sources.pageStore: \"none\" is not a source of this mod's mod.json"
+    }
+  },
+  "calls": [
+    [
+      "make",
+      "folium:sm:local"
+    ]
+  ],
+  "notSource": {
+    "register": {
+      "value": null,
+      "error": {
+        "name": "Error",
+        "message": "not-a-source-mod: sources.register is for a mod that declares \"sources\" in mod.json"
+      }
+    },
+    "pageStore": {
+      "value": null,
+      "error": {
+        "name": "Error",
+        "message": "not-a-source-mod: sources.pageStore is for a mod that declares \"sources\" in mod.json"
+      }
+    }
+  },
+  "exportContext": {
+    "register": {
+      "value": null,
+      "error": {
+        "name": "Error",
+        "message": "sources-unavailable-in-export-context"
+      }
+    },
+    "pageStore": {
+      "value": null,
+      "error": {
+        "name": "Error",
+        "message": "sources-unavailable-in-export-context"
+      }
+    }
+  }
+}

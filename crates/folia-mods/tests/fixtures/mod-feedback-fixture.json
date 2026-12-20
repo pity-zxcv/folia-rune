@@ -1,0 +1,57 @@
+{
+  "constants": {
+    "folia": "https://github.com/chthollyphile/folia-major/issues",
+    "compound": "https://github.com/chthollyphile/folium-compound/issues"
+  },
+  "links": {
+    "normal": "https://example.com/a%20b",
+    "root": "https://example.com/",
+    "credentials": null,
+    "http": null,
+    "bad": null,
+    "long": null
+  },
+  "issues": {
+    "github": "https://github.com/owner/repo/issues",
+    "githubGit": "https://github.com/owner/repo/issues",
+    "gitlab": "https://gitlab.com/group/sub/-/issues",
+    "codeberg": "https://codeberg.org/o/r/issues",
+    "unknown": null,
+    "shallow": null
+  },
+  "builtin": {
+    "url": "https://github.com/chthollyphile/folia-major/issues",
+    "repository": null,
+    "owner": "folia"
+  },
+  "authorBugs": {
+    "url": "https://bugs.example/x",
+    "repository": "https://github.com/a/b",
+    "owner": "author"
+  },
+  "authorRepo": {
+    "url": "https://github.com/a/b/issues",
+    "repository": "https://github.com/a/b.git",
+    "owner": "author"
+  },
+  "marketFallback": {
+    "url": "https://gitlab.com/g/s/-/issues",
+    "repository": "https://gitlab.com/g/s/r",
+    "owner": "author"
+  },
+  "official": {
+    "url": "https://github.com/o/r/issues",
+    "repository": "https://github.com/o/r",
+    "owner": "author"
+  },
+  "awesome": {
+    "url": "https://codeberg.org/a/b/issues",
+    "repository": "https://codeberg.org/a/b",
+    "owner": "author"
+  },
+  "none": {
+    "url": null,
+    "repository": null,
+    "owner": null
+  }
+}

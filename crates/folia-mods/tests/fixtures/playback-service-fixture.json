@@ -1,0 +1,222 @@
+{
+  "seekNegative": {
+    "value": null,
+    "error": null
+  },
+  "seekNan": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback.seek requires a finite number of seconds"
+    }
+  },
+  "volumeHigh": {
+    "value": null,
+    "error": null
+  },
+  "volumeLow": {
+    "value": null,
+    "error": null
+  },
+  "volumeNan": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback.setVolume requires a finite number"
+    }
+  },
+  "mutedTrue": {
+    "value": null,
+    "error": null
+  },
+  "mutedString": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback.setMuted requires a boolean"
+    }
+  },
+  "loopOne": {
+    "value": null,
+    "error": null
+  },
+  "loopBad": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback.setLoopMode: unknown mode \"bad\""
+    }
+  },
+  "queueDefault": {
+    "value": {
+      "items": []
+    },
+    "error": null
+  },
+  "queueFraction": {
+    "value": {
+      "items": []
+    },
+    "error": null
+  },
+  "queueLow": {
+    "value": {
+      "items": []
+    },
+    "error": null
+  },
+  "queueHigh": {
+    "value": {
+      "items": []
+    },
+    "error": null
+  },
+  "queueNegativeOffset": {
+    "value": {
+      "items": []
+    },
+    "error": null
+  },
+  "queueBadOffset": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback.getQueue: offset must be a finite number"
+    }
+  },
+  "queueBadLimit": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback.getQueue: limit must be a finite number"
+    }
+  },
+  "playIndexFraction": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback.playQueueItem requires an integer index"
+    }
+  },
+  "playIndexInteger": {
+    "value": true,
+    "error": null
+  },
+  "calls": [
+    [
+      "seek",
+      0
+    ],
+    [
+      "setVolume",
+      1
+    ],
+    [
+      "setVolume",
+      0
+    ],
+    [
+      "setMuted",
+      true
+    ],
+    [
+      "setLoopMode",
+      "one"
+    ],
+    [
+      "getQueue",
+      null,
+      500
+    ],
+    [
+      "getQueue",
+      2,
+      7
+    ],
+    [
+      "getQueue",
+      null,
+      1
+    ],
+    [
+      "getQueue",
+      null,
+      500
+    ],
+    [
+      "getQueue",
+      -2,
+      5
+    ],
+    [
+      "playQueueItem",
+      2,
+      "song-x"
+    ]
+  ],
+  "replaceGood": {
+    "value": {
+      "ok": true
+    },
+    "error": null
+  },
+  "replaceBadSongs": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: songs must be an array"
+    }
+  },
+  "replaceBadRef": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: songs[0] is not a song DTO that came from the host"
+    }
+  },
+  "replaceBadVersion": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: expectedVersion must be a string"
+    }
+  },
+  "replaceCalls": [
+    [
+      "replaceQueue",
+      "pm",
+      [
+        "song-abc"
+      ],
+      "v1"
+    ]
+  ],
+  "noPermission": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "permission-denied:playback.control"
+    }
+  },
+  "replaceNoPermission": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "permission-denied:playback.queue"
+    }
+  },
+  "exportContext": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback-unavailable-in-export-context"
+    }
+  },
+  "replaceExport": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playback-unavailable-in-export-context"
+    }
+  }
+}

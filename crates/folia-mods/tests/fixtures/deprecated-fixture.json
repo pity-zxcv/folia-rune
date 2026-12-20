@@ -1,0 +1,84 @@
+{
+  "tuning": {
+    "id": "m:x"
+  },
+  "style": {
+    "id": "m:x"
+  },
+  "ponder": {
+    "captured": {
+      "hoverSelector": "[data-folium-kind=\"progress-button\"]",
+      "anchors": {
+        "a": {
+          "selector": "[data-folium-kind^=progress-button]",
+          "other": "control-button"
+        }
+      }
+    }
+  },
+  "registrations": [
+    [
+      "tunings",
+      {
+        "id": "t",
+        "settings": [
+          {
+            "key": "x"
+          }
+        ]
+      }
+    ],
+    [
+      "styles",
+      {
+        "id": "s",
+        "css": "[data-folium-kind=\"progress-button\"]{x:y} [data-folium-kind~=progress-button]{} control-button{}"
+      }
+    ]
+  ],
+  "ctxKeys": [
+    "currentTime",
+    "lyricTime",
+    "onChange",
+    "onLyricTime",
+    "onTime",
+    "params",
+    "settings",
+    "subscribe"
+  ],
+  "currentTime": 3,
+  "settingsValue": {
+    "a": 1
+  },
+  "unknownEventType": "function",
+  "internalsNoFolia": {
+    "name": "Error",
+    "message": "internals-require-folia-range (pin host versions with \"folia\" in mod.json)"
+  },
+  "noted": [
+    [
+      "m",
+      "tunings.register({ params }): removed in Folium 2, use tunings.register({ settings })"
+    ],
+    [
+      "m",
+      "data-folium-kind=\"control-button\": removed in Folium 2, use data-folium-kind=\"progress-button\""
+    ],
+    [
+      "m",
+      "ctx.currentTime: removed in Folium 2, use ctx.lyricTime"
+    ],
+    [
+      "m",
+      "ctx.params: removed in Folium 2, use ctx.settings"
+    ],
+    [
+      "m",
+      "folium.events.on('bad'): does nothing; Folium 2 throws unknown-event:<name>"
+    ],
+    [
+      "m",
+      "folium.internals: removed in Folium 2, nothing takes its place"
+    ]
+  ]
+}

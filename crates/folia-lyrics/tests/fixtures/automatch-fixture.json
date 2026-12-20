@@ -1,0 +1,1126 @@
+[
+  {
+    "input": {
+      "name": "word-level-first-source-wins",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq",
+        "kugou"
+      ],
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": [
+                {
+                  "id": 11,
+                  "name": "Song",
+                  "artists": [
+                    {
+                      "id": 1,
+                      "name": "Artist"
+                    }
+                  ],
+                  "album": {
+                    "id": 1,
+                    "name": "Album"
+                  },
+                  "durationMs": 240000
+                }
+              ]
+            }
+          ],
+          "fetches": {
+            "11": [
+              {
+                "kind": "Answer",
+                "value": {
+                  "lyrics": {
+                    "isWordByWord": true,
+                    "lines": [
+                      {
+                        "startTime": 10,
+                        "endTime": 20,
+                        "fullText": "hello",
+                        "words": [
+                          {
+                            "startTime": 10,
+                            "endTime": 20,
+                            "text": "hello"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "isPureMusic": false
+                }
+              }
+            ]
+          }
+        },
+        "kugou": {
+          "platform": true,
+          "offered": true,
+          "linesOnly": true,
+          "searches": [],
+          "fetches": {}
+        }
+      }
+    },
+    "result": {
+      "lyrics": {
+        "isWordByWord": true,
+        "lines": [
+          {
+            "startTime": 10,
+            "endTime": 20,
+            "fullText": "hello",
+            "words": [
+              {
+                "startTime": 10,
+                "endTime": 20,
+                "text": "hello"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "qq",
+      "id": 11,
+      "song": {
+        "id": 11,
+        "name": "Song",
+        "artists": [
+          {
+            "id": 1,
+            "name": "Artist"
+          }
+        ],
+        "album": {
+          "id": 1,
+          "name": "Album"
+        },
+        "durationMs": 240000
+      }
+    },
+    "outcome": "found",
+    "calls": [
+      {
+        "type": "search",
+        "source": "qq",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "fetch",
+        "source": "qq",
+        "key": "11"
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "line-level-later-word-level-wins",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq",
+        "kugou"
+      ],
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": [
+                {
+                  "id": 11,
+                  "name": "Song",
+                  "artists": [
+                    {
+                      "id": 1,
+                      "name": "Artist"
+                    }
+                  ],
+                  "album": {
+                    "id": 1,
+                    "name": "Album"
+                  },
+                  "durationMs": 240000
+                }
+              ]
+            }
+          ],
+          "fetches": {
+            "11": [
+              {
+                "kind": "Answer",
+                "value": {
+                  "lyrics": {
+                    "isWordByWord": false,
+                    "lines": [
+                      {
+                        "startTime": 10,
+                        "endTime": 20,
+                        "fullText": "hello",
+                        "words": [
+                          {
+                            "startTime": 10,
+                            "endTime": 20,
+                            "text": "hello"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "isPureMusic": false
+                }
+              }
+            ]
+          }
+        },
+        "kugou": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": [
+                {
+                  "id": 22,
+                  "name": "Song",
+                  "artists": [
+                    {
+                      "id": 1,
+                      "name": "Artist"
+                    }
+                  ],
+                  "album": {
+                    "id": 1,
+                    "name": "Album"
+                  },
+                  "durationMs": 240000
+                }
+              ]
+            }
+          ],
+          "fetches": {
+            "22": [
+              {
+                "kind": "Answer",
+                "value": {
+                  "lyrics": {
+                    "isWordByWord": true,
+                    "lines": [
+                      {
+                        "startTime": 10,
+                        "endTime": 20,
+                        "fullText": "hello",
+                        "words": [
+                          {
+                            "startTime": 10,
+                            "endTime": 20,
+                            "text": "hello"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "isPureMusic": false
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "result": {
+      "lyrics": {
+        "isWordByWord": true,
+        "lines": [
+          {
+            "startTime": 10,
+            "endTime": 20,
+            "fullText": "hello",
+            "words": [
+              {
+                "startTime": 10,
+                "endTime": 20,
+                "text": "hello"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "kugou",
+      "id": 22,
+      "song": {
+        "id": 22,
+        "name": "Song",
+        "artists": [
+          {
+            "id": 1,
+            "name": "Artist"
+          }
+        ],
+        "album": {
+          "id": 1,
+          "name": "Album"
+        },
+        "durationMs": 240000
+      }
+    },
+    "outcome": "found",
+    "calls": [
+      {
+        "type": "search",
+        "source": "qq",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "fetch",
+        "source": "qq",
+        "key": "11"
+      },
+      {
+        "type": "search",
+        "source": "kugou",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "fetch",
+        "source": "kugou",
+        "key": "22"
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "line-level-alone-is-fallback-after-all-sources",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq",
+        "kugou"
+      ],
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": [
+                {
+                  "id": 11,
+                  "name": "Song",
+                  "artists": [
+                    {
+                      "id": 1,
+                      "name": "Artist"
+                    }
+                  ],
+                  "album": {
+                    "id": 1,
+                    "name": "Album"
+                  },
+                  "durationMs": 240000
+                }
+              ]
+            }
+          ],
+          "fetches": {
+            "11": [
+              {
+                "kind": "Answer",
+                "value": {
+                  "lyrics": {
+                    "isWordByWord": false,
+                    "lines": [
+                      {
+                        "startTime": 10,
+                        "endTime": 20,
+                        "fullText": "hello",
+                        "words": [
+                          {
+                            "startTime": 10,
+                            "endTime": 20,
+                            "text": "hello"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "isPureMusic": false
+                }
+              }
+            ]
+          }
+        },
+        "kugou": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": []
+            }
+          ],
+          "fetches": {}
+        }
+      }
+    },
+    "result": {
+      "lyrics": {
+        "isWordByWord": false,
+        "lines": [
+          {
+            "startTime": 10,
+            "endTime": 20,
+            "fullText": "hello",
+            "words": [
+              {
+                "startTime": 10,
+                "endTime": 20,
+                "text": "hello"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "qq",
+      "id": 11,
+      "song": {
+        "id": 11,
+        "name": "Song",
+        "artists": [
+          {
+            "id": 1,
+            "name": "Artist"
+          }
+        ],
+        "album": {
+          "id": 1,
+          "name": "Album"
+        },
+        "durationMs": 240000
+      }
+    },
+    "outcome": "found",
+    "calls": [
+      {
+        "type": "search",
+        "source": "qq",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "fetch",
+        "source": "qq",
+        "key": "11"
+      },
+      {
+        "type": "search",
+        "source": "kugou",
+        "query": "Song - Artist - Album"
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "pure-music-wins-immediately",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq",
+        "kugou"
+      ],
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": [
+                {
+                  "id": 11,
+                  "name": "Song",
+                  "artists": [
+                    {
+                      "id": 1,
+                      "name": "Artist"
+                    }
+                  ],
+                  "album": {
+                    "id": 1,
+                    "name": "Album"
+                  },
+                  "durationMs": 240000
+                }
+              ]
+            }
+          ],
+          "fetches": {
+            "11": [
+              {
+                "kind": "Answer",
+                "value": {
+                  "lyrics": null,
+                  "isPureMusic": true
+                }
+              }
+            ]
+          }
+        },
+        "kugou": {
+          "platform": true,
+          "offered": true,
+          "linesOnly": true,
+          "searches": [],
+          "fetches": {}
+        }
+      }
+    },
+    "result": {
+      "isPureMusic": true,
+      "source": "qq",
+      "id": 11
+    },
+    "outcome": "found",
+    "calls": [
+      {
+        "type": "search",
+        "source": "qq",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "fetch",
+        "source": "qq",
+        "key": "11"
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "lines-only-skipped-after-line-fallback",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq",
+        "kugou"
+      ],
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": [
+                {
+                  "id": 11,
+                  "name": "Song",
+                  "artists": [
+                    {
+                      "id": 1,
+                      "name": "Artist"
+                    }
+                  ],
+                  "album": {
+                    "id": 1,
+                    "name": "Album"
+                  },
+                  "durationMs": 240000
+                }
+              ]
+            }
+          ],
+          "fetches": {
+            "11": [
+              {
+                "kind": "Answer",
+                "value": {
+                  "lyrics": {
+                    "isWordByWord": false,
+                    "lines": [
+                      {
+                        "startTime": 10,
+                        "endTime": 20,
+                        "fullText": "hello",
+                        "words": [
+                          {
+                            "startTime": 10,
+                            "endTime": 20,
+                            "text": "hello"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "isPureMusic": false
+                }
+              }
+            ]
+          }
+        },
+        "kugou": {
+          "platform": true,
+          "offered": true,
+          "linesOnly": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": [
+                {
+                  "id": 22,
+                  "name": "Song",
+                  "artists": [
+                    {
+                      "id": 1,
+                      "name": "Artist"
+                    }
+                  ],
+                  "album": {
+                    "id": 1,
+                    "name": "Album"
+                  },
+                  "durationMs": 240000
+                }
+              ]
+            }
+          ],
+          "fetches": {
+            "22": [
+              {
+                "kind": "Answer",
+                "value": {
+                  "lyrics": {
+                    "isWordByWord": true,
+                    "lines": [
+                      {
+                        "startTime": 10,
+                        "endTime": 20,
+                        "fullText": "hello",
+                        "words": [
+                          {
+                            "startTime": 10,
+                            "endTime": 20,
+                            "text": "hello"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "isPureMusic": false
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "result": {
+      "lyrics": {
+        "isWordByWord": true,
+        "lines": [
+          {
+            "startTime": 10,
+            "endTime": 20,
+            "fullText": "hello",
+            "words": [
+              {
+                "startTime": 10,
+                "endTime": 20,
+                "text": "hello"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "kugou",
+      "id": 22,
+      "song": {
+        "id": 22,
+        "name": "Song",
+        "artists": [
+          {
+            "id": 1,
+            "name": "Artist"
+          }
+        ],
+        "album": {
+          "id": 1,
+          "name": "Album"
+        },
+        "durationMs": 240000
+      }
+    },
+    "outcome": "found",
+    "calls": [
+      {
+        "type": "search",
+        "source": "qq",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "fetch",
+        "source": "qq",
+        "key": "11"
+      },
+      {
+        "type": "search",
+        "source": "kugou",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "fetch",
+        "source": "kugou",
+        "key": "22"
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "exact-known-nonword-wins",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq"
+      ],
+      "exactMatchOnly": true,
+      "metadataCandidate": {
+        "source": "qq",
+        "songId": 91
+      },
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "has_known_by_id": true,
+          "known_ids": {
+            "91": 91
+          },
+          "searches": [],
+          "fetches": {
+            "91": [
+              {
+                "kind": "Answer",
+                "value": {
+                  "lyrics": {
+                    "isWordByWord": false,
+                    "lines": [
+                      {
+                        "startTime": 10,
+                        "endTime": 20,
+                        "fullText": "hello",
+                        "words": [
+                          {
+                            "startTime": 10,
+                            "endTime": 20,
+                            "text": "hello"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "isPureMusic": false
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "result": {
+      "lyrics": {
+        "isWordByWord": false,
+        "lines": [
+          {
+            "startTime": 10,
+            "endTime": 20,
+            "fullText": "hello",
+            "words": [
+              {
+                "startTime": 10,
+                "endTime": 20,
+                "text": "hello"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "qq",
+      "id": 91,
+      "song": {
+        "id": 91,
+        "name": "Song",
+        "artists": [
+          {
+            "id": 0,
+            "name": "Artist"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 240000,
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq",
+          "mediaId": "91"
+        }
+      }
+    },
+    "outcome": "found",
+    "calls": [
+      {
+        "type": "fetch",
+        "source": "qq",
+        "key": "91"
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "amll-platform-candidate-word-wins",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "amll",
+        "qq"
+      ],
+      "amll_fetches": {
+        "ncm:33": {
+          "kind": "Answer",
+          "value": {
+            "isWordByWord": true,
+            "lines": [
+              {
+                "startTime": 10,
+                "endTime": 20,
+                "fullText": "hello",
+                "words": [
+                  {
+                    "startTime": 10,
+                    "endTime": 20,
+                    "text": "hello"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "sources": {
+        "amll": {
+          "platform": false,
+          "offered": true,
+          "searches": [],
+          "fetches": {}
+        },
+        "netease": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": [
+                {
+                  "id": 33,
+                  "name": "Song",
+                  "artists": [
+                    {
+                      "id": 1,
+                      "name": "Artist"
+                    }
+                  ],
+                  "album": {
+                    "id": 1,
+                    "name": "Album"
+                  },
+                  "durationMs": 240000
+                }
+              ]
+            }
+          ],
+          "fetches": {}
+        },
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": []
+            }
+          ],
+          "fetches": {}
+        }
+      }
+    },
+    "result": {
+      "lyrics": {
+        "isWordByWord": true,
+        "lines": [
+          {
+            "startTime": 10,
+            "endTime": 20,
+            "fullText": "hello",
+            "words": [
+              {
+                "startTime": 10,
+                "endTime": 20,
+                "text": "hello"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "amll",
+      "id": 33,
+      "song": {
+        "id": 33,
+        "name": "Song",
+        "artists": [
+          {
+            "id": 1,
+            "name": "Artist"
+          }
+        ],
+        "album": {
+          "id": 1,
+          "name": "Album"
+        },
+        "durationMs": 240000
+      },
+      "matchedLyricsProviderPlatform": "ncm"
+    },
+    "outcome": "found",
+    "calls": [
+      {
+        "type": "search",
+        "source": "netease",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "amllFetch",
+        "platform": "ncm",
+        "id": "33",
+        "musicIds": [
+          "33"
+        ]
+      },
+      {
+        "type": "amllPlatformChorus",
+        "platform": "ncm",
+        "id": 33
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "amll-search-candidate-line-fallback",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "amll"
+      ],
+      "amll_search": {
+        "kind": "Answer",
+        "value": [
+          {
+            "id": 44,
+            "name": "Song",
+            "artists": [
+              {
+                "id": 1,
+                "name": "Artist"
+              }
+            ],
+            "album": {
+              "id": 1,
+              "name": "Album"
+            },
+            "durationMs": 240000,
+            "amllDbPlatform": "ncm"
+          }
+        ]
+      },
+      "amll_fetches": {
+        "ncm:44": {
+          "kind": "Answer",
+          "value": {
+            "isWordByWord": false,
+            "lines": [
+              {
+                "startTime": 10,
+                "endTime": 20,
+                "fullText": "hello",
+                "words": [
+                  {
+                    "startTime": 10,
+                    "endTime": 20,
+                    "text": "hello"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "sources": {
+        "amll": {
+          "platform": false,
+          "offered": true,
+          "searches": [],
+          "fetches": {}
+        }
+      }
+    },
+    "result": null,
+    "outcome": "unreached",
+    "calls": [
+      {
+        "type": "amllSearch",
+        "query": "Song - Artist - Album"
+      },
+      {
+        "type": "amllFetch",
+        "platform": "ncm",
+        "id": "44",
+        "musicIds": [
+          "44"
+        ]
+      },
+      {
+        "type": "amllPlatformChorus",
+        "platform": "ncm",
+        "id": 44
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "search-failure-is-unreached",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq"
+      ],
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Failure"
+            }
+          ],
+          "fetches": {}
+        }
+      }
+    },
+    "result": null,
+    "outcome": "unreached",
+    "calls": [
+      {
+        "type": "search",
+        "source": "qq",
+        "query": "Song - Artist - Album"
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "settled-empty-answer-is-none",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq"
+      ],
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": []
+            }
+          ],
+          "fetches": {}
+        }
+      }
+    },
+    "result": null,
+    "outcome": "none",
+    "calls": [
+      {
+        "type": "search",
+        "source": "qq",
+        "query": "Song - Artist - Album"
+      }
+    ]
+  },
+  {
+    "input": {
+      "name": "unsettled-empty-answer-is-unreached",
+      "title": "Song",
+      "artist": "Artist",
+      "durationMs": 240000,
+      "album": "Album",
+      "source_order": [
+        "qq"
+      ],
+      "sources_settled": false,
+      "sources": {
+        "qq": {
+          "platform": true,
+          "offered": true,
+          "searches": [
+            {
+              "kind": "Answer",
+              "value": []
+            }
+          ],
+          "fetches": {}
+        }
+      }
+    },
+    "result": null,
+    "outcome": "unreached",
+    "calls": [
+      {
+        "type": "search",
+        "source": "qq",
+        "query": "Song - Artist - Album"
+      }
+    ]
+  }
+]

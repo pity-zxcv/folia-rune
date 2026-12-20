@@ -1,0 +1,108 @@
+{
+  "first": {
+    "page": {
+      "items": [
+        1,
+        2
+      ],
+      "nextCursor": "cursor-1",
+      "total": 10
+    },
+    "calls": [
+      {
+        "limit": 2,
+        "offset": 0
+      }
+    ],
+    "peek": {
+      "method": "x",
+      "providerId": "p",
+      "subject": "q"
+    }
+  },
+  "second": {
+    "page": {
+      "items": [
+        3,
+        4
+      ],
+      "nextCursor": "cursor-2",
+      "total": 10
+    },
+    "calls": [
+      {
+        "limit": 2,
+        "offset": 0
+      }
+    ],
+    "peek": {
+      "method": "x",
+      "providerId": "p",
+      "subject": "q"
+    }
+  },
+  "third": {
+    "page": {
+      "items": [
+        5
+      ],
+      "nextCursor": null,
+      "total": 12
+    },
+    "calls": [
+      {
+        "limit": 2,
+        "offset": 0
+      },
+      {
+        "limit": 2,
+        "offset": 4
+      }
+    ]
+  },
+  "stale": {
+    "name": "Error",
+    "message": "stale-ref",
+    "code": "stale-ref"
+  },
+  "filteredFirst": {
+    "page": {
+      "items": [
+        "a",
+        "b"
+      ],
+      "nextCursor": "cursor-3",
+      "total": null
+    },
+    "calls": [
+      {
+        "limit": 2,
+        "offset": 0
+      }
+    ]
+  },
+  "otherList": {
+    "name": "TypeError",
+    "message": "invalid-arguments: cursor is for another list"
+  },
+  "filteredSecond": {
+    "page": {
+      "items": [
+        "c",
+        "d"
+      ],
+      "nextCursor": null,
+      "total": null
+    },
+    "calls": [
+      {
+        "limit": 2,
+        "offset": 0
+      },
+      {
+        "limit": 2,
+        "offset": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "summaries": [
+    {
+      "providerId": "kugou",
+      "displayName": "KuGou Music",
+      "shortName": "Kugou",
+      "shortNameKey": "folium-mod/kugou:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "qq",
+      "displayName": "QQ Music",
+      "shortName": "QQ Music",
+      "shortNameKey": "folium-mod/qq:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "bodian",
+      "displayName": "波点音乐",
+      "shortName": "Bodian",
+      "shortNameKey": "folium-mod/bodian:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "ytm",
+      "displayName": "YouTube Music",
+      "shortName": "YT Music",
+      "shortNameKey": "folium-mod/ytm:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "spotify",
+      "displayName": "Spotify",
+      "shortName": "Spotify",
+      "shortNameKey": "folium-mod/spotify:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "appleMusic",
+      "displayName": "Apple Music",
+      "shortName": "Apple Music",
+      "shortNameKey": "folium-mod/apple-music:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "fnmusic",
+      "displayName": "飞牛音乐",
+      "shortName": "fnOS",
+      "shortNameKey": "folium-mod/fnmusic:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "lxmusic",
+      "displayName": "LX Music Source",
+      "shortName": "LX",
+      "shortNameKey": "folium-mod/lxmusic:name.short",
+      "availability": {
+        "configured": false,
+        "reason": "not-configured",
+        "messageKey": "folium-mod/lxmusic:availability.noScript"
+      },
+      "requiresAccount": false,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "op-p",
+      "displayName": "D-op-p",
+      "shortName": "D-op-p",
+      "shortNameKey": "key.p",
+      "availability": {
+        "configured": false,
+        "reason": "no"
+      },
+      "requiresAccount": true,
+      "status": "signed-in",
+      "user": {
+        "id": "u"
+      },
+      "collections": [
+        {
+          "id": "c"
+        }
+      ],
+      "error": "e",
+      "hydration": "ready",
+      "freshness": "fresh",
+      "lastUpdatedAt": 7
+    }
+  ],
+  "matching": [
+    {
+      "providerId": "kugou",
+      "displayName": "KuGou Music",
+      "shortName": "Kugou",
+      "shortNameKey": "folium-mod/kugou:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "qq",
+      "displayName": "QQ Music",
+      "shortName": "QQ Music",
+      "shortNameKey": "folium-mod/qq:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "bodian",
+      "displayName": "波点音乐",
+      "shortName": "Bodian",
+      "shortNameKey": "folium-mod/bodian:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "ytm",
+      "displayName": "YouTube Music",
+      "shortName": "YT Music",
+      "shortNameKey": "folium-mod/ytm:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "spotify",
+      "displayName": "Spotify",
+      "shortName": "Spotify",
+      "shortNameKey": "folium-mod/spotify:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "appleMusic",
+      "displayName": "Apple Music",
+      "shortName": "Apple Music",
+      "shortNameKey": "folium-mod/apple-music:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "fnmusic",
+      "displayName": "飞牛音乐",
+      "shortName": "fnOS",
+      "shortNameKey": "folium-mod/fnmusic:name.short",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "lxmusic",
+      "displayName": "LX Music Source",
+      "shortName": "LX",
+      "shortNameKey": "folium-mod/lxmusic:name.short",
+      "availability": {
+        "configured": false,
+        "reason": "not-configured",
+        "messageKey": "folium-mod/lxmusic:availability.noScript"
+      },
+      "requiresAccount": false,
+      "status": "unknown",
+      "user": null,
+      "collections": [],
+      "hydration": "loading",
+      "freshness": "stale"
+    },
+    {
+      "providerId": "op-p",
+      "displayName": "D-op-p",
+      "shortName": "D-op-p",
+      "shortNameKey": "key.p",
+      "availability": {
+        "configured": false,
+        "reason": "no"
+      },
+      "requiresAccount": true,
+      "status": "signed-in",
+      "user": {
+        "id": "u"
+      },
+      "collections": [
+        {
+          "id": "c"
+        }
+      ],
+      "error": "e",
+      "hydration": "ready",
+      "freshness": "fresh",
+      "lastUpdatedAt": 7
+    },
+    {
+      "providerId": "op-q",
+      "displayName": "D-op-q",
+      "shortName": "ShortQ",
+      "availability": {
+        "configured": true
+      },
+      "requiresAccount": false,
+      "status": "anonymous",
+      "user": null,
+      "collections": [],
+      "hydration": "ready",
+      "freshness": "fresh"
+    }
+  ],
+  "notShown": [
+    "op-q",
+    "op-r"
+  ],
+  "shown": {
+    "p": true,
+    "q": false,
+    "r": false,
+    "missing": false
+  },
+  "naming": {
+    "p": {
+      "displayName": "D-op-p",
+      "shortName": "",
+      "shortNameKey": "key.p"
+    },
+    "q": {
+      "displayName": "D-op-q",
+      "shortName": "ShortQ"
+    },
+    "missing": null
+  },
+  "labels": {
+    "p": "D-op-p",
+    "q": "ShortQ",
+    "missing": "missing"
+  },
+  "searchKinds": {
+    "p": [
+      "song",
+      "album",
+      "playlist"
+    ],
+    "q": [],
+    "r": [],
+    "missing": []
+  },
+  "likes": {
+    "one": true,
+    "twoWantedFalse": false,
+    "twoNumeric": false,
+    "threeWanted": true,
+    "none": false,
+    "matching": false
+  }
+}

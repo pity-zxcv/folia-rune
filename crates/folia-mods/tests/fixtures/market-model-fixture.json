@@ -1,0 +1,554 @@
+{
+  "compare": {
+    "1.2.3|1.2.4": -1,
+    "1.10.0|1.2.9": 8,
+    "x|1.0.0": -1,
+    "x|null": 0,
+    "1.0.0|1.0.0": 0
+  },
+  "updates": {
+    "a": "1.1.0",
+    "b": null,
+    "c": "1.2.0",
+    "d": null
+  },
+  "isOn": {
+    "x": true,
+    "y": false,
+    "z": false
+  },
+  "items": [
+    {
+      "key": "mod:a",
+      "id": "a",
+      "kind": "mod",
+      "name": "Name a",
+      "description": "idesc",
+      "author": "iauthor",
+      "version": "1.0.0",
+      "installed": {
+        "id": "a",
+        "name": "Name a",
+        "version": "1.0.0",
+        "enabled": true,
+        "sourcesOff": false,
+        "tier": "user",
+        "signature": {
+          "status": "unsigned"
+        },
+        "kind": "visualizer",
+        "description": "idesc",
+        "author": "iauthor"
+      },
+      "market": {
+        "id": "a",
+        "name": "Market a",
+        "version": "1.1.0",
+        "description": "mdesc",
+        "author": "mauthor",
+        "category": "visual",
+        "tags": [
+          "red"
+        ],
+        "owners": [
+          {
+            "login": "mo",
+            "url": "https://github.com/mo"
+          }
+        ],
+        "kind": "visualizer",
+        "channel": "stable",
+        "updatedAt": "2026-01-02",
+        "hostRange": "ok"
+      },
+      "awesome": null,
+      "awesomeRelease": null,
+      "category": "visual",
+      "tags": [
+        "red"
+      ],
+      "hasUpdate": true,
+      "updateVersion": "1.1.0",
+      "rangeExpired": false,
+      "beta": false,
+      "builtin": false,
+      "source": false,
+      "updatedAt": "2026-01-02",
+      "searchText": "name a a iauthor idesc mdesc visual visual label red"
+    },
+    {
+      "key": "mod:b",
+      "id": "b",
+      "kind": "mod",
+      "name": "Name b",
+      "description": null,
+      "author": null,
+      "version": "2.0.0",
+      "installed": {
+        "id": "b",
+        "name": "Name b",
+        "version": "2.0.0",
+        "enabled": false,
+        "sourcesOff": false,
+        "tier": "builtin",
+        "signature": {
+          "status": "builtin"
+        },
+        "kind": "visualizer",
+        "error": "host-range-expired"
+      },
+      "market": null,
+      "awesome": null,
+      "awesomeRelease": null,
+      "category": null,
+      "tags": [],
+      "hasUpdate": false,
+      "updateVersion": null,
+      "rangeExpired": true,
+      "beta": false,
+      "builtin": true,
+      "source": false,
+      "updatedAt": null,
+      "searchText": "name b b"
+    },
+    {
+      "key": "mod:c",
+      "id": "c",
+      "kind": "mod",
+      "name": "Name c",
+      "description": null,
+      "author": null,
+      "version": "1.0.0",
+      "installed": {
+        "id": "c",
+        "name": "Name c",
+        "version": "1.0.0",
+        "enabled": true,
+        "sourcesOff": false,
+        "tier": "user",
+        "signature": {
+          "status": "unsigned"
+        },
+        "kind": "visualizer"
+      },
+      "market": null,
+      "awesome": null,
+      "awesomeRelease": {
+        "id": "c",
+        "name": "Awesome c",
+        "description": "adesc",
+        "owners": [
+          {
+            "login": "ao",
+            "url": "https://github.com/ao"
+          },
+          {
+            "login": "bo",
+            "url": "https://github.com/bo"
+          }
+        ],
+        "category": "tool",
+        "tags": [
+          "blue"
+        ],
+        "kind": "visualizer",
+        "updatedAt": "2026-01-03",
+        "download": {
+          "version": "1.2.0",
+          "url": "https://example.com/c.zip"
+        }
+      },
+      "category": "tool",
+      "tags": [],
+      "hasUpdate": true,
+      "updateVersion": "1.2.0",
+      "rangeExpired": false,
+      "beta": false,
+      "builtin": false,
+      "source": false,
+      "updatedAt": null,
+      "searchText": "name c c"
+    },
+    {
+      "key": "mod:d",
+      "id": "d",
+      "kind": "mod",
+      "name": "Name d",
+      "description": null,
+      "author": null,
+      "version": "1.0.0",
+      "installed": {
+        "id": "d",
+        "name": "Name d",
+        "version": "1.0.0",
+        "enabled": true,
+        "sourcesOff": false,
+        "tier": "user",
+        "signature": {
+          "status": "signed"
+        },
+        "kind": "visualizer"
+      },
+      "market": null,
+      "awesome": null,
+      "awesomeRelease": null,
+      "category": null,
+      "tags": [],
+      "hasUpdate": false,
+      "updateVersion": null,
+      "rangeExpired": false,
+      "beta": false,
+      "builtin": false,
+      "source": false,
+      "updatedAt": null,
+      "searchText": "name d d"
+    },
+    {
+      "key": "mod:e",
+      "id": "e",
+      "kind": "mod",
+      "name": "Market e",
+      "description": "mdesc",
+      "author": "mauthor",
+      "version": "0.9.0",
+      "installed": null,
+      "market": {
+        "id": "e",
+        "name": "Market e",
+        "version": "0.9.0",
+        "description": "mdesc",
+        "author": "mauthor",
+        "category": "other",
+        "tags": [
+          "red"
+        ],
+        "owners": [
+          {
+            "login": "mo",
+            "url": "https://github.com/mo"
+          }
+        ],
+        "kind": "source",
+        "channel": "beta",
+        "updatedAt": "2026-01-04",
+        "hostRange": "ok"
+      },
+      "awesome": null,
+      "awesomeRelease": null,
+      "category": "other",
+      "tags": [
+        "red"
+      ],
+      "hasUpdate": false,
+      "updateVersion": null,
+      "rangeExpired": false,
+      "beta": true,
+      "builtin": false,
+      "source": true,
+      "updatedAt": "2026-01-04",
+      "searchText": "market e e mauthor mdesc other other label red mo"
+    },
+    {
+      "key": "awesome:d",
+      "id": "d",
+      "kind": "awesome",
+      "name": "Awesome d",
+      "description": "adesc",
+      "author": "ao, bo",
+      "version": "1.2.0",
+      "installed": null,
+      "market": null,
+      "awesome": {
+        "id": "d",
+        "name": "Awesome d",
+        "description": "adesc",
+        "owners": [
+          {
+            "login": "ao",
+            "url": "https://github.com/ao"
+          },
+          {
+            "login": "bo",
+            "url": "https://github.com/bo"
+          }
+        ],
+        "category": "tool",
+        "tags": [
+          "blue"
+        ],
+        "kind": "visualizer",
+        "updatedAt": "2026-01-03",
+        "download": {
+          "version": "1.2.0",
+          "url": "https://example.com/d.zip"
+        }
+      },
+      "awesomeRelease": {
+        "id": "d",
+        "name": "Awesome d",
+        "description": "adesc",
+        "owners": [
+          {
+            "login": "ao",
+            "url": "https://github.com/ao"
+          },
+          {
+            "login": "bo",
+            "url": "https://github.com/bo"
+          }
+        ],
+        "category": "tool",
+        "tags": [
+          "blue"
+        ],
+        "kind": "visualizer",
+        "updatedAt": "2026-01-03",
+        "download": {
+          "version": "1.2.0",
+          "url": "https://example.com/d.zip"
+        }
+      },
+      "category": "tool",
+      "tags": [
+        "blue"
+      ],
+      "hasUpdate": false,
+      "updateVersion": null,
+      "rangeExpired": false,
+      "beta": false,
+      "builtin": false,
+      "source": false,
+      "updatedAt": "2026-01-03",
+      "searchText": "awesome d d adesc visualizer tool tool blue ao bo"
+    },
+    {
+      "key": "awesome:f",
+      "id": "f",
+      "kind": "awesome",
+      "name": "Awesome f",
+      "description": "adesc",
+      "author": "ao, bo",
+      "version": "1.0.0",
+      "installed": null,
+      "market": null,
+      "awesome": {
+        "id": "f",
+        "name": "Awesome f",
+        "description": "adesc",
+        "owners": [
+          {
+            "login": "ao",
+            "url": "https://github.com/ao"
+          },
+          {
+            "login": "bo",
+            "url": "https://github.com/bo"
+          }
+        ],
+        "category": "tool",
+        "tags": [
+          "blue"
+        ],
+        "kind": "visualizer",
+        "updatedAt": "2026-01-03",
+        "download": {
+          "version": "1.0.0",
+          "url": "https://example.com/f.zip"
+        }
+      },
+      "awesomeRelease": {
+        "id": "f",
+        "name": "Awesome f",
+        "description": "adesc",
+        "owners": [
+          {
+            "login": "ao",
+            "url": "https://github.com/ao"
+          },
+          {
+            "login": "bo",
+            "url": "https://github.com/bo"
+          }
+        ],
+        "category": "tool",
+        "tags": [
+          "blue"
+        ],
+        "kind": "visualizer",
+        "updatedAt": "2026-01-03",
+        "download": {
+          "version": "1.0.0",
+          "url": "https://example.com/f.zip"
+        }
+      },
+      "category": "tool",
+      "tags": [
+        "blue"
+      ],
+      "hasUpdate": false,
+      "updateVersion": null,
+      "rangeExpired": false,
+      "beta": false,
+      "builtin": false,
+      "source": false,
+      "updatedAt": "2026-01-03",
+      "searchText": "awesome f f adesc visualizer tool tool blue ao bo"
+    },
+    {
+      "key": "awesome:g",
+      "id": "g",
+      "kind": "awesome",
+      "name": "Awesome g",
+      "description": "adesc",
+      "author": "ao, bo",
+      "version": null,
+      "installed": null,
+      "market": null,
+      "awesome": {
+        "id": "g",
+        "name": "Awesome g",
+        "description": "adesc",
+        "owners": [
+          {
+            "login": "ao",
+            "url": "https://github.com/ao"
+          },
+          {
+            "login": "bo",
+            "url": "https://github.com/bo"
+          }
+        ],
+        "category": "tool",
+        "tags": [
+          "blue"
+        ],
+        "kind": "visualizer",
+        "updatedAt": "2026-01-03"
+      },
+      "awesomeRelease": null,
+      "category": "tool",
+      "tags": [
+        "blue"
+      ],
+      "hasUpdate": false,
+      "updateVersion": null,
+      "rangeExpired": false,
+      "beta": false,
+      "builtin": false,
+      "source": false,
+      "updatedAt": "2026-01-03",
+      "searchText": "awesome g g adesc visualizer tool tool blue ao bo"
+    }
+  ],
+  "matches": {
+    "mod:a": {
+      "installedName": true,
+      "updates": true,
+      "visual": true
+    },
+    "mod:b": {
+      "installedName": true,
+      "updates": false,
+      "visual": false
+    },
+    "mod:c": {
+      "installedName": true,
+      "updates": true,
+      "visual": false
+    },
+    "mod:d": {
+      "installedName": true,
+      "updates": false,
+      "visual": false
+    },
+    "mod:e": {
+      "installedName": false,
+      "updates": false,
+      "visual": false
+    },
+    "awesome:d": {
+      "installedName": false,
+      "updates": false,
+      "visual": false
+    },
+    "awesome:f": {
+      "installedName": false,
+      "updates": false,
+      "visual": false
+    },
+    "awesome:g": {
+      "installedName": false,
+      "updates": false,
+      "visual": false
+    }
+  },
+  "sortedName": [
+    "awesome:d",
+    "awesome:f",
+    "awesome:g",
+    "mod:e",
+    "mod:a",
+    "mod:b",
+    "mod:c",
+    "mod:d"
+  ],
+  "sortedUpdated": [
+    "mod:e",
+    "awesome:d",
+    "awesome:f",
+    "awesome:g",
+    "mod:a",
+    "mod:b",
+    "mod:c",
+    "mod:d"
+  ],
+  "search": [
+    "mod:e"
+  ],
+  "sections": [
+    {
+      "id": "updates",
+      "category": null,
+      "items": [
+        "mod:a",
+        "mod:c"
+      ]
+    },
+    {
+      "id": "expired",
+      "category": null,
+      "items": [
+        "mod:b"
+      ]
+    },
+    {
+      "id": "installed",
+      "category": null,
+      "items": [
+        "mod:a",
+        "mod:b",
+        "mod:c",
+        "mod:d"
+      ]
+    },
+    {
+      "id": "category:other",
+      "category": {
+        "id": "other",
+        "label": "Other"
+      },
+      "items": [
+        "mod:e"
+      ]
+    },
+    {
+      "id": "awesome",
+      "category": null,
+      "items": [
+        "awesome:d",
+        "awesome:f",
+        "awesome:g"
+      ]
+    }
+  ]
+}

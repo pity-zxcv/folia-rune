@@ -1,0 +1,185 @@
+{
+  "rows": [
+    {
+      "label": "playingOnlineExclusive",
+      "input": {
+        "song": {
+          "id": "x",
+          "source": "qq",
+          "name": "n",
+          "artists": [],
+          "album": "",
+          "duration": 1
+        },
+        "player": "PLAYING",
+        "enabled": true,
+        "supported": true,
+        "runtime": true,
+        "exclusive": true,
+        "platform": "win32"
+      },
+      "first": {
+        "type": "info",
+        "text": "hifi.notice.onlineNotHifi",
+        "note": "hifi.notice.onlineNotHifiExclusiveNote"
+      },
+      "second": {
+        "type": "info",
+        "text": "hifi.notice.onlineNotHifi",
+        "note": "hifi.notice.onlineNotHifiExclusiveNote"
+      }
+    },
+    {
+      "label": "playingOnlineLinux",
+      "input": {
+        "song": {
+          "id": "x",
+          "source": "qq",
+          "name": "n",
+          "artists": [],
+          "album": "",
+          "duration": 1
+        },
+        "player": "PLAYING",
+        "enabled": true,
+        "supported": true,
+        "runtime": true,
+        "exclusive": true,
+        "platform": "linux"
+      },
+      "first": {
+        "type": "info",
+        "text": "hifi.notice.onlineNotHifi",
+        "note": "hifi.notice.onlineNotHifiNote"
+      },
+      "second": {
+        "type": "info",
+        "text": "hifi.notice.onlineNotHifi",
+        "note": "hifi.notice.onlineNotHifiNote"
+      }
+    },
+    {
+      "label": "disabled",
+      "input": {
+        "song": {
+          "id": "x",
+          "source": "qq",
+          "name": "n",
+          "artists": [],
+          "album": "",
+          "duration": 1
+        },
+        "player": "PLAYING",
+        "enabled": false,
+        "supported": true,
+        "runtime": true,
+        "exclusive": true,
+        "platform": "win32"
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "label": "unsupported",
+      "input": {
+        "song": {
+          "id": "x",
+          "source": "qq",
+          "name": "n",
+          "artists": [],
+          "album": "",
+          "duration": 1
+        },
+        "player": "PLAYING",
+        "enabled": true,
+        "supported": false,
+        "runtime": true,
+        "exclusive": true,
+        "platform": "win32"
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "label": "runtimeUnavailable",
+      "input": {
+        "song": {
+          "id": "x",
+          "source": "qq",
+          "name": "n",
+          "artists": [],
+          "album": "",
+          "duration": 1
+        },
+        "player": "PLAYING",
+        "enabled": true,
+        "supported": true,
+        "runtime": false,
+        "exclusive": true,
+        "platform": "win32"
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "label": "local",
+      "input": {
+        "song": {
+          "id": "l",
+          "isLocal": true,
+          "name": "n",
+          "artists": [],
+          "album": "",
+          "duration": 1
+        },
+        "player": "PLAYING",
+        "enabled": true,
+        "supported": true,
+        "runtime": true,
+        "exclusive": true,
+        "platform": "win32"
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "label": "paused",
+      "input": {
+        "song": {
+          "id": "x",
+          "source": "qq",
+          "name": "n",
+          "artists": [],
+          "album": "",
+          "duration": 1
+        },
+        "player": "PAUSED",
+        "enabled": true,
+        "supported": true,
+        "runtime": true,
+        "exclusive": true,
+        "platform": "win32"
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "label": "nullSong",
+      "input": {
+        "song": null,
+        "player": "PLAYING",
+        "enabled": true,
+        "supported": true,
+        "runtime": true,
+        "exclusive": true,
+        "platform": "win32"
+      },
+      "first": null,
+      "second": null
+    }
+  ],
+  "states": {
+    "playing": "PLAYING",
+    "paused": "PAUSED"
+  }
+}

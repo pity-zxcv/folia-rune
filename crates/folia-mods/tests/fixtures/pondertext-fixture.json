@@ -1,0 +1,116 @@
+{
+  "languages": [
+    "en",
+    "zh-CN",
+    "zh-TW",
+    "in",
+    "vi",
+    "cimode"
+  ],
+  "namespace": "folium-ponder/mod/target",
+  "localized": {
+    "ok": {
+      "target": {
+        "titleKey": "ns:test:t0",
+        "summaryKey": "ns:test:t1",
+        "scenes": [
+          {
+            "id": "s",
+            "titleKey": "ns:test:t2",
+            "action": {
+              "type": "click",
+              "labelKey": "ns:test:t3"
+            },
+            "anchors": {
+              "panel": {
+                "role": "surface",
+                "labelKey": "ns:test:t4",
+                "surfaceKind": "plain"
+              },
+              "point": {
+                "role": "point",
+                "labelKey": "ns:test:t5"
+              }
+            },
+            "steps": [
+              {
+                "kind": "caption",
+                "textKey": "ns:test:t6"
+              },
+              {
+                "kind": "wait",
+                "ms": 5
+              }
+            ]
+          },
+          {
+            "id": "empty",
+            "titleKey": "ns:test:t7",
+            "anchors": {},
+            "steps": []
+          }
+        ]
+      },
+      "resources": {
+        "en": {
+          "t0": "标题 {{mod}}",
+          "t1": "Summary",
+          "t2": "Scene",
+          "t3": "开始",
+          "t4": "面板",
+          "t5": "点",
+          "t6": "说明",
+          "t7": "next"
+        },
+        "zh-CN": {
+          "t0": "标题 {{mod}}",
+          "t1": "摘要",
+          "t2": "场景",
+          "t3": "开始",
+          "t4": "面板",
+          "t5": "点",
+          "t6": "说明",
+          "t7": "next"
+        },
+        "zh-TW": {
+          "t0": "标题 {{mod}}",
+          "t1": "摘要",
+          "t2": "场景",
+          "t3": "开始",
+          "t4": "面板",
+          "t5": "点",
+          "t6": "说明",
+          "t7": "next"
+        },
+        "in": {
+          "t0": "标题 {{mod}}",
+          "t1": "摘要",
+          "t2": "场景",
+          "t3": "开始",
+          "t4": "面板",
+          "t5": "点",
+          "t6": "说明",
+          "t7": "next"
+        },
+        "vi": {
+          "t0": "标题 {{mod}}",
+          "t1": "摘要",
+          "t2": "场景",
+          "t3": "开始",
+          "t4": "面板",
+          "t5": "点",
+          "t6": "说明",
+          "t7": "next"
+        }
+      }
+    }
+  },
+  "errors": [
+    {
+      "error": "ponder.targets.register: titleKey must be a string or a { language: text } label"
+    },
+    {
+      "error": "ponder.targets.register: scenes[0].titleKey must be a string or a { language: text } label"
+    }
+  ]
+}

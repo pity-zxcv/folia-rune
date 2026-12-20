@@ -1,0 +1,97 @@
+{
+  "constants": {
+    "MAX_ONLINE_COOLDOWN_MS": 600000,
+    "PREFETCH_BACKOFF_MS": 30000
+  },
+  "trace": [
+    {
+      "label": "afterRetryLater",
+      "now": 1000,
+      "play": {
+        "remainingMs": 5000
+      },
+      "prefetch": {
+        "remainingMs": 5000
+      }
+    },
+    {
+      "label": "duringRetryLater",
+      "now": 3000,
+      "play": {
+        "remainingMs": 3000
+      },
+      "prefetch": {
+        "remainingMs": 3000
+      }
+    },
+    {
+      "label": "atEndRetryLater",
+      "now": 6000,
+      "play": null,
+      "prefetch": null
+    },
+    {
+      "label": "afterEndRetryLater",
+      "now": 6001,
+      "play": null,
+      "prefetch": null
+    },
+    {
+      "label": "serviceFailureDoesNotExtendExpired",
+      "now": 2000,
+      "play": null,
+      "prefetch": {
+        "remainingMs": 29000
+      }
+    },
+    {
+      "label": "serviceFailure",
+      "now": 1000,
+      "play": null,
+      "prefetch": {
+        "remainingMs": 30000
+      }
+    },
+    {
+      "label": "serviceFailureAtEnd",
+      "now": 31000,
+      "play": null,
+      "prefetch": null
+    },
+    {
+      "label": "retryLaterWithoutWait",
+      "now": 1000,
+      "play": null,
+      "prefetch": {
+        "remainingMs": 30000
+      }
+    },
+    {
+      "label": "retryLaterCapped",
+      "now": 2000,
+      "play": {
+        "remainingMs": 600000
+      },
+      "prefetch": {
+        "remainingMs": 600000
+      }
+    },
+    {
+      "label": "playCooldownAlsoBlocksPrefetch",
+      "now": 5000,
+      "play": {
+        "remainingMs": 6000
+      },
+      "prefetch": {
+        "remainingMs": 27000
+      }
+    },
+    {
+      "label": "ignored",
+      "entries": [
+        null,
+        null
+      ]
+    }
+  ]
+}

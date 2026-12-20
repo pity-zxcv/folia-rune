@@ -1,0 +1,36 @@
+[package]
+name = "folia-importer"
+description = "Read-only importer for the Electron Folia profile (settings, theme, local library, playlists, lyric offsets)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+chromium-storage-indexeddb = "0.1.1"
+base64.workspace = true
+directories.workspace = true
+folia-core.workspace = true
+folia-library.workspace = true
+folia-os-seal = { path = "../folia-os-seal" }
+folia-store.workspace = true
+keyring.workspace = true
+leveldb-core = "0.1.2"
+leveldb-forensic = "0.1.2"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+# Chromium/Electron Windows os_crypt v10 payloads are AES-256-GCM. The DPAPI unwrap of the
+# profile's Local State os_crypt key uses the workspace `folia-os-seal` seam (the windows crate's
+# CryptUnprotectData), because this crate inherits the workspace `unsafe_code = "forbid"` lint.
+aes-gcm = "0.10.3"
+
+[dev-dependencies]
+crc32c = "0.6"
+tempfile = "3"
+
+[lints]
+workspace = true

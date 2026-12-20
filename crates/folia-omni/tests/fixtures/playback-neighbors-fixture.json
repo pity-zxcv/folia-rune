@@ -1,0 +1,667 @@
+{
+  "scalar": {
+    "queueIndexOf": [
+      [
+        null,
+        -1
+      ],
+      [
+        "one",
+        0
+      ],
+      [
+        "two",
+        1
+      ],
+      [
+        "one-copy",
+        0
+      ],
+      [
+        "s9",
+        -1
+      ]
+    ],
+    "queueIndexOfKey": [
+      [
+        null,
+        -1
+      ],
+      [
+        "1",
+        -1
+      ],
+      [
+        "2",
+        -1
+      ],
+      [
+        "missing",
+        -1
+      ]
+    ],
+    "next": [
+      [
+        0,
+        0,
+        "off",
+        -1
+      ],
+      [
+        3,
+        -1,
+        "off",
+        0
+      ],
+      [
+        3,
+        0,
+        "off",
+        1
+      ],
+      [
+        3,
+        1,
+        "off",
+        2
+      ],
+      [
+        3,
+        2,
+        "off",
+        -1
+      ],
+      [
+        3,
+        2,
+        "all",
+        0
+      ],
+      [
+        1,
+        0,
+        "all",
+        0
+      ]
+    ],
+    "prev": [
+      [
+        0,
+        0,
+        "off",
+        -1
+      ],
+      [
+        3,
+        -1,
+        "off",
+        -1
+      ],
+      [
+        3,
+        0,
+        "off",
+        -1
+      ],
+      [
+        3,
+        1,
+        "off",
+        0
+      ],
+      [
+        3,
+        2,
+        "off",
+        1
+      ],
+      [
+        3,
+        0,
+        "all",
+        2
+      ],
+      [
+        1,
+        0,
+        "all",
+        0
+      ]
+    ],
+    "loop": [
+      [
+        "off",
+        "off",
+        "off"
+      ],
+      [
+        "all",
+        "all",
+        "off"
+      ],
+      [
+        "one",
+        "one",
+        "off"
+      ]
+    ],
+    "after": [
+      [
+        3,
+        0,
+        "off",
+        true
+      ],
+      [
+        3,
+        2,
+        "off",
+        false
+      ],
+      [
+        3,
+        2,
+        "all",
+        true
+      ],
+      [
+        1,
+        0,
+        "all",
+        false
+      ],
+      [
+        2,
+        -1,
+        "all",
+        true
+      ],
+      [
+        2,
+        -1,
+        "off",
+        false
+      ]
+    ],
+    "fmNeeds": [
+      [
+        0,
+        -1,
+        true
+      ],
+      [
+        1,
+        -1,
+        true
+      ],
+      [
+        1,
+        0,
+        true
+      ],
+      [
+        3,
+        0,
+        false
+      ],
+      [
+        3,
+        1,
+        true
+      ],
+      [
+        3,
+        2,
+        true
+      ],
+      [
+        3,
+        4,
+        true
+      ]
+    ],
+    "fmUnfetched": [
+      [
+        0,
+        -1,
+        false
+      ],
+      [
+        1,
+        -1,
+        false
+      ],
+      [
+        1,
+        0,
+        true
+      ],
+      [
+        3,
+        1,
+        false
+      ],
+      [
+        3,
+        2,
+        true
+      ]
+    ],
+    "skip": [
+      [
+        3,
+        0,
+        "off",
+        false,
+        true
+      ],
+      [
+        3,
+        2,
+        "off",
+        false,
+        false
+      ],
+      [
+        3,
+        2,
+        "all",
+        false,
+        true
+      ],
+      [
+        3,
+        2,
+        "off",
+        true,
+        true
+      ],
+      [
+        3,
+        0,
+        "off",
+        true,
+        true
+      ],
+      [
+        -1,
+        0,
+        "off",
+        false,
+        false
+      ]
+    ],
+    "shuffle": [
+      [
+        0,
+        false,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        false,
+        true
+      ],
+      [
+        2,
+        true,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        true,
+        false
+      ]
+    ]
+  },
+  "playable": {
+    "index": [
+      [
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        0,
+        "off",
+        2
+      ],
+      [
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        0,
+        "off",
+        -1
+      ],
+      [
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        2,
+        "all",
+        0
+      ],
+      [
+        [
+          "x"
+        ],
+        0,
+        "all",
+        0
+      ]
+    ],
+    "song": [
+      [
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        0,
+        "off",
+        "z"
+      ],
+      [
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        0,
+        "off",
+        null
+      ],
+      [
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        -1,
+        "all",
+        null
+      ],
+      [
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        2,
+        "all",
+        "x"
+      ]
+    ]
+  },
+  "transitions": [
+    [
+      "normal",
+      "two"
+    ],
+    [
+      "last-off",
+      null
+    ],
+    [
+      "last-all",
+      "one"
+    ],
+    [
+      "duplicate-next",
+      null
+    ],
+    [
+      "fm-last",
+      null
+    ],
+    [
+      "missing-current",
+      "one"
+    ]
+  ],
+  "neighbors": [
+    [
+      "normal",
+      {
+        "prev": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        },
+        "next": {
+          "canGo": true,
+          "key": "online:netease:2",
+          "title": "two",
+          "artist": null,
+          "coverUrl": null
+        }
+      }
+    ],
+    [
+      "middle-meta",
+      {
+        "prev": {
+          "canGo": true,
+          "key": "online:netease:1",
+          "title": "one",
+          "artist": "a1",
+          "coverUrl": "c1"
+        },
+        "next": {
+          "canGo": true,
+          "key": "online:netease:3",
+          "title": "three",
+          "artist": "a3",
+          "coverUrl": "c3"
+        }
+      }
+    ],
+    [
+      "last-off",
+      {
+        "prev": {
+          "canGo": true,
+          "key": "online:netease:2",
+          "title": "two",
+          "artist": "a2",
+          "coverUrl": "c2"
+        },
+        "next": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        }
+      }
+    ],
+    [
+      "last-all",
+      {
+        "prev": {
+          "canGo": true,
+          "key": "online:netease:2",
+          "title": "two",
+          "artist": "a2",
+          "coverUrl": "c2"
+        },
+        "next": {
+          "canGo": true,
+          "key": "online:netease:1",
+          "title": "one",
+          "artist": "a1",
+          "coverUrl": "c1"
+        }
+      }
+    ],
+    [
+      "first-off",
+      {
+        "prev": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        },
+        "next": {
+          "canGo": true,
+          "key": "online:netease:2",
+          "title": "two",
+          "artist": "a2",
+          "coverUrl": "c2"
+        }
+      }
+    ],
+    [
+      "first-all",
+      {
+        "prev": {
+          "canGo": true,
+          "key": "online:netease:3",
+          "title": "three",
+          "artist": "a3",
+          "coverUrl": "c3"
+        },
+        "next": {
+          "canGo": true,
+          "key": "online:netease:2",
+          "title": "two",
+          "artist": "a2",
+          "coverUrl": "c2"
+        }
+      }
+    ],
+    [
+      "one-loop",
+      {
+        "prev": {
+          "canGo": true,
+          "key": "online:netease:2",
+          "title": "two",
+          "artist": "a2",
+          "coverUrl": "c2"
+        },
+        "next": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        }
+      }
+    ],
+    [
+      "fm-last",
+      {
+        "prev": {
+          "canGo": true,
+          "key": "online:netease:2",
+          "title": "two",
+          "artist": "a2",
+          "coverUrl": "c2"
+        },
+        "next": {
+          "canGo": true,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        }
+      }
+    ],
+    [
+      "fm-first",
+      {
+        "prev": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        },
+        "next": {
+          "canGo": true,
+          "key": "online:netease:2",
+          "title": "two",
+          "artist": "a2",
+          "coverUrl": "c2"
+        }
+      }
+    ],
+    [
+      "stage",
+      {
+        "prev": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        },
+        "next": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        }
+      }
+    ],
+    [
+      "missing-current",
+      {
+        "prev": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        },
+        "next": {
+          "canGo": true,
+          "key": "online:netease:1",
+          "title": "one",
+          "artist": "a1",
+          "coverUrl": "c1"
+        }
+      }
+    ],
+    [
+      "empty-queue",
+      {
+        "prev": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        },
+        "next": {
+          "canGo": false,
+          "key": null,
+          "title": null,
+          "artist": null,
+          "coverUrl": null
+        }
+      }
+    ]
+  ]
+}

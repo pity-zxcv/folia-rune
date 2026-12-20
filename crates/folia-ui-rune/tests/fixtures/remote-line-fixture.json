@@ -1,0 +1,428 @@
+{
+  "lyrics": [
+    {
+      "time": 0,
+      "input": null,
+      "out": {
+        "line": null,
+        "nextLine": null,
+        "isSinging": false
+      }
+    },
+    {
+      "time": -1,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": []
+        },
+        {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        {
+          "startTime": 5,
+          "endTime": 9,
+          "fullText": "......",
+          "words": []
+        },
+        {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": null,
+        "nextLine": {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": []
+        },
+        "isSinging": false
+      }
+    },
+    {
+      "time": 0.5,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": []
+        },
+        {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        {
+          "startTime": 5,
+          "endTime": 9,
+          "fullText": "......",
+          "words": []
+        },
+        {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": []
+        },
+        "nextLine": {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        "isSinging": true
+      }
+    },
+    {
+      "time": 3,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": []
+        },
+        {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        {
+          "startTime": 5,
+          "endTime": 9,
+          "fullText": "......",
+          "words": []
+        },
+        {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        "nextLine": {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        },
+        "isSinging": true
+      }
+    },
+    {
+      "time": 7,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": []
+        },
+        {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        {
+          "startTime": 5,
+          "endTime": 9,
+          "fullText": "......",
+          "words": []
+        },
+        {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        "nextLine": {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        },
+        "isSinging": false
+      }
+    },
+    {
+      "time": 9.5,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": []
+        },
+        {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        {
+          "startTime": 5,
+          "endTime": 9,
+          "fullText": "......",
+          "words": []
+        },
+        {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        },
+        "nextLine": null,
+        "isSinging": true
+      }
+    },
+    {
+      "time": 12,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": []
+        },
+        {
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "b",
+          "words": []
+        },
+        {
+          "startTime": 5,
+          "endTime": 9,
+          "fullText": "......",
+          "words": []
+        },
+        {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 9,
+          "endTime": 11,
+          "fullText": "c",
+          "words": []
+        },
+        "nextLine": null,
+        "isSinging": false
+      }
+    },
+    {
+      "time": 2.7,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": [],
+          "renderHints": {
+            "renderEndTime": 2.5
+          }
+        },
+        {
+          "startTime": 8,
+          "endTime": 10,
+          "fullText": "b",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": [],
+          "renderHints": {
+            "renderEndTime": 2.5
+          }
+        },
+        "nextLine": {
+          "startTime": 8,
+          "endTime": 10,
+          "fullText": "b",
+          "words": []
+        },
+        "isSinging": false
+      }
+    },
+    {
+      "time": 4,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": [],
+          "renderHints": {
+            "renderEndTime": 2.5
+          }
+        },
+        {
+          "startTime": 8,
+          "endTime": 10,
+          "fullText": "b",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": [],
+          "renderHints": {
+            "renderEndTime": 2.5
+          }
+        },
+        "nextLine": {
+          "startTime": 8,
+          "endTime": 10,
+          "fullText": "b",
+          "words": []
+        },
+        "isSinging": false
+      }
+    },
+    {
+      "time": 7.9,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": [],
+          "renderHints": {
+            "renderEndTime": 2.5
+          }
+        },
+        {
+          "startTime": 8,
+          "endTime": 10,
+          "fullText": "b",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": [],
+          "renderHints": {
+            "renderEndTime": 2.5
+          }
+        },
+        "nextLine": {
+          "startTime": 8,
+          "endTime": 10,
+          "fullText": "b",
+          "words": []
+        },
+        "isSinging": false
+      }
+    },
+    {
+      "time": 8.1,
+      "input": [
+        {
+          "startTime": 0,
+          "endTime": 2,
+          "fullText": "a",
+          "words": [],
+          "renderHints": {
+            "renderEndTime": 2.5
+          }
+        },
+        {
+          "startTime": 8,
+          "endTime": 10,
+          "fullText": "b",
+          "words": []
+        }
+      ],
+      "out": {
+        "line": {
+          "startTime": 8,
+          "endTime": 10,
+          "fullText": "b",
+          "words": []
+        },
+        "nextLine": null,
+        "isSinging": true
+      }
+    }
+  ],
+  "clock": [
+    null,
+    null,
+    {
+      "elapsedSec": 1,
+      "durationSec": 4,
+      "timeProgress": 0.25
+    },
+    {
+      "elapsedSec": 8,
+      "durationSec": 4,
+      "timeProgress": 1
+    },
+    null
+  ],
+  "stopped": [
+    0,
+    1,
+    0,
+    1,
+    1
+  ]
+}

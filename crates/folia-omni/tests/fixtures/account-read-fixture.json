@@ -1,0 +1,114 @@
+{
+  "success": "read",
+  "successState": {
+    "store": {
+      "status": "authenticated",
+      "hydration": "ready",
+      "freshness": "fresh",
+      "user": {
+        "id": "u1",
+        "name": "User"
+      },
+      "collections": [
+        {
+          "id": "a",
+          "type": "playlist",
+          "isOwned": true
+        },
+        {
+          "id": "b",
+          "type": "playlist",
+          "isOwned": false
+        },
+        {
+          "id": "cloud",
+          "type": "cloud"
+        },
+        {
+          "id": "rank",
+          "type": "listening_rank"
+        }
+      ],
+      "likedSongIds": [],
+      "lastUpdatedAt": 778
+    },
+    "events": [
+      [
+        "page",
+        50,
+        0
+      ],
+      [
+        "page",
+        50,
+        50
+      ],
+      [
+        "beginLiked",
+        "u1"
+      ],
+      [
+        "ranout"
+      ],
+      [
+        "forget",
+        "p"
+      ]
+    ],
+    "saves": [
+      [
+        "p",
+        {
+          "user": {
+            "id": "u1",
+            "name": "User"
+          },
+          "collections": [
+            {
+              "id": "a",
+              "type": "playlist",
+              "isOwned": true
+            },
+            {
+              "id": "b",
+              "type": "playlist",
+              "isOwned": false
+            },
+            {
+              "id": "cloud",
+              "type": "cloud"
+            },
+            {
+              "id": "rank",
+              "type": "listening_rank"
+            }
+          ],
+          "likedSongIds": []
+        }
+      ]
+    ]
+  },
+  "joined": [
+    "read",
+    "read",
+    0
+  ],
+  "nobody": "ran out",
+  "nobodyState": {
+    "accounts": {},
+    "clears": [
+      "auth-required"
+    ]
+  },
+  "unknownFirst": "unknown",
+  "unknownState": {
+    "status": "error",
+    "hydration": "ready",
+    "freshness": "error",
+    "error": "offline"
+  },
+  "homeSoon": "not asked",
+  "homeBeforeFive": "not asked",
+  "homeAfterFive": "unknown",
+  "homeWait": 5000
+}

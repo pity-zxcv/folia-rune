@@ -1,0 +1,482 @@
+[
+  {
+    "input": {
+      "visibility": "always",
+      "seen": false,
+      "blocking": false,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": false,
+      "blocking": false,
+      "inside": false,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": false,
+      "blocking": false,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": false,
+      "blocking": false,
+      "inside": true,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": false,
+      "blocking": true,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": false,
+      "blocking": true,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": false,
+      "blocking": true,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": false,
+      "blocking": true,
+      "inside": true,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": true,
+      "blocking": false,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": true,
+      "blocking": false,
+      "inside": false,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": true,
+      "blocking": false,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": true,
+      "blocking": false,
+      "inside": true,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": true,
+      "blocking": true,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": true,
+      "blocking": true,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": true,
+      "blocking": true,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "always",
+      "seen": true,
+      "blocking": true,
+      "inside": true,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": false,
+      "blocking": false,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": false,
+      "blocking": false,
+      "inside": false,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": false,
+      "blocking": false,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": false,
+      "blocking": false,
+      "inside": true,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": false,
+      "blocking": true,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": false,
+      "blocking": true,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": false,
+      "blocking": true,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": false,
+      "blocking": true,
+      "inside": true,
+      "fine": true
+    },
+    "result": true
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": true,
+      "blocking": false,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": true,
+      "blocking": false,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": true,
+      "blocking": false,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": true,
+      "blocking": false,
+      "inside": true,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": true,
+      "blocking": true,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": true,
+      "blocking": true,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": true,
+      "blocking": true,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "unseen",
+      "seen": true,
+      "blocking": true,
+      "inside": true,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": false,
+      "blocking": false,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": false,
+      "blocking": false,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": false,
+      "blocking": false,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": false,
+      "blocking": false,
+      "inside": true,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": false,
+      "blocking": true,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": false,
+      "blocking": true,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": false,
+      "blocking": true,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": false,
+      "blocking": true,
+      "inside": true,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": true,
+      "blocking": false,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": true,
+      "blocking": false,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": true,
+      "blocking": false,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": true,
+      "blocking": false,
+      "inside": true,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": true,
+      "blocking": true,
+      "inside": false,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": true,
+      "blocking": true,
+      "inside": false,
+      "fine": true
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": true,
+      "blocking": true,
+      "inside": true,
+      "fine": false
+    },
+    "result": false
+  },
+  {
+    "input": {
+      "visibility": "off",
+      "seen": true,
+      "blocking": true,
+      "inside": true,
+      "fine": true
+    },
+    "result": false
+  }
+]

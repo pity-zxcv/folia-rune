@@ -1,0 +1,2254 @@
+{
+  "cases": [
+    {
+      "label": "noEngine",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": null,
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "unknown",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "unknown",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "unknown",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "process",
+            "status": "unknown",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "unknown",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          }
+        ],
+        "conversions": [],
+        "output": {
+          "ao": null,
+          "device": null,
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "bitPerfect",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "bit-perfect",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "shared",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": false,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "shared-mixer",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "shared-mixer"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "shared-mixer"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": false
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "resample",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 48000,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "resample"
+            ],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "resample"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "channels",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 6
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "channels"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 6,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "channels"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "formatLosslessWidth",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s16",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "format"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 16,
+              "sampleFormat": "s16",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "format"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "floatToS32",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "floatp",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "floatp",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "float-to-int"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "float-to-int"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "toFloat",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "float",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "to-float"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "float",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "to-float"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "lossyFormat",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "u8",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "format"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 8,
+              "sampleFormat": "u8",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "format"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "volume",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 79.37,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "converted",
+            "conversions": [
+              "volume"
+            ],
+            "format": null,
+            "detail": "50%"
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "volume"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "softwareVolume100",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": true,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "converted",
+            "conversions": [
+              "volume"
+            ],
+            "format": null,
+            "detail": "100%"
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "volume"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "alsaDirect",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "alsa",
+        "audioDevice": "alsa/hw:1",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "bit-perfect",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "alsa/hw:1"
+          }
+        ],
+        "conversions": [],
+        "output": {
+          "ao": "alsa",
+          "device": "alsa/hw:1",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "alsaShared",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "alsa",
+        "audioDevice": "alsa/default",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "shared-mixer",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "shared-mixer"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "alsa/default"
+          }
+        ],
+        "conversions": [
+          "shared-mixer"
+        ],
+        "output": {
+          "ao": "alsa",
+          "device": "alsa/default",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "dop",
+      "spec": {
+        "codec": "dsd",
+        "container": "flac",
+        "bitDepth": 1,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": true,
+        "dsdRate": 2822400
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 176400,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 176400,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": "dsd",
+        "volume": 100,
+        "track": {
+          "codec": "dsd",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": 352800
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "dop",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "dop",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 1,
+              "sampleFormat": "dsd",
+              "channels": 2,
+              "dsdRate": 2822400
+            },
+            "detail": "dsd"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 176400,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": 2822400
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [
+              "dop"
+            ],
+            "format": {
+              "sampleRate": 176400,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": 2822400
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "dop"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "dsdToPcm",
+      "spec": {
+        "codec": "dsd",
+        "container": "flac",
+        "bitDepth": 1,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": true,
+        "dsdRate": 2822400
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "floatp",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "floatp",
+          "channelCount": 2
+        },
+        "currentAo": "wasapi",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "dsd",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": 352800
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": null,
+      "out": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 1,
+              "sampleFormat": "dsd",
+              "channels": 2,
+              "dsdRate": 2822400
+            },
+            "detail": "dsd"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "converted",
+            "conversions": [
+              "dsd-to-pcm"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "floatp",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "floatp",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "dsd-to-pcm"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      }
+    },
+    {
+      "label": "pipewirePass",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "pipewire",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC",
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "out": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "pipewire wasapi/dac"
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "S32LE",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "DAC",
+            "status": "passthrough"
+          }
+        ],
+        "conversions": [],
+        "output": {
+          "ao": "pipewire",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "filters",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "deviceVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "channels",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": "DAC",
+          "deviceRate": 44100,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        }
+      }
+    },
+    {
+      "label": "pipewireRate",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "pipewire",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC",
+          "format": {
+            "rate": 48000,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "out": {
+        "verdict": "shared-mixer",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "pipewire wasapi/dac"
+          },
+          {
+            "id": "system",
+            "conversions": [
+              "resample"
+            ],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 32,
+              "sampleFormat": "S32LE",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "DAC",
+            "status": "converted"
+          }
+        ],
+        "conversions": [
+          "resample"
+        ],
+        "output": {
+          "ao": "pipewire",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": "44100 → 48000"
+            },
+            {
+              "id": "filters",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "deviceVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "channels",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": "DAC",
+          "deviceRate": 48000,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        }
+      }
+    },
+    {
+      "label": "pipewireVirtual",
+      "spec": {
+        "codec": "flac",
+        "container": "flac",
+        "bitDepth": 24,
+        "sampleRate": 44100,
+        "channels": 2,
+        "lossless": true,
+        "isDsd": false,
+        "dsdRate": null
+      },
+      "state": {
+        "sourceKind": "local",
+        "audioParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "audioOutParams": {
+          "samplerate": 44100,
+          "format": "s32",
+          "channelCount": 2
+        },
+        "currentAo": "pipewire",
+        "audioDevice": "wasapi/dac",
+        "exclusive": true,
+        "spdif": null,
+        "volume": 100,
+        "track": {
+          "codec": "flac",
+          "decoder": "ffmpeg",
+          "demuxSamplerate": null
+        }
+      },
+      "settings": {
+        "exclusive": true,
+        "dsdMode": "off",
+        "softwareVolume": false,
+        "volume": 100
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [
+          {
+            "name": "ee",
+            "description": "Easy"
+          }
+        ],
+        "otherStreams": [],
+        "device": null
+      },
+      "out": {
+        "verdict": "shared-mixer",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "pipewire wasapi/dac"
+          },
+          {
+            "id": "system",
+            "conversions": [
+              "filter"
+            ],
+            "format": null,
+            "detail": "Easy",
+            "status": "converted"
+          }
+        ],
+        "conversions": [
+          "filter"
+        ],
+        "output": {
+          "ao": "pipewire",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": "unknown"
+            },
+            {
+              "id": "filters",
+              "ok": false,
+              "detail": "Easy"
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": null,
+          "deviceRate": null,
+          "deviceFormat": null,
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        }
+      }
+    }
+  ]
+}

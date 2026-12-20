@@ -1,0 +1,455 @@
+{
+  "max": [
+    77,
+    110
+  ],
+  "texts": [
+    {
+      "mode": "translation",
+      "input": "full",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "translation",
+          "kind": "translation"
+        }
+      }
+    },
+    {
+      "mode": "translation",
+      "input": "missing",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    },
+    {
+      "mode": "translation",
+      "input": "same",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    },
+    {
+      "mode": "romanization",
+      "input": "full",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "roman",
+          "kind": "romanization"
+        }
+      }
+    },
+    {
+      "mode": "romanization",
+      "input": "missing",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    },
+    {
+      "mode": "romanization",
+      "input": "same",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    },
+    {
+      "mode": "both",
+      "input": "full",
+      "out": {
+        "romanization": "roman",
+        "second": {
+          "text": "translation",
+          "kind": "translation"
+        }
+      }
+    },
+    {
+      "mode": "both",
+      "input": "missing",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    },
+    {
+      "mode": "both",
+      "input": "same",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    },
+    {
+      "mode": "none",
+      "input": "full",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    },
+    {
+      "mode": "none",
+      "input": "missing",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    },
+    {
+      "mode": "none",
+      "input": "same",
+      "out": {
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        }
+      }
+    }
+  ],
+  "bothSame": {
+    "romanization": null,
+    "second": {
+      "text": "translation",
+      "kind": "translation"
+    }
+  },
+  "noFallback": {
+    "romanization": null,
+    "second": null
+  },
+  "layouts": [
+    {
+      "layout": {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "auto",
+          "original",
+          "none"
+        ]
+      },
+      "full": {
+        "hero": null,
+        "romanization": "roman",
+        "second": {
+          "text": "translation",
+          "kind": "translation"
+        },
+        "upcoming": null
+      },
+      "missing": {
+        "hero": null,
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        },
+        "upcoming": null
+      }
+    },
+    {
+      "layout": {
+        "pairs": 1,
+        "rows": [
+          "translation",
+          "translation",
+          "original",
+          "none"
+        ]
+      },
+      "full": {
+        "hero": {
+          "text": "translation",
+          "kind": "translation"
+        },
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        },
+        "upcoming": null
+      },
+      "missing": {
+        "hero": null,
+        "romanization": null,
+        "second": {
+          "text": "next lyric",
+          "kind": "next"
+        },
+        "upcoming": null
+      }
+    },
+    {
+      "layout": {
+        "pairs": 2,
+        "rows": [
+          "original",
+          "auto",
+          "translation",
+          "romanization"
+        ]
+      },
+      "full": {
+        "hero": null,
+        "romanization": "roman",
+        "second": {
+          "text": "translation",
+          "kind": "translation"
+        },
+        "upcoming": {
+          "main": "next tr",
+          "sub": "next rom"
+        }
+      },
+      "missing": {
+        "hero": null,
+        "romanization": null,
+        "second": null,
+        "upcoming": {
+          "main": "next tr",
+          "sub": null
+        }
+      }
+    },
+    {
+      "layout": {
+        "pairs": 2,
+        "rows": [
+          "romanization",
+          "translation",
+          "original",
+          "none"
+        ]
+      },
+      "full": {
+        "hero": {
+          "text": "roman",
+          "kind": "romanization"
+        },
+        "romanization": null,
+        "second": {
+          "text": "translation",
+          "kind": "translation"
+        },
+        "upcoming": {
+          "main": "next lyric",
+          "sub": null
+        }
+      },
+      "missing": {
+        "hero": null,
+        "romanization": null,
+        "second": null,
+        "upcoming": {
+          "main": "next lyric",
+          "sub": null
+        }
+      }
+    }
+  ],
+  "fits": [
+    {
+      "input": {
+        "mainLinesAtLarge": 1,
+        "hasRomanization": false,
+        "hasSecond": false
+      },
+      "fit": {
+        "size": "large",
+        "mainLines": 1,
+        "showRomanization": false,
+        "secondMaxLines": 0
+      },
+      "height": 26,
+      "upcomingNoSub": {
+        "main": true,
+        "sub": false
+      },
+      "upcomingSub": {
+        "main": true,
+        "sub": true
+      },
+      "upcomingHeightNoSub": 26,
+      "upcomingHeightSub": 42
+    },
+    {
+      "input": {
+        "mainLinesAtLarge": 1,
+        "hasRomanization": true,
+        "hasSecond": true
+      },
+      "fit": {
+        "size": "large",
+        "mainLines": 1,
+        "showRomanization": true,
+        "secondMaxLines": 1
+      },
+      "height": 65,
+      "upcomingNoSub": {
+        "main": true,
+        "sub": false
+      },
+      "upcomingSub": {
+        "main": true,
+        "sub": true
+      },
+      "upcomingHeightNoSub": 26,
+      "upcomingHeightSub": 42
+    },
+    {
+      "input": {
+        "mainLinesAtLarge": 2,
+        "hasRomanization": true,
+        "hasSecond": true
+      },
+      "fit": {
+        "size": "large",
+        "mainLines": 2,
+        "showRomanization": false,
+        "secondMaxLines": 1
+      },
+      "height": 75,
+      "upcomingNoSub": {
+        "main": true,
+        "sub": false
+      },
+      "upcomingSub": {
+        "main": true,
+        "sub": false
+      },
+      "upcomingHeightNoSub": 26,
+      "upcomingHeightSub": 26
+    },
+    {
+      "input": {
+        "mainLinesAtLarge": 2,
+        "hasRomanization": true,
+        "hasSecond": false
+      },
+      "fit": {
+        "size": "large",
+        "mainLines": 2,
+        "showRomanization": true,
+        "secondMaxLines": 0
+      },
+      "height": 68,
+      "upcomingNoSub": {
+        "main": true,
+        "sub": false
+      },
+      "upcomingSub": {
+        "main": true,
+        "sub": true
+      },
+      "upcomingHeightNoSub": 26,
+      "upcomingHeightSub": 42
+    },
+    {
+      "input": {
+        "mainLinesAtLarge": 3,
+        "hasRomanization": false,
+        "hasSecond": true
+      },
+      "fit": {
+        "size": "small",
+        "mainLines": 2,
+        "showRomanization": false,
+        "secondMaxLines": 1
+      },
+      "height": 67,
+      "upcomingNoSub": {
+        "main": true,
+        "sub": false
+      },
+      "upcomingSub": {
+        "main": true,
+        "sub": true
+      },
+      "upcomingHeightNoSub": 26,
+      "upcomingHeightSub": 42
+    },
+    {
+      "input": {
+        "mainLinesAtLarge": 1,
+        "hasRomanization": false,
+        "hasSecond": true,
+        "secondOnOneLine": true
+      },
+      "fit": {
+        "size": "large",
+        "mainLines": 1,
+        "showRomanization": false,
+        "secondMaxLines": 1
+      },
+      "height": 49,
+      "upcomingNoSub": {
+        "main": true,
+        "sub": false
+      },
+      "upcomingSub": {
+        "main": true,
+        "sub": true
+      },
+      "upcomingHeightNoSub": 26,
+      "upcomingHeightSub": 42
+    }
+  ],
+  "segments": [
+    {
+      "text": "ab",
+      "timed": true,
+      "startTime": 1,
+      "endTime": 2
+    },
+    {
+      "text": " ",
+      "timed": false,
+      "startTime": 1.8,
+      "endTime": 1.8
+    },
+    {
+      "text": "cd",
+      "timed": true,
+      "startTime": 2,
+      "endTime": 3
+    },
+    {
+      "text": "!",
+      "timed": true,
+      "startTime": 3,
+      "endTime": 4
+    }
+  ],
+  "untimed": []
+}

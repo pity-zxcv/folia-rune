@@ -1,0 +1,159 @@
+{
+  "fmCatalog": {
+    "name": {
+      "labelKey": "key:Catalog",
+      "labelFallback": "now:Catalog"
+    },
+    "modes": [
+      {
+        "id": "DEFAULT",
+        "labelKey": "key:Default",
+        "labelFallback": "now:Default",
+        "keywords": [
+          "a",
+          "2"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "drive",
+        "category": "cat",
+        "labelKey": "key:Drive",
+        "labelFallback": "now:Drive",
+        "keywords": [
+          "road"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "id": "cat",
+        "labelKey": "key:Category",
+        "labelFallback": "now:Category"
+      }
+    ]
+  },
+  "historyEntries": [
+    {
+      "id": "h",
+      "label": "History",
+      "providerData": {
+        "x": 1
+      }
+    },
+    {
+      "id": "2",
+      "label": "3"
+    }
+  ],
+  "historyDates": [
+    "2024-01-01",
+    "2"
+  ],
+  "dislike": {
+    "replacement": {
+      "id": "s",
+      "name": "Song",
+      "artists": [],
+      "album": {
+        "id": "",
+        "name": ""
+      },
+      "durationMs": 0,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "host",
+        "mediaId": "s"
+      }
+    },
+    "limitReached": true
+  },
+  "dailyGroups": [
+    {
+      "id": "g",
+      "name": "Group",
+      "tags": [
+        {
+          "id": "t",
+          "name": "Tag"
+        },
+        {
+          "id": "2",
+          "name": ""
+        }
+      ]
+    }
+  ],
+  "dailySongs": {
+    "songs": [
+      {
+        "id": "s",
+        "name": "Song",
+        "artists": [],
+        "album": {
+          "id": "",
+          "name": ""
+        },
+        "durationMs": 0,
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "host",
+          "mediaId": "s"
+        }
+      }
+    ],
+    "selection": {
+      "groupId": "g",
+      "tagIds": [
+        "a",
+        "2",
+        ""
+      ]
+    }
+  },
+  "preferences": {
+    "items": [
+      {
+        "kind": "choice",
+        "key": "c",
+        "label": {
+          "labelKey": "key:Choice",
+          "labelFallback": "now:Choice"
+        },
+        "options": [
+          {
+            "value": "a",
+            "label": {
+              "labelKey": "key:A",
+              "labelFallback": "now:A"
+            }
+          }
+        ],
+        "value": "a",
+        "defaultValue": "b"
+      },
+      {
+        "kind": "ratio",
+        "key": "r",
+        "label": {
+          "labelKey": "key:Ratio",
+          "labelFallback": "now:Ratio"
+        },
+        "min": 0,
+        "max": 10,
+        "defaultValue": 5,
+        "snapWithin": 0.5,
+        "value": 7
+      }
+    ],
+    "note": {
+      "labelKey": "key:Note",
+      "labelFallback": "now:Note"
+    }
+  },
+  "saved": {
+    "confirmed": true
+  },
+  "preferenceEntries": null
+}

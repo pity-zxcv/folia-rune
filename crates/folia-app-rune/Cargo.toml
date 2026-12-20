@@ -1,0 +1,94 @@
+[package]
+name = "folia-app-rune"
+description = "Rune host application for Folia (Stage 3+ of the rune migration)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "folia-rune"
+path = "src/main.rs"
+
+[dependencies]
+arboard = "3.7.0"
+base64.workspace = true
+rfd.workspace = true
+open.workspace = true
+folia-acoustics = { path = "../folia-acoustics" }
+folia-analysis = { path = "../folia-analysis" }
+folia-ai.workspace = true
+folia-core.workspace = true
+serde = { version = '1', features = ['derive'] }
+serde_json = '1'
+folia-i18n = { path = "../folia-i18n" }
+folia-appearance = { path = "../folia-appearance" }
+folia-hifi.workspace = true
+folia-jam = { path = "../folia-jam" }
+folia-library = { path = "../folia-library" }
+folia-wallpaper-helper = { path = "../folia-wallpaper-helper" }
+folia-lyrics = { path = "../folia-lyrics" }
+folia-mods.workspace = true
+folia-media.workspace = true
+folia-mods-runtime.workspace = true
+folia-obs = { path = "../folia-obs" }
+folia-omni = { path = "../folia-omni" }
+sys-locale.workspace = true
+chrono.workspace = true
+folia-player = { path = "../folia-player" }
+folia-presence.workspace = true
+folia-recognition.workspace = true
+folia-shell-rune = { path = "../folia-shell-rune" }
+folia-stage = { path = "../folia-stage" }
+hyper.workspace = true
+ring.workspace = true
+folia-store = { path = "../folia-store" }
+folia-importer = { path = "../folia-importer" }
+folia-update.workspace = true
+folia-text-rune = { path = "../folia-text-rune" }
+folia-visualizer = { path = "../folia-visualizer", default-features = false, features = ["style-cadenza", "style-cappella", "style-claddagh", "style-classic", "style-diorama", "style-fume", "style-hanabi", "style-lumiere", "style-machi", "style-metaphor", "style-monet", "style-nebbia", "style-partita", "style-pendolo", "style-sonnet", "style-still", "style-tempera", "style-tilt", "style-tune"] }
+folia-visualizer-core.workspace = true
+folia-visualizer-rune = { path = "../folia-visualizer-rune" }
+folia-ui-rune = { path = "../folia-ui-rune" }
+reqwest.workspace = true
+rustls.workspace = true
+rune.workspace = true
+# Feature-unification wiring only: turns on ICU4X's complex-script dictionaries inside the
+# vendored parley text-layout pipeline. Without it, parley builds its word/line segmenters with
+# `new_for_non_complex_scripts` on Windows (rune expects the OS to cover CJK, but icu.dll only
+# serves rune-text's explicit word queries — parley's internal layout segmentation still runs
+# non-complex), so every CJK text layout logged "No segmentation model for complex script:
+# Chinese/Japanese". The cjdict payload is already linked into this binary through folia-lyrics'
+# icu_segmenter/auto, so the unified feature costs no extra binary size.
+parley = { version = "0.12", default-features = false, features = ["complex-scripts"] }
+url.workspace = true
+tokio = { workspace = true, features = ["rt-multi-thread"] }
+tracing.workspace = true
+tracing-subscriber.workspace = true
+toml.workspace = true
+windows.workspace = true
+windows-sys.workspace = true
+souvlaki.workspace = true
+sha2 = "0.10"
+getrandom = "0.2"
+
+folia-render = { path = "../folia-render", default-features = false }
+
+[features]
+# Memory-profiling build: a counting #[global_allocator] logs live heap bytes
+# and a log2 size histogram to FOLIA_ALLOC_STATS=<path>. Off by default.
+alloc-count = []
+
+[dev-dependencies]
+serde_json = '1'
+folia-render = { path = "../folia-render", default-features = false, features = ["dev"] }
+folia-visualizer = { path = "../folia-visualizer", default-features = false, features = ["dev"] }
+pollster = "0.4"
+zip = "=2.6.1"
+
+# NOTE: this crate deliberately does not inherit `[lints] workspace` — the
+# workspace forbids `unsafe_code`, which the shell's Win32 integration pulls
+# in transitively through the same binary.
+
+[build-dependencies]
+winresource.workspace = true

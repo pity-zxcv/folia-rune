@@ -1,0 +1,122 @@
+{
+  "limits": {
+    "concurrency": 2,
+    "spacingMs": 250,
+    "perWindow": 30,
+    "windowMs": 60000,
+    "searchTimeoutMs": 3500,
+    "timeoutMs": 5000,
+    "pauseMs": 300000,
+    "networkFailuresToPause": 3,
+    "sourceFailuresToPause": 2,
+    "sourcePauseMs": 600000
+  },
+  "cache": {
+    "entries": {
+      "search": {
+        "max": 200,
+        "ttlMs": 600000
+      },
+      "lyrics": {
+        "max": 100,
+        "ttlMs": 1800000
+      },
+      "detail": {
+        "max": 200,
+        "ttlMs": 1800000
+      },
+      "chorus": {
+        "max": 500,
+        "ttlMs": "Infinity"
+      }
+    },
+    "emptyTtlMs": 600000
+  },
+  "rows": [
+    {
+      "label": "kindRate",
+      "failure": "rate-limited",
+      "source": false
+    },
+    {
+      "label": "kindNetwork",
+      "failure": "network",
+      "source": false
+    },
+    {
+      "label": "kindTimeout",
+      "failure": "network",
+      "source": false
+    },
+    {
+      "label": "kindOther",
+      "failure": "other",
+      "source": false
+    },
+    {
+      "label": "status429",
+      "failure": "rate-limited",
+      "source": false
+    },
+    {
+      "label": "httpStatus403",
+      "failure": "rate-limited",
+      "source": false
+    },
+    {
+      "label": "status500",
+      "failure": "other",
+      "source": false
+    },
+    {
+      "label": "typeError",
+      "failure": "network",
+      "source": false
+    },
+    {
+      "label": "timeoutName",
+      "failure": "network",
+      "source": false
+    },
+    {
+      "label": "abortName",
+      "failure": "network",
+      "source": false
+    },
+    {
+      "label": "plain",
+      "failure": "other",
+      "source": false
+    },
+    {
+      "label": "gatePaused",
+      "failure": "other",
+      "source": false
+    },
+    {
+      "label": "providerNetwork",
+      "failure": "other",
+      "source": true
+    },
+    {
+      "label": "providerInvalid",
+      "failure": "other",
+      "source": true
+    },
+    {
+      "label": "provider429",
+      "failure": "rate-limited",
+      "source": true
+    },
+    {
+      "label": "providerRetry",
+      "failure": "other",
+      "source": true
+    },
+    {
+      "label": "providerOther",
+      "failure": "other",
+      "source": false
+    }
+  ]
+}

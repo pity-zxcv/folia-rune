@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "label": "profile",
+      "capabilities": {
+        "openSubsonic": true,
+        "extensionVersions": {
+          "apiKeyAuthentication": [
+            1
+          ],
+          "formPost": [
+            1
+          ],
+          "playbackReport": [
+            1,
+            2
+          ],
+          "songLyrics": [
+            1
+          ],
+          "transcoding": [
+            1
+          ]
+        },
+        "supportsApiKeyAuthentication": true,
+        "supportsFormPost": true,
+        "supportsPlaybackReport": true,
+        "supportsSongLyrics": true,
+        "supportsTranscoding": true
+      },
+      "openSubsonic": true
+    }
+  ]
+}

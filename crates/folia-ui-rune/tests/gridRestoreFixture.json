@@ -1,0 +1,39 @@
+{
+  "storageKey": "folia_gridview_state:v2:online:netease:playlist:1",
+  "preferredTarget": {
+    "entryKey": "c-0",
+    "fallbackIndex": 0,
+    "hadQuery": false
+  },
+  "storedTarget": {
+    "entryKey": "b-0",
+    "fallbackIndex": 1,
+    "hadQuery": false
+  },
+  "queryTarget": {
+    "entryKey": null,
+    "fallbackIndex": 0,
+    "hadQuery": true
+  },
+  "emptyTarget": null,
+  "indexes": {
+    "key": 3,
+    "filtered": 1,
+    "filteredMissing": 1,
+    "clampedHigh": 3,
+    "clampedLow": 0,
+    "emptyGrid": -1,
+    "noTarget": -1
+  },
+  "initialFocus": {
+    "clean": true,
+    "empty": false,
+    "already": false,
+    "appliedRestore": false,
+    "pendingRestore": false
+  },
+  "artistBiographyCamera": {
+    "x": -185.25,
+    "y": 0
+  }
+}

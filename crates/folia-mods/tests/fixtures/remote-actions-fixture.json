@@ -1,0 +1,74 @@
+{
+  "registrationErrors": [
+    "remote.actions: actions must be a function",
+    "remote.actions: order must be finite"
+  ],
+  "resolved": [
+    {
+      "id": "m:b:first",
+      "epochType": "string",
+      "label": {
+        "en": "First"
+      },
+      "icon": "play",
+      "disabled": false,
+      "pressed": false,
+      "tone": "normal",
+      "scope": "track",
+      "runType": "function"
+    },
+    {
+      "id": "m:a:go",
+      "epochType": "string",
+      "label": {
+        "en": "Go",
+        "zh-CN": "去"
+      },
+      "icon": "play",
+      "disabled": false,
+      "pressed": false,
+      "tone": "normal",
+      "scope": "track",
+      "runType": "function"
+    },
+    {
+      "id": "m:a:full",
+      "epochType": "string",
+      "label": {
+        "en": "Full"
+      },
+      "icon": "music",
+      "disabled": true,
+      "pressed": true,
+      "count": 2.5,
+      "tone": "alert",
+      "scope": "session",
+      "runType": "function"
+    }
+  ],
+  "uniqueEpochs": 2,
+  "sameGroupEpoch": true,
+  "calls": [
+    "ran"
+  ],
+  "runErrors": [
+    "remote.actions: action is disabled",
+    "remote.actions: registration is no longer active"
+  ],
+  "invalidations": 1,
+  "afterUnregister": [
+    {
+      "id": "m:b:first",
+      "epochType": "string",
+      "label": {
+        "en": "First"
+      },
+      "icon": "play",
+      "disabled": false,
+      "pressed": false,
+      "tone": "normal",
+      "scope": "track",
+      "runType": "function"
+    }
+  ]
+}

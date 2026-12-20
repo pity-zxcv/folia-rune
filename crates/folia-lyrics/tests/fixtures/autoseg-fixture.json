@@ -1,0 +1,525 @@
+{
+  "hanCases": [
+    {
+      "input": [],
+      "out": false
+    },
+    {
+      "input": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "hello"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "world"
+        }
+      ],
+      "out": false
+    },
+    {
+      "input": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "你好世界"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "もしもし"
+        }
+      ],
+      "out": true
+    },
+    {
+      "input": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "你好世界"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "hello"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "world"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "plain"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "again"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "more"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "x"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "y"
+        }
+      ],
+      "out": false
+    },
+    {
+      "input": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "作词：张三"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "hello world"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "again"
+        }
+      ],
+      "out": false
+    },
+    {
+      "input": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "作曲: 张三"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "hello"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "again"
+        }
+      ],
+      "out": false
+    },
+    {
+      "input": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "作詞 : 张三"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "こんにちは"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "你好"
+        }
+      ],
+      "out": true
+    },
+    {
+      "input": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": ""
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "你好"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "こんにちは"
+        }
+      ],
+      "out": true
+    },
+    {
+      "input": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "......"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "你好"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "こんにちは"
+        }
+      ],
+      "out": true
+    }
+  ],
+  "states": [
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "hello"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "world"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": false,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "hello"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "world"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": false,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "hello"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "world"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": null,
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "hello"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "world"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "other",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "hello"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "world"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": true,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "hello"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "world"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": true,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "hello"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "world"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": null,
+        "alreadyAttempted": false
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "hello"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "world"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": true
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "你好世界"
+            },
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "もしもし"
+            }
+          ],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "你好世界"
+        },
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "もしもし"
+        }
+      ]
+    },
+    {
+      "input": {
+        "enabled": true,
+        "usesWords": true,
+        "songKey": "s",
+        "recordSongKey": "s",
+        "hasRecord": false,
+        "isLyricsLoading": false,
+        "lyrics": {
+          "lines": [],
+          "title": "T",
+          "artist": "A"
+        },
+        "alreadyAttempted": false
+      },
+      "out": null
+    }
+  ]
+}

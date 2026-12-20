@@ -1,0 +1,257 @@
+[
+  [
+    "mounted",
+    [],
+    [],
+    "classic",
+    false
+  ],
+  [
+    "step-forward",
+    [
+      [
+        "set-mode",
+        "cadenza",
+        {
+          "notify": false
+        }
+      ]
+    ],
+    [],
+    "cadenza",
+    false
+  ],
+  [
+    "step-back-quick",
+    [
+      [
+        "set-mode",
+        "cadenza",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "set-mode",
+        "classic",
+        {
+          "notify": false
+        }
+      ]
+    ],
+    [],
+    "classic",
+    false
+  ],
+  [
+    "after-notify",
+    [
+      [
+        "set-mode",
+        "cadenza",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "set-mode",
+        "classic",
+        {
+          "notify": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:label:classic",
+        "channel": "visualizer-mode"
+      }
+    ],
+    "classic",
+    false
+  ],
+  [
+    "step-to-random",
+    [
+      [
+        "set-mode",
+        "cadenza",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "set-mode",
+        "classic",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "toggle-random",
+        true,
+        {
+          "notify": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:label:classic",
+        "channel": "visualizer-mode"
+      }
+    ],
+    "classic",
+    true
+  ],
+  [
+    "after-random-notify",
+    [
+      [
+        "set-mode",
+        "cadenza",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "set-mode",
+        "classic",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "toggle-random",
+        true,
+        {
+          "notify": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:label:classic",
+        "channel": "visualizer-mode"
+      },
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:ui.visualizerRandom",
+        "channel": "visualizer-mode"
+      }
+    ],
+    "classic",
+    true
+  ],
+  [
+    "step-out-of-random",
+    [
+      [
+        "set-mode",
+        "cadenza",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "set-mode",
+        "classic",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "toggle-random",
+        true,
+        {
+          "notify": false
+        }
+      ],
+      [
+        "set-mode",
+        "classic",
+        {
+          "notify": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:label:classic",
+        "channel": "visualizer-mode"
+      },
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:ui.visualizerRandom",
+        "channel": "visualizer-mode"
+      }
+    ],
+    "classic",
+    false
+  ],
+  [
+    "final-notify",
+    [
+      [
+        "set-mode",
+        "cadenza",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "set-mode",
+        "classic",
+        {
+          "notify": false
+        }
+      ],
+      [
+        "toggle-random",
+        true,
+        {
+          "notify": false
+        }
+      ],
+      [
+        "set-mode",
+        "classic",
+        {
+          "notify": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:label:classic",
+        "channel": "visualizer-mode"
+      },
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:ui.visualizerRandom",
+        "channel": "visualizer-mode"
+      },
+      {
+        "type": "info",
+        "text": "notifications.visualizerSwitchedTitle",
+        "subtitle": "notifications.visualizerSwitched:label:classic",
+        "channel": "visualizer-mode"
+      }
+    ],
+    "classic",
+    false
+  ]
+]

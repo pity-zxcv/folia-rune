@@ -1,0 +1,239 @@
+{
+  "interval": 250,
+  "rows": [
+    {
+      "op": "initial",
+      "time": 0,
+      "duration": "NaN",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 0,
+      "src": "",
+      "currentSrc": "",
+      "timers": 0,
+      "events": []
+    },
+    {
+      "op": "begin",
+      "time": 0,
+      "duration": "NaN",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 0,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": []
+    },
+    {
+      "op": "badDuration",
+      "time": 0,
+      "duration": "NaN",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 0,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": []
+    },
+    {
+      "op": "duration",
+      "time": 0,
+      "duration": "200",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": [
+        "durationchange",
+        "loadedmetadata"
+      ]
+    },
+    {
+      "op": "clock",
+      "time": 12.3,
+      "duration": "200",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": []
+    },
+    {
+      "op": "sameDuration",
+      "time": 12.3,
+      "duration": "200",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": []
+    },
+    {
+      "op": "changedDuration",
+      "time": 12.3,
+      "duration": "210",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": [
+        "durationchange"
+      ]
+    },
+    {
+      "op": "playing",
+      "time": 12.3,
+      "duration": "210",
+      "paused": false,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 1,
+      "events": [
+        "play",
+        "playing"
+      ]
+    },
+    {
+      "op": "tick",
+      "time": 12.3,
+      "duration": "210",
+      "paused": false,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 1,
+      "events": [
+        "timeupdate"
+      ]
+    },
+    {
+      "op": "paused",
+      "time": 20,
+      "duration": "210",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": [
+        "timeupdate",
+        "pause"
+      ]
+    },
+    {
+      "op": "seeked",
+      "time": 20,
+      "duration": "210",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": [
+        "timeupdate",
+        "seeked"
+      ]
+    },
+    {
+      "op": "playingAgain",
+      "time": 20,
+      "duration": "210",
+      "paused": false,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 1,
+      "events": [
+        "play",
+        "playing"
+      ]
+    },
+    {
+      "op": "announce",
+      "time": 20,
+      "duration": "210",
+      "paused": false,
+      "ended": false,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 1,
+      "events": [
+        "play",
+        "playing"
+      ]
+    },
+    {
+      "op": "ended",
+      "time": 210,
+      "duration": "210",
+      "paused": true,
+      "ended": true,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": [
+        "timeupdate",
+        "pause",
+        "ended"
+      ]
+    },
+    {
+      "op": "endedAgain",
+      "time": 210,
+      "duration": "210",
+      "paused": true,
+      "ended": true,
+      "rate": 1,
+      "ready": 1,
+      "src": "hifi:song1",
+      "currentSrc": "hifi:song1",
+      "timers": 0,
+      "events": []
+    },
+    {
+      "op": "reset",
+      "time": 0,
+      "duration": "NaN",
+      "paused": true,
+      "ended": false,
+      "rate": 1,
+      "ready": 0,
+      "src": "",
+      "currentSrc": "",
+      "timers": 0,
+      "events": []
+    }
+  ]
+}

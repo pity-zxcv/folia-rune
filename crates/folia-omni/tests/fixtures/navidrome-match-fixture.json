@@ -1,0 +1,27 @@
+{
+  "fingerprint": [
+    {
+      "title": "  Song Title  ",
+      "artist": "A, B",
+      "album": "",
+      "durationMs": 123456
+    },
+    true,
+    "qq",
+    [
+      "amll"
+    ]
+  ],
+  "may": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+  ],
+  "settings": {
+    "autoUseBestLyric": true,
+    "preferredAlternativeLyricSource": "qq"
+  }
+}

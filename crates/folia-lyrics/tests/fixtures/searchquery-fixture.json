@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "title": "SAKURAスキップ",
+      "artist": "高田憂希/山口愛/戸田めぐみ/竹尾歩美",
+      "album": "TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」 歌：fourfolium（高田憂希／山口愛／戸田めぐみ／竹尾歩美） ※読み：fourfolium＝フォーフォリウム",
+      "query": "SAKURAスキップ - 高田憂希/山口愛/戸田めぐみ/竹尾歩美 - TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」",
+      "titleOnly": "SAKURAスキップ"
+    },
+    {
+      "title": "Night of Bloom",
+      "artist": "Kirara Magic/Xomu/nayuta",
+      "album": "Night of Bloom",
+      "query": "Night of Bloom - Kirara Magic/Xomu/nayuta - Night of Bloom",
+      "titleOnly": "Night of Bloom"
+    },
+    {
+      "title": "HOYO-MiX、AURORA - 挪德卡莱 Nod-Krai",
+      "artist": "HOYO-MiX, AURORA",
+      "album": "原神-幽暮衬映之月 Outside It Is Growing Dark",
+      "query": "挪德卡莱 Nod-Krai - HOYO-MiX, AURORA - 原神-幽暮衬映之月 Outside It Is Growing Dark",
+      "titleOnly": "挪德卡莱 Nod-Krai"
+    },
+    {
+      "title": "Part I - Nod-Krai",
+      "artist": "HOYO-MiX",
+      "album": null,
+      "query": "Part I - Nod-Krai - HOYO-MiX",
+      "titleOnly": "Part I - Nod-Krai"
+    },
+    {
+      "title": "Song",
+      "artist": "Artist",
+      "album": null,
+      "query": "Song - Artist",
+      "titleOnly": "Song"
+    },
+    {
+      "title": "Song",
+      "artist": "",
+      "album": "Album",
+      "query": "Song - Album",
+      "titleOnly": "Song"
+    },
+    {
+      "title": "",
+      "artist": "Artist",
+      "album": "Album",
+      "query": "Artist - Album",
+      "titleOnly": ""
+    }
+  ],
+  "kugou": [
+    {
+      "text": "SAKURAスキップ - 高田憂希/山口愛/戸田めぐみ/竹尾歩美 - TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」",
+      "out": "SAKURAスキップ"
+    },
+    {
+      "text": "SAKURAスキップ fourfolium",
+      "out": "SAKURAスキップ fourfolium"
+    },
+    {
+      "text": "",
+      "out": ""
+    },
+    {
+      "text": "  ",
+      "out": ""
+    }
+  ]
+}

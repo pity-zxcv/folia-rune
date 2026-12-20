@@ -1,0 +1,141 @@
+{
+  "dataUrls": [
+    {
+      "input": "url(\"data:image/png;base64,AAA\")",
+      "output": "data:image/png;base64,AAA"
+    },
+    {
+      "input": " url( 'data:image/jpeg;base64,BB+/' ) ",
+      "output": "data:image/jpeg;base64,BB+/"
+    },
+    {
+      "input": "url(data:image/gif;base64,CCC)",
+      "output": "data:image/gif;base64,CCC"
+    },
+    {
+      "input": "prefix url(data:image/png;base64,INNER) suffix",
+      "output": "data:image/png;base64,INNER"
+    },
+    {
+      "input": "url (data:image/png;base64,SPACED)",
+      "output": null
+    },
+    {
+      "input": "url(\"data:image/png;base64,MISMATCH')",
+      "output": "data:image/png;base64,MISMATCH"
+    },
+    {
+      "input": "url(\"data:image/png;base64,SP ACE\")",
+      "output": "data:image/png;base64,SP ACE"
+    },
+    {
+      "input": "url(\"https://example.test/x.png\")",
+      "output": null
+    },
+    {
+      "input": "data:image/png;base64,AAA",
+      "output": null
+    },
+    {
+      "input": "",
+      "output": null
+    },
+    {
+      "input": null,
+      "output": null
+    }
+  ],
+  "imageLists": [
+    {
+      "input": "\"W3siaWQiOiJhIiwibmFtZSI6IuWQjeWJjSIsInVybCI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxBQUEifSx7ImlkIjo3LCJuYW1lIjpudWxsLCJ1cmwiOiJkYXRhOmltYWdlL2dpZjtiYXNlNjQsQkJCIn0seyJpZCI6WyJ4IixudWxsLCJ5Il0sIm5hbWUiOnsieiI6MX0sInVybCI6ImRhdGE6aW1hZ2Uvd2VicDtiYXNlNjQsQ0NDIn0seyJpZCI6dHJ1ZSwibmFtZSI6ZmFsc2UsInVybCI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxEREQifSx7ImlkIjoic2tpcCIsIm5hbWUiOiJza2lwIiwidXJsIjoiaHR0cHM6Ly9leGFtcGxlLnRlc3QveC5wbmcifV0=\"",
+      "output": [
+        {
+          "id": "a",
+          "name": "名前",
+          "url": "data:image/png;base64,AAA"
+        },
+        {
+          "id": "7",
+          "name": "",
+          "url": "data:image/gif;base64,BBB"
+        },
+        {
+          "id": "x,,y",
+          "name": "[object Object]",
+          "url": "data:image/webp;base64,CCC"
+        },
+        {
+          "id": "true",
+          "name": "false",
+          "url": "data:image/png;base64,DDD"
+        }
+      ]
+    },
+    {
+      "input": "'W3siaWQiOiJhIiwibmFtZSI6IuWQjeWJjSIsInVybCI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxBQUEifSx7ImlkIjo3LCJuYW1lIjpudWxsLCJ1cmwiOiJkYXRhOmltYWdlL2dpZjtiYXNlNjQsQkJCIn0seyJpZCI6WyJ4IixudWxsLCJ5Il0sIm5hbWUiOnsieiI6MX0sInVybCI6ImRhdGE6aW1hZ2Uvd2VicDtiYXNlNjQsQ0NDIn0seyJpZCI6dHJ1ZSwibmFtZSI6ZmFsc2UsInVybCI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxEREQifSx7ImlkIjoic2tpcCIsIm5hbWUiOiJza2lwIiwidXJsIjoiaHR0cHM6Ly9leGFtcGxlLnRlc3QveC5wbmcifV0='",
+      "output": [
+        {
+          "id": "a",
+          "name": "名前",
+          "url": "data:image/png;base64,AAA"
+        },
+        {
+          "id": "7",
+          "name": "",
+          "url": "data:image/gif;base64,BBB"
+        },
+        {
+          "id": "x,,y",
+          "name": "[object Object]",
+          "url": "data:image/webp;base64,CCC"
+        },
+        {
+          "id": "true",
+          "name": "false",
+          "url": "data:image/png;base64,DDD"
+        }
+      ]
+    },
+    {
+      "input": "W3siaWQiOiJhIiwibmFtZSI6IuWQjeWJjSIsInVybCI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxBQUEifSx7ImlkIjo3LCJuYW1lIjpudWxsLCJ1cmwiOiJkYXRhOmltYWdlL2dpZjtiYXNlNjQsQkJCIn0seyJpZCI6WyJ4IixudWxsLCJ5Il0sIm5hbWUiOnsieiI6MX0sInVybCI6ImRhdGE6aW1hZ2Uvd2VicDtiYXNlNjQsQ0NDIn0seyJpZCI6dHJ1ZSwibmFtZSI6ZmFsc2UsInVybCI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxEREQifSx7ImlkIjoic2tpcCIsIm5hbWUiOiJza2lwIiwidXJsIjoiaHR0cHM6Ly9leGFtcGxlLnRlc3QveC5wbmcifV0=",
+      "output": [
+        {
+          "id": "a",
+          "name": "名前",
+          "url": "data:image/png;base64,AAA"
+        },
+        {
+          "id": "7",
+          "name": "",
+          "url": "data:image/gif;base64,BBB"
+        },
+        {
+          "id": "x,,y",
+          "name": "[object Object]",
+          "url": "data:image/webp;base64,CCC"
+        },
+        {
+          "id": "true",
+          "name": "false",
+          "url": "data:image/png;base64,DDD"
+        }
+      ]
+    },
+    {
+      "input": "\"eyJ4IjoxfQ==\"",
+      "output": []
+    },
+    {
+      "input": "not-base64!",
+      "output": []
+    },
+    {
+      "input": "",
+      "output": []
+    },
+    {
+      "input": null,
+      "output": []
+    }
+  ]
+}

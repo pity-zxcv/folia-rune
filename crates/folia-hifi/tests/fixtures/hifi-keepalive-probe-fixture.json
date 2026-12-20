@@ -1,0 +1,499 @@
+{
+  "wav": {
+    "length": 204,
+    "prefix": [
+      82,
+      73,
+      70,
+      70,
+      196,
+      0,
+      0,
+      0,
+      87,
+      65,
+      86,
+      69,
+      102,
+      109,
+      116,
+      32,
+      16,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      64,
+      31,
+      0,
+      0,
+      128,
+      62,
+      0,
+      0,
+      2,
+      0,
+      16,
+      0,
+      100,
+      97,
+      116,
+      97,
+      160,
+      0,
+      0,
+      0
+    ],
+    "nonzero": 27,
+    "attribute": "data-hifi-media-session-keep-alive"
+  },
+  "exclusive": [
+    {
+      "platform": null,
+      "exclusive": false,
+      "device": "",
+      "out": false
+    },
+    {
+      "platform": null,
+      "exclusive": false,
+      "device": "auto",
+      "out": false
+    },
+    {
+      "platform": null,
+      "exclusive": false,
+      "device": "alsa/hw:0,0",
+      "out": true
+    },
+    {
+      "platform": null,
+      "exclusive": false,
+      "device": "ALSA/hw:USB",
+      "out": true
+    },
+    {
+      "platform": null,
+      "exclusive": false,
+      "device": "alsa/plughw:0",
+      "out": false
+    },
+    {
+      "platform": null,
+      "exclusive": false,
+      "device": "pipewire",
+      "out": false
+    },
+    {
+      "platform": null,
+      "exclusive": true,
+      "device": "",
+      "out": false
+    },
+    {
+      "platform": null,
+      "exclusive": true,
+      "device": "auto",
+      "out": false
+    },
+    {
+      "platform": null,
+      "exclusive": true,
+      "device": "alsa/hw:0,0",
+      "out": true
+    },
+    {
+      "platform": null,
+      "exclusive": true,
+      "device": "ALSA/hw:USB",
+      "out": true
+    },
+    {
+      "platform": null,
+      "exclusive": true,
+      "device": "alsa/plughw:0",
+      "out": false
+    },
+    {
+      "platform": null,
+      "exclusive": true,
+      "device": "pipewire",
+      "out": false
+    },
+    {
+      "platform": "win32",
+      "exclusive": false,
+      "device": "",
+      "out": false
+    },
+    {
+      "platform": "win32",
+      "exclusive": false,
+      "device": "auto",
+      "out": false
+    },
+    {
+      "platform": "win32",
+      "exclusive": false,
+      "device": "alsa/hw:0,0",
+      "out": true
+    },
+    {
+      "platform": "win32",
+      "exclusive": false,
+      "device": "ALSA/hw:USB",
+      "out": true
+    },
+    {
+      "platform": "win32",
+      "exclusive": false,
+      "device": "alsa/plughw:0",
+      "out": false
+    },
+    {
+      "platform": "win32",
+      "exclusive": false,
+      "device": "pipewire",
+      "out": false
+    },
+    {
+      "platform": "win32",
+      "exclusive": true,
+      "device": "",
+      "out": true
+    },
+    {
+      "platform": "win32",
+      "exclusive": true,
+      "device": "auto",
+      "out": true
+    },
+    {
+      "platform": "win32",
+      "exclusive": true,
+      "device": "alsa/hw:0,0",
+      "out": true
+    },
+    {
+      "platform": "win32",
+      "exclusive": true,
+      "device": "ALSA/hw:USB",
+      "out": true
+    },
+    {
+      "platform": "win32",
+      "exclusive": true,
+      "device": "alsa/plughw:0",
+      "out": true
+    },
+    {
+      "platform": "win32",
+      "exclusive": true,
+      "device": "pipewire",
+      "out": true
+    },
+    {
+      "platform": "darwin",
+      "exclusive": false,
+      "device": "",
+      "out": false
+    },
+    {
+      "platform": "darwin",
+      "exclusive": false,
+      "device": "auto",
+      "out": false
+    },
+    {
+      "platform": "darwin",
+      "exclusive": false,
+      "device": "alsa/hw:0,0",
+      "out": true
+    },
+    {
+      "platform": "darwin",
+      "exclusive": false,
+      "device": "ALSA/hw:USB",
+      "out": true
+    },
+    {
+      "platform": "darwin",
+      "exclusive": false,
+      "device": "alsa/plughw:0",
+      "out": false
+    },
+    {
+      "platform": "darwin",
+      "exclusive": false,
+      "device": "pipewire",
+      "out": false
+    },
+    {
+      "platform": "darwin",
+      "exclusive": true,
+      "device": "",
+      "out": true
+    },
+    {
+      "platform": "darwin",
+      "exclusive": true,
+      "device": "auto",
+      "out": true
+    },
+    {
+      "platform": "darwin",
+      "exclusive": true,
+      "device": "alsa/hw:0,0",
+      "out": true
+    },
+    {
+      "platform": "darwin",
+      "exclusive": true,
+      "device": "ALSA/hw:USB",
+      "out": true
+    },
+    {
+      "platform": "darwin",
+      "exclusive": true,
+      "device": "alsa/plughw:0",
+      "out": true
+    },
+    {
+      "platform": "darwin",
+      "exclusive": true,
+      "device": "pipewire",
+      "out": true
+    },
+    {
+      "platform": "linux",
+      "exclusive": false,
+      "device": "",
+      "out": false
+    },
+    {
+      "platform": "linux",
+      "exclusive": false,
+      "device": "auto",
+      "out": false
+    },
+    {
+      "platform": "linux",
+      "exclusive": false,
+      "device": "alsa/hw:0,0",
+      "out": true
+    },
+    {
+      "platform": "linux",
+      "exclusive": false,
+      "device": "ALSA/hw:USB",
+      "out": true
+    },
+    {
+      "platform": "linux",
+      "exclusive": false,
+      "device": "alsa/plughw:0",
+      "out": false
+    },
+    {
+      "platform": "linux",
+      "exclusive": false,
+      "device": "pipewire",
+      "out": false
+    },
+    {
+      "platform": "linux",
+      "exclusive": true,
+      "device": "",
+      "out": false
+    },
+    {
+      "platform": "linux",
+      "exclusive": true,
+      "device": "auto",
+      "out": false
+    },
+    {
+      "platform": "linux",
+      "exclusive": true,
+      "device": "alsa/hw:0,0",
+      "out": true
+    },
+    {
+      "platform": "linux",
+      "exclusive": true,
+      "device": "ALSA/hw:USB",
+      "out": true
+    },
+    {
+      "platform": "linux",
+      "exclusive": true,
+      "device": "alsa/plughw:0",
+      "out": false
+    },
+    {
+      "platform": "linux",
+      "exclusive": true,
+      "device": "pipewire",
+      "out": false
+    }
+  ],
+  "actions": [
+    {
+      "route": "web",
+      "playing": false,
+      "exclusive": false,
+      "main": false,
+      "action": "remove"
+    },
+    {
+      "route": "web",
+      "playing": false,
+      "exclusive": false,
+      "main": true,
+      "action": "remove"
+    },
+    {
+      "route": "web",
+      "playing": false,
+      "exclusive": true,
+      "main": false,
+      "action": "remove"
+    },
+    {
+      "route": "web",
+      "playing": false,
+      "exclusive": true,
+      "main": true,
+      "action": "remove"
+    },
+    {
+      "route": "web",
+      "playing": true,
+      "exclusive": false,
+      "main": false,
+      "action": "remove"
+    },
+    {
+      "route": "web",
+      "playing": true,
+      "exclusive": false,
+      "main": true,
+      "action": "remove"
+    },
+    {
+      "route": "web",
+      "playing": true,
+      "exclusive": true,
+      "main": false,
+      "action": "remove"
+    },
+    {
+      "route": "web",
+      "playing": true,
+      "exclusive": true,
+      "main": true,
+      "action": "remove"
+    },
+    {
+      "route": "hifi",
+      "playing": false,
+      "exclusive": false,
+      "main": false,
+      "action": "pause"
+    },
+    {
+      "route": "hifi",
+      "playing": false,
+      "exclusive": false,
+      "main": true,
+      "action": "remove"
+    },
+    {
+      "route": "hifi",
+      "playing": false,
+      "exclusive": true,
+      "main": false,
+      "action": "remove"
+    },
+    {
+      "route": "hifi",
+      "playing": false,
+      "exclusive": true,
+      "main": true,
+      "action": "remove"
+    },
+    {
+      "route": "hifi",
+      "playing": true,
+      "exclusive": false,
+      "main": false,
+      "action": "play"
+    },
+    {
+      "route": "hifi",
+      "playing": true,
+      "exclusive": false,
+      "main": true,
+      "action": "remove"
+    },
+    {
+      "route": "hifi",
+      "playing": true,
+      "exclusive": true,
+      "main": false,
+      "action": "remove"
+    },
+    {
+      "route": "hifi",
+      "playing": true,
+      "exclusive": true,
+      "main": true,
+      "action": "remove"
+    }
+  ],
+  "probes": [
+    {
+      "label": "yes",
+      "out": true
+    },
+    {
+      "label": "windows",
+      "out": false
+    },
+    {
+      "label": "web",
+      "out": false
+    },
+    {
+      "label": "noTrack",
+      "out": false
+    },
+    {
+      "label": "otherTrack",
+      "out": false
+    },
+    {
+      "label": "paused",
+      "out": false
+    },
+    {
+      "label": "pulse",
+      "out": true
+    },
+    {
+      "label": "alsa",
+      "out": false
+    },
+    {
+      "label": "nullAo",
+      "out": false
+    }
+  ],
+  "paramsKey": "48000/f32/2/stereo",
+  "nullParamsKey": null,
+  "settleMs": 1500,
+  "panelMs": 2000
+}

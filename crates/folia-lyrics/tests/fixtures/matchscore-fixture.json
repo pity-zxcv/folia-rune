@@ -1,0 +1,5532 @@
+{
+  "normalize": [
+    {
+      "text": "さよならの夏 - Café!",
+      "out": "sayonarano夏 café"
+    },
+    {
+      "text": "안녕, мир?",
+      "out": "안녕 мир"
+    },
+    {
+      "text": "深藍",
+      "out": "深蓝"
+    },
+    {
+      "text": "ルルティア",
+      "out": "rurutia"
+    },
+    {
+      "text": "SAKURAスキップ (樱花跳)",
+      "out": "sakurasukippu 樱花跳"
+    },
+    {
+      "text": "Song Title (Off Vocal)",
+      "out": "song title off vocal"
+    }
+  ],
+  "versions": [
+    {
+      "a": "Fancy (Japanese ver.)",
+      "b": "FANCY -Japanese ver.-",
+      "out": true
+    },
+    {
+      "a": "Song",
+      "b": "Song - English Version",
+      "out": false
+    },
+    {
+      "a": "Song Title",
+      "b": "Song Title (Off Vocal)",
+      "out": false
+    },
+    {
+      "a": "Song Title (Off Vocal)",
+      "b": "Song Title (Off Vocal Ver.)",
+      "out": true
+    },
+    {
+      "a": "小幸运",
+      "b": "小幸运 (Live)",
+      "out": false
+    }
+  ],
+  "readings": [
+    {
+      "title": "Henceforth / 結城さくな(Cover)",
+      "artist": "結城さくな",
+      "reading": {
+        "title": "Henceforth (Cover)",
+        "performer": [
+          "结城sakuna"
+        ],
+        "coverless": "Henceforth",
+        "coverSinger": [
+          "结城sakuna"
+        ],
+        "coverOriginal": []
+      }
+    },
+    {
+      "title": "Singer - Song",
+      "artist": "Artist Name",
+      "reading": {
+        "title": "Singer - Song",
+        "performer": null,
+        "coverless": null,
+        "coverSinger": [
+          "artistname"
+        ],
+        "coverOriginal": []
+      }
+    },
+    {
+      "title": "Lemon (周深翻唱)",
+      "artist": "周深",
+      "reading": {
+        "title": "Lemon (周深翻唱)",
+        "performer": null,
+        "coverless": "Lemon",
+        "coverSinger": [
+          "周深"
+        ],
+        "coverOriginal": []
+      }
+    },
+    {
+      "title": "I wish (Covered by 椎名真昼)",
+      "artist": "Artist Name",
+      "reading": {
+        "title": "I wish (Covered by 椎名真昼)",
+        "performer": null,
+        "coverless": "I wish",
+        "coverSinger": [
+          "椎名真昼"
+        ],
+        "coverOriginal": []
+      }
+    },
+    {
+      "title": "メインテーマ (Main Theme)",
+      "artist": "Artist Name",
+      "reading": {
+        "title": "メインテーマ (Main Theme)",
+        "performer": null,
+        "coverless": null,
+        "coverSinger": [
+          "artistname"
+        ],
+        "coverOriginal": []
+      }
+    },
+    {
+      "title": "Song Title (Cover)",
+      "artist": "Artist Name",
+      "reading": {
+        "title": "Song Title (Cover)",
+        "performer": null,
+        "coverless": "Song Title",
+        "coverSinger": [
+          "artistname"
+        ],
+        "coverOriginal": []
+      }
+    },
+    {
+      "title": "AC/DC",
+      "artist": "Artist Name",
+      "reading": {
+        "title": "AC/DC",
+        "performer": null,
+        "coverless": null,
+        "coverSinger": [
+          "artistname"
+        ],
+        "coverOriginal": []
+      }
+    },
+    {
+      "title": "Fate/Zero",
+      "artist": "Artist Name",
+      "reading": {
+        "title": "Fate/Zero",
+        "performer": null,
+        "coverless": null,
+        "coverSinger": [
+          "artistname"
+        ],
+        "coverOriginal": []
+      }
+    },
+    {
+      "title": "Song (Cover：米津玄師)",
+      "artist": "Artist Name",
+      "reading": {
+        "title": "Song (Cover：米津玄師)",
+        "performer": null,
+        "coverless": "Song",
+        "coverSinger": [
+          "artistname"
+        ],
+        "coverOriginal": [
+          "米津玄师"
+        ]
+      }
+    },
+    {
+      "title": "Song (米津玄師 cover)",
+      "artist": "Artist Name",
+      "reading": {
+        "title": "Song (米津玄師 cover)",
+        "performer": null,
+        "coverless": "Song",
+        "coverSinger": [
+          "artistname"
+        ],
+        "coverOriginal": [
+          "米津玄师"
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "label": "exact",
+      "target": {
+        "title": "Song Title",
+        "artist": "Artist Name",
+        "album": "Album Name",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Artist Name"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album Name"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "wrongDuration",
+      "target": {
+        "title": "Song Title",
+        "artist": "Artist Name",
+        "album": "Album Name",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Artist Name"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album Name"
+        },
+        "durationMs": 245000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 10,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 10,
+        "durationMultiplier": 0.1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": false,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "accidentalMsTimesThousand",
+      "target": {
+        "title": "Night of Bloom (feat. nayuta)",
+        "artist": "Kirara Magic/Xomu/nayuta",
+        "durationMs": 286000000
+      },
+      "result": {
+        "id": "Night of Bloom",
+        "name": "Night of Bloom",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Kirara Magic"
+          },
+          {
+            "id": "2",
+            "name": "Xomu"
+          },
+          {
+            "id": "3",
+            "name": "nayuta"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Night of Bloom"
+        },
+        "durationMs": 286000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "sameTitleWrongArtistAlbum",
+      "target": {
+        "title": "Night of Bloom (feat. nayuta)",
+        "artist": "Kirara Magic/Xomu/nayuta",
+        "album": "Night of Bloom",
+        "durationMs": 286000
+      },
+      "result": {
+        "id": "Night of Bloom",
+        "name": "Night of Bloom",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Ayrex"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "First Love"
+        },
+        "durationMs": 286000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 47,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 1.6666666666666665,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 0.05555555555555555,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": false,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "strongAlbumIdentity",
+      "target": {
+        "title": "SAKURAスキップ",
+        "artist": "高田憂希/山口愛/戸田めぐみ/竹尾歩美",
+        "album": "TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」",
+        "durationMs": 249000
+      },
+      "result": {
+        "id": "SAKURAスキップ",
+        "name": "SAKURAスキップ",
+        "artists": [
+          {
+            "id": "1",
+            "name": "fourfolium"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」"
+        },
+        "durationMs": 249000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 75,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "titleTranslationBracket",
+      "target": {
+        "title": "SAKURAスキップ",
+        "artist": "高田憂希/山口愛/戸田めぐみ/竹尾歩美",
+        "album": "TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」",
+        "durationMs": 249000
+      },
+      "result": {
+        "id": "SAKURAスキップ (樱花跳)",
+        "name": "SAKURAスキップ (樱花跳)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "fourfolium"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」"
+        },
+        "durationMs": 249000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 75,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "instrumentalBracket",
+      "target": {
+        "title": "SAKURAスキップ",
+        "artist": "高田憂希/山口愛/戸田めぐみ/竹尾歩美",
+        "album": "TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」",
+        "durationMs": 249000
+      },
+      "result": {
+        "id": "SAKURAスキップ (instrumental)",
+        "name": "SAKURAスキップ (instrumental)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "fourfolium"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "TVアニメ「NEW GAME!」オープニングテーマ「SAKURAステップ」"
+        },
+        "durationMs": 249000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 53,
+        "titleScore": 22.5,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "featStripped",
+      "target": {
+        "title": "イグニッション",
+        "artist": "*Luna, ゆある, ねんね",
+        "album": "イグニッション",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "イグニッション (feat. Yuaru、Nenne)",
+        "name": "イグニッション (feat. Yuaru、Nenne)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "*Luna"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "イグニッション (feat. Yuaru、Nenne)"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 93,
+        "titleScore": 45,
+        "artistScore": 17.5,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0.7,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "traditionalKana",
+      "target": {
+        "title": "深藍",
+        "artist": "ルルティア",
+        "album": "NODE from R",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "深蓝",
+        "name": "深蓝",
+        "artists": [
+          {
+            "id": "1",
+            "name": "RURUTIA"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "NODE from R"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "melon",
+      "target": {
+        "title": "Lemon",
+        "artist": "米津玄師",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Melon",
+        "name": "Melon",
+        "artists": [
+          {
+            "id": "1",
+            "name": "米津玄師"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 61,
+        "titleScore": 6.428571428571428,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.14285714285714285,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "lemonade",
+      "target": {
+        "title": "Lemon",
+        "artist": "米津玄師",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lemonade",
+        "name": "Lemonade",
+        "artists": [
+          {
+            "id": "1",
+            "name": "米津玄師"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 25.71428571428571,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5714285714285714,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "mole",
+      "target": {
+        "title": "Lemon",
+        "artist": "米津玄師",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Mole",
+        "name": "Mole",
+        "artists": [
+          {
+            "id": "1",
+            "name": "米津玄師"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 73,
+        "titleScore": 18,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.4,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "lovely",
+      "target": {
+        "title": "Love",
+        "artist": "米津玄師",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lovely",
+        "name": "Lovely",
+        "artists": [
+          {
+            "id": "1",
+            "name": "米津玄師"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 27,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.6,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "sayuri0",
+      "target": {
+        "title": "Sayuri's Melody",
+        "artist": "TENMON",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Sayuri’s Melody",
+        "name": "Sayuri’s Melody",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TENMON"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "sayuri1",
+      "target": {
+        "title": "Sayuri's Melody",
+        "artist": "TENMON",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "SAYURIS MELODY",
+        "name": "SAYURIS MELODY",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TENMON"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "sayuri2",
+      "target": {
+        "title": "Sayuri's Melody",
+        "artist": "TENMON",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Sayuri's  Melody",
+        "name": "Sayuri's  Melody",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TENMON"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "nightof",
+      "target": {
+        "title": "Night of Bloom",
+        "artist": "TENMON",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Nightof Bloom",
+        "name": "Nightof Bloom",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TENMON"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "lettersArtist",
+      "target": {
+        "title": "Target Song",
+        "artist": "TENMON",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Target Song",
+        "name": "Target Song",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Someone Else"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "artistOrder0",
+      "target": {
+        "title": "Lemon",
+        "artist": "Kenshi Yonezu",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lemon",
+        "name": "Lemon",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Yonezu Kenshi"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "artistOrder1",
+      "target": {
+        "title": "Lemon",
+        "artist": "Kenshi Yonezu",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lemon",
+        "name": "Lemon",
+        "artists": [
+          {
+            "id": "1",
+            "name": "KenshiYonezu"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "artistOrder2",
+      "target": {
+        "title": "Lemon",
+        "artist": "Kenshi Yonezu",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lemon",
+        "name": "Lemon",
+        "artists": [
+          {
+            "id": "1",
+            "name": "kenshi yonezu"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "artistOrder3",
+      "target": {
+        "title": "Lemon",
+        "artist": "Kenshi Yonezu",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lemon",
+        "name": "Lemon",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Kenshi Yonezu (米津玄師)"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "adoAdorable",
+      "target": {
+        "title": "Lemon",
+        "artist": "Ado",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lemon",
+        "name": "Lemon",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Adorable"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanTraditional",
+      "target": {
+        "title": "深藍",
+        "artist": "周深",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "深蓝",
+        "name": "深蓝",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周深"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "senbonzakura",
+      "target": {
+        "title": "千本桜",
+        "artist": "周深",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "千本樱",
+        "name": "千本樱",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周深"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 22.5,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "liveNotSame",
+      "target": {
+        "title": "小幸运",
+        "artist": "周深",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "小幸运 (Live)",
+        "name": "小幸运 (Live)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周深"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 72,
+        "titleScore": 16.875,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.375,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "sameAlbumOtherArtist",
+      "target": {
+        "title": "Target Song",
+        "artist": "Target Artist",
+        "album": "Target Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Target Song",
+        "name": "Target Song",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Someone Else"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Target Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "albumOtherScript",
+      "target": {
+        "title": "Lemon",
+        "artist": "米津玄師",
+        "album": "STRAY SHEEP",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lemon",
+        "name": "Lemon",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Kenshi Yonezu"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "STRAY SHEEP"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 75,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "cvCharacter",
+      "target": {
+        "title": "Song Title",
+        "artist": "小泉花陽(CV.久保ユリカ)",
+        "album": "Album Title",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Printemps"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album Title"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 75,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "sameTitleOtherArtistAlbum",
+      "target": {
+        "title": "Target Song",
+        "artist": "Target Artist",
+        "album": "Target Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Target Song",
+        "name": "Target Song",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Someone Else"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Other Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 54,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 8.571428571428571,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 0.2857142857142857,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": false,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "otherCover0",
+      "target": {
+        "title": "I wish",
+        "artist": "来栖りん",
+        "durationMs": 192000
+      },
+      "result": {
+        "id": "I wish (Covered by 椎名真昼)",
+        "name": "I wish (Covered by 椎名真昼)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "椎名真昼(CV.石見舞菜香)"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "夏祭り"
+        },
+        "durationMs": 193000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 42,
+        "titleScore": 12.272727272727272,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.2727272727272727,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "otherCover1",
+      "target": {
+        "title": "I wish",
+        "artist": "来栖りん",
+        "durationMs": 192000
+      },
+      "result": {
+        "id": "I wish",
+        "name": "I wish",
+        "artists": [
+          {
+            "id": "1",
+            "name": "椎名真昼（石見舞菜香）"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "夏祭り"
+        },
+        "durationMs": 194000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 70,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 95,
+        "durationMultiplier": 0.95,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "offVocal1-metadata",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (Off Vocal)",
+        "name": "Song Title (Off Vocal)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 22.5,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "offVocal1-lyrics",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (Off Vocal)",
+        "name": "Song Title (Off Vocal)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 22.5,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "inst2-metadata",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (Instrumental)",
+        "name": "Song Title (Instrumental)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 19.565217391304348,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.43478260869565216,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "inst2-lyrics",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (Instrumental)",
+        "name": "Song Title (Instrumental)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 19.565217391304348,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.43478260869565216,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "instDash-metadata",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title - Instrumental",
+        "name": "Song Title - Instrumental",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 19.565217391304348,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.43478260869565216,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "instDash-lyrics",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title - Instrumental",
+        "name": "Song Title - Instrumental",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 19.565217391304348,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.43478260869565216,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "伴奏-metadata",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (伴奏)",
+        "name": "Song Title (伴奏)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 34.61538461538462,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.7692307692307693,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "伴奏-lyrics",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (伴奏)",
+        "name": "Song Title (伴奏)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 34.61538461538462,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.7692307692307693,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "karaoke-metadata",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (カラオケ)",
+        "name": "Song Title (カラオケ)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 25,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5555555555555556,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "karaoke-lyrics",
+      "target": {
+        "title": "Song Title",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (カラオケ)",
+        "name": "Song Title (カラオケ)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 25,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5555555555555556,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "reverseOff-metadata",
+      "target": {
+        "title": "Song Title (Off Vocal)",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 22.5,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "reverseOff-lyrics",
+      "target": {
+        "title": "Song Title (Off Vocal)",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 22.5,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "coverOff-metadata",
+      "target": {
+        "title": "Song Title (Cover)",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (Off Vocal)",
+        "name": "Song Title (Off Vocal)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 22.5,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "coverOff-lyrics",
+      "target": {
+        "title": "Song Title (Cover)",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (Off Vocal)",
+        "name": "Song Title (Off Vocal)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 22.5,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "nobInst-metadata",
+      "target": {
+        "title": "Night of Bloom (feat. nayuta)",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Night of Bloom (Instrumental)",
+        "name": "Night of Bloom (Instrumental)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 23.333333333333332,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5185185185185185,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "nobInst-lyrics",
+      "target": {
+        "title": "Night of Bloom (feat. nayuta)",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Night of Bloom (Instrumental)",
+        "name": "Night of Bloom (Instrumental)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 23.333333333333332,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.5185185185185185,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "backingForBacking",
+      "target": {
+        "title": "Song Title (Off Vocal)",
+        "artist": "Aimer",
+        "album": "Album",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title (Off Vocal Ver.)",
+        "name": "Song Title (Off Vocal Ver.)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Aimer"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 93,
+        "titleScore": 37.5,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.8333333333333334,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-茅原実里-茅原实里",
+      "target": {
+        "title": "Song Title",
+        "artist": "茅原実里",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "茅原实里"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-沢野弘之-泽野弘之",
+      "target": {
+        "title": "Song Title",
+        "artist": "沢野弘之",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "泽野弘之"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-桜井和寿-樱井和寿",
+      "target": {
+        "title": "Song Title",
+        "artist": "桜井和寿",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "樱井和寿"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-斎藤千和-斋藤千和",
+      "target": {
+        "title": "Song Title",
+        "artist": "斎藤千和",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "斋藤千和"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-水樹奈々-水樹奈奈",
+      "target": {
+        "title": "Song Title",
+        "artist": "水樹奈々",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "水樹奈奈"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-桜井翔-樱井翔",
+      "target": {
+        "title": "Song Title",
+        "artist": "桜井翔",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "樱井翔"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-沢城みゆき-泽城みゆき",
+      "target": {
+        "title": "Song Title",
+        "artist": "沢城みゆき",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "泽城みゆき"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-斉藤壮馬-斎藤壮馬",
+      "target": {
+        "title": "Song Title",
+        "artist": "斉藤壮馬",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "斎藤壮馬"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-鈴木愛理-鈴木愛奈",
+      "target": {
+        "title": "Song Title",
+        "artist": "鈴木愛理",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "鈴木愛奈"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-周杰伦-周华健",
+      "target": {
+        "title": "Song Title",
+        "artist": "周杰伦",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周华健"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-王菲-王菲菲",
+      "target": {
+        "title": "Song Title",
+        "artist": "王菲",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "王菲菲"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "hanArtist-つるの剛士-つるの剛史",
+      "target": {
+        "title": "Song Title",
+        "artist": "つるの剛士",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "つるの剛史"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "mixedLatinHan",
+      "target": {
+        "title": "Pretender",
+        "artist": "Official髭男dism",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Pretender",
+        "name": "Pretender",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Official HIGE DANdism"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "kanaHanAlbum-中島みゆき",
+      "target": {
+        "title": "Song Title",
+        "artist": "中島みゆき",
+        "album": "Album Title",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "中岛美雪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album Title"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 75,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "kanaHanAlbum-宇多田ヒカル",
+      "target": {
+        "title": "Song Title",
+        "artist": "宇多田ヒカル",
+        "album": "Album Title",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song Title",
+        "name": "Song Title",
+        "artists": [
+          {
+            "id": "1",
+            "name": "宇多田光"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album Title"
+        },
+        "durationMs": 200000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 75,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "split0",
+      "target": {
+        "title": "光年之外",
+        "artist": "周深;王菲",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "光年之外",
+        "name": "光年之外",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周深"
+          },
+          {
+            "id": "2",
+            "name": "王菲"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "split1",
+      "target": {
+        "title": "光年之外",
+        "artist": "周深；王菲",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "光年之外",
+        "name": "光年之外",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周深"
+          },
+          {
+            "id": "2",
+            "name": "王菲"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "split2",
+      "target": {
+        "title": "光年之外",
+        "artist": "周深，王菲",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "光年之外",
+        "name": "光年之外",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周深"
+          },
+          {
+            "id": "2",
+            "name": "王菲"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "split3",
+      "target": {
+        "title": "光年之外",
+        "artist": "周深／王菲",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "光年之外",
+        "name": "光年之外",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周深"
+          },
+          {
+            "id": "2",
+            "name": "王菲"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "split4",
+      "target": {
+        "title": "光年之外",
+        "artist": "周深＆王菲",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "光年之外",
+        "name": "光年之外",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周深"
+          },
+          {
+            "id": "2",
+            "name": "王菲"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "wholeReordered",
+      "target": {
+        "title": "光年之外",
+        "artist": "周深, 王菲",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "光年之外",
+        "name": "光年之外",
+        "artists": [
+          {
+            "id": "1",
+            "name": "王菲 周深"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 93,
+        "titleScore": 45,
+        "artistScore": 17.5,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0.7,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "middleDot",
+      "target": {
+        "title": "Imagine",
+        "artist": "ジョン・レノン",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Imagine",
+        "name": "Imagine",
+        "artists": [
+          {
+            "id": "1",
+            "name": "ジョン"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "otherAlbumHalf",
+      "target": {
+        "title": "晴天",
+        "artist": "周杰伦",
+        "album": "叶惠美",
+        "durationMs": 240000
+      },
+      "result": {
+        "id": "晴天",
+        "name": "晴天",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周杰伦"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "周杰伦精选"
+        },
+        "durationMs": 240000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "noAlbumHalf",
+      "target": {
+        "title": "晴天",
+        "artist": "周杰伦",
+        "album": "叶惠美",
+        "durationMs": 240000
+      },
+      "result": {
+        "id": "晴天",
+        "name": "晴天",
+        "artists": [
+          {
+            "id": "1",
+            "name": "周杰伦"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 240000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "albumNoRaise0",
+      "target": {
+        "title": "Main Theme",
+        "artist": "",
+        "album": "Kumo no Mukou OST",
+        "durationMs": 0
+      },
+      "result": {
+        "id": "Main Theme",
+        "name": "Main Theme",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Nobuo Uematsu"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Final Fantasy OST"
+        },
+        "durationMs": 240000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 65,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 2.4,
+        "durationScore": 90,
+        "durationMultiplier": 0.9,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.08,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": null,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "albumNoRaise1",
+      "target": {
+        "title": "主题曲",
+        "artist": "",
+        "album": "云之彼端约定的地方 原声带",
+        "durationMs": 0
+      },
+      "result": {
+        "id": "主题曲",
+        "name": "主题曲",
+        "artists": [
+          {
+            "id": "1",
+            "name": "别的作曲家"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "火影忍者 原声带"
+        },
+        "durationMs": 240000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 68,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 5.625,
+        "durationScore": 90,
+        "durationMultiplier": 0.9,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.1875,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": null,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "albumNoRaise2",
+      "target": {
+        "title": "Main Theme",
+        "artist": "Nobuo Uematsu",
+        "album": "Kumo no Mukou OST",
+        "durationMs": 0
+      },
+      "result": {
+        "id": "Main Theme",
+        "name": "Main Theme",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Nobuo Uematsu"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Final Fantasy OST"
+        },
+        "durationMs": 240000
+      },
+      "purpose": "lyrics",
+      "aliases": null,
+      "out": {
+        "score": 65,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 2.4,
+        "durationScore": 90,
+        "durationMultiplier": 0.9,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.08,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": null,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "language0",
+      "target": {
+        "title": "Fancy (Japanese ver.)",
+        "artist": "TWICE",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "FANCY -Japanese ver.-",
+        "name": "FANCY -Japanese ver.-",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TWICE"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "language1",
+      "target": {
+        "title": "FANCY -Japanese ver.-",
+        "artist": "TWICE",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Fancy (Japanese ver.)",
+        "name": "Fancy (Japanese ver.)",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TWICE"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "language2",
+      "target": {
+        "title": "Song (English Version)",
+        "artist": "TWICE",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song - English Version",
+        "name": "Song - English Version",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TWICE"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "language3",
+      "target": {
+        "title": "Fancy (Japanese ver.)",
+        "artist": "TWICE",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "FANCY ～Japanese ver.～",
+        "name": "FANCY ～Japanese ver.～",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TWICE"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "language4",
+      "target": {
+        "title": "Fancy (Japanese ver.)",
+        "artist": "TWICE",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "FANCY 〜Japanese ver.〜",
+        "name": "FANCY 〜Japanese ver.〜",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TWICE"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "language5",
+      "target": {
+        "title": "Fancy (Japanese ver.)",
+        "artist": "TWICE",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "FANCY – Japanese ver.",
+        "name": "FANCY – Japanese ver.",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TWICE"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "language6",
+      "target": {
+        "title": "Fancy (Japanese ver.)",
+        "artist": "TWICE",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "FANCY —Japanese ver.—",
+        "name": "FANCY —Japanese ver.—",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TWICE"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "languageOnlyDash",
+      "target": {
+        "title": "Song",
+        "artist": "TWICE",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song - English Version",
+        "name": "Song - English Version",
+        "artists": [
+          {
+            "id": "1",
+            "name": "TWICE"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 64,
+        "titleScore": 9,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.2,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "katakanaEnglish",
+      "target": {
+        "title": "レモン",
+        "artist": "米津玄師",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Lemon",
+        "name": "Lemon",
+        "artists": [
+          {
+            "id": "1",
+            "name": "米津玄師"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 27,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0.6,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "longVowel",
+      "target": {
+        "title": "Song",
+        "artist": "Kotarou Oshio",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song",
+        "name": "Song",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Kotaro Oshio"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "twoLetterName",
+      "target": {
+        "title": "Story",
+        "artist": "Ai",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Story",
+        "name": "Story",
+        "artists": [
+          {
+            "id": "1",
+            "name": "Ai Otsuka"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasAimyon",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド (金盏花)",
+        "name": "マリーゴールド (金盏花)",
+        "artists": [
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasMainTheme",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 88000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasMainThemeLyrics",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 88000
+      },
+      "purpose": "lyrics",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasBadLength0",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 0
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 88000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 27,
+        "titleScore": 20.454545454545453,
+        "artistScore": 0,
+        "albumScore": 9.130434782608695,
+        "durationScore": 90,
+        "durationMultiplier": 0.9,
+        "titleSimilarity": 0.45454545454545453,
+        "artistSimilarity": 0,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": false,
+        "artistMatched": false,
+        "albumMatched": false,
+        "identityMatched": false,
+        "durationMatched": null,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasBadLength5000",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 5000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 88000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 3,
+        "titleScore": 20.454545454545453,
+        "artistScore": 0,
+        "albumScore": 9.130434782608695,
+        "durationScore": 10,
+        "durationMultiplier": 0.1,
+        "titleSimilarity": 0.45454545454545453,
+        "artistSimilarity": 0,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": false,
+        "artistMatched": false,
+        "albumMatched": false,
+        "identityMatched": false,
+        "durationMatched": false,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasBadLength120000",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 120000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 88000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 3,
+        "titleScore": 20.454545454545453,
+        "artistScore": 0,
+        "albumScore": 9.130434782608695,
+        "durationScore": 10,
+        "durationMultiplier": 0.1,
+        "titleSimilarity": 0.45454545454545453,
+        "artistSimilarity": 0,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": false,
+        "artistMatched": false,
+        "albumMatched": false,
+        "identityMatched": false,
+        "durationMatched": false,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "twoAliasesFar86000",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 86000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 51,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 9.130434782608695,
+        "durationScore": 95,
+        "durationMultiplier": 0.95,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": false,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "twoAliasesFar90000",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 90000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 51,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 9.130434782608695,
+        "durationScore": 95,
+        "durationMultiplier": 0.95,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": false,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "twoAliasesNear87000",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 87000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "twoAliasesNear88000",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 88000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "twoAliasesNear89000",
+      "target": {
+        "title": "Main Theme",
+        "artist": "TENMON",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ (Main Theme)",
+        "name": "メインテーマ (Main Theme)",
+        "artists": [
+          {
+            "id": "000wG7Zt1SVDBX",
+            "name": "天门"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 89000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "oneAliasFar",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド (金盏花)",
+        "name": "マリーゴールド (金盏花)",
+        "artists": [
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 310000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 95,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 95,
+        "durationMultiplier": 0.95,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "bracketNoArtist",
+      "target": {
+        "title": "Opening",
+        "artist": "",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "序章 (Opening)",
+        "name": "序章 (Opening)",
+        "artists": [
+          {
+            "id": "x",
+            "name": "Someone"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Some OST"
+        },
+        "durationMs": 201000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 55,
+        "titleScore": 0,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "bracketWrittenArtist",
+      "target": {
+        "title": "Lemon",
+        "artist": "米津玄師",
+        "durationMs": 255000
+      },
+      "result": {
+        "id": "檸檬 (Lemon)",
+        "name": "檸檬 (Lemon)",
+        "artists": [
+          {
+            "id": "y",
+            "name": "米津玄師"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "STRAY SHEEP"
+        },
+        "durationMs": 257000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 95,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 95,
+        "durationMultiplier": 0.95,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "translatedListed",
+      "target": {
+        "title": "Main Theme",
+        "artist": "天門",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ",
+        "name": "メインテーマ",
+        "artists": [
+          {
+            "id": "x",
+            "name": "天門"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 88000,
+        "translatedNames": [
+          "Main Theme"
+        ]
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasListed",
+      "target": {
+        "title": "Main Theme",
+        "artist": "天門",
+        "album": "Kumo no Mukou, Yakusoku no Basho Original Soundtrack",
+        "durationMs": 88000
+      },
+      "result": {
+        "id": "メインテーマ",
+        "name": "メインテーマ",
+        "artists": [
+          {
+            "id": "x",
+            "name": "天門"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "劇場映画「雲のむこう、約束の場所 」SoundTracks"
+        },
+        "durationMs": 88000,
+        "aliases": [
+          "Main Theme"
+        ]
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 85,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 15,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 0.30434782608695654,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": false,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": true,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasNoDuration",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 0
+      },
+      "result": {
+        "id": "マリーゴールド (金盏花)",
+        "name": "マリーゴールド (金盏花)",
+        "artists": [
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 67,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 90,
+        "durationMultiplier": 0.9,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": false,
+        "durationMatched": null,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "bracketContainedOnly",
+      "target": {
+        "title": "Love",
+        "artist": "宇多田ヒカル",
+        "durationMs": 280000
+      },
+      "result": {
+        "id": "初恋 (First Love)",
+        "name": "初恋 (First Love)",
+        "artists": [
+          {
+            "id": "002JptyK0sIn6P",
+            "name": "宇多田光"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "初恋"
+        },
+        "durationMs": 280000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん"
+          ],
+          "000wG7Zt1SVDBX": [
+            "てんもん"
+          ],
+          "001bsZns078Teb": [
+            "中島みゆき"
+          ],
+          "002JptyK0sIn6P": [
+            "宇多田ヒカル"
+          ]
+        }
+      },
+      "out": {
+        "score": 55,
+        "titleScore": 0,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 0,
+        "artistSimilarity": 1,
+        "albumSimilarity": null,
+        "titleMatched": false,
+        "artistMatched": true,
+        "albumMatched": null,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "firstEightAliases",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド (金盏花)",
+        "name": "マリーゴールド (金盏花)",
+        "artists": [
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "Other Name 0",
+            "Other Name 1",
+            "Other Name 2",
+            "Other Name 3",
+            "Other Name 4",
+            "Other Name 5",
+            "Other Name 6",
+            "あいみょん"
+          ]
+        }
+      },
+      "out": {
+        "score": 100,
+        "titleScore": 45,
+        "artistScore": 25,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 1,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": true,
+        "albumMatched": true,
+        "identityMatched": true,
+        "durationMatched": true,
+        "artistAliasUsed": true,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "nineAliasesMiss",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド (金盏花)",
+        "name": "マリーゴールド (金盏花)",
+        "artists": [
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "Other Name 0",
+            "Other Name 1",
+            "Other Name 2",
+            "Other Name 3",
+            "Other Name 4",
+            "Other Name 5",
+            "Other Name 6",
+            "Other Name 7",
+            "あいみょん"
+          ]
+        }
+      },
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "wrongArtistAlias",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド (金盏花)",
+        "name": "マリーゴールド (金盏花)",
+        "artists": [
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "someoneElse": [
+            "あいみょん"
+          ]
+        }
+      },
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasContainingArtist",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド (金盏花)",
+        "name": "マリーゴールド (金盏花)",
+        "artists": [
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "001YpeWE18tFes": [
+            "あいみょん Tribute Band"
+          ]
+        }
+      },
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasesOtherCredit",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド",
+        "name": "マリーゴールド",
+        "artists": [
+          {
+            "id": "cover",
+            "name": "浅葱喵asagiinyo"
+          },
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "cover": [
+            "爱缪",
+            "あいみょん"
+          ]
+        }
+      },
+      "out": {
+        "score": 45,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 0,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "aliasesTwoTargets",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん, 中島みゆき",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド",
+        "name": "マリーゴールド",
+        "artists": [
+          {
+            "id": "group",
+            "name": "某组合"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "group": [
+            "あいみょん",
+            "中島みゆき"
+          ]
+        }
+      },
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "singleLetterAlias",
+      "target": {
+        "title": "Song",
+        "artist": "A",
+        "durationMs": 200000
+      },
+      "result": {
+        "id": "Song",
+        "name": "Song",
+        "artists": [
+          {
+            "id": "x",
+            "name": "Somebody"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 200000
+      },
+      "purpose": "metadata",
+      "aliases": {
+        "artists": {
+          "x": [
+            "A"
+          ]
+        }
+      },
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": null,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": null,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    },
+    {
+      "label": "noAliases74",
+      "target": {
+        "title": "マリーゴールド",
+        "artist": "あいみょん",
+        "album": "マリーゴールド",
+        "durationMs": 308000
+      },
+      "result": {
+        "id": "マリーゴールド (金盏花)",
+        "name": "マリーゴールド (金盏花)",
+        "artists": [
+          {
+            "id": "001YpeWE18tFes",
+            "name": "爱缪"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "マリーゴールド"
+        },
+        "durationMs": 308000
+      },
+      "purpose": "metadata",
+      "aliases": null,
+      "out": {
+        "score": 74,
+        "titleScore": 45,
+        "artistScore": 0,
+        "albumScore": 30,
+        "durationScore": 100,
+        "durationMultiplier": 1,
+        "titleSimilarity": 1,
+        "artistSimilarity": 0,
+        "albumSimilarity": 1,
+        "titleMatched": true,
+        "artistMatched": false,
+        "albumMatched": true,
+        "identityMatched": false,
+        "durationMatched": true,
+        "artistAliasUsed": false,
+        "titleAliasUsed": false,
+        "coverTimingMatched": false
+      }
+    }
+  ]
+}

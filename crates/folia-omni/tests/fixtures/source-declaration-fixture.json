@@ -1,0 +1,126 @@
+[
+  {
+    "name": "full-account-lines-only",
+    "input": {
+      "supported": [
+        "search",
+        "songs",
+        "lyrics"
+      ],
+      "checksAvailability": true,
+      "access": {
+        "search": "account",
+        "songs": "account",
+        "lyrics": "account"
+      },
+      "metadataMatch": true,
+      "crossSource": {
+        "linesOnly": true
+      }
+    },
+    "declaration": {
+      "search": {
+        "access": "account"
+      },
+      "songs": {
+        "access": "account",
+        "metadataMatch": true
+      },
+      "lyrics": {
+        "access": "account",
+        "crossSource": {
+          "linesOnly": true
+        }
+      },
+      "checksAvailability": true
+    }
+  },
+  {
+    "name": "matching-requires-search",
+    "input": {
+      "supported": [
+        "songs",
+        "lyrics"
+      ],
+      "checksAvailability": false,
+      "access": {},
+      "metadataMatch": true,
+      "crossSource": {
+        "linesOnly": true
+      }
+    },
+    "declaration": {
+      "songs": {
+        "access": "anonymous",
+        "metadataMatch": false
+      },
+      "lyrics": {
+        "access": "anonymous",
+        "crossSource": null
+      },
+      "checksAvailability": false
+    }
+  },
+  {
+    "name": "search-only",
+    "input": {
+      "supported": [
+        "search"
+      ],
+      "checksAvailability": false,
+      "access": {},
+      "metadataMatch": false,
+      "crossSource": null
+    },
+    "declaration": {
+      "search": {
+        "access": "anonymous"
+      },
+      "checksAvailability": false
+    }
+  },
+  {
+    "name": "invalid-access-defaults-anonymous",
+    "input": {
+      "supported": [
+        "search",
+        "songs",
+        "lyrics"
+      ],
+      "checksAvailability": false,
+      "access": {
+        "search": "sometimes",
+        "songs": "account"
+      },
+      "metadataMatch": false,
+      "crossSource": null
+    },
+    "declaration": {
+      "search": {
+        "access": "anonymous"
+      },
+      "songs": {
+        "access": "account",
+        "metadataMatch": false
+      },
+      "lyrics": {
+        "access": "anonymous",
+        "crossSource": null
+      },
+      "checksAvailability": false
+    }
+  },
+  {
+    "name": "no-supported-parts",
+    "input": {
+      "supported": [],
+      "checksAvailability": true,
+      "access": {},
+      "metadataMatch": false,
+      "crossSource": null
+    },
+    "declaration": {
+      "checksAvailability": true
+    }
+  }
+]

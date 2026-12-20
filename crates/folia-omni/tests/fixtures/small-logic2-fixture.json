@@ -1,0 +1,206 @@
+[
+  [
+    "web-audio",
+    [
+      {
+        "active": false,
+        "transcode": "noSource",
+        "mimeType": null
+      },
+      {
+        "active": true,
+        "transcode": "notTranscoded",
+        "mimeType": null
+      },
+      {
+        "active": true,
+        "transcode": "notTranscoded",
+        "mimeType": "audio/flac"
+      },
+      {
+        "active": true,
+        "transcode": "transcoded",
+        "mimeType": "audio/mp4"
+      },
+      {
+        "active": true,
+        "transcode": "transcoded",
+        "mimeType": null
+      },
+      {
+        "active": true,
+        "transcode": "notTranscoded",
+        "mimeType": null
+      }
+    ]
+  ],
+  [
+    "settings-classes",
+    [
+      [
+        "bg-black/[0.025] border-black/10",
+        "bg-zinc-300/90",
+        "border-black/5"
+      ],
+      [
+        "bg-white/5 border-white/5",
+        "bg-white/10",
+        "border-white/5"
+      ]
+    ]
+  ],
+  [
+    "fill-status",
+    [
+      "options.localLibraryFillNever",
+      "options.localLibraryFillStopped",
+      "options.localLibraryFillUnreachable",
+      "options.localLibraryFillDone"
+    ]
+  ],
+  [
+    "daily-style",
+    {
+      "describe": [
+        "",
+        "电音 · 二次元",
+        ""
+      ],
+      "toggles": [
+        {
+          "groupId": "g1",
+          "tagIds": [
+            "b",
+            "unknown"
+          ]
+        },
+        {
+          "groupId": "g1",
+          "tagIds": [
+            "a",
+            "b",
+            "unknown",
+            "c"
+          ]
+        },
+        {
+          "groupId": "g2",
+          "tagIds": [
+            "x"
+          ]
+        },
+        {
+          "groupId": "g2",
+          "tagIds": [
+            "x"
+          ]
+        }
+      ],
+      "same": [
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  [
+    "account-view",
+    [
+      "accountless",
+      "authenticated",
+      "resolving",
+      "guest",
+      "guest",
+      [
+        true,
+        true,
+        false
+      ]
+    ]
+  ],
+  [
+    "hifi-eligibility",
+    {
+      "kinds": [
+        "stage",
+        "local",
+        "navidrome",
+        "online"
+      ],
+      "routes": [
+        "web",
+        "web",
+        "web",
+        "web",
+        "web",
+        "hifi",
+        "web",
+        "hifi",
+        "web"
+      ]
+    }
+  ],
+  [
+    "hifi-panel",
+    [
+      false,
+      true,
+      false
+    ]
+  ],
+  [
+    "failure-toast",
+    [
+      {
+        "type": "error",
+        "text": "status.accountLimited",
+        "subtitle": "status.songPreviewOnly",
+        "providerId": "netease",
+        "durationMs": 6000
+      },
+      {
+        "type": "error",
+        "text": "failure.unreachable:{\"provider\":\"NetEase\"}",
+        "note": "failure.noteCheckNetwork",
+        "quote": {
+          "text": "down",
+          "code": "E"
+        },
+        "providerId": "netease",
+        "durationMs": 6000
+      },
+      {
+        "type": "error",
+        "text": "status.playbackFailed",
+        "note": "failure.noteMaybeSignIn",
+        "durationMs": 6000
+      }
+    ]
+  ],
+  [
+    "release",
+    {
+      "i18nKey": "releaseNotes.v0_8_4",
+      "majorUpdate": {
+        "codename": "Fresco",
+        "servicePack": 1
+      },
+      "features": [
+        "communitySources",
+        "lyricFallback",
+        "localLibrary",
+        "tune",
+        "bravaisHome",
+        "moreDetails"
+      ]
+    }
+  ],
+  [
+    "fm-endings",
+    {
+      "before": 0,
+      "after": 2,
+      "resets": 2
+    }
+  ]
+]

@@ -1,0 +1,200 @@
+{
+  "hifiTrace": [
+    {
+      "label": "initial",
+      "read": 0,
+      "state": {
+        "baseSec": 0,
+        "startedAtMs": null,
+        "paused": true,
+        "durationSec": null,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "playStart",
+      "read": 10,
+      "state": {
+        "baseSec": 10,
+        "startedAtMs": 1000,
+        "paused": false,
+        "durationSec": 30,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "halfSecond",
+      "read": 10.5,
+      "state": {
+        "baseSec": 10,
+        "startedAtMs": 1000,
+        "paused": false,
+        "durationSec": 30,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "oneSecondCap",
+      "read": 11,
+      "state": {
+        "baseSec": 10,
+        "startedAtMs": 1000,
+        "paused": false,
+        "durationSec": 30,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "earlierNow",
+      "read": 10,
+      "state": {
+        "baseSec": 10,
+        "startedAtMs": 1000,
+        "paused": false,
+        "durationSec": 30,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "heldBackward",
+      "read": 8,
+      "state": {
+        "baseSec": 8,
+        "startedAtMs": 2100,
+        "paused": false,
+        "durationSec": 30,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "heldBackwardLater",
+      "read": 8.5,
+      "state": {
+        "baseSec": 8,
+        "startedAtMs": 2100,
+        "paused": false,
+        "durationSec": 30,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "realBackwardJump",
+      "read": 1,
+      "state": {
+        "baseSec": 1,
+        "startedAtMs": 2600,
+        "paused": false,
+        "durationSec": 30,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "pausedNoDuration",
+      "read": 2,
+      "state": {
+        "baseSec": 2,
+        "startedAtMs": null,
+        "paused": true,
+        "durationSec": null,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "durationSet",
+      "read": 2,
+      "state": {
+        "baseSec": 2,
+        "startedAtMs": null,
+        "paused": true,
+        "durationSec": 5,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "durationZeroUnknown",
+      "read": 2,
+      "state": {
+        "baseSec": 2,
+        "startedAtMs": null,
+        "paused": true,
+        "durationSec": null,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "invalidSync",
+      "read": 0.5,
+      "state": {
+        "baseSec": 0,
+        "startedAtMs": 5000,
+        "paused": false,
+        "durationSec": null,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "negativePosition",
+      "read": 0,
+      "state": {
+        "baseSec": 0,
+        "startedAtMs": 6000,
+        "paused": false,
+        "durationSec": 6,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "overDuration",
+      "read": 6,
+      "state": {
+        "baseSec": 6,
+        "startedAtMs": 7000,
+        "paused": false,
+        "durationSec": 6,
+        "floorSec": null
+      }
+    }
+  ],
+  "externalTrace": [
+    {
+      "label": "initial",
+      "read": 0
+    },
+    {
+      "label": "playingStart",
+      "read": 10
+    },
+    {
+      "label": "playingLater",
+      "read": 10.5
+    },
+    {
+      "label": "lateSampleHeld",
+      "read": 10.5
+    },
+    {
+      "label": "lateSampleLater",
+      "read": 10.6
+    },
+    {
+      "label": "repeatedSampleIgnored",
+      "read": 10.6
+    },
+    {
+      "label": "newSample",
+      "read": 10.6
+    },
+    {
+      "label": "durationClampsFloor",
+      "read": 10.5
+    },
+    {
+      "label": "largeBackwardJump",
+      "read": 2
+    },
+    {
+      "label": "paused",
+      "read": 2
+    }
+  ]
+}

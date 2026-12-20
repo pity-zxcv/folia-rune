@@ -1,0 +1,34 @@
+[package]
+name = "folia-shell-rune"
+description = "Rune-based production shell: frameless transparent window, occlusion-aware zero-present rendering, tray Game Mode, debug API, visualizer compositor boundary"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rune.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+image.workspace = true
+bytemuck.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows.workspace = true
+webview2-com = { version = "=0.39.1" }
+
+[dev-dependencies]
+# Integration tests wire the shell compositor to the Stream 2 bridge. Cargo
+# permits the dev-dependency cycle this creates (the bridge depends on this
+# crate normally).
+folia-visualizer-rune = { path = "../folia-visualizer-rune" }
+folia-visualizer = { path = "../folia-visualizer", default-features = false, features = ["style-classic"] }
+folia-core = { path = "../folia-core" }
+folia-render = { path = "../folia-render", default-features = false, features = ["dev"] }
+pollster = "0.4"
+
+# NOTE: this crate deliberately does not inherit `[lints] workspace` — the
+# workspace forbids `unsafe_code`, which the Win32 occlusion watcher
+# (SetWinEventHook, z-order walk) and the debug input injector cannot satisfy.
+# The clippy restriction set is kept here at crate level instead.

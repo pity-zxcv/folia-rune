@@ -1,0 +1,47 @@
+{
+  "synced": {
+    "value": {
+      "status": "synced"
+    },
+    "messages": [
+      {
+        "type": "success",
+        "text": "status.dataSynced"
+      }
+    ]
+  },
+  "ran-out": {
+    "value": {
+      "status": "ran-out"
+    },
+    "messages": [
+      {
+        "type": "error",
+        "text": "status.loginExpired"
+      }
+    ]
+  },
+  "failed": {
+    "value": {
+      "status": "failed"
+    },
+    "messages": [
+      {
+        "type": "error",
+        "text": "status.syncFailed"
+      }
+    ]
+  },
+  "already-syncing": {
+    "value": {
+      "status": "already-syncing"
+    },
+    "messages": []
+  },
+  "not-signed-in": {
+    "value": {
+      "status": "not-signed-in"
+    },
+    "messages": []
+  }
+}

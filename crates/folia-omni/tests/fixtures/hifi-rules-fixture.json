@@ -1,0 +1,97 @@
+{
+  "cancelledDetails": {
+    "superseded": "superseded by a newer one",
+    "stopped": "cancelled by stop"
+  },
+  "loadResults": [
+    {
+      "input": null,
+      "isResult": false,
+      "cancelled": null
+    },
+    {
+      "input": {},
+      "isResult": false,
+      "cancelled": null
+    },
+    {
+      "input": {
+        "ok": true
+      },
+      "isResult": true,
+      "cancelled": false
+    },
+    {
+      "input": {
+        "ok": false,
+        "detail": "superseded"
+      },
+      "isResult": true,
+      "cancelled": true
+    },
+    {
+      "input": {
+        "ok": false,
+        "detail": "stopped"
+      },
+      "isResult": true,
+      "cancelled": true
+    },
+    {
+      "input": {
+        "ok": false,
+        "detail": "other"
+      },
+      "isResult": true,
+      "cancelled": false
+    }
+  ],
+  "configs": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "drivers": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "probes": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+  ],
+  "sameProbe": [
+    true,
+    false,
+    false,
+    true
+  ],
+  "probeLog": {
+    "streamRate": 44100,
+    "device": "dev",
+    "deviceRate": 48000,
+    "allowedRates": [
+      44100,
+      48000
+    ],
+    "filters": [
+      "f1"
+    ],
+    "otherStreams": [
+      "s1 (own)",
+      "s2"
+    ]
+  },
+  "probeLogNull": null
+}

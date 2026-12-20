@@ -1,0 +1,64 @@
+{
+  "boundsEmpty": {
+    "startTimeSec": 0,
+    "endTimeSec": 0
+  },
+  "bounds": {
+    "startTimeSec": 1.5,
+    "endTimeSec": 4.5
+  },
+  "entryLyrics": "lyrics::42::local::Song",
+  "entryLyricsNoSource": "lyrics::42::none::Song",
+  "entryMedia": "media::media-1::audio-url::99",
+  "entryNull": null,
+  "clockRunning": 3.5,
+  "clockPaused": 1,
+  "latestNoUpdate": {
+    "positionMs": 1000,
+    "paused": false,
+    "sampledAtMs": 5000
+  },
+  "latestNewer": {
+    "positionMs": 2200,
+    "paused": true,
+    "sampledAtMs": 7000
+  },
+  "latestOlder": {
+    "positionMs": 500,
+    "paused": false,
+    "sampledAtMs": 6000
+  },
+  "latestWrong": {
+    "positionMs": 1000,
+    "paused": false,
+    "sampledAtMs": 5000
+  },
+  "withLatest": {
+    "title": "Song",
+    "artist": "Artist",
+    "album": "Album",
+    "durationMs": 8000,
+    "coverUrl": "cover",
+    "updatedAt": 42,
+    "clock": {
+      "positionMs": 2200,
+      "paused": true,
+      "sampledAtMs": 7000
+    }
+  },
+  "timelineClock": {
+    "startTimeSec": 0,
+    "endTimeSec": 6,
+    "durationSec": 6
+  },
+  "timelineNoClock": {
+    "startTimeSec": 1.5,
+    "endTimeSec": 6,
+    "durationSec": 6
+  },
+  "timelineNoDuration": {
+    "startTimeSec": 1.5,
+    "endTimeSec": 4.5,
+    "durationSec": 4.5
+  }
+}

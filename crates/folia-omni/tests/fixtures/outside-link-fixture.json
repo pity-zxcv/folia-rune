@@ -1,0 +1,22 @@
+{
+  "desktop": [
+    true,
+    [
+      [
+        "electron",
+        "https://a"
+      ]
+    ]
+  ],
+  "web": [
+    false,
+    [
+      [
+        "open",
+        "https://b",
+        "_blank",
+        "noopener,noreferrer"
+      ]
+    ]
+  ]
+}

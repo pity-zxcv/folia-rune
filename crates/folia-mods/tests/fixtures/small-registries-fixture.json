@@ -1,0 +1,89 @@
+{
+  "settingsNoValid": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "settingsSections.register: settings must declare at least one valid field"
+    }
+  },
+  "settingsBadPanel": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "settingsSections.register: settingsPanel must be a mount function"
+    }
+  },
+  "settingsGood": {
+    "value": {
+      "id": "m:s"
+    },
+    "error": null
+  },
+  "settingsStored": {
+    "def": {
+      "id": "s",
+      "settings": [
+        {
+          "key": "x",
+          "type": "number",
+          "label": {}
+        },
+        {
+          "key": "token",
+          "type": "secret",
+          "label": {}
+        }
+      ]
+    },
+    "settings": [
+      {
+        "key": "x",
+        "type": "number",
+        "label": {}
+      },
+      {
+        "key": "token",
+        "type": "secret",
+        "label": {}
+      }
+    ],
+    "access": {
+      "scope": "settings:m:s",
+      "settings": [
+        {
+          "key": "x",
+          "type": "number",
+          "label": {}
+        },
+        {
+          "key": "token",
+          "type": "secret",
+          "label": {}
+        }
+      ]
+    },
+    "secretKeys": [
+      "token"
+    ]
+  },
+  "stageBadSlot": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "stageLayers.register: slot must be one of player.stage.back, player.stage.front, app.overlay"
+    }
+  },
+  "stageNoMount": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "stageLayers.register: mount must be a function"
+    }
+  },
+  "stageGood": {
+    "value": {
+      "id": "m:l"
+    },
+    "error": null
+  }
+}

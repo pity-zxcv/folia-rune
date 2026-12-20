@@ -1,0 +1,1076 @@
+{
+  "parseCases": [
+    {
+      "input": "#abc",
+      "channels": {
+        "r": 170,
+        "g": 187,
+        "b": 204
+      }
+    },
+    {
+      "input": "#1a2b3c",
+      "channels": {
+        "r": 26,
+        "g": 43,
+        "b": 60
+      }
+    },
+    {
+      "input": "  #F0A  ",
+      "channels": {
+        "r": 255,
+        "g": 0,
+        "b": 170
+      }
+    },
+    {
+      "input": "rgb(10, 20, 30)",
+      "channels": {
+        "r": 10,
+        "g": 20,
+        "b": 30
+      }
+    },
+    {
+      "input": "rgba(10.4, 20.6, 30.5, 0.4)",
+      "channels": {
+        "r": 10.4,
+        "g": 20.6,
+        "b": 30.5
+      }
+    },
+    {
+      "input": "#1234",
+      "channels": null
+    },
+    {
+      "input": "#zzzzzz",
+      "channels": null
+    },
+    {
+      "input": "rgb(foo, 10, 20)",
+      "channels": null
+    },
+    {
+      "input": "",
+      "channels": null
+    },
+    {
+      "input": "   ",
+      "channels": null
+    },
+    {
+      "input": "red",
+      "channels": null
+    },
+    {
+      "input": "hsl(120, 50%, 50%)",
+      "channels": null
+    }
+  ],
+  "alphaCases": [
+    {
+      "color": "#1a2b3c",
+      "alpha": 0.5,
+      "result": "rgba(26, 43, 60, 0.5)"
+    },
+    {
+      "color": "#abc",
+      "alpha": -0.2,
+      "result": "rgba(170, 187, 204, 0)"
+    },
+    {
+      "color": "#abc",
+      "alpha": 1.5,
+      "result": "rgba(170, 187, 204, 1)"
+    },
+    {
+      "color": "rgb(10, 20, 30)",
+      "alpha": 0.32,
+      "result": "rgba(10, 20, 30, 0.32)"
+    },
+    {
+      "color": "#broken",
+      "alpha": 0.5,
+      "result": "rgba(255, 255, 255, 0.5)"
+    },
+    {
+      "color": "",
+      "alpha": 0.8,
+      "result": "rgba(255, 255, 255, 0.8)"
+    },
+    {
+      "color": "red",
+      "alpha": 0.5,
+      "result": "red"
+    },
+    {
+      "color": "hsl(120, 50%, 50%)",
+      "alpha": 0.25,
+      "result": "hsl(120, 50%, 50%)"
+    }
+  ],
+  "mixCases": [
+    {
+      "from": "#2b2b2e",
+      "to": "#f4f4f4",
+      "amount": 0,
+      "alpha": 1,
+      "result": "rgba(43, 43, 46, 1)"
+    },
+    {
+      "from": "#2b2b2e",
+      "to": "#f4f4f4",
+      "amount": 0.12,
+      "alpha": 1,
+      "result": "rgba(67, 67, 70, 1)"
+    },
+    {
+      "from": "#2b2b2e",
+      "to": "#f4f4f4",
+      "amount": 0.5,
+      "alpha": 1,
+      "result": "rgba(144, 144, 145, 1)"
+    },
+    {
+      "from": "#2b2b2e",
+      "to": "#f4f4f4",
+      "amount": 1,
+      "alpha": 1,
+      "result": "rgba(244, 244, 244, 1)"
+    },
+    {
+      "from": "#2b2b2e",
+      "to": "#f4f4f4",
+      "amount": -0.5,
+      "alpha": 0.5,
+      "result": "rgba(43, 43, 46, 0.5)"
+    },
+    {
+      "from": "#2b2b2e",
+      "to": "#f4f4f4",
+      "amount": 1.5,
+      "alpha": 1.2,
+      "result": "rgba(244, 244, 244, 1)"
+    },
+    {
+      "from": "#102030",
+      "to": "#e04050",
+      "amount": 0.78,
+      "alpha": 0.6,
+      "result": "rgba(178, 57, 73, 0.6)"
+    },
+    {
+      "from": "#bad",
+      "to": "#102030",
+      "amount": 0.3,
+      "alpha": 1,
+      "result": "rgba(136, 129, 169, 1)"
+    },
+    {
+      "from": "#broken",
+      "to": "#102030",
+      "amount": 0.3,
+      "alpha": 1,
+      "result": "rgba(255, 255, 255, 1)"
+    },
+    {
+      "from": "#broken",
+      "to": "#102030",
+      "amount": 0.5,
+      "alpha": 1,
+      "result": "rgba(16, 32, 48, 1)"
+    },
+    {
+      "from": "#102030",
+      "to": "rebeccapurple",
+      "amount": 0.4,
+      "alpha": 0.8,
+      "result": "rgba(16, 32, 48, 0.8)"
+    },
+    {
+      "from": "#102030",
+      "to": "rebeccapurple",
+      "amount": 0.5,
+      "alpha": 0.8,
+      "result": "rebeccapurple"
+    }
+  ],
+  "temperaCases": [
+    {
+      "label": "dark-gradient-4",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#2b2b2e",
+        "primaryColor": "#f4f4f4",
+        "accentColor": "#d9483b",
+        "secondaryColor": "#2b6cb0",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "gradient",
+      "coverColors": [
+        "#d9483b",
+        "#2b6cb0",
+        "#e6b84c",
+        "#3c8d5a"
+      ],
+      "result": {
+        "paper": "#2b2b2e",
+        "ink": "#f4f4f4",
+        "blockA": "rgb(35, 72, 112)",
+        "blockB": "rgb(194, 80, 70)",
+        "blockC": "rgb(118, 159, 133)",
+        "accent": "#d9483b",
+        "line": "rgba(164, 164, 165, 0.5)",
+        "shadow": "rgba(204, 204, 204, 0.32)",
+        "tone1": "rgb(35, 72, 112)",
+        "tone2": "rgb(194, 80, 70)",
+        "tone3": "rgb(118, 159, 133)",
+        "tone4": "rgb(210, 187, 134)",
+        "gradient": [
+          "rgb(35, 72, 112)",
+          "rgb(194, 80, 70)",
+          "rgb(118, 159, 133)",
+          "rgb(210, 187, 134)"
+        ],
+        "textGradient": [
+          "rgba(229, 131, 122, 1)",
+          "rgba(111, 155, 201, 1)",
+          "rgba(234, 203, 130, 1)",
+          "rgba(119, 174, 139, 1)"
+        ]
+      }
+    },
+    {
+      "label": "light-gradient-3",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#efe9dc",
+        "primaryColor": "#141210",
+        "accentColor": "#1d3557",
+        "secondaryColor": "#e63946",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "gradient",
+      "coverColors": [
+        "#1d3557",
+        "#e63946",
+        "#f4a261"
+      ],
+      "result": {
+        "paper": "#efe9dc",
+        "ink": "#141210",
+        "blockA": "rgba(213, 207, 196, 1)",
+        "blockB": "rgba(173, 169, 159, 1)",
+        "blockC": "rgb(92, 125, 171)",
+        "accent": "#1d3557",
+        "line": "rgba(108, 104, 98, 0.5)",
+        "shadow": "rgba(64, 61, 57, 0.32)",
+        "tone1": "rgba(213, 207, 196, 1)",
+        "tone2": "rgba(173, 169, 159, 1)",
+        "tone3": "rgb(92, 125, 171)",
+        "tone4": "rgb(104, 74, 48)",
+        "gradient": [
+          "rgba(213, 207, 196, 1)",
+          "rgba(173, 169, 159, 1)",
+          "rgb(92, 125, 171)",
+          "rgb(104, 74, 48)"
+        ],
+        "textGradient": [
+          "rgba(29, 53, 87, 1)",
+          "rgba(230, 57, 70, 1)",
+          "rgba(172, 116, 71, 1)",
+          "rgba(29, 53, 87, 1)"
+        ]
+      }
+    },
+    {
+      "label": "gradient-single-fallback-to-theme",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#1e1e22",
+        "primaryColor": "#f0f0f0",
+        "accentColor": "#ff5500",
+        "secondaryColor": "#00aaff",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "gradient",
+      "coverColors": [
+        "#ff5500"
+      ],
+      "result": {
+        "paper": "#1e1e22",
+        "ink": "#f0f0f0",
+        "blockA": "rgb(115, 42, 7)",
+        "blockB": "rgb(14, 110, 158)",
+        "blockC": "rgb(139, 139, 139)",
+        "accent": "#ff5500",
+        "line": "rgba(156, 156, 158, 0.5)",
+        "shadow": "rgba(198, 198, 199, 0.32)",
+        "tone1": "rgb(115, 42, 7)",
+        "tone2": "rgb(14, 110, 158)",
+        "tone3": "rgb(139, 139, 139)",
+        "tone4": "rgb(181, 181, 181)",
+        "gradient": [
+          "rgb(115, 42, 7)",
+          "rgb(14, 110, 158)",
+          "rgb(139, 139, 139)",
+          "rgb(181, 181, 181)"
+        ],
+        "textGradient": [
+          "rgba(255, 112, 41, 1)",
+          "#00aaff",
+          "#f0f0f0",
+          "#f0f0f0"
+        ]
+      }
+    },
+    {
+      "label": "gradient-empty-cover",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#f8f6f0",
+        "primaryColor": "#1c1b18",
+        "accentColor": "#c0392b",
+        "secondaryColor": "#2980b9",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "gradient",
+      "coverColors": [],
+      "result": {
+        "paper": "#f8f6f0",
+        "ink": "#1c1b18",
+        "blockA": "rgba(222, 220, 214, 1)",
+        "blockB": "rgba(182, 180, 175, 1)",
+        "blockC": "rgb(135, 132, 124)",
+        "accent": "#c0392b",
+        "line": "rgba(116, 115, 110, 0.5)",
+        "shadow": "rgba(72, 71, 67, 0.32)",
+        "tone1": "rgba(222, 220, 214, 1)",
+        "tone2": "rgba(182, 180, 175, 1)",
+        "tone3": "rgb(135, 132, 124)",
+        "tone4": "rgb(92, 88, 81)",
+        "gradient": [
+          "rgba(222, 220, 214, 1)",
+          "rgba(182, 180, 175, 1)",
+          "rgb(135, 132, 124)",
+          "rgb(92, 88, 81)"
+        ],
+        "textGradient": [
+          "#c0392b",
+          "#2980b9",
+          "#1c1b18",
+          "#1c1b18"
+        ]
+      }
+    },
+    {
+      "label": "mono-normal",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#2b2b2e",
+        "primaryColor": "#f4f4f4",
+        "accentColor": "#d9483b",
+        "secondaryColor": "#2b6cb0",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "mono",
+      "coverColors": [
+        "#d9483b",
+        "#2b6cb0"
+      ],
+      "result": {
+        "paper": "rgb(43, 43, 43)",
+        "ink": "rgb(244, 244, 244)",
+        "blockA": "rgba(59, 59, 59, 1)",
+        "blockB": "rgba(79, 79, 79, 1)",
+        "blockC": "rgba(111, 111, 111, 1)",
+        "accent": "rgba(214, 214, 214, 1)",
+        "line": "rgba(154, 154, 154, 0.55)",
+        "shadow": "rgba(194, 194, 194, 0.35)",
+        "tone1": "rgba(67, 67, 67, 1)",
+        "tone2": "rgba(103, 103, 103, 1)",
+        "tone3": "rgba(148, 148, 148, 1)",
+        "tone4": "rgba(188, 188, 188, 1)",
+        "gradient": null,
+        "textGradient": null
+      }
+    },
+    {
+      "label": "mono-low-contrast-dark",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#202020",
+        "primaryColor": "#404040",
+        "accentColor": "#ff0000",
+        "secondaryColor": "#00ff00",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "mono",
+      "coverColors": [],
+      "result": {
+        "paper": "rgb(32, 32, 32)",
+        "ink": "#f2f2f2",
+        "blockA": "rgba(49, 49, 49, 1)",
+        "blockB": "rgba(70, 70, 70, 1)",
+        "blockC": "rgba(103, 103, 103, 1)",
+        "accent": "rgba(211, 211, 211, 1)",
+        "line": "rgba(148, 148, 148, 0.55)",
+        "shadow": "rgba(190, 190, 190, 0.35)",
+        "tone1": "rgba(57, 57, 57, 1)",
+        "tone2": "rgba(95, 95, 95, 1)",
+        "tone3": "rgba(141, 141, 141, 1)",
+        "tone4": "rgba(183, 183, 183, 1)",
+        "gradient": null,
+        "textGradient": null
+      }
+    },
+    {
+      "label": "mono-low-contrast-light",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#e0e0e0",
+        "primaryColor": "#c0c0c0",
+        "accentColor": "#ff0000",
+        "secondaryColor": "#00ff00",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "mono",
+      "coverColors": [],
+      "result": {
+        "paper": "rgb(224, 224, 224)",
+        "ink": "#141414",
+        "blockA": "rgba(208, 208, 208, 1)",
+        "blockB": "rgba(187, 187, 187, 1)",
+        "blockC": "rgba(155, 155, 155, 1)",
+        "accent": "rgba(51, 51, 51, 1)",
+        "line": "rgba(112, 112, 112, 0.55)",
+        "shadow": "rgba(71, 71, 71, 0.35)",
+        "tone1": "rgba(200, 200, 200, 1)",
+        "tone2": "rgba(163, 163, 163, 1)",
+        "tone3": "rgba(118, 118, 118, 1)",
+        "tone4": "rgba(77, 77, 77, 1)",
+        "gradient": null,
+        "textGradient": null
+      }
+    },
+    {
+      "label": "duo-normal",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#18181b",
+        "primaryColor": "#f4f4f5",
+        "accentColor": "#f59e0b",
+        "secondaryColor": "#3b82f6",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "duo",
+      "coverColors": [],
+      "result": {
+        "paper": "#18181b",
+        "ink": "#f4f4f5",
+        "blockA": "rgba(146, 98, 18, 1)",
+        "blockB": "rgba(45, 88, 158, 1)",
+        "blockC": "rgba(196, 196, 197, 1)",
+        "accent": "#f59e0b",
+        "line": "rgba(156, 156, 158, 0.5)",
+        "shadow": "rgba(200, 200, 201, 0.32)",
+        "tone1": "rgb(65, 49, 24)",
+        "tone2": "rgb(73, 92, 124)",
+        "tone3": "rgb(160, 136, 95)",
+        "tone4": "rgba(182, 182, 184, 1)",
+        "gradient": null,
+        "textGradient": null
+      }
+    },
+    {
+      "label": "duo-low-contrast-pale",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#f0efe9",
+        "primaryColor": "#dedcd4",
+        "accentColor": "#ef4444",
+        "secondaryColor": "#2563eb",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "duo",
+      "coverColors": [],
+      "result": {
+        "paper": "#f0efe9",
+        "ink": "rgba(48, 48, 47, 1)",
+        "blockA": "rgba(239, 145, 142, 1)",
+        "blockB": "rgba(118, 155, 234, 1)",
+        "blockC": "rgba(90, 90, 88, 1)",
+        "accent": "#ef4444",
+        "line": "rgba(125, 124, 121, 0.5)",
+        "shadow": "rgba(86, 86, 84, 0.32)",
+        "tone1": "rgba(217, 216, 211, 1)",
+        "tone2": "rgb(162, 183, 226)",
+        "tone3": "rgb(184, 128, 126)",
+        "tone4": "rgba(102, 101, 99, 1)",
+        "gradient": null,
+        "textGradient": null
+      }
+    },
+    {
+      "label": "duo-low-contrast-dark",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#141416",
+        "primaryColor": "#28282c",
+        "accentColor": "#ef4444",
+        "secondaryColor": "#2563eb",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "duo",
+      "coverColors": [],
+      "result": {
+        "paper": "#141416",
+        "ink": "rgba(215, 215, 214, 1)",
+        "blockA": "rgba(140, 46, 47, 1)",
+        "blockB": "rgba(30, 67, 150, 1)",
+        "blockC": "rgba(172, 172, 172, 1)",
+        "accent": "#ef4444",
+        "line": "rgba(137, 137, 137, 0.5)",
+        "shadow": "rgba(176, 176, 176, 0.32)",
+        "tone1": "rgb(71, 36, 36)",
+        "tone2": "rgb(62, 80, 120)",
+        "tone3": "rgb(163, 110, 111)",
+        "tone4": "rgba(160, 160, 160, 1)",
+        "gradient": null,
+        "textGradient": null
+      }
+    },
+    {
+      "label": "gradient-clipping-and-readable",
+      "theme": {
+        "name": "test",
+        "backgroundColor": "#101012",
+        "primaryColor": "#f8f8f8",
+        "accentColor": "#ffff00",
+        "secondaryColor": "#0000ff",
+        "fontStyle": "sans",
+        "animationIntensity": "normal"
+      },
+      "colorMode": "gradient",
+      "coverColors": [
+        "#080808",
+        "#ffff00",
+        "#ff0000",
+        "#121218"
+      ],
+      "result": {
+        "paper": "#101012",
+        "ink": "#f8f8f8",
+        "blockA": "rgb(47, 47, 8)",
+        "blockB": "rgb(86, 86, 89)",
+        "blockC": "rgb(255, 104, 104)",
+        "accent": "#ffff00",
+        "line": "rgba(155, 155, 156, 0.5)",
+        "shadow": "rgba(202, 202, 202, 0.32)",
+        "tone1": "rgb(47, 47, 8)",
+        "tone2": "rgb(86, 86, 89)",
+        "tone3": "rgb(255, 104, 104)",
+        "tone4": "rgb(189, 189, 112)",
+        "gradient": [
+          "rgb(47, 47, 8)",
+          "rgb(86, 86, 89)",
+          "rgb(255, 104, 104)",
+          "rgb(189, 189, 112)"
+        ],
+        "textGradient": [
+          "rgba(114, 114, 45, 1)",
+          "rgba(173, 173, 82, 1)",
+          "rgba(253, 79, 79, 1)",
+          "rgba(118, 118, 121, 1)"
+        ]
+      }
+    }
+  ],
+  "sourceCases": [
+    {
+      "label": "empty",
+      "items": [],
+      "result": []
+    },
+    {
+      "label": "tracks-with-dups-and-fallback-albums",
+      "items": [
+        {
+          "kind": "track",
+          "coverUrl": "a.jpg"
+        },
+        {
+          "kind": "track",
+          "coverUrl": null
+        },
+        {
+          "kind": "track",
+          "coverUrl": "a.jpg"
+        },
+        {
+          "kind": "track",
+          "coverUrl": "b.jpg"
+        },
+        {
+          "kind": "artist",
+          "coverUrl": "x.jpg"
+        },
+        {
+          "kind": "album",
+          "coverUrl": "b.jpg"
+        },
+        {
+          "kind": "album",
+          "coverUrl": "c.jpg"
+        },
+        {
+          "kind": "album",
+          "coverUrl": "d.jpg"
+        }
+      ],
+      "result": [
+        "a.jpg",
+        "b.jpg",
+        "c.jpg"
+      ]
+    },
+    {
+      "label": "tracks-fill-all-three",
+      "items": [
+        {
+          "kind": "track",
+          "coverUrl": "t1.jpg"
+        },
+        {
+          "kind": "track",
+          "coverUrl": "t2.jpg"
+        },
+        {
+          "kind": "track",
+          "coverUrl": "t3.jpg"
+        },
+        {
+          "kind": "track",
+          "coverUrl": "t4.jpg"
+        },
+        {
+          "kind": "album",
+          "coverUrl": "a1.jpg"
+        }
+      ],
+      "result": [
+        "t1.jpg",
+        "t2.jpg",
+        "t3.jpg"
+      ]
+    }
+  ],
+  "interleaveCases": [
+    {
+      "label": "empty",
+      "perCover": [],
+      "result": []
+    },
+    {
+      "label": "three-full",
+      "perCover": [
+        [
+          "#111",
+          "#222"
+        ],
+        [
+          "#333",
+          "#444"
+        ],
+        [
+          "#555",
+          "#666"
+        ]
+      ],
+      "result": [
+        "#111",
+        "#333",
+        "#555",
+        "#222",
+        "#444",
+        "#666"
+      ]
+    },
+    {
+      "label": "ragged",
+      "perCover": [
+        [
+          "#111"
+        ],
+        [],
+        [
+          "#333",
+          "#444",
+          "#555"
+        ]
+      ],
+      "result": [
+        "#111",
+        "#333",
+        "#444"
+      ]
+    }
+  ],
+  "posterCases": [
+    {
+      "label": "empty",
+      "colors": [],
+      "result": null
+    },
+    {
+      "label": "single",
+      "colors": [
+        "#d9483b"
+      ],
+      "result": null
+    },
+    {
+      "label": "pair-warm-cool",
+      "colors": [
+        "#d9483b",
+        "#2b6cb0"
+      ],
+      "result": {
+        "ground": "rgb(194, 80, 70)",
+        "groundDeep": "rgba(99, 75, 95, 1)",
+        "edge": "rgba(39, 58, 79, 1)",
+        "shape": "rgba(41, 52, 66, 1)",
+        "ghost": "rgb(35, 72, 112)",
+        "extrude": [
+          "rgb(89, 158, 229)",
+          "rgba(142, 119, 150, 1)",
+          "rgb(194, 80, 70)",
+          "rgb(35, 72, 112)"
+        ],
+        "scrap": "rgb(89, 158, 229)",
+        "wallTint": "rgb(89, 158, 229)"
+      }
+    },
+    {
+      "label": "trio-editorial",
+      "colors": [
+        "#1d3557",
+        "#e63946",
+        "#f4a261"
+      ],
+      "result": {
+        "ground": "rgb(216, 72, 83)",
+        "groundDeep": "rgba(114, 71, 95, 1)",
+        "edge": "rgba(45, 57, 75, 1)",
+        "shape": "rgba(44, 51, 63, 1)",
+        "ghost": "rgb(46, 70, 103)",
+        "extrude": [
+          "rgb(178, 143, 115)",
+          "rgba(197, 108, 99, 1)",
+          "rgb(216, 72, 83)",
+          "rgb(46, 70, 103)"
+        ],
+        "scrap": "rgb(178, 143, 115)",
+        "wallTint": "rgb(178, 143, 115)"
+      }
+    },
+    {
+      "label": "five-with-bright-accent",
+      "colors": [
+        "#1b2a4a",
+        "#2c3e6b",
+        "#415a77",
+        "#e07a5f",
+        "#f2cc8f"
+      ],
+      "result": {
+        "ground": "rgb(83, 104, 156)",
+        "groundDeep": "rgba(64, 82, 125, 1)",
+        "edge": "rgba(47, 56, 75, 1)",
+        "shape": "rgba(45, 51, 63, 1)",
+        "ghost": "rgb(51, 68, 104)",
+        "extrude": [
+          "rgb(136, 150, 167)",
+          "rgba(110, 127, 162, 1)",
+          "rgb(83, 104, 156)",
+          "rgb(51, 68, 104)"
+        ],
+        "scrap": "rgb(136, 150, 167)",
+        "wallTint": "rgb(136, 150, 167)"
+      }
+    },
+    {
+      "label": "grayscale",
+      "colors": [
+        "#222222",
+        "#777777",
+        "#cccccc"
+      ],
+      "result": {
+        "ground": "rgb(103, 103, 104)",
+        "groundDeep": "rgba(81, 81, 83, 1)",
+        "edge": "rgba(55, 55, 58, 1)",
+        "shape": "rgba(50, 50, 53, 1)",
+        "ghost": "rgb(67, 67, 69)",
+        "extrude": [
+          "rgb(148, 148, 148)",
+          "rgba(126, 126, 126, 1)",
+          "rgb(103, 103, 104)",
+          "rgb(67, 67, 69)"
+        ],
+        "scrap": "rgb(148, 148, 148)",
+        "wallTint": "rgb(148, 148, 148)"
+      }
+    },
+    {
+      "label": "all-dark",
+      "colors": [
+        "#050508",
+        "#0a0c12",
+        "#10141c"
+      ],
+      "result": {
+        "ground": "rgb(97, 103, 120)",
+        "groundDeep": "rgba(78, 81, 94, 1)",
+        "edge": "rgba(55, 55, 62, 1)",
+        "shape": "rgba(50, 50, 55, 1)",
+        "ghost": "rgb(66, 66, 77)",
+        "extrude": [
+          "rgb(145, 148, 154)",
+          "rgba(121, 126, 137, 1)",
+          "rgb(97, 103, 120)",
+          "rgb(66, 66, 77)"
+        ],
+        "scrap": "rgb(145, 148, 154)",
+        "wallTint": "rgb(145, 148, 154)"
+      }
+    },
+    {
+      "label": "all-bright",
+      "colors": [
+        "#fff8e7",
+        "#ffe5b4",
+        "#ffd1dc"
+      ],
+      "result": {
+        "ground": "rgb(113, 102, 83)",
+        "groundDeep": "rgba(90, 80, 74, 1)",
+        "edge": "rgba(59, 54, 57, 1)",
+        "shape": "rgba(52, 50, 53, 1)",
+        "ghost": "rgb(74, 65, 68)",
+        "extrude": [
+          "rgb(151, 148, 139)",
+          "rgba(132, 125, 111, 1)",
+          "rgb(113, 102, 83)",
+          "rgb(74, 65, 68)"
+        ],
+        "scrap": "rgb(151, 148, 139)",
+        "wallTint": "rgb(151, 148, 139)"
+      }
+    },
+    {
+      "label": "with-broken",
+      "colors": [
+        "#broken",
+        "#336699",
+        "#cc4422"
+      ],
+      "result": {
+        "ground": "rgb(149, 92, 79)",
+        "groundDeep": "rgba(85, 79, 93, 1)",
+        "edge": "rgba(43, 57, 74, 1)",
+        "shape": "rgba(43, 51, 63, 1)",
+        "ghost": "rgb(42, 71, 102)",
+        "extrude": [
+          "rgb(148, 148, 149)",
+          "rgba(149, 120, 114, 1)",
+          "rgb(149, 92, 79)",
+          "rgb(42, 71, 102)"
+        ],
+        "scrap": "rgb(148, 148, 149)",
+        "wallTint": "rgb(148, 148, 149)"
+      }
+    }
+  ],
+  "albumCases": [
+    {
+      "label": "empty",
+      "colors": [],
+      "result": null
+    },
+    {
+      "label": "single",
+      "colors": [
+        "#d9483b"
+      ],
+      "result": null
+    },
+    {
+      "label": "pair-warm-cool",
+      "colors": [
+        "#d9483b",
+        "#2b6cb0"
+      ],
+      "result": {
+        "paper": "rgba(237, 231, 219, 1)",
+        "ink": "#141210",
+        "block": "rgba(37, 68, 99, 1)",
+        "blockDeep": "rgba(29, 46, 62, 1)",
+        "title": "rgba(236, 214, 201, 1)",
+        "extrude": [
+          "rgba(186, 178, 176, 1)",
+          "rgba(146, 148, 155, 1)",
+          "rgba(107, 119, 135, 1)",
+          "rgba(32, 53, 74, 1)"
+        ],
+        "accent": "#d9483b"
+      }
+    },
+    {
+      "label": "trio-editorial",
+      "colors": [
+        "#1d3557",
+        "#e63946",
+        "#f4a261"
+      ],
+      "result": {
+        "paper": "rgba(237, 231, 219, 1)",
+        "ink": "#141210",
+        "block": "rgba(83, 60, 40, 1)",
+        "blockDeep": "rgba(55, 41, 29, 1)",
+        "title": "rgba(240, 224, 205, 1)",
+        "extrude": [
+          "rgba(201, 183, 164, 1)",
+          "rgba(169, 150, 131, 1)",
+          "rgba(138, 117, 98, 1)",
+          "rgba(64, 47, 33, 1)"
+        ],
+        "accent": "#f4a261"
+      }
+    },
+    {
+      "label": "five-with-bright-accent",
+      "colors": [
+        "#1b2a4a",
+        "#2c3e6b",
+        "#415a77",
+        "#e07a5f",
+        "#f2cc8f"
+      ],
+      "result": {
+        "paper": "rgba(237, 231, 219, 1)",
+        "ink": "#141210",
+        "block": "rgba(52, 64, 92, 1)",
+        "blockDeep": "rgba(38, 43, 58, 1)",
+        "title": "rgba(237, 220, 205, 1)",
+        "extrude": [
+          "rgba(191, 181, 177, 1)",
+          "rgba(154, 150, 154, 1)",
+          "rgba(117, 119, 132, 1)",
+          "rgba(42, 50, 69, 1)"
+        ],
+        "accent": "#e07a5f"
+      }
+    },
+    {
+      "label": "grayscale",
+      "colors": [
+        "#222222",
+        "#777777",
+        "#cccccc"
+      ],
+      "result": {
+        "paper": "rgba(237, 231, 219, 1)",
+        "ink": "#141210",
+        "block": "rgba(64, 63, 62, 1)",
+        "blockDeep": "rgba(44, 43, 41, 1)",
+        "title": "rgba(236, 230, 218, 1)",
+        "extrude": [
+          "rgba(193, 188, 179, 1)",
+          "rgba(159, 155, 148, 1)",
+          "rgba(124, 121, 117, 1)",
+          "rgba(51, 50, 48, 1)"
+        ],
+        "accent": "rgb(210, 207, 203)"
+      }
+    },
+    {
+      "label": "all-dark",
+      "colors": [
+        "#050508",
+        "#0a0c12",
+        "#10141c"
+      ],
+      "result": {
+        "paper": "rgba(237, 231, 220, 1)",
+        "ink": "#141210",
+        "block": "rgba(62, 63, 69, 1)",
+        "blockDeep": "rgba(43, 43, 45, 1)",
+        "title": "rgba(212, 206, 196, 1)",
+        "extrude": [
+          "rgba(175, 170, 164, 1)",
+          "rgba(145, 142, 139, 1)",
+          "rgba(115, 113, 113, 1)",
+          "rgba(49, 50, 53, 1)"
+        ],
+        "accent": "#0a0c12"
+      }
+    },
+    {
+      "label": "all-bright",
+      "colors": [
+        "#fff8e7",
+        "#ffe5b4",
+        "#ffd1dc"
+      ],
+      "result": {
+        "paper": "rgba(237, 231, 218, 1)",
+        "ink": "#141210",
+        "block": "rgba(65, 63, 59, 1)",
+        "blockDeep": "rgba(45, 43, 40, 1)",
+        "title": "rgba(241, 233, 215, 1)",
+        "extrude": [
+          "rgba(197, 191, 176, 1)",
+          "rgba(162, 157, 145, 1)",
+          "rgba(127, 123, 114, 1)",
+          "rgba(52, 50, 46, 1)"
+        ],
+        "accent": "#ffe5b4"
+      }
+    },
+    {
+      "label": "with-broken",
+      "colors": [
+        "#broken",
+        "#336699",
+        "#cc4422"
+      ],
+      "result": {
+        "paper": "rgba(237, 231, 219, 1)",
+        "ink": "#141210",
+        "block": "rgba(64, 63, 63, 1)",
+        "blockDeep": "rgba(44, 43, 42, 1)",
+        "title": "rgba(235, 213, 198, 1)",
+        "extrude": [
+          "rgba(192, 176, 164, 1)",
+          "rgba(158, 146, 137, 1)",
+          "rgba(124, 116, 110, 1)",
+          "rgba(51, 50, 49, 1)"
+        ],
+        "accent": "#cc4422"
+      }
+    }
+  ]
+}

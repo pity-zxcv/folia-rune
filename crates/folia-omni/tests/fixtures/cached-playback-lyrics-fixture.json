@@ -1,0 +1,189 @@
+{
+  "missing": {
+    "value": null,
+    "events": [
+      "cache:get"
+    ]
+  },
+  "current": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "fresh",
+          "isChorus": true,
+          "chorusOrigin": "source"
+        }
+      ]
+    },
+    "events": [
+      "cache:get"
+    ]
+  },
+  "refreshFalse": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "old",
+          "isChorus": true
+        }
+      ]
+    },
+    "events": [
+      "cache:get"
+    ]
+  },
+  "onlineOverride": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "old",
+          "isChorus": true
+        }
+      ]
+    },
+    "events": [
+      "cache:get",
+      "state:load"
+    ]
+  },
+  "imported": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "old",
+          "isChorus": true
+        }
+      ]
+    },
+    "events": [
+      "cache:get",
+      "state:load"
+    ]
+  },
+  "success": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "fresh",
+          "isChorus": true,
+          "chorusOrigin": "source"
+        }
+      ],
+      "ensured": true
+    },
+    "events": [
+      "cache:get",
+      "state:load",
+      "omni:getLyrics",
+      "hints:ensure:object",
+      "cache:save:lyric_online:kugou:HASH"
+    ]
+  },
+  "failureRepeat": {
+    "first": {
+      "lines": [
+        {
+          "fullText": "old",
+          "isChorus": true
+        }
+      ]
+    },
+    "second": {
+      "lines": [
+        {
+          "fullText": "old",
+          "isChorus": true
+        }
+      ]
+    },
+    "events": [
+      "cache:get",
+      "state:load",
+      "omni:getLyrics",
+      "--repeat",
+      "cache:get",
+      "state:load"
+    ]
+  },
+  "emptyNull": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "old",
+          "isChorus": true
+        }
+      ]
+    },
+    "events": [
+      "cache:get",
+      "state:load",
+      "omni:getLyrics",
+      "hints:ensure:null"
+    ]
+  },
+  "emptyLines": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "old",
+          "isChorus": true
+        }
+      ]
+    },
+    "events": [
+      "cache:get",
+      "state:load",
+      "omni:getLyrics",
+      "hints:ensure:object"
+    ]
+  },
+  "concurrent": {
+    "first": {
+      "lines": [
+        {
+          "fullText": "fresh",
+          "isChorus": true,
+          "chorusOrigin": "source"
+        }
+      ],
+      "ensured": true
+    },
+    "second": {
+      "lines": [
+        {
+          "fullText": "fresh",
+          "isChorus": true,
+          "chorusOrigin": "source"
+        }
+      ],
+      "ensured": true
+    },
+    "events": [
+      "cache:get",
+      "cache:get",
+      "state:load",
+      "state:load",
+      "omni:getLyrics",
+      "hints:ensure:object",
+      "cache:save:lyric_online:kugou:HASH"
+    ]
+  },
+  "slowContinues": {
+    "timedOut": {
+      "lines": [
+        {
+          "fullText": "old",
+          "isChorus": true
+        }
+      ]
+    },
+    "events": [
+      "cache:get",
+      "state:load",
+      "omni:getLyrics",
+      "--late-resolve",
+      "hints:ensure:object",
+      "cache:save:lyric_online:kugou:HASH"
+    ]
+  }
+}

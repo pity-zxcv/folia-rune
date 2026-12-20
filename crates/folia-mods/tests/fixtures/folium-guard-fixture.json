@@ -1,0 +1,131 @@
+{
+  "rows": [
+    {
+      "label": "statsInitiallyNull",
+      "stats": null
+    },
+    {
+      "label": "callSuccess",
+      "result": "ok",
+      "stats": {
+        "calls": 1,
+        "totalMs": 12,
+        "longestMs": 12,
+        "failures": 0,
+        "listenerMs": 0,
+        "listenerSeconds": 0
+      }
+    },
+    {
+      "label": "callThrowSwallowed",
+      "result": null,
+      "stats": {
+        "calls": 2,
+        "totalMs": 19,
+        "longestMs": 12,
+        "failures": 1,
+        "listenerMs": 0,
+        "listenerSeconds": 0
+      }
+    },
+    {
+      "label": "timeThrowRethrown",
+      "rethrown": "hard",
+      "stats": {
+        "calls": 1,
+        "totalMs": 5,
+        "longestMs": 5,
+        "failures": 1,
+        "listenerMs": 0,
+        "listenerSeconds": 0
+      }
+    },
+    {
+      "label": "sourceMemberMarking",
+      "gated": 9,
+      "direct": 10,
+      "before": {
+        "calls": 1,
+        "totalMs": 3,
+        "longestMs": 3,
+        "failures": 0,
+        "listenerMs": 0,
+        "listenerSeconds": 0
+      },
+      "after": {
+        "calls": 1,
+        "totalMs": 3,
+        "longestMs": 3,
+        "failures": 0,
+        "listenerMs": 0,
+        "listenerSeconds": 0
+      }
+    },
+    {
+      "label": "sourceMemberFallback",
+      "fallback": "fallback",
+      "fallbackArgs": [
+        "a",
+        2
+      ],
+      "stats": {
+        "calls": 1,
+        "totalMs": 3,
+        "longestMs": 3,
+        "failures": 0,
+        "listenerMs": 0,
+        "listenerSeconds": 0
+      }
+    },
+    {
+      "label": "gatedCallbackSeconds",
+      "first": 6,
+      "second": 8,
+      "stats": {
+        "calls": 2,
+        "totalMs": 8,
+        "longestMs": 4,
+        "failures": 0,
+        "listenerMs": 8,
+        "listenerSeconds": 1
+      }
+    },
+    {
+      "label": "asyncRejectionCounted",
+      "rejected": true,
+      "stats": {
+        "calls": 1,
+        "totalMs": 0,
+        "longestMs": 0,
+        "failures": 1,
+        "listenerMs": 0,
+        "listenerSeconds": 0
+      }
+    },
+    {
+      "label": "uniqueChannelLifecycle",
+      "afterSubscribe": {
+        "attached": 2,
+        "attaches": []
+      },
+      "afterUnsub": [
+        "off1"
+      ],
+      "afterRelease": [
+        "off1"
+      ],
+      "stats": {
+        "calls": 0,
+        "totalMs": 0,
+        "longestMs": 0,
+        "failures": 0,
+        "listenerMs": 0,
+        "listenerSeconds": 0
+      }
+    },
+    {
+      "label": "nonUniqueChannel",
+      "attachCount": 2
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "rows": [
+    {
+      "label": "describe",
+      "out": {
+        "supported": true,
+        "backend": {
+          "name": "demo-music-api",
+          "version": "1.0.0"
+        }
+      }
+    },
+    {
+      "label": "describeUnsupported",
+      "out": {
+        "supported": false
+      }
+    },
+    {
+      "label": "readWithoutPermission",
+      "out": "permission-denied:platform.demo.read"
+    },
+    {
+      "label": "writeWithoutPermission",
+      "out": "permission-denied:platform.demo.write"
+    },
+    {
+      "label": "deniedEndpoint",
+      "out": "endpoint-denied"
+    },
+    {
+      "label": "unknownEndpoint",
+      "out": "endpoint-denied"
+    },
+    {
+      "label": "unsupportedPlatform",
+      "out": "unsupported"
+    },
+    {
+      "label": "invalid:arrayParams",
+      "out": "invalid-params: params must be a plain object"
+    },
+    {
+      "label": "invalid:badName",
+      "out": "invalid-params: \"cookie[a]\" is no parameter name (letters, digits and _)"
+    },
+    {
+      "label": "invalid:reserved",
+      "out": "invalid-params: \"proxy\" is set by the host"
+    },
+    {
+      "label": "invalid:nan",
+      "out": "invalid-params: \"n\" is not a JSON value"
+    },
+    {
+      "label": "invalid:date",
+      "out": "invalid-params: \"when\" is not a JSON value"
+    },
+    {
+      "label": "invalid:big",
+      "out": "invalid-params: params are over 16 KB as JSON"
+    },
+    {
+      "label": "rawcheck:walk",
+      "out": "invalid-params: id must be a number"
+    },
+    {
+      "label": "rawcheck:query",
+      "out": "invalid-params: id must be a number"
+    },
+    {
+      "label": "rawcheck:arrayId",
+      "out": "invalid-params: id must be a number"
+    },
+    {
+      "label": "rawcheck:negative",
+      "out": "invalid-params: id must be a number"
+    },
+    {
+      "label": "rawcheck:validString",
+      "out": "object"
+    },
+    {
+      "label": "selfNoSignin",
+      "out": "not-signed-in"
+    },
+    {
+      "label": "failure:authAnonymous",
+      "out": "not-signed-in"
+    },
+    {
+      "label": "failure:authSignedIn",
+      "out": "session-expired"
+    },
+    {
+      "label": "failure:http429",
+      "out": "rate-limited"
+    },
+    {
+      "label": "failure:vip",
+      "out": "vip-required"
+    },
+    {
+      "label": "failure:unsupported",
+      "out": "unsupported"
+    },
+    {
+      "label": "failure:ordinary",
+      "out": "network"
+    }
+  ]
+}

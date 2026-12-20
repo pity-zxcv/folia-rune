@@ -1,0 +1,137 @@
+{
+  "failures": [
+    [
+      {
+        "reached": null,
+        "missing": "unreadable",
+        "undecodable": false,
+        "refused": false
+      },
+      "unreadable"
+    ],
+    [
+      {
+        "reached": null,
+        "undecodable": true,
+        "refused": false
+      },
+      "decode"
+    ],
+    [
+      {
+        "reached": null,
+        "undecodable": false,
+        "refused": false
+      },
+      "gpu"
+    ],
+    [
+      {
+        "reached": 12,
+        "undecodable": true,
+        "refused": true
+      },
+      "player"
+    ],
+    [
+      {
+        "reached": 12,
+        "undecodable": true,
+        "refused": false
+      },
+      "gpu"
+    ]
+  ],
+  "final": [
+    [
+      "notCached",
+      false
+    ],
+    [
+      "unreadable",
+      false
+    ],
+    [
+      "preview",
+      true
+    ],
+    [
+      "decode",
+      true
+    ],
+    [
+      "gpu",
+      false
+    ],
+    [
+      "player",
+      false
+    ]
+  ],
+  "blocks": [
+    [
+      "no-window",
+      "noGpu",
+      "noGpu"
+    ],
+    [
+      "no-webgpu",
+      "noGpu",
+      "noGpu"
+    ],
+    [
+      "usable",
+      null,
+      null
+    ],
+    [
+      "too-slow",
+      "tooSlow",
+      "tooSlow"
+    ],
+    [
+      "not-usable",
+      "noGpu",
+      "noGpu"
+    ],
+    [
+      "no-model",
+      "noGpu",
+      "noGpu"
+    ]
+  ],
+  "routeBlocks": [
+    [
+      {
+        "automix": true,
+        "hifi": true,
+        "external": true
+      },
+      "automix"
+    ],
+    [
+      {
+        "automix": false,
+        "hifi": true,
+        "external": true
+      },
+      "hifi"
+    ],
+    [
+      {
+        "automix": false,
+        "hifi": false,
+        "external": true
+      },
+      "external"
+    ],
+    [
+      {
+        "automix": false,
+        "hifi": false,
+        "external": false
+      },
+      null
+    ]
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "methodsInitial": {
+    "value": [],
+    "error": null
+  },
+  "methodsResolved": {
+    "value": [
+      {
+        "id": "resolved",
+        "name": "Resolved"
+      }
+    ],
+    "error": null
+  },
+  "browserFlags": {
+    "confirms": {
+      "value": false,
+      "error": null
+    },
+    "opens": {
+      "value": false,
+      "error": null
+    }
+  },
+  "startUnsupported": {
+    "value": null,
+    "error": {
+      "name": "OnlineProviderError",
+      "message": "qr-login is not supported by af-p",
+      "code": "unsupported",
+      "providerId": "af-p"
+    }
+  },
+  "submitUnsupported": {
+    "value": null,
+    "error": {
+      "name": "OnlineProviderError",
+      "message": "form-login is not supported by af-p",
+      "code": "unsupported",
+      "providerId": "af-p"
+    }
+  },
+  "browserFlags2": {
+    "confirms": {
+      "value": false,
+      "error": null
+    },
+    "opens": {
+      "value": true,
+      "error": null
+    }
+  },
+  "start": {
+    "value": {
+      "key": "key1",
+      "imageUrl": "qrimage"
+    },
+    "error": null
+  },
+  "check": {
+    "value": {
+      "state": "waiting"
+    },
+    "error": null
+  },
+  "submit": {
+    "value": {
+      "submitted": "1"
+    },
+    "error": null
+  },
+  "diagnostics": {
+    "value": [
+      {
+        "text": "provider diagnostics unavailable: diag bad"
+      }
+    ],
+    "error": null
+  }
+}

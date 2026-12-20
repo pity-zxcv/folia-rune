@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "input": {
+        "label": "styleCapable",
+        "mode": "style",
+        "capability": true
+      },
+      "events": [
+        "style"
+      ],
+      "songs": [
+        {
+          "id": "styleSong"
+        }
+      ],
+      "selection": {
+        "style": {
+          "id": "s"
+        }
+      }
+    },
+    {
+      "input": {
+        "label": "styleUnsupported",
+        "mode": "style",
+        "capability": false
+      },
+      "events": [
+        "default"
+      ],
+      "songs": [
+        {
+          "id": "defaultSong"
+        }
+      ],
+      "selection": {
+        "style": {
+          "id": "old"
+        }
+      }
+    },
+    {
+      "input": {
+        "label": "defaultMode",
+        "mode": "default",
+        "capability": true
+      },
+      "events": [
+        "default"
+      ],
+      "songs": [
+        {
+          "id": "defaultSong"
+        }
+      ],
+      "selection": {
+        "style": {
+          "id": "old"
+        }
+      }
+    }
+  ]
+}

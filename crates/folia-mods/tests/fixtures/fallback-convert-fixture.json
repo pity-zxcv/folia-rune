@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "label": "hostSong",
+      "out": {
+        "id": "pub",
+        "name": "Song",
+        "artists": [
+          {
+            "id": "ar",
+            "name": "Artist",
+            "catalogRef": {
+              "providerId": "qq",
+              "kind": "artist",
+              "id": "ar"
+            }
+          }
+        ],
+        "album": {
+          "id": "al",
+          "name": "Album",
+          "coverUrl": "cover",
+          "catalogRef": {
+            "providerId": "qq",
+            "kind": "album",
+            "id": "al"
+          }
+        },
+        "durationMs": 1234,
+        "qqMid": "qid",
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq",
+          "mediaId": "m1",
+          "providerData": {
+            "x": 1,
+            "@lyricIds": {
+              "qq": "qid"
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "fallbackSong",
+      "out": {
+        "id": "m1",
+        "publicId": "pub",
+        "title": "Song",
+        "artists": [
+          {
+            "id": "ar",
+            "name": "Artist"
+          }
+        ],
+        "album": {
+          "id": "al",
+          "name": "Album",
+          "coverUrl": "cover"
+        },
+        "durationMs": 1234,
+        "coverUrl": "cover",
+        "lyricIds": {
+          "qq": "qid"
+        },
+        "data": {
+          "x": 1
+        }
+      }
+    },
+    {
+      "label": "nullLyrics",
+      "out": {
+        "lyrics": null,
+        "isPureMusic": false
+      }
+    },
+    {
+      "label": "pureMusic",
+      "out": {
+        "lyrics": null,
+        "mainText": null,
+        "wordByWordText": null,
+        "translationText": null,
+        "romanizationText": null,
+        "isPureMusic": true
+      }
+    }
+  ]
+}

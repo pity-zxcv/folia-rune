@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "input": {},
+      "electron": true,
+      "out": true
+    },
+    {
+      "input": {},
+      "electron": false,
+      "out": true
+    },
+    {
+      "input": {
+        "electronOnly": true
+      },
+      "electron": true,
+      "out": true
+    },
+    {
+      "input": {
+        "electronOnly": true
+      },
+      "electron": false,
+      "out": false
+    },
+    {
+      "input": {},
+      "electron": true,
+      "out": false
+    },
+    {
+      "input": {},
+      "electron": false,
+      "out": true
+    }
+  ],
+  "plain": {
+    "id": "row",
+    "labelKey": "label",
+    "group": {
+      "id": "g",
+      "titleKey": "gt"
+    },
+    "electronOnly": null,
+    "hasAvailable": false
+  },
+  "marked": {
+    "id": "row2",
+    "labelKey": "label2",
+    "group": {
+      "id": "g",
+      "titleKey": "gt"
+    },
+    "electronOnly": true,
+    "hasAvailable": false
+  }
+}

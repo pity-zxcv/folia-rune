@@ -1,0 +1,591 @@
+{
+  "bothEnds": {
+    "frameFade": null,
+    "frameEdge": [
+      {
+        "opacity": 0,
+        "offset": 0
+      },
+      {
+        "opacity": 0.9,
+        "offset": 0.16
+      },
+      {
+        "opacity": 0.9,
+        "offset": 0.6
+      },
+      {
+        "opacity": 0,
+        "offset": 1
+      }
+    ],
+    "coverRect": {
+      "x": 400,
+      "y": 80,
+      "width": 300,
+      "height": 300
+    },
+    "coverRadius": 16,
+    "frameRect": {
+      "x": 394,
+      "y": 74,
+      "width": 312,
+      "height": 356
+    },
+    "frameRadius": 20,
+    "shadeFade": null,
+    "leavingFade": [
+      {
+        "opacity": 1,
+        "offset": 0
+      },
+      {
+        "opacity": 1,
+        "offset": 0.2
+      },
+      {
+        "opacity": 0,
+        "offset": 0.7
+      },
+      {
+        "opacity": 0,
+        "offset": 1
+      }
+    ],
+    "arrivingFade": [
+      {
+        "opacity": 0,
+        "offset": 0
+      },
+      {
+        "opacity": 0,
+        "offset": 0.2
+      },
+      {
+        "opacity": 1,
+        "offset": 0.7
+      },
+      {
+        "opacity": 1,
+        "offset": 1
+      }
+    ],
+    "leavingFirst": {
+      "offset": 0,
+      "transform": "translate(100px, 372px) scale(0.8333)"
+    },
+    "leavingLast": {
+      "offset": 1,
+      "transform": "translate(400px, 392px) scale(1.0897)"
+    },
+    "arrivingFirst": {
+      "offset": 0,
+      "transform": "translate(100px, 372px) scale(0.6373)"
+    },
+    "arrivingLast": {
+      "offset": 1,
+      "transform": "translate(400px, 392px) scale(0.8333)"
+    },
+    "frameBoxFirst": {
+      "offset": 0,
+      "transform": "translate(-298px, 122px) scale(0.5385, 0.5899)"
+    },
+    "frameCornersFirst": {
+      "offset": 0,
+      "borderRadius": "29.7143px / 27.1238px"
+    }
+  },
+  "frameComes": {
+    "fade": [
+      {
+        "opacity": 0,
+        "offset": 0
+      },
+      {
+        "opacity": 1,
+        "offset": 0.4
+      },
+      {
+        "opacity": 1,
+        "offset": 1
+      }
+    ],
+    "edge": [
+      {
+        "opacity": 0,
+        "offset": 0
+      },
+      {
+        "opacity": 0,
+        "offset": 0.1
+      },
+      {
+        "opacity": 0.9,
+        "offset": 0.4
+      },
+      {
+        "opacity": 0.9,
+        "offset": 0.6
+      },
+      {
+        "opacity": 0,
+        "offset": 1
+      }
+    ],
+    "shadeFade": [
+      {
+        "opacity": 1,
+        "offset": 0
+      },
+      {
+        "opacity": 0,
+        "offset": 0.4
+      },
+      {
+        "opacity": 0,
+        "offset": 1
+      }
+    ],
+    "frameRect": {
+      "x": 294,
+      "y": 94,
+      "width": 252,
+      "height": 290
+    },
+    "frameBoxFirst": {
+      "offset": 0,
+      "transform": "translate(-244px, -34px) scale(0.4762, 0.4138)"
+    }
+  },
+  "frameGoes": {
+    "fade": [
+      {
+        "opacity": 1,
+        "offset": 0
+      },
+      {
+        "opacity": 1,
+        "offset": 0.6
+      },
+      {
+        "opacity": 0,
+        "offset": 1
+      }
+    ],
+    "edge": [
+      {
+        "opacity": 0,
+        "offset": 0
+      },
+      {
+        "opacity": 0.9,
+        "offset": 0.16
+      },
+      {
+        "opacity": 0.9,
+        "offset": 0.45
+      },
+      {
+        "opacity": 0,
+        "offset": 0.8
+      },
+      {
+        "opacity": 0,
+        "offset": 1
+      }
+    ],
+    "shadeFade": [
+      {
+        "opacity": 0,
+        "offset": 0
+      },
+      {
+        "opacity": 0,
+        "offset": 0.6
+      },
+      {
+        "opacity": 1,
+        "offset": 1
+      }
+    ],
+    "frameRect": {
+      "x": 300,
+      "y": 100,
+      "width": 240,
+      "height": 240
+    }
+  },
+  "carriedTitle": {
+    "leavingFirst": {
+      "offset": 0,
+      "transform": "translate(50px, 190px) scale(0.8333)"
+    },
+    "leavingLast": {
+      "offset": 1,
+      "transform": "translate(300px, 360px) scale(1.6667)"
+    },
+    "leavingFade": [
+      {
+        "opacity": 1,
+        "offset": 0
+      },
+      {
+        "opacity": 0,
+        "offset": 0.4
+      },
+      {
+        "opacity": 0,
+        "offset": 1
+      }
+    ],
+    "arriving": null
+  },
+  "carriedBack": {
+    "arrivingFirst": {
+      "offset": 0,
+      "transform": "translate(50px, 185px) scale(0.4167)"
+    },
+    "arrivingLast": {
+      "offset": 1,
+      "transform": "translate(300px, 350px) scale(0.8333)"
+    },
+    "arrivingFade": [
+      {
+        "opacity": 0,
+        "offset": 0
+      },
+      {
+        "opacity": 0,
+        "offset": 0.6
+      },
+      {
+        "opacity": 1,
+        "offset": 1
+      }
+    ],
+    "leaving": null
+  },
+  "scatter": [
+    {
+      "card": {
+        "x": 500,
+        "y": 400
+      },
+      "origin": {
+        "x": 500,
+        "y": 400
+      },
+      "reach": 200,
+      "farthest": 600,
+      "seed": 0.13,
+      "want": {
+        "x": 0,
+        "y": -200,
+        "rotate": -3.056,
+        "delay": 0
+      }
+    },
+    {
+      "card": {
+        "x": 700,
+        "y": 400
+      },
+      "origin": {
+        "x": 500,
+        "y": 400
+      },
+      "reach": 200,
+      "farthest": 600,
+      "seed": 0.77,
+      "want": {
+        "x": 200,
+        "y": 0,
+        "rotate": 2.224000000000001,
+        "delay": 23.333333333333332
+      }
+    },
+    {
+      "card": {
+        "x": 100,
+        "y": 900
+      },
+      "origin": {
+        "x": 500,
+        "y": 400
+      },
+      "reach": 260,
+      "farthest": 800,
+      "seed": 0.5,
+      "want": {
+        "x": -162.42071236415032,
+        "y": 203.0258904551879,
+        "rotate": 2.4000000000000004,
+        "delay": 56.027337077537425
+      }
+    },
+    {
+      "card": {
+        "x": 640,
+        "y": 120
+      },
+      "origin": {
+        "x": 500,
+        "y": 400
+      },
+      "reach": 260,
+      "farthest": 320,
+      "seed": 0.999,
+      "want": {
+        "x": 116.27553482998904,
+        "y": -232.55106965997808,
+        "rotate": 3.1888000000000005,
+        "delay": 68.47958181093107
+      }
+    }
+  ],
+  "scatterMs": 420,
+  "travel": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "want": 260
+    },
+    {
+      "viewport": {
+        "width": 500,
+        "height": 400
+      },
+      "want": 128
+    },
+    {
+      "viewport": {
+        "width": 4000,
+        "height": 3000
+      },
+      "want": 260
+    }
+  ],
+  "seedValues": [
+    0.918,
+    0.837,
+    0,
+    0.904,
+    0.749
+  ],
+  "flyIn": [
+    {
+      "card": {
+        "x": 0,
+        "y": 0
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "spacing": 200,
+      "reach": 240,
+      "seed": 0.3,
+      "want": {
+        "x": 0,
+        "y": -240,
+        "rotate": 0,
+        "delay": 0.052000000000000005
+      }
+    },
+    {
+      "card": {
+        "x": 800,
+        "y": 600
+      },
+      "origin": {
+        "x": 400,
+        "y": 300
+      },
+      "spacing": 200,
+      "reach": 240,
+      "seed": 0.9,
+      "want": {
+        "x": 192,
+        "y": 144,
+        "rotate": 0,
+        "delay": 0.10465342565597668
+      }
+    },
+    {
+      "card": {
+        "x": 410,
+        "y": 305
+      },
+      "origin": {
+        "x": 400,
+        "y": 300
+      },
+      "spacing": 180,
+      "reach": 200,
+      "seed": 0,
+      "want": {
+        "x": 178.88543819998318,
+        "y": 89.44271909999159,
+        "rotate": 0,
+        "delay": 0.04002001809104323
+      }
+    },
+    {
+      "card": {
+        "x": 100,
+        "y": 100
+      },
+      "origin": {
+        "x": 900,
+        "y": 700
+      },
+      "spacing": 220,
+      "reach": 260,
+      "seed": 1,
+      "want": {
+        "x": -208,
+        "y": -156,
+        "rotate": 0,
+        "delay": 0.16424911233141964
+      }
+    }
+  ],
+  "handoverKind": [
+    {
+      "standIn": {
+        "x": 100,
+        "y": 100,
+        "width": 200,
+        "height": 200
+      },
+      "hero": {
+        "x": 102,
+        "y": 101,
+        "width": 200,
+        "height": 200
+      },
+      "same": false,
+      "want": "turn"
+    },
+    {
+      "standIn": {
+        "x": 100,
+        "y": 100,
+        "width": 200,
+        "height": 200
+      },
+      "hero": {
+        "x": 140,
+        "y": 100,
+        "width": 200,
+        "height": 200
+      },
+      "same": false,
+      "want": "plain"
+    },
+    {
+      "standIn": {
+        "x": 100,
+        "y": 100,
+        "width": 200,
+        "height": 200
+      },
+      "hero": {
+        "x": 102,
+        "y": 101,
+        "width": 200,
+        "height": 200
+      },
+      "same": true,
+      "want": "plain"
+    },
+    {
+      "standIn": {
+        "x": 100,
+        "y": 100,
+        "width": 200,
+        "height": 200
+      },
+      "hero": null,
+      "same": false,
+      "want": "alone"
+    }
+  ],
+  "sameArtwork": [
+    {
+      "a": "https://i.ytimg.com/vi/abc123/hqdefault.jpg",
+      "b": "https://i.ytimg.com/vi/abc123/mqdefault.jpg",
+      "want": true
+    },
+    {
+      "a": "https://i9.ytimg.com/vi_webp/xyz789/default.webp",
+      "b": "https://i.ytimg.com/vi/xyz789/maxresdefault.jpg",
+      "want": true
+    },
+    {
+      "a": "https://lh3.googleusercontent.com/abc=w226-h226-l90-rj",
+      "b": "https://lh3.googleusercontent.com/abc=s576",
+      "want": true
+    },
+    {
+      "a": "https://p1.music.126.net/cover/xyz.jpg?param=300y300",
+      "b": "http://p2.music.126.net/cover/xyz.jpg?param=640y640",
+      "want": false
+    },
+    {
+      "a": "https://p1.music.126.net/cover/xyz.jpg?param=300y300",
+      "b": "https://p1.music.126.net/cover/other.jpg?param=300y300",
+      "want": false
+    }
+  ],
+  "titleAnchor": {
+    "x": 10,
+    "y": 20,
+    "size": 11.200000000000001
+  },
+  "titleAnchorCarried": {
+    "x": 220,
+    "y": -80,
+    "size": 22.400000000000002
+  },
+  "flightTurn": {
+    "leaving": [
+      {
+        "opacity": 1,
+        "offset": 0
+      },
+      {
+        "opacity": 1,
+        "offset": 0.2
+      },
+      {
+        "opacity": 0,
+        "offset": 0.7
+      },
+      {
+        "opacity": 0,
+        "offset": 1
+      }
+    ],
+    "arriving": [
+      {
+        "opacity": 0,
+        "offset": 0
+      },
+      {
+        "opacity": 0,
+        "offset": 0.2
+      },
+      {
+        "opacity": 1,
+        "offset": 0.7
+      },
+      {
+        "opacity": 1,
+        "offset": 1
+      }
+    ]
+  }
+}

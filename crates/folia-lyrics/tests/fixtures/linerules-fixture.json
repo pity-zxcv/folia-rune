@@ -1,0 +1,742 @@
+{
+  "constants": {
+    "presets": [
+      {
+        "id": "copyright",
+        "words": [
+          "版权所有",
+          "未经许可",
+          "未经授权",
+          "不得翻唱",
+          "禁止翻唱",
+          "侵权必究",
+          "all rights reserved",
+          "copyright",
+          "©",
+          "℗"
+        ]
+      },
+      {
+        "id": "lyricSource",
+        "words": [
+          "歌词贡献者",
+          "翻译贡献者",
+          "歌词来源",
+          "歌词来自",
+          "歌词提供",
+          "歌词制作",
+          "歌词校对",
+          "lrc by"
+        ]
+      }
+    ],
+    "legacyId": "legacy"
+  },
+  "ids": [
+    "rule-m2r1bz7k-1",
+    "rule-m2r1bz7k-2",
+    "rule-m2r1bz7k-3"
+  ],
+  "presetWords": [
+    {
+      "id": "copyright",
+      "out": [
+        "版权所有",
+        "未经许可",
+        "未经授权",
+        "不得翻唱",
+        "禁止翻唱",
+        "侵权必究",
+        "all rights reserved",
+        "copyright",
+        "©",
+        "℗"
+      ]
+    },
+    {
+      "id": "lyricSource",
+      "out": [
+        "歌词贡献者",
+        "翻译贡献者",
+        "歌词来源",
+        "歌词来自",
+        "歌词提供",
+        "歌词制作",
+        "歌词校对",
+        "lrc by"
+      ]
+    },
+    {
+      "id": "missing",
+      "out": null
+    },
+    {
+      "id": "",
+      "out": null
+    }
+  ],
+  "sees": [
+    {
+      "shape": "written",
+      "text": "ＯＰ：歌",
+      "out": "ＯＰ：歌"
+    },
+    {
+      "shape": "starts",
+      "text": "ＯＰ：歌",
+      "out": "OP:歌"
+    },
+    {
+      "shape": "written",
+      "text": "abc",
+      "out": "abc"
+    },
+    {
+      "shape": "starts",
+      "text": "abc",
+      "out": "abc"
+    },
+    {
+      "shape": "written",
+      "text": "ａｂｃ１２３！",
+      "out": "ａｂｃ１２３！"
+    },
+    {
+      "shape": "starts",
+      "text": "ａｂｃ１２３！",
+      "out": "abc123!"
+    }
+  ],
+  "words": [
+    {
+      "input": "",
+      "out": []
+    },
+    {
+      "input": "a\nb",
+      "out": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "input": " a \n\nb\na",
+      "out": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "input": "  x  ",
+      "out": [
+        "x"
+      ]
+    }
+  ],
+  "withWord": [
+    {
+      "text": "a\nb",
+      "word": "c",
+      "out": "a\nb\nc"
+    },
+    {
+      "text": "a\nb",
+      "word": " a ",
+      "out": "a\nb"
+    },
+    {
+      "text": "",
+      "word": " x ",
+      "out": "x"
+    }
+  ],
+  "suggests": [
+    {
+      "input": "",
+      "out": []
+    },
+    {
+      "input": " hello ",
+      "out": [
+        {
+          "shape": "whole",
+          "text": "hello"
+        },
+        {
+          "shape": "contains",
+          "text": "hello"
+        }
+      ]
+    },
+    {
+      "input": "Artist: Song",
+      "out": [
+        {
+          "shape": "starts",
+          "text": "Artist",
+          "colon": true
+        },
+        {
+          "shape": "whole",
+          "text": "Artist: Song"
+        },
+        {
+          "shape": "contains",
+          "text": "Artist"
+        }
+      ]
+    },
+    {
+      "input": "アーティスト：歌",
+      "out": [
+        {
+          "shape": "starts",
+          "text": "アーティスト",
+          "colon": true
+        },
+        {
+          "shape": "whole",
+          "text": "アーティスト：歌"
+        },
+        {
+          "shape": "contains",
+          "text": "アーティスト"
+        }
+      ]
+    },
+    {
+      "input": "hello world",
+      "out": [
+        {
+          "shape": "starts",
+          "text": "hello"
+        },
+        {
+          "shape": "whole",
+          "text": "hello world"
+        },
+        {
+          "shape": "contains",
+          "text": "hello"
+        }
+      ]
+    },
+    {
+      "input": "word: rest of line",
+      "out": [
+        {
+          "shape": "starts",
+          "text": "word",
+          "colon": true
+        },
+        {
+          "shape": "whole",
+          "text": "word: rest of line"
+        },
+        {
+          "shape": "contains",
+          "text": "word"
+        }
+      ]
+    },
+    {
+      "input": "longusername12345: x",
+      "out": [
+        {
+          "shape": "starts",
+          "text": "longusername12345:"
+        },
+        {
+          "shape": "whole",
+          "text": "longusername12345: x"
+        },
+        {
+          "shape": "contains",
+          "text": "longusername12345:"
+        }
+      ]
+    }
+  ],
+  "narrower": [
+    {
+      "input": {
+        "shape": "contains",
+        "text": "word:\nother:"
+      },
+      "out": {
+        "shape": "starts",
+        "text": "word\nother",
+        "colon": true
+      }
+    },
+    {
+      "input": {
+        "shape": "contains",
+        "text": "word\nother"
+      },
+      "out": {
+        "shape": "starts",
+        "text": "word\nother",
+        "colon": true
+      }
+    },
+    {
+      "input": {
+        "shape": "starts",
+        "text": "word\nother"
+      },
+      "out": {
+        "shape": "starts",
+        "text": "word\nother",
+        "colon": true
+      }
+    },
+    {
+      "input": {
+        "shape": "starts",
+        "text": "word:\nother",
+        "colon": true
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "shape": "whole",
+        "text": "word"
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "shape": "written",
+        "text": "abc"
+      },
+      "out": null
+    }
+  ],
+  "legacyExample": [
+    {
+      "input": "^(?=.*[：:（）()])(?=.*(?:词|曲|制作|发行)).*$",
+      "out": true
+    },
+    {
+      "input": " x ",
+      "out": false
+    },
+    {
+      "input": "abc",
+      "out": false
+    }
+  ],
+  "read": [
+    {
+      "input": {
+        "rules": null,
+        "pattern": null,
+        "enabled": null
+      },
+      "out": []
+    },
+    {
+      "input": {
+        "rules": "bad-json",
+        "pattern": " abc ",
+        "enabled": "true"
+      },
+      "out": [
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "abc"
+        }
+      ]
+    },
+    {
+      "input": {
+        "rules": "{}",
+        "pattern": "abc",
+        "enabled": "false"
+      },
+      "out": [
+        {
+          "id": "legacy",
+          "on": false,
+          "shape": "written",
+          "text": "abc"
+        }
+      ]
+    },
+    {
+      "input": {
+        "rules": "[{\"id\":\"a\",\"on\":true,\"shape\":\"starts\",\"text\":\"OP\\nED\",\"colon\":true,\"edgesOnly\":true,\"future\":\"keep\"},{\"id\":\"bad\",\"shape\":\"starts\",\"text\":\"missing?\",\"unknown\":1},{\"id\":\"c\",\"on\":false,\"shape\":\"contains\",\"text\":\"z\"}]",
+        "pattern": "old",
+        "enabled": "false"
+      },
+      "out": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "bad",
+          "on": true,
+          "shape": "starts",
+          "text": "missing?"
+        },
+        {
+          "id": "c",
+          "on": false,
+          "shape": "contains",
+          "text": "z"
+        }
+      ]
+    },
+    {
+      "input": {
+        "rules": "[]",
+        "pattern": "abc",
+        "enabled": "true"
+      },
+      "out": []
+    }
+  ],
+  "stored": [
+    {
+      "input": {
+        "rules": null,
+        "pattern": null,
+        "enabled": null
+      },
+      "rules": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "^abc$"
+        },
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        }
+      ],
+      "out": "[{\"id\":\"a\",\"on\":true,\"shape\":\"starts\",\"text\":\"OP\\nED\",\"colon\":true,\"edgesOnly\":true},{\"id\":\"b\",\"on\":false,\"shape\":\"contains\",\"text\":\"x\\nx\\ny\"},{\"id\":\"legacy\",\"on\":true,\"shape\":\"written\",\"text\":\"^abc$\"},{\"id\":\"p\",\"on\":true,\"shape\":\"preset\",\"text\":\"copyright\"}]"
+    },
+    {
+      "input": {
+        "rules": "bad-json",
+        "pattern": " abc ",
+        "enabled": "true"
+      },
+      "rules": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "^abc$"
+        },
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        }
+      ],
+      "out": "[{\"id\":\"a\",\"on\":true,\"shape\":\"starts\",\"text\":\"OP\\nED\",\"colon\":true,\"edgesOnly\":true},{\"id\":\"b\",\"on\":false,\"shape\":\"contains\",\"text\":\"x\\nx\\ny\"},{\"id\":\"legacy\",\"on\":true,\"shape\":\"written\",\"text\":\"^abc$\"},{\"id\":\"p\",\"on\":true,\"shape\":\"preset\",\"text\":\"copyright\"}]"
+    },
+    {
+      "input": {
+        "rules": "{}",
+        "pattern": "abc",
+        "enabled": "false"
+      },
+      "rules": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "^abc$"
+        },
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        }
+      ],
+      "out": "[{\"id\":\"a\",\"on\":true,\"shape\":\"starts\",\"text\":\"OP\\nED\",\"colon\":true,\"edgesOnly\":true},{\"id\":\"b\",\"on\":false,\"shape\":\"contains\",\"text\":\"x\\nx\\ny\"},{\"id\":\"legacy\",\"on\":true,\"shape\":\"written\",\"text\":\"^abc$\"},{\"id\":\"p\",\"on\":true,\"shape\":\"preset\",\"text\":\"copyright\"}]"
+    },
+    {
+      "input": {
+        "rules": "[{\"id\":\"a\",\"on\":true,\"shape\":\"starts\",\"text\":\"OP\\nED\",\"colon\":true,\"edgesOnly\":true,\"future\":\"keep\"},{\"id\":\"bad\",\"shape\":\"starts\",\"text\":\"missing?\",\"unknown\":1},{\"id\":\"c\",\"on\":false,\"shape\":\"contains\",\"text\":\"z\"}]",
+        "pattern": "old",
+        "enabled": "false"
+      },
+      "rules": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "^abc$"
+        },
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        }
+      ],
+      "out": "[{\"id\":\"a\",\"on\":true,\"shape\":\"starts\",\"text\":\"OP\\nED\",\"colon\":true,\"edgesOnly\":true,\"future\":\"keep\"},{\"id\":\"b\",\"on\":false,\"shape\":\"contains\",\"text\":\"x\\nx\\ny\"},{\"id\":\"legacy\",\"on\":true,\"shape\":\"written\",\"text\":\"^abc$\"},{\"id\":\"p\",\"on\":true,\"shape\":\"preset\",\"text\":\"copyright\"}]"
+    },
+    {
+      "input": {
+        "rules": "[]",
+        "pattern": "abc",
+        "enabled": "true"
+      },
+      "rules": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "^abc$"
+        },
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        }
+      ],
+      "out": "[{\"id\":\"a\",\"on\":true,\"shape\":\"starts\",\"text\":\"OP\\nED\",\"colon\":true,\"edgesOnly\":true},{\"id\":\"b\",\"on\":false,\"shape\":\"contains\",\"text\":\"x\\nx\\ny\"},{\"id\":\"legacy\",\"on\":true,\"shape\":\"written\",\"text\":\"^abc$\"},{\"id\":\"p\",\"on\":true,\"shape\":\"preset\",\"text\":\"copyright\"}]"
+    }
+  ],
+  "keys": [
+    {
+      "input": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "^abc$"
+        },
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        }
+      ],
+      "out": "[\"[false,\\\"contains\\\",[\\\"x\\\",\\\"y\\\"],false,false]\",\"[true,\\\"preset\\\",\\\"copyright\\\",false,false]\",\"[true,\\\"starts\\\",[\\\"ED\\\",\\\"OP\\\"],true,true]\",\"[true,\\\"written\\\",\\\"^abc$\\\",false,false]\"]"
+    },
+    {
+      "input": [
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        },
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "^abc$"
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        }
+      ],
+      "out": "[\"[false,\\\"contains\\\",[\\\"x\\\",\\\"y\\\"],false,false]\",\"[true,\\\"preset\\\",\\\"copyright\\\",false,false]\",\"[true,\\\"starts\\\",[\\\"ED\\\",\\\"OP\\\"],true,true]\",\"[true,\\\"written\\\",\\\"^abc$\\\",false,false]\"]"
+    },
+    {
+      "input": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "ED\nOP",
+          "colon": true,
+          "edgesOnly": true
+        }
+      ],
+      "out": "[\"[true,\\\"starts\\\",[\\\"ED\\\",\\\"OP\\\"],true,true]\"]"
+    }
+  ],
+  "legacySettings": [
+    {
+      "input": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "legacy",
+          "on": true,
+          "shape": "written",
+          "text": "^abc$"
+        },
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        }
+      ],
+      "out": {
+        "pattern": "^abc$",
+        "enabled": true
+      }
+    },
+    {
+      "input": [
+        {
+          "id": "a",
+          "on": true,
+          "shape": "starts",
+          "text": "OP\nED",
+          "colon": true,
+          "edgesOnly": true
+        },
+        {
+          "id": "b",
+          "on": false,
+          "shape": "contains",
+          "text": "x\nx\ny"
+        },
+        {
+          "id": "p",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        }
+      ],
+      "out": null
+    },
+    {
+      "input": [
+        {
+          "id": "legacy",
+          "on": false,
+          "shape": "written",
+          "text": "  abc  "
+        }
+      ],
+      "out": {
+        "pattern": "abc",
+        "enabled": false
+      }
+    }
+  ]
+}

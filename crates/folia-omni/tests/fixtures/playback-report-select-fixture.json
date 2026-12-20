@@ -1,0 +1,20 @@
+{
+  "ids": [
+    "a",
+    "d"
+  ],
+  "offered": true,
+  "readyNoSong": true,
+  "readySongA": true,
+  "readySongD": false,
+  "readySongC": false,
+  "readyLocal": false,
+  "settingProvider": "a",
+  "settingProviderD": "d",
+  "readySongASignedOut": false,
+  "settingProviderAnonymous": "a",
+  "readyAnonymous": false,
+  "emptyIds": [],
+  "emptyOffered": false,
+  "emptySetting": null
+}

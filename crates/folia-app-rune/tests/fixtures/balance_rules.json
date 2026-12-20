@@ -1,0 +1,222 @@
+{
+  "choose": [
+    {
+      "reading": "file",
+      "gainDb": 6,
+      "effectiveGainDb": 4.520599913279624,
+      "estimated": false
+    },
+    {
+      "reading": "played",
+      "gainDb": -4,
+      "effectiveGainDb": -4,
+      "estimated": false
+    },
+    {
+      "reading": "profile",
+      "gainDb": 16,
+      "effectiveGainDb": 6,
+      "estimated": false
+    },
+    {
+      "reading": "played",
+      "gainDb": -4,
+      "effectiveGainDb": -4,
+      "estimated": false
+    },
+    {
+      "reading": "tag",
+      "gainDb": -2,
+      "effectiveGainDb": -2,
+      "estimated": false
+    },
+    {
+      "reading": "tag",
+      "gainDb": 7,
+      "effectiveGainDb": 0,
+      "estimated": false
+    },
+    {
+      "reading": "head",
+      "gainDb": -6,
+      "effectiveGainDb": -6,
+      "estimated": true
+    },
+    {
+      "reading": "platform",
+      "gainDb": -2,
+      "effectiveGainDb": -2,
+      "estimated": true
+    },
+    {
+      "reading": "live",
+      "gainDb": -2,
+      "effectiveGainDb": -2,
+      "estimated": true
+    },
+    {
+      "reading": "typical",
+      "gainDb": -4.5,
+      "effectiveGainDb": -4.5,
+      "estimated": true
+    },
+    {
+      "reading": "typical",
+      "gainDb": -5,
+      "effectiveGainDb": -5,
+      "estimated": true
+    },
+    {
+      "reading": "file",
+      "gainDb": 6,
+      "effectiveGainDb": 0,
+      "estimated": false
+    },
+    {
+      "reading": "file",
+      "gainDb": 26,
+      "effectiveGainDb": 6,
+      "estimated": false
+    }
+  ],
+  "typical": [
+    -5,
+    -3,
+    -4,
+    -4,
+    -5,
+    -14.5,
+    -4
+  ],
+  "moves": [
+    {
+      "name": "same",
+      "result": null
+    },
+    {
+      "name": "before-start",
+      "result": "set"
+    },
+    {
+      "name": "early-up",
+      "result": {
+        "rampSec": 2
+      }
+    },
+    {
+      "name": "early-down",
+      "result": {
+        "rampSec": 2
+      }
+    },
+    {
+      "name": "early-blend",
+      "result": "hold"
+    },
+    {
+      "name": "late-small-cut",
+      "result": null
+    },
+    {
+      "name": "late-big-cut",
+      "result": {
+        "rampSec": 5
+      }
+    },
+    {
+      "name": "late-lift",
+      "result": null
+    },
+    {
+      "name": "late-blend",
+      "result": "hold"
+    },
+    {
+      "name": "after-late",
+      "result": null
+    },
+    {
+      "name": "already-moved",
+      "result": null
+    }
+  ],
+  "whole": [
+    {
+      "name": "whole",
+      "result": null
+    },
+    {
+      "name": "seek-broken",
+      "result": "seek"
+    },
+    {
+      "name": "gap-broken",
+      "result": "gap"
+    },
+    {
+      "name": "clip",
+      "result": "not the whole song (radio edit)"
+    },
+    {
+      "name": "length-unknown",
+      "result": "length unknown"
+    },
+    {
+      "name": "late-start",
+      "result": "started at 30.0s"
+    },
+    {
+      "name": "leadin-start",
+      "result": null
+    },
+    {
+      "name": "stopped-early",
+      "result": "stopped at 190.0s"
+    },
+    {
+      "name": "silence",
+      "result": "silence"
+    },
+    {
+      "name": "edge-miss",
+      "result": null
+    }
+  ],
+  "lift": [
+    {
+      "gain": 5,
+      "peak": 0.5,
+      "result": 4.520599913279624
+    },
+    {
+      "gain": 8,
+      "peak": 0.5,
+      "result": 4.520599913279624
+    },
+    {
+      "gain": 5,
+      "peak": 0.9,
+      "result": 0
+    },
+    {
+      "gain": -2,
+      "peak": 0.5,
+      "result": -2
+    },
+    {
+      "gain": 5,
+      "peak": null,
+      "result": 0
+    },
+    {
+      "gain": 5,
+      "peak": 0,
+      "result": 0
+    },
+    {
+      "gain": 3,
+      "peak": 0.01,
+      "result": 3
+    }
+  ]
+}

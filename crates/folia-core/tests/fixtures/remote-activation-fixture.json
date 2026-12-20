@@ -1,0 +1,14 @@
+[
+  {
+    "type": "remote-action",
+    "epoch": 7,
+    "handle": "h1",
+    "trackKey": "track-a"
+  },
+  {
+    "type": "remote-action",
+    "epoch": 0,
+    "handle": "",
+    "trackKey": null
+  }
+]

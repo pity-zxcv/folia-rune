@@ -1,0 +1,417 @@
+{
+  "rows": [
+    {
+      "label": "filter:",
+      "out": [
+        "qq",
+        "ne",
+        "sp"
+      ]
+    },
+    {
+      "label": "filter: qq ",
+      "out": [
+        "qq"
+      ]
+    },
+    {
+      "label": "filter:net",
+      "out": [
+        "ne"
+      ]
+    },
+    {
+      "label": "filter:music",
+      "out": [
+        "qq"
+      ]
+    },
+    {
+      "label": "filter:zzz",
+      "out": []
+    },
+    {
+      "label": "lead:off",
+      "out": null
+    },
+    {
+      "label": "lead:signed-in",
+      "out": "account"
+    },
+    {
+      "label": "lead:accountless",
+      "out": "accountless"
+    },
+    {
+      "label": "lead:ran-out",
+      "out": "sign-in"
+    },
+    {
+      "label": "lead:signed-out",
+      "out": "sign-in"
+    },
+    {
+      "label": "lead:checking",
+      "out": "sign-in"
+    },
+    {
+      "label": "account:signed-in/true",
+      "out": "user"
+    },
+    {
+      "label": "account:signed-in/false",
+      "out": "nameless"
+    },
+    {
+      "label": "account:signed-out/true",
+      "out": "gone"
+    },
+    {
+      "label": "account:null/true",
+      "out": "gone"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": null,
+        "phase": null,
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "none"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "account",
+        "phase": null,
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "account"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "accountless",
+        "phase": null,
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "accountless"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": null,
+        "inBrowser": false,
+        "failed": true,
+        "providerId": "qq"
+      },
+      "out": "failed"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": null,
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "fnmusic"
+      },
+      "out": "form"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": "choosing-method",
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "methods"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": "ready",
+        "inBrowser": true,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "browser-ready"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": "waiting",
+        "inBrowser": true,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "browser"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": "waiting",
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "code"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": "scanned",
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "scanned"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": "confirmed",
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "reading"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": "checking",
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq"
+      },
+      "out": "checking"
+    },
+    {
+      "label": "scene",
+      "input": {
+        "lead": "sign-in",
+        "phase": "checking",
+        "inBrowser": false,
+        "failed": false,
+        "providerId": "qq",
+        "setup": true
+      },
+      "out": "setup"
+    },
+    {
+      "label": "headline:none/false",
+      "out": "login.choosePlatform"
+    },
+    {
+      "label": "headline:none/true",
+      "out": "login.choosePlatform"
+    },
+    {
+      "label": "headline:account/false",
+      "out": "name"
+    },
+    {
+      "label": "headline:account/true",
+      "out": "name"
+    },
+    {
+      "label": "headline:accountless/false",
+      "out": "name"
+    },
+    {
+      "label": "headline:accountless/true",
+      "out": "name"
+    },
+    {
+      "label": "headline:methods/false",
+      "out": "home.loginMethodTitle"
+    },
+    {
+      "label": "headline:methods/true",
+      "out": "home.loginMethodTitle"
+    },
+    {
+      "label": "headline:preparing/false",
+      "out": "title"
+    },
+    {
+      "label": "headline:preparing/true",
+      "out": "home.loginBrowserLoading"
+    },
+    {
+      "label": "headline:browser/false",
+      "out": "home.loginCodeWaiting"
+    },
+    {
+      "label": "headline:browser/true",
+      "out": "home.loginCodeWaiting"
+    },
+    {
+      "label": "headline:scanned/false",
+      "out": "home.qrScanned"
+    },
+    {
+      "label": "headline:scanned/true",
+      "out": "home.qrScanned"
+    },
+    {
+      "label": "headline:reading/false",
+      "out": "login.readingAccount"
+    },
+    {
+      "label": "headline:reading/true",
+      "out": "login.readingAccount"
+    },
+    {
+      "label": "headline:checking/false",
+      "out": "login.checkingAccount"
+    },
+    {
+      "label": "headline:checking/true",
+      "out": "login.checkingAccount"
+    },
+    {
+      "label": "headline:failed/false",
+      "out": "case"
+    },
+    {
+      "label": "headline:failed/true",
+      "out": "case"
+    },
+    {
+      "label": "headline:form/false",
+      "out": "title"
+    },
+    {
+      "label": "headline:form/true",
+      "out": "title"
+    },
+    {
+      "label": "headline:code/false",
+      "out": "title"
+    },
+    {
+      "label": "headline:code/true",
+      "out": "title"
+    },
+    {
+      "label": "noteCustom",
+      "out": "custom.note"
+    },
+    {
+      "label": "noteDefault",
+      "out": "login.noteCheckNetwork"
+    },
+    {
+      "label": "noteNone"
+    },
+    {
+      "label": "quoteMessage",
+      "out": {
+        "text": "msg",
+        "code": "E"
+      }
+    },
+    {
+      "label": "quoteCode",
+      "out": {
+        "text": "E"
+      }
+    },
+    {
+      "label": "quoteService",
+      "out": {
+        "text": "svc err"
+      }
+    },
+    {
+      "label": "quoteNone"
+    },
+    {
+      "label": "steps:preparing/false/false",
+      "out": {
+        "marks": [
+          "code",
+          "phone",
+          "account"
+        ],
+        "current": 0
+      }
+    },
+    {
+      "label": "steps:scanned/false/false",
+      "out": {
+        "marks": [
+          "code",
+          "phone",
+          "account"
+        ],
+        "current": 1
+      }
+    },
+    {
+      "label": "steps:reading/false/false",
+      "out": {
+        "marks": [
+          "code",
+          "phone",
+          "account"
+        ],
+        "current": 2
+      }
+    },
+    {
+      "label": "steps:checking/false/true",
+      "out": {
+        "marks": [
+          "code",
+          "phone",
+          "account",
+          "check"
+        ],
+        "current": 3
+      }
+    },
+    {
+      "label": "steps:browser/true/false",
+      "out": {
+        "marks": [
+          "browser",
+          "account"
+        ],
+        "current": 0
+      }
+    },
+    {
+      "label": "steps:reading/true/true",
+      "out": {
+        "marks": [
+          "browser",
+          "account",
+          "check"
+        ],
+        "current": 1
+      }
+    },
+    {
+      "label": "steps:none/false/false",
+      "out": null
+    }
+  ]
+}

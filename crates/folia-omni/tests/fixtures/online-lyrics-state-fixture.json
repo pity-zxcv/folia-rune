@@ -1,0 +1,238 @@
+{
+  "resolve": [
+    [
+      "missing",
+      {
+        "lines": [
+          {
+            "fullText": "fallback"
+          }
+        ]
+      }
+    ],
+    [
+      "undefined",
+      {
+        "lines": [
+          {
+            "fullText": "fallback"
+          }
+        ]
+      }
+    ],
+    [
+      "empty",
+      {
+        "lines": [
+          {
+            "fullText": "fallback"
+          }
+        ]
+      }
+    ],
+    [
+      "online-override",
+      {
+        "lines": [
+          {
+            "fullText": "online"
+          }
+        ]
+      }
+    ],
+    [
+      "online-null-override",
+      null
+    ],
+    [
+      "online-no-override",
+      {
+        "lines": [
+          {
+            "fullText": "fallback"
+          }
+        ]
+      }
+    ],
+    [
+      "imported",
+      {
+        "lines": [
+          {
+            "fullText": "imported"
+          }
+        ]
+      }
+    ],
+    [
+      "imported-null",
+      {
+        "lines": [
+          {
+            "fullText": "online"
+          }
+        ]
+      }
+    ]
+  ],
+  "resolveNoFallback": [
+    [
+      "missing",
+      null
+    ],
+    [
+      "undefined",
+      null
+    ],
+    [
+      "empty",
+      null
+    ],
+    [
+      "online-override",
+      {
+        "lines": [
+          {
+            "fullText": "online"
+          }
+        ]
+      }
+    ],
+    [
+      "online-null-override",
+      null
+    ],
+    [
+      "online-no-override",
+      null
+    ],
+    [
+      "imported",
+      {
+        "lines": [
+          {
+            "fullText": "imported"
+          }
+        ]
+      }
+    ],
+    [
+      "imported-null",
+      {
+        "lines": [
+          {
+            "fullText": "online"
+          }
+        ]
+      }
+    ]
+  ],
+  "labels": [
+    [
+      "missing",
+      "online"
+    ],
+    [
+      "undefined",
+      "online"
+    ],
+    [
+      "empty",
+      "online"
+    ],
+    [
+      "online-override",
+      "online"
+    ],
+    [
+      "online-null-override",
+      "online"
+    ],
+    [
+      "online-no-override",
+      "online"
+    ],
+    [
+      "imported",
+      "imported"
+    ],
+    [
+      "imported-null",
+      "imported"
+    ]
+  ],
+  "pure": [
+    [
+      "online-true",
+      true
+    ],
+    [
+      "online-false",
+      false
+    ],
+    [
+      "imported-true",
+      true
+    ],
+    [
+      "online-missing",
+      true
+    ],
+    [
+      "online-missing-real",
+      false
+    ],
+    [
+      "missing",
+      true
+    ]
+  ],
+  "mark": [
+    [
+      "missing",
+      {
+        "lyricsSource": "online",
+        "hasOnlineOverride": true,
+        "onlineOverrideLyrics": null,
+        "matchedIsPureMusic": true
+      }
+    ],
+    [
+      "empty",
+      {
+        "lyricsSource": "online",
+        "hasOnlineOverride": true,
+        "onlineOverrideLyrics": null,
+        "matchedIsPureMusic": true
+      }
+    ],
+    [
+      "imported",
+      {
+        "lyricsSource": "imported",
+        "importedLyrics": {
+          "lines": [
+            {
+              "fullText": "imported"
+            }
+          ]
+        },
+        "importedLyricsName": "mine.lrc",
+        "extra": 1,
+        "hasOnlineOverride": true,
+        "onlineOverrideLyrics": null,
+        "matchedIsPureMusic": true
+      }
+    ],
+    [
+      "online-existing",
+      {
+        "lyricsSource": "online",
+        "onlineOverrideLyrics": null,
+        "matchedSongId": "x",
+        "hasOnlineOverride": true,
+        "matchedIsPureMusic": true
+      }
+    ]
+  ]
+}

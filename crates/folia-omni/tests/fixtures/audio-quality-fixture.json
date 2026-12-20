@@ -1,0 +1,67 @@
+{
+  "unlisted": {
+    "levels": [
+      "standard",
+      "high",
+      "lossless",
+      "hires"
+    ],
+    "ultra": "high",
+    "lossless": "lossless",
+    "standard": "standard"
+  },
+  "listed": {
+    "levels": [
+      "standard",
+      "hires"
+    ],
+    "ultra": "standard",
+    "lossless": "standard",
+    "hires": "hires"
+  },
+  "first": {
+    "source": {
+      "url": "https://aq-listed/x?q=standard",
+      "fetchedAt": 1,
+      "quality": "standard",
+      "preview": true,
+      "clipStartMs": 123
+    },
+    "level": "standard",
+    "preview": true,
+    "clip": 123,
+    "version": 1
+  },
+  "second": {
+    "source": {
+      "url": "https://aq-listed/x?q=hires",
+      "fetchedAt": 1,
+      "quality": "hires",
+      "preview": false,
+      "clipStartMs": 0
+    },
+    "level": "hires",
+    "preview": false,
+    "clip": 0,
+    "version": 2
+  },
+  "unlistedMeta": {
+    "source": {
+      "url": "https://aq-unlisted/x?q=high",
+      "fetchedAt": 1,
+      "quality": "standard"
+    },
+    "level": "high",
+    "preview": false,
+    "clip": 0
+  },
+  "unknown": {
+    "level": null,
+    "preview": false,
+    "clip": 0
+  },
+  "notice": {
+    "missing": null,
+    "preview": "status.songPreviewOnly"
+  }
+}

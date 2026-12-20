@@ -1,0 +1,62 @@
+[
+  {
+    "rule": {
+      "shape": "written",
+      "text": "abc"
+    },
+    "expression": "abc",
+    "states": [
+      "checking",
+      "ok",
+      "slow"
+    ]
+  },
+  {
+    "rule": {
+      "shape": "written",
+      "text": "  abc  "
+    },
+    "expression": "abc",
+    "states": [
+      "checking",
+      "ok",
+      "slow"
+    ]
+  },
+  {
+    "rule": {
+      "shape": "written",
+      "text": " "
+    },
+    "expression": null,
+    "states": [
+      "ok",
+      "ok",
+      "ok"
+    ]
+  },
+  {
+    "rule": {
+      "shape": "contains",
+      "text": "abc"
+    },
+    "expression": null,
+    "states": [
+      "ok",
+      "ok",
+      "ok"
+    ]
+  },
+  {
+    "rule": {
+      "shape": "written",
+      "text": "["
+    },
+    "expression": null,
+    "states": [
+      "ok",
+      "ok",
+      "ok"
+    ]
+  }
+]

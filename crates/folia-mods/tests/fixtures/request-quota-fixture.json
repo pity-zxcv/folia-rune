@@ -1,0 +1,41 @@
+{
+  "modMinute": {
+    "accepted": 120,
+    "rate": {
+      "message": "rate-limited",
+      "code": "rate-limited",
+      "quota": true
+    }
+  },
+  "sourceMinute": {
+    "accepted": 240,
+    "rate": {
+      "message": "rate-limited",
+      "code": "rate-limited",
+      "quota": true
+    }
+  },
+  "beforeRelease": [
+    "q0",
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7"
+  ],
+  "afterRelease": [
+    "q0",
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7",
+    "q8"
+  ],
+  "modOriginStarted": 20,
+  "ownedStarted": 130
+}

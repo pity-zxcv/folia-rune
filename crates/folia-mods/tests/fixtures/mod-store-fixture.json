@@ -1,0 +1,121 @@
+{
+  "rowId": "mod:abc",
+  "logs": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "refreshKept": "keep",
+  "refreshDropped": null,
+  "toggle": [
+    {
+      "label": "okEmpty",
+      "mods": []
+    },
+    {
+      "label": "failedNonempty",
+      "mods": [
+        "replacement"
+      ]
+    },
+    {
+      "label": "failedEmpty",
+      "mods": [
+        "m"
+      ]
+    }
+  ],
+  "readme": [
+    {
+      "label": "success",
+      "value": {
+        "text": "hello",
+        "error": null
+      },
+      "calls": 1
+    },
+    {
+      "label": "successAgain",
+      "value": {
+        "text": "hello",
+        "error": null
+      },
+      "calls": 1
+    },
+    {
+      "label": "failure",
+      "value": {
+        "text": null,
+        "error": "bad"
+      },
+      "calls": 2
+    },
+    {
+      "label": "failureRetried",
+      "value": {
+        "text": "retry",
+        "error": null
+      },
+      "calls": 3
+    },
+    {
+      "label": "pendingSkipped",
+      "value": {
+        "text": null,
+        "error": null
+      },
+      "calls": 3
+    }
+  ],
+  "query": [
+    "needle",
+    null
+  ]
+}

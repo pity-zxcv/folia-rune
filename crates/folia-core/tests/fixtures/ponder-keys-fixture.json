@@ -1,0 +1,243 @@
+[
+  [
+    "ctrl-escape-ignored",
+    {
+      "prevented": false,
+      "stopped": false
+    },
+    [],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    false
+  ],
+  [
+    "tab-ignored",
+    {
+      "prevented": false,
+      "stopped": false
+    },
+    [],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    false
+  ],
+  [
+    "escape",
+    {
+      "prevented": true,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ],
+      [
+        "close"
+      ]
+    ],
+    null,
+    false
+  ],
+  [
+    "arrow-left",
+    {
+      "prevented": true,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ],
+      [
+        "seekPrev"
+      ],
+      [
+        "paused",
+        true
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    true
+  ],
+  [
+    "arrow-right",
+    {
+      "prevented": true,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ],
+      [
+        "seekNext"
+      ],
+      [
+        "paused",
+        true
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    true
+  ],
+  [
+    "bracket-left",
+    {
+      "prevented": true,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ],
+      [
+        "step",
+        -1,
+        0
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 0
+    },
+    false
+  ],
+  [
+    "bracket-right",
+    {
+      "prevented": true,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ],
+      [
+        "step",
+        1,
+        2
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 2
+    },
+    false
+  ],
+  [
+    "space",
+    {
+      "prevented": true,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ],
+      [
+        "toggleReturns",
+        true
+      ],
+      [
+        "paused",
+        true
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    true
+  ],
+  [
+    "unknown-s",
+    {
+      "prevented": false,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    false
+  ],
+  [
+    "injected-s",
+    {
+      "prevented": false,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    false
+  ],
+  [
+    "arrow-left-no-controls",
+    {
+      "prevented": true,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    false
+  ],
+  [
+    "space-no-controls",
+    {
+      "prevented": true,
+      "stopped": true
+    },
+    [
+      [
+        "any"
+      ]
+    ],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    false
+  ],
+  [
+    "inactive-escape",
+    {
+      "prevented": false,
+      "stopped": false
+    },
+    [],
+    {
+      "targetId": "t",
+      "sceneIndex": 1
+    },
+    false
+  ]
+]

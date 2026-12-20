@@ -1,0 +1,157 @@
+{
+  "namespace": "folium-ponder/mod/thing",
+  "localized": {
+    "value": {
+      "target": {
+        "titleKey": "ns:t0",
+        "summaryKey": "ns:t1",
+        "custom": {
+          "nested": "untouched"
+        },
+        "truthy": 0,
+        "scenes": [
+          {
+            "titleKey": "ns:t2",
+            "other": "keep",
+            "action": {
+              "labelKey": "ns:t3",
+              "target": "x",
+              "kind": "command"
+            },
+            "anchors": {
+              "panel": {
+                "role": "surface",
+                "labelKey": "ns:t4",
+                "other": 1,
+                "surfaceKind": "plain"
+              },
+              "plainSurface": {
+                "role": "surface",
+                "surfaceKind": "plain"
+              },
+              "dot": {
+                "role": "dot",
+                "labelKey": "ns:t5"
+              }
+            },
+            "steps": [
+              {
+                "kind": "caption",
+                "textKey": "ns:t6",
+                "extra": true
+              },
+              {
+                "kind": "wait",
+                "ms": 1
+              },
+              {
+                "kind": "caption",
+                "textKey": "ns:t7"
+              }
+            ]
+          }
+        ]
+      },
+      "resources": {
+        "en": {
+          "t0": "Choose {{mod}}",
+          "t1": "Summary",
+          "t2": "Scene",
+          "t3": "Do it",
+          "t4": "Panel",
+          "t5": "Dot",
+          "t6": "Caption",
+          "t7": "Second"
+        },
+        "zh-CN": {
+          "t0": "Choose {{mod}}",
+          "t1": "摘要",
+          "t2": "场景",
+          "t3": "Do it",
+          "t4": "Panel",
+          "t5": "点",
+          "t6": "Caption",
+          "t7": "第二"
+        },
+        "zh-TW": {
+          "t0": "Choose {{mod}}",
+          "t1": "摘要",
+          "t2": "场景",
+          "t3": "Do it",
+          "t4": "Panel",
+          "t5": "点",
+          "t6": "Caption",
+          "t7": "第二"
+        },
+        "in": {
+          "t0": "Choose {{mod}}",
+          "t1": "摘要",
+          "t2": "场景",
+          "t3": "Do it",
+          "t4": "Panel",
+          "t5": "点",
+          "t6": "Caption",
+          "t7": "第二"
+        },
+        "vi": {
+          "t0": "Choose {{mod}}",
+          "t1": "摘要",
+          "t2": "场景",
+          "t3": "Do it",
+          "t4": "Panel",
+          "t5": "点",
+          "t6": "Caption",
+          "t7": "第二"
+        }
+      }
+    },
+    "error": null
+  },
+  "badTitle": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "ponder.targets.register: titleKey must be a string or a { language: text } label"
+    }
+  },
+  "badAction": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "ponder.targets.register: scenes[0].action.labelKey must be a string or a { language: text } label"
+    }
+  },
+  "badCaption": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "ponder.targets.register: scenes[0].steps[0].textKey must be a string or a { language: text } label"
+    }
+  },
+  "emptyScene": {
+    "value": {
+      "target": {
+        "titleKey": "ns:t0",
+        "scenes": []
+      },
+      "resources": {
+        "en": {
+          "t0": "x"
+        },
+        "zh-CN": {
+          "t0": "x"
+        },
+        "zh-TW": {
+          "t0": "x"
+        },
+        "in": {
+          "t0": "x"
+        },
+        "vi": {
+          "t0": "x"
+        }
+      }
+    },
+    "error": null
+  }
+}

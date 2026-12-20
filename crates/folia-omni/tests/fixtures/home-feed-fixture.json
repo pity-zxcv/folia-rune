@@ -1,0 +1,64 @@
+{
+  "success": {
+    "value": {
+      "personalFm": [
+        {
+          "id": "fm"
+        }
+      ],
+      "dailySongs": [
+        {
+          "id": "daily"
+        }
+      ],
+      "recommendedCollections": [
+        {
+          "id": "col"
+        }
+      ]
+    },
+    "error": null
+  },
+  "partial": {
+    "value": {
+      "personalFm": [],
+      "dailySongs": [
+        {
+          "id": "daily"
+        }
+      ],
+      "recommendedCollections": [],
+      "partial": true
+    },
+    "error": null
+  },
+  "allFailed": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "fm bad"
+    }
+  },
+  "abortFirst": {
+    "value": null,
+    "error": {
+      "name": "AbortError",
+      "message": "aborted"
+    }
+  },
+  "abortSecond": {
+    "value": null,
+    "error": {
+      "name": "AbortError",
+      "message": "aborted"
+    }
+  },
+  "missing": {
+    "value": {
+      "personalFm": [],
+      "dailySongs": [],
+      "recommendedCollections": []
+    },
+    "error": null
+  }
+}

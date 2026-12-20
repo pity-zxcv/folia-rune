@@ -1,0 +1,49 @@
+{
+  "migrated": {
+    "read": {
+      "fp-old": {
+        "fingerprint": "fp-old",
+        "cacheKey": "cache-old-stored",
+        "updatedAt": "2024-01-03T00:00:00.000Z",
+        "source": "edited"
+      },
+      "fp-new": {
+        "fingerprint": "fp-new",
+        "cacheKey": "cache-new",
+        "updatedAt": "2024-01-04T00:00:00.000Z",
+        "source": "manual"
+      }
+    },
+    "upserts": [
+      [
+        {
+          "fingerprint": "fp-new",
+          "cacheKey": "cache-new",
+          "updatedAt": "2024-01-04T00:00:00.000Z",
+          "source": "manual"
+        }
+      ]
+    ],
+    "removed": [
+      "folia_sync_theme_registry_v1"
+    ],
+    "rawAfter": null
+  },
+  "malformed": {
+    "read": {},
+    "upserts": [
+      []
+    ],
+    "removed": [
+      "folia_sync_theme_registry_v1"
+    ],
+    "rawAfter": null
+  },
+  "absent": {
+    "read": {},
+    "upserts": [],
+    "removed": [],
+    "rawAfter": null
+  },
+  "noIndexedDb": {}
+}

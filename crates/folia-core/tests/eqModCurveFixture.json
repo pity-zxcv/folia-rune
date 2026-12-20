@@ -1,0 +1,1091 @@
+{
+  "version": 1,
+  "normalizeGains": [
+    {
+      "input": [],
+      "result": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": [
+        1.24,
+        -1.25,
+        -0.04,
+        15.5,
+        -15.5,
+        0.05,
+        -0.05,
+        3.35,
+        -3.35,
+        12,
+        99
+      ],
+      "result": [
+        1.2,
+        -1.2,
+        0,
+        12,
+        -12,
+        0.1,
+        0,
+        3.4,
+        -3.3,
+        12
+      ]
+    },
+    {
+      "input": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "result": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "equalCases": [
+    {
+      "left": null,
+      "right": null,
+      "result": true
+    },
+    {
+      "left": {
+        "modId": "mod.eq.test",
+        "modName": "Test EQ Mod",
+        "gains": [
+          2.3,
+          -1.6,
+          0,
+          4.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2.5
+        ],
+        "base": {
+          "preset": "lofi",
+          "gains": [
+            -4,
+            -2,
+            0,
+            2,
+            3,
+            2,
+            0,
+            -3,
+            -7,
+            -10
+          ],
+          "effects": {
+            "highpass": 90,
+            "lowpass": 6000,
+            "drive": 0.28,
+            "crush": 0.45,
+            "wow": 0.32,
+            "noise": 0.22,
+            "width": 0.7,
+            "space": 0.16,
+            "punch": 0.4
+          }
+        }
+      },
+      "right": null,
+      "result": false
+    },
+    {
+      "left": {
+        "modId": "mod.eq.test",
+        "modName": "Test EQ Mod",
+        "gains": [
+          2.3,
+          -1.6,
+          0,
+          4.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2.5
+        ],
+        "base": {
+          "preset": "lofi",
+          "gains": [
+            -4,
+            -2,
+            0,
+            2,
+            3,
+            2,
+            0,
+            -3,
+            -7,
+            -10
+          ],
+          "effects": {
+            "highpass": 90,
+            "lowpass": 6000,
+            "drive": 0.28,
+            "crush": 0.45,
+            "wow": 0.32,
+            "noise": 0.22,
+            "width": 0.7,
+            "space": 0.16,
+            "punch": 0.4
+          }
+        }
+      },
+      "right": {
+        "modId": "mod.eq.test",
+        "modName": "Other",
+        "gains": [
+          2.3,
+          -1.6,
+          0,
+          4.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2.5
+        ],
+        "base": {
+          "preset": "lofi",
+          "gains": [
+            -4,
+            -2,
+            0,
+            2,
+            3,
+            2,
+            0,
+            -3,
+            -7,
+            -10
+          ],
+          "effects": {
+            "highpass": 90,
+            "lowpass": 6000,
+            "drive": 0.28,
+            "crush": 0.45,
+            "wow": 0.32,
+            "noise": 0.22,
+            "width": 0.7,
+            "space": 0.16,
+            "punch": 0.4
+          }
+        }
+      },
+      "result": true
+    },
+    {
+      "left": {
+        "modId": "mod.eq.test",
+        "modName": "Test EQ Mod",
+        "gains": [
+          2.3,
+          -1.6,
+          0,
+          4.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2.5
+        ],
+        "base": {
+          "preset": "lofi",
+          "gains": [
+            -4,
+            -2,
+            0,
+            2,
+            3,
+            2,
+            0,
+            -3,
+            -7,
+            -10
+          ],
+          "effects": {
+            "highpass": 90,
+            "lowpass": 6000,
+            "drive": 0.28,
+            "crush": 0.45,
+            "wow": 0.32,
+            "noise": 0.22,
+            "width": 0.7,
+            "space": 0.16,
+            "punch": 0.4
+          }
+        }
+      },
+      "right": {
+        "modId": "other",
+        "modName": "Test EQ Mod",
+        "gains": [
+          2.3,
+          -1.6,
+          0,
+          4.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2.5
+        ],
+        "base": {
+          "preset": "lofi",
+          "gains": [
+            -4,
+            -2,
+            0,
+            2,
+            3,
+            2,
+            0,
+            -3,
+            -7,
+            -10
+          ],
+          "effects": {
+            "highpass": 90,
+            "lowpass": 6000,
+            "drive": 0.28,
+            "crush": 0.45,
+            "wow": 0.32,
+            "noise": 0.22,
+            "width": 0.7,
+            "space": 0.16,
+            "punch": 0.4
+          }
+        }
+      },
+      "result": false
+    },
+    {
+      "left": {
+        "modId": "mod.eq.test",
+        "modName": "Test EQ Mod",
+        "gains": [
+          2.3,
+          -1.6,
+          0,
+          4.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2.5
+        ],
+        "base": {
+          "preset": "lofi",
+          "gains": [
+            -4,
+            -2,
+            0,
+            2,
+            3,
+            2,
+            0,
+            -3,
+            -7,
+            -10
+          ],
+          "effects": {
+            "highpass": 90,
+            "lowpass": 6000,
+            "drive": 0.28,
+            "crush": 0.45,
+            "wow": 0.32,
+            "noise": 0.22,
+            "width": 0.7,
+            "space": 0.16,
+            "punch": 0.4
+          }
+        }
+      },
+      "right": {
+        "modId": "mod.eq.test",
+        "modName": "Test EQ Mod",
+        "gains": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "base": {
+          "preset": "lofi",
+          "gains": [
+            -4,
+            -2,
+            0,
+            2,
+            3,
+            2,
+            0,
+            -3,
+            -7,
+            -10
+          ],
+          "effects": {
+            "highpass": 90,
+            "lowpass": 6000,
+            "drive": 0.28,
+            "crush": 0.45,
+            "wow": 0.32,
+            "noise": 0.22,
+            "width": 0.7,
+            "space": 0.16,
+            "punch": 0.4
+          }
+        }
+      },
+      "result": false
+    }
+  ],
+  "sameOwnSound": {
+    "same": true,
+    "switchToggled": true,
+    "presetChanged": false,
+    "gainChanged": false,
+    "effectChanged": false
+  },
+  "heardActive": {
+    "enabled": true,
+    "gains": [
+      2.3,
+      -1.6,
+      0,
+      4.1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2.5
+    ],
+    "preset": "lofi",
+    "effects": {
+      "highpass": 90,
+      "lowpass": 6000,
+      "drive": 0.28,
+      "crush": 0.45,
+      "wow": 0.32,
+      "noise": 0.22,
+      "width": 0.7,
+      "space": 0.16,
+      "punch": 0.4
+    },
+    "customSlots": [
+      {
+        "gains": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      },
+      {
+        "gains": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      }
+    ]
+  },
+  "heardSuspended": {
+    "enabled": true,
+    "gains": [
+      -4,
+      -2,
+      0,
+      2,
+      3,
+      2,
+      0,
+      -3,
+      -7,
+      -10
+    ],
+    "preset": "lofi",
+    "effects": {
+      "highpass": 90,
+      "lowpass": 6000,
+      "drive": 0.28,
+      "crush": 0.45,
+      "wow": 0.32,
+      "noise": 0.22,
+      "width": 0.7,
+      "space": 0.16,
+      "punch": 0.4
+    },
+    "customSlots": [
+      {
+        "gains": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      },
+      {
+        "gains": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      }
+    ]
+  },
+  "heardNone": {
+    "enabled": true,
+    "gains": [
+      -4,
+      -2,
+      0,
+      2,
+      3,
+      2,
+      0,
+      -3,
+      -7,
+      -10
+    ],
+    "preset": "lofi",
+    "effects": {
+      "highpass": 90,
+      "lowpass": 6000,
+      "drive": 0.28,
+      "crush": 0.45,
+      "wow": 0.32,
+      "noise": 0.22,
+      "width": 0.7,
+      "space": 0.16,
+      "punch": 0.4
+    },
+    "customSlots": [
+      {
+        "gains": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      },
+      {
+        "gains": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      }
+    ]
+  },
+  "savedSlot1": {
+    "enabled": true,
+    "gains": [
+      2.3,
+      -1.6,
+      0,
+      4.1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2.5
+    ],
+    "preset": "custom1",
+    "effects": {
+      "highpass": 90,
+      "lowpass": 6000,
+      "drive": 0.28,
+      "crush": 0.45,
+      "wow": 0.32,
+      "noise": 0.22,
+      "width": 0.7,
+      "space": 0.16,
+      "punch": 0.4
+    },
+    "customSlots": [
+      {
+        "gains": [
+          2.3,
+          -1.6,
+          0,
+          4.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2.5
+        ],
+        "effects": {
+          "highpass": 90,
+          "lowpass": 6000,
+          "drive": 0.28,
+          "crush": 0.45,
+          "wow": 0.32,
+          "noise": 0.22,
+          "width": 0.7,
+          "space": 0.16,
+          "punch": 0.4
+        }
+      },
+      {
+        "gains": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      }
+    ]
+  },
+  "savedSlot2": {
+    "enabled": true,
+    "gains": [
+      2.3,
+      -1.6,
+      0,
+      4.1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2.5
+    ],
+    "preset": "custom2",
+    "effects": {
+      "highpass": 90,
+      "lowpass": 6000,
+      "drive": 0.28,
+      "crush": 0.45,
+      "wow": 0.32,
+      "noise": 0.22,
+      "width": 0.7,
+      "space": 0.16,
+      "punch": 0.4
+    },
+    "customSlots": [
+      {
+        "gains": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      },
+      {
+        "gains": [
+          2.3,
+          -1.6,
+          0,
+          4.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2.5
+        ],
+        "effects": {
+          "highpass": 90,
+          "lowpass": 6000,
+          "drive": 0.28,
+          "crush": 0.45,
+          "wow": 0.32,
+          "noise": 0.22,
+          "width": 0.7,
+          "space": 0.16,
+          "punch": 0.4
+        }
+      }
+    ]
+  },
+  "baseSettings": {
+    "enabled": true,
+    "gains": [
+      -4,
+      -2,
+      0,
+      2,
+      3,
+      2,
+      0,
+      -3,
+      -7,
+      -10
+    ],
+    "preset": "lofi",
+    "effects": {
+      "highpass": 90,
+      "lowpass": 6000,
+      "drive": 0.28,
+      "crush": 0.45,
+      "wow": 0.32,
+      "noise": 0.22,
+      "width": 0.7,
+      "space": 0.16,
+      "punch": 0.4
+    },
+    "customSlots": [
+      {
+        "gains": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      },
+      {
+        "gains": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effects": {
+          "highpass": 20,
+          "lowpass": 20000,
+          "drive": 0,
+          "crush": 0,
+          "wow": 0,
+          "noise": 0,
+          "width": 1,
+          "space": 0,
+          "punch": 0
+        }
+      }
+    ]
+  },
+  "curve": {
+    "modId": "mod.eq.test",
+    "modName": "Test EQ Mod",
+    "gains": [
+      2.3,
+      -1.6,
+      0,
+      4.1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2.5
+    ],
+    "base": {
+      "preset": "lofi",
+      "gains": [
+        -4,
+        -2,
+        0,
+        2,
+        3,
+        2,
+        0,
+        -3,
+        -7,
+        -10
+      ],
+      "effects": {
+        "highpass": 90,
+        "lowpass": 6000,
+        "drive": 0.28,
+        "crush": 0.45,
+        "wow": 0.32,
+        "noise": 0.22,
+        "width": 0.7,
+        "space": 0.16,
+        "punch": 0.4
+      }
+    }
+  },
+  "serialized": "{\"v\":1,\"modId\":\"mod.eq.test\",\"modName\":\"Test EQ Mod\",\"gains\":[2.3,-1.6,0,4.1,0,0,0,0,0,-2.5],\"base\":{\"preset\":\"lofi\",\"gains\":[-4,-2,0,2,3,2,0,-3,-7,-10],\"effects\":{\"highpass\":90,\"lowpass\":6000,\"drive\":0.28,\"crush\":0.45,\"wow\":0.32,\"noise\":0.22,\"width\":0.7,\"space\":0.16,\"punch\":0.4}}}",
+  "parseStored": [
+    {
+      "raw": "{\"v\":1,\"modId\":\"mod.eq.test\",\"modName\":\"Test EQ Mod\",\"gains\":[2.3,-1.6,0,4.1,0,0,0,0,0,-2.5],\"base\":{\"preset\":\"lofi\",\"gains\":[-4,-2,0,2,3,2,0,-3,-7,-10],\"effects\":{\"highpass\":90,\"lowpass\":6000,\"drive\":0.28,\"crush\":0.45,\"wow\":0.32,\"noise\":0.22,\"width\":0.7,\"space\":0.16,\"punch\":0.4}}}",
+      "result": {
+        "curve": {
+          "modId": "mod.eq.test",
+          "modName": "Test EQ Mod",
+          "gains": [
+            2.3,
+            -1.6,
+            0,
+            4.1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2.5
+          ],
+          "base": {
+            "preset": "lofi",
+            "gains": [
+              -4,
+              -2,
+              0,
+              2,
+              3,
+              2,
+              0,
+              -3,
+              -7,
+              -10
+            ],
+            "effects": {
+              "highpass": 90,
+              "lowpass": 6000,
+              "drive": 0.28,
+              "crush": 0.45,
+              "wow": 0.32,
+              "noise": 0.22,
+              "width": 0.7,
+              "space": 0.16,
+              "punch": 0.4
+            }
+          }
+        }
+      }
+    },
+    {
+      "raw": "not json",
+      "result": {
+        "drop": true
+      }
+    },
+    {
+      "raw": "[]",
+      "result": {
+        "drop": true
+      }
+    },
+    {
+      "raw": "null",
+      "result": {
+        "drop": true
+      }
+    },
+    {
+      "raw": "{\"v\":2,\"modId\":\"x\"}",
+      "result": {
+        "ignore": true,
+        "version": 2
+      }
+    },
+    {
+      "raw": "{\"v\":1,\"modId\":\"\",\"gains\":[],\"base\":{}}",
+      "result": {
+        "drop": true
+      }
+    },
+    {
+      "raw": "{\"v\":1,\"modId\":\"m\",\"modName\":\"\",\"gains\":[1.26,-0.04],\"base\":{\"preset\":\"flat\",\"gains\":[0],\"effects\":{}}}",
+      "result": {
+        "curve": {
+          "modId": "m",
+          "modName": "m",
+          "gains": [
+            1.3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "base": {
+            "preset": "flat",
+            "gains": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "effects": {
+              "highpass": 20,
+              "lowpass": 20000,
+              "drive": 0,
+              "crush": 0,
+              "wow": 0,
+              "noise": 0,
+              "width": 1,
+              "space": 0,
+              "punch": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "raw": "{\"v\":1,\"modId\":\"m\",\"modName\":\"M\",\"gains\":[1],\"base\":{\"preset\":\"unknown_preset\",\"gains\":[0],\"effects\":{}}}",
+      "result": {
+        "drop": true
+      }
+    },
+    {
+      "raw": "{\"v\":1,\"modId\":\"m\",\"modName\":\"M\",\"gains\":[1],\"base\":{\"preset\":\"custom2\",\"gains\":[20,-20],\"effects\":{\"drive\":2,\"width\":-1}}}",
+      "result": {
+        "curve": {
+          "modId": "m",
+          "modName": "M",
+          "gains": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "base": {
+            "preset": "custom2",
+            "gains": [
+              12,
+              -12,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "effects": {
+              "highpass": 20,
+              "lowpass": 20000,
+              "drive": 1,
+              "crush": 0,
+              "wow": 0,
+              "noise": 0,
+              "width": 0,
+              "space": 0,
+              "punch": 0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

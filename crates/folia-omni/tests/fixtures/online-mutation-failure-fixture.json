@@ -1,0 +1,17 @@
+{
+  "plainError": "Couldn't add",
+  "stringError": "Couldn't add",
+  "noProvider": "Couldn't add",
+  "unknownProvider": "Couldn't add: missing sign-in expired",
+  "authRequired": "Couldn't add: netease sign-in expired",
+  "status401": "Couldn't add: netease sign-in expired",
+  "unsupported": "Couldn't add: netease does not support this for this song",
+  "retryAfter": "Couldn't add: netease: try again later",
+  "status429": "Couldn't add: netease: try again later",
+  "network": "Couldn't add: Cannot connect to netease",
+  "status500": "Couldn't add: Cannot connect to netease",
+  "status403": "Couldn't add: Request refused by netease (HTTP 403)",
+  "unavailable": "Couldn't add: Request refused by netease",
+  "otherCode": "Couldn't add",
+  "precedence": "Couldn't add: netease sign-in expired"
+}

@@ -1,0 +1,4827 @@
+{
+ "keys": [
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "enter"
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "open-album"
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "enqueue"
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "open-artist"
+   }
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Enter",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "escape"
+   }
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "escape"
+   }
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Escape",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "tab",
+    "backwards": false
+   }
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "tab",
+    "backwards": false
+   }
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "tab",
+    "backwards": true
+   }
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "tab",
+    "backwards": true
+   }
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Tab",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "move",
+    "direction": "up"
+   }
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "move",
+    "direction": "up"
+   }
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "move",
+    "direction": "down"
+   }
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "move",
+    "direction": "down"
+   }
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "move",
+    "direction": "left"
+   }
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "move",
+    "direction": "left"
+   }
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowLeft",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "move",
+    "direction": "right"
+   }
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "move",
+    "direction": "right"
+   }
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "ArrowRight",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "first"
+   }
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "first"
+   }
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Home",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "last"
+   }
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "last"
+   }
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "End",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "page",
+    "direction": 1
+   }
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "page",
+    "direction": 1
+   }
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageDown",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": {
+    "type": "page",
+    "direction": -1
+   }
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": {
+    "type": "page",
+    "direction": -1
+   }
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "PageUp",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "a",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": " ",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": false,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": false,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": false,
+   "metaKey": true,
+   "repeat": true,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": false,
+   "action": null
+  },
+  {
+   "key": "Delete",
+   "shiftKey": true,
+   "altKey": true,
+   "ctrlKey": true,
+   "metaKey": false,
+   "repeat": true,
+   "action": null
+  }
+ ],
+ "escape": [
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": null
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "back"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "query"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "query"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "view"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "view"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "view"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "view"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "panel"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "panel"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "panel"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "panel"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "panel"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "panel"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "panel"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "panel"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "keyboard-focus"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": false,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": false,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": false,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "focus-card"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": false,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": false,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": false,
+   "canGoBack": true,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": false,
+   "result": "form"
+  },
+  {
+   "hasForm": true,
+   "hasFocusCard": true,
+   "hasKeyboardFocus": true,
+   "hasPanel": true,
+   "hasViewMode": true,
+   "hasQuery": true,
+   "canGoBack": true,
+   "result": "form"
+  }
+ ],
+ "typing": [
+  {
+   "input": {
+    "key": "a",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": "char",
+   "reservedSlash": "char"
+  },
+  {
+   "input": {
+    "key": "Z",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": "char",
+   "reservedSlash": "char"
+  },
+  {
+   "input": {
+    "key": " ",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": null,
+   "reservedSlash": null
+  },
+  {
+   "input": {
+    "key": "Process",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": "ime",
+   "reservedSlash": "ime"
+  },
+  {
+   "input": {
+    "key": "Unidentified",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": "ime",
+   "reservedSlash": "ime"
+  },
+  {
+   "input": {
+    "key": "Enter",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": null,
+   "reservedSlash": null
+  },
+  {
+   "input": {
+    "key": "a",
+    "altKey": true,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": null,
+   "reservedSlash": null
+  },
+  {
+   "input": {
+    "key": "a",
+    "altKey": false,
+    "ctrlKey": true,
+    "metaKey": false
+   },
+   "bare": null,
+   "reservedSlash": null
+  },
+  {
+   "input": {
+    "key": "/",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": "char",
+   "reservedSlash": null
+  },
+  {
+   "input": {
+    "key": "日",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": "char",
+   "reservedSlash": "char"
+  },
+  {
+   "input": {
+    "key": "ab",
+    "altKey": false,
+    "ctrlKey": false,
+    "metaKey": false
+   },
+   "bare": null,
+   "reservedSlash": null
+  }
+ ],
+ "back": [
+  {
+   "hasPanel": true,
+   "hasForm": true,
+   "canLeaveLayer": true,
+   "hasPlayer": true,
+   "result": "panel"
+  },
+  {
+   "hasPanel": false,
+   "hasForm": true,
+   "canLeaveLayer": true,
+   "hasPlayer": true,
+   "result": "form"
+  },
+  {
+   "hasPanel": false,
+   "hasForm": false,
+   "canLeaveLayer": true,
+   "hasPlayer": true,
+   "result": "layer"
+  },
+  {
+   "hasPanel": false,
+   "hasForm": false,
+   "canLeaveLayer": false,
+   "hasPlayer": true,
+   "result": "player"
+  },
+  {
+   "hasPanel": false,
+   "hasForm": false,
+   "canLeaveLayer": false,
+   "hasPlayer": false,
+   "result": null
+  }
+ ],
+ "shift": [
+  {
+   "fromDepth": 0,
+   "toDepth": 1,
+   "fromOrigin": null,
+   "toOrigin": "home",
+   "result": "push"
+  },
+  {
+   "fromDepth": 0,
+   "toDepth": 1,
+   "fromOrigin": null,
+   "toOrigin": "search",
+   "result": "enter"
+  },
+  {
+   "fromDepth": 0,
+   "toDepth": 1,
+   "fromOrigin": null,
+   "toOrigin": "player",
+   "result": "enter"
+  },
+  {
+   "fromDepth": 1,
+   "toDepth": 2,
+   "fromOrigin": "home",
+   "toOrigin": null,
+   "result": "push"
+  },
+  {
+   "fromDepth": 2,
+   "toDepth": 1,
+   "fromOrigin": null,
+   "toOrigin": "home",
+   "result": "back"
+  },
+  {
+   "fromDepth": 1,
+   "toDepth": 0,
+   "fromOrigin": "search",
+   "toOrigin": null,
+   "result": "exit"
+  },
+  {
+   "fromDepth": 1,
+   "toDepth": 0,
+   "fromOrigin": "home",
+   "toOrigin": null,
+   "result": "back"
+  },
+  {
+   "fromDepth": 1,
+   "toDepth": 1,
+   "fromOrigin": null,
+   "toOrigin": null,
+   "result": "replace"
+  },
+  {
+   "fromDepth": 0,
+   "toDepth": 0,
+   "fromOrigin": null,
+   "toOrigin": null,
+   "result": "replace"
+  }
+ ],
+ "layerMatch": [
+  {
+   "surface": "home",
+   "key": "home:x",
+   "depth": 0,
+   "trail": [],
+   "result": true
+  },
+  {
+   "surface": "collection",
+   "key": "col-1",
+   "depth": 1,
+   "trail": [
+    {
+     "key": "col-1",
+     "name": "A"
+    }
+   ],
+   "result": true
+  },
+  {
+   "surface": "collection",
+   "key": "col-1",
+   "depth": 2,
+   "trail": [
+    {
+     "key": "col-1",
+     "name": "A"
+    }
+   ],
+   "result": false
+  },
+  {
+   "surface": "collection",
+   "key": "col-1",
+   "depth": 1,
+   "trail": [
+    {
+     "key": "other",
+     "name": "B"
+    }
+   ],
+   "result": false
+  },
+  {
+   "surface": "home",
+   "key": "home:x",
+   "depth": 1,
+   "trail": [
+    {
+     "key": "home:x",
+     "name": "H"
+    }
+   ],
+   "result": false
+  }
+ ],
+ "isSource": [
+  {
+   "o": null,
+   "result": false
+  },
+  {
+   "o": "home",
+   "result": false
+  },
+  {
+   "o": "search",
+   "result": true
+  },
+  {
+   "o": "player",
+   "result": true
+  },
+  {
+   "o": "library",
+   "result": false
+  }
+ ],
+ "removal": [
+  {
+   "label": "one-removed",
+   "before": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "after": [
+    "a",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "result": [
+    "b"
+   ]
+  },
+  {
+   "label": "four-removed",
+   "before": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "after": [
+    "a",
+    "f"
+   ],
+   "result": [
+    "b",
+    "c",
+    "d",
+    "e"
+   ]
+  },
+  {
+   "label": "five-removed",
+   "before": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "after": [
+    "a"
+   ],
+   "result": null
+  },
+  {
+   "label": "same",
+   "before": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "after": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "result": null
+  },
+  {
+   "label": "one-added-one-removed",
+   "before": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "after": [
+    "a",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "result": [
+    "b"
+   ]
+  },
+  {
+   "label": "reordered",
+   "before": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "after": [
+    "a",
+    "c",
+    "b",
+    "d",
+    "e",
+    "f"
+   ],
+   "result": null
+  },
+  {
+   "label": "two-added-one-removed",
+   "before": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "after": [
+    "a",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "result": null
+  },
+  {
+   "label": "empty-before",
+   "before": [],
+   "after": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "result": null
+  }
+ ],
+ "maxRemoved": 4
+}

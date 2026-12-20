@@ -1,0 +1,68 @@
+{
+  "pattern": [
+    [
+      "a",
+      true
+    ],
+    [
+      "a.b-c_1",
+      true
+    ],
+    [
+      "0",
+      true
+    ],
+    [
+      "-bad",
+      false
+    ],
+    [
+      "",
+      false
+    ],
+    [
+      "null",
+      true
+    ]
+  ],
+  "events": [
+    [
+      "one",
+      {
+        "x": 1,
+        "a": {
+          "b": 2
+        }
+      }
+    ],
+    [
+      "two",
+      {
+        "x": 9,
+        "a": {
+          "b": 2
+        }
+      }
+    ]
+  ],
+  "has": [
+    true,
+    true,
+    false,
+    false
+  ],
+  "afterRemove": [
+    true,
+    0
+  ],
+  "afterEvents": [
+    [
+      "two",
+      {
+        "x": 9
+      }
+    ]
+  ],
+  "bad": 1,
+  "invalid": 1
+}

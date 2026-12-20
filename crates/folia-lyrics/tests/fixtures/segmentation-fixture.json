@@ -1,0 +1,751 @@
+{
+  "texts": [
+    {
+      "text": "",
+      "segments": []
+    },
+    {
+      "text": "hello world!",
+      "segments": [
+        {
+          "segment": "hello",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": " ",
+          "index": 5,
+          "isWordLike": false
+        },
+        {
+          "segment": "world",
+          "index": 6,
+          "isWordLike": true
+        },
+        {
+          "segment": "!",
+          "index": 11,
+          "isWordLike": false
+        }
+      ]
+    },
+    {
+      "text": "It's unbelievable, isn't it?",
+      "segments": [
+        {
+          "segment": "It's",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": " ",
+          "index": 4,
+          "isWordLike": false
+        },
+        {
+          "segment": "unbelievable",
+          "index": 5,
+          "isWordLike": true
+        },
+        {
+          "segment": ",",
+          "index": 17,
+          "isWordLike": false
+        },
+        {
+          "segment": " ",
+          "index": 18,
+          "isWordLike": false
+        },
+        {
+          "segment": "isn't",
+          "index": 19,
+          "isWordLike": true
+        },
+        {
+          "segment": " ",
+          "index": 24,
+          "isWordLike": false
+        },
+        {
+          "segment": "it",
+          "index": 25,
+          "isWordLike": true
+        },
+        {
+          "segment": "?",
+          "index": 27,
+          "isWordLike": false
+        }
+      ]
+    },
+    {
+      "text": "いっぱいあるんだよ欲しいもの",
+      "segments": [
+        {
+          "segment": "いっぱい",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": "ある",
+          "index": 4,
+          "isWordLike": true
+        },
+        {
+          "segment": "ん",
+          "index": 6,
+          "isWordLike": true
+        },
+        {
+          "segment": "だ",
+          "index": 7,
+          "isWordLike": true
+        },
+        {
+          "segment": "よ",
+          "index": 8,
+          "isWordLike": true
+        },
+        {
+          "segment": "欲しい",
+          "index": 9,
+          "isWordLike": true
+        },
+        {
+          "segment": "もの",
+          "index": 12,
+          "isWordLike": true
+        }
+      ]
+    },
+    {
+      "text": "見えないようにさ 隠しても",
+      "segments": [
+        {
+          "segment": "見え",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": "ない",
+          "index": 2,
+          "isWordLike": true
+        },
+        {
+          "segment": "よう",
+          "index": 4,
+          "isWordLike": true
+        },
+        {
+          "segment": "に",
+          "index": 6,
+          "isWordLike": true
+        },
+        {
+          "segment": "さ",
+          "index": 7,
+          "isWordLike": true
+        },
+        {
+          "segment": " ",
+          "index": 8,
+          "isWordLike": false
+        },
+        {
+          "segment": "隠し",
+          "index": 9,
+          "isWordLike": true
+        },
+        {
+          "segment": "て",
+          "index": 11,
+          "isWordLike": true
+        },
+        {
+          "segment": "も",
+          "index": 12,
+          "isWordLike": true
+        }
+      ]
+    },
+    {
+      "text": "把回忆拼好给你",
+      "segments": [
+        {
+          "segment": "把",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": "回忆",
+          "index": 1,
+          "isWordLike": true
+        },
+        {
+          "segment": "拼",
+          "index": 3,
+          "isWordLike": true
+        },
+        {
+          "segment": "好",
+          "index": 4,
+          "isWordLike": true
+        },
+        {
+          "segment": "给",
+          "index": 5,
+          "isWordLike": true
+        },
+        {
+          "segment": "你",
+          "index": 6,
+          "isWordLike": true
+        }
+      ]
+    },
+    {
+      "text": "abc  def",
+      "segments": [
+        {
+          "segment": "abc",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": "  ",
+          "index": 3,
+          "isWordLike": false
+        },
+        {
+          "segment": "def",
+          "index": 5,
+          "isWordLike": true
+        }
+      ]
+    },
+    {
+      "text": "a😀b x",
+      "segments": [
+        {
+          "segment": "a",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": "😀",
+          "index": 1,
+          "isWordLike": false
+        },
+        {
+          "segment": "b",
+          "index": 3,
+          "isWordLike": true
+        },
+        {
+          "segment": " ",
+          "index": 4,
+          "isWordLike": false
+        },
+        {
+          "segment": "x",
+          "index": 5,
+          "isWordLike": true
+        }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "input": [
+        "ab",
+        "c",
+        " "
+      ],
+      "segments": [
+        {
+          "segment": "ab",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": "c",
+          "index": 2,
+          "isWordLike": true
+        },
+        {
+          "segment": " ",
+          "index": 3,
+          "isWordLike": false
+        }
+      ],
+      "validAbc": true
+    },
+    {
+      "input": [
+        " abc ",
+        "def"
+      ],
+      "segments": [
+        {
+          "segment": " abc ",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": "def",
+          "index": 5,
+          "isWordLike": true
+        }
+      ],
+      "validAbc": true
+    },
+    {
+      "input": [],
+      "segments": [],
+      "validAbc": false
+    }
+  ],
+  "lineKey": "1234|hello world",
+  "record": {
+    "version": 1,
+    "songKey": "song",
+    "updatedAt": 1797412939300,
+    "source": "manual",
+    "lines": {
+      "1234|hello world": [
+        "hello ",
+        "world"
+      ]
+    }
+  },
+  "isRecord": [
+    {
+      "input": null,
+      "out": false
+    },
+    {
+      "input": {},
+      "out": false
+    },
+    {
+      "input": {
+        "version": 1,
+        "songKey": "s",
+        "updatedAt": 1,
+        "source": "ai",
+        "lines": {}
+      },
+      "out": true
+    },
+    {
+      "input": {
+        "version": 2,
+        "songKey": "s",
+        "updatedAt": 1,
+        "source": "manual",
+        "lines": {}
+      },
+      "out": false
+    }
+  ],
+  "apply": {
+    "lines": [
+      {
+        "startTime": 1.2344,
+        "endTime": 2,
+        "fullText": "hello world",
+        "words": []
+      },
+      {
+        "startTime": 3,
+        "endTime": 4,
+        "fullText": "",
+        "words": []
+      },
+      {
+        "startTime": 5.5,
+        "endTime": 6,
+        "fullText": "abc def",
+        "words": [],
+        "wordSegments": [
+          "abc ",
+          "def"
+        ]
+      },
+      {
+        "startTime": 7,
+        "endTime": 8,
+        "fullText": "xy z",
+        "words": [],
+        "autoWordSegments": [
+          "xy ",
+          "z"
+        ]
+      }
+    ]
+  },
+  "count": 1,
+  "boundariesOut": [
+    [
+      "hello",
+      " ",
+      "world"
+    ],
+    [],
+    [
+      "abc",
+      " ",
+      "def"
+    ],
+    [
+      "xy ",
+      "z"
+    ]
+  ],
+  "exportText": "hello/ /world\n\nabc/ /def\nxy /z",
+  "importRows": [
+    {
+      "input": "abc/def",
+      "out": {
+        "error": {
+          "message": "line-count-mismatch",
+          "row": null
+        }
+      }
+    },
+    {
+      "input": "```\nabc/def\n```",
+      "out": {
+        "error": {
+          "message": "line-count-mismatch",
+          "row": null
+        }
+      }
+    },
+    {
+      "input": "{\"lines\":[[\"abc \",\"def\"]]}",
+      "out": {
+        "error": {
+          "message": "line-count-mismatch",
+          "row": null
+        }
+      }
+    },
+    {
+      "input": "[[\"abc\",\"def\"],[\"x\"]]",
+      "out": {
+        "error": {
+          "message": "line-count-mismatch",
+          "row": null
+        }
+      }
+    },
+    {
+      "input": "",
+      "out": {
+        "error": {
+          "message": "empty",
+          "row": null
+        }
+      }
+    },
+    {
+      "input": "[[\"bad\"]]",
+      "out": {
+        "error": {
+          "message": "line-count-mismatch",
+          "row": null
+        }
+      }
+    },
+    {
+      "input": "abc/def/extra",
+      "out": {
+        "error": {
+          "message": "line-count-mismatch",
+          "row": null
+        }
+      }
+    },
+    {
+      "input": "hello/world\n\nabc /def\nxy /z",
+      "out": {
+        "ok": {
+          "lines": {
+            "1234|hello world": [
+              "hello",
+              " world"
+            ],
+            "5500|abc def": [
+              "abc ",
+              "def"
+            ],
+            "7000|xy z": [
+              "xy ",
+              "z"
+            ]
+          },
+          "appliedCount": 3
+        }
+      }
+    },
+    {
+      "input": "hello/world\nabc /def\nxy /z",
+      "out": {
+        "ok": {
+          "lines": {
+            "1234|hello world": [
+              "hello",
+              " world"
+            ],
+            "5500|abc def": [
+              "abc ",
+              "def"
+            ],
+            "7000|xy z": [
+              "xy ",
+              "z"
+            ]
+          },
+          "appliedCount": 3
+        }
+      }
+    },
+    {
+      "input": "```json\nhello/world\n\nabc /def\nxy /z\n```",
+      "out": {
+        "ok": {
+          "lines": {
+            "1234|hello world": [
+              "hello",
+              " world"
+            ],
+            "5500|abc def": [
+              "abc ",
+              "def"
+            ],
+            "7000|xy z": [
+              "xy ",
+              "z"
+            ]
+          },
+          "appliedCount": 3
+        }
+      }
+    },
+    {
+      "input": "{\"lines\":[[\"hello \",\"world\"],[],[\"abc \",\"def\"],[\"xy \",\"z\"]]}",
+      "out": {
+        "ok": {
+          "lines": {
+            "1234|hello world": [
+              "hello ",
+              "world"
+            ],
+            "5500|abc def": [
+              "abc ",
+              "def"
+            ],
+            "7000|xy z": [
+              "xy ",
+              "z"
+            ]
+          },
+          "appliedCount": 3
+        }
+      }
+    },
+    {
+      "input": "[[\"hello\",\"world\"],[],[\"abc\",\"def\"],[\"xy\",\"z\"]]",
+      "out": {
+        "ok": {
+          "lines": {
+            "1234|hello world": [
+              "hello",
+              " world"
+            ],
+            "5500|abc def": [
+              "abc",
+              " def"
+            ],
+            "7000|xy z": [
+              "xy",
+              " z"
+            ]
+          },
+          "appliedCount": 3
+        }
+      }
+    },
+    {
+      "input": "hello/world\n\nnope/def\nxy /z",
+      "out": {
+        "error": {
+          "message": "line-text-mismatch",
+          "row": 3
+        }
+      }
+    },
+    {
+      "input": "hello/world\nX\nabc /def\nxy /z",
+      "out": {
+        "error": {
+          "message": "line-text-mismatch",
+          "row": 2
+        }
+      }
+    }
+  ],
+  "realign": [
+    {
+      "boundaries": [
+        "hello",
+        "world"
+      ],
+      "text": "hello world",
+      "out": [
+        "hello",
+        " world"
+      ]
+    },
+    {
+      "boundaries": [
+        "hello ",
+        "world"
+      ],
+      "text": "hello world",
+      "out": [
+        "hello ",
+        "world"
+      ]
+    },
+    {
+      "boundaries": [
+        "hel lo",
+        "world"
+      ],
+      "text": "hello world",
+      "out": [
+        "hello",
+        " world"
+      ]
+    },
+    {
+      "boundaries": [
+        "hello",
+        "world ",
+        " "
+      ],
+      "text": "hello world  ",
+      "out": [
+        "hello",
+        " world  "
+      ]
+    },
+    {
+      "boundaries": [
+        "x"
+      ],
+      "text": "hello",
+      "out": null
+    }
+  ],
+  "lyricSegments": [
+    {
+      "line": {
+        "startTime": 1.2344,
+        "endTime": 2,
+        "fullText": "hello world",
+        "words": []
+      },
+      "out": [
+        {
+          "segment": "hello",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": " ",
+          "index": 5,
+          "isWordLike": false
+        },
+        {
+          "segment": "world",
+          "index": 6,
+          "isWordLike": true
+        }
+      ],
+      "key": "",
+      "override": false
+    },
+    {
+      "line": {
+        "startTime": 3,
+        "endTime": 4,
+        "fullText": "",
+        "words": []
+      },
+      "out": [],
+      "key": "",
+      "override": false
+    },
+    {
+      "line": {
+        "startTime": 5.5,
+        "endTime": 6,
+        "fullText": "abc def",
+        "words": [],
+        "wordSegments": [
+          "abc ",
+          "def"
+        ]
+      },
+      "out": [
+        {
+          "segment": "abc",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": " ",
+          "index": 3,
+          "isWordLike": false
+        },
+        {
+          "segment": "def",
+          "index": 4,
+          "isWordLike": true
+        }
+      ],
+      "key": "4,3",
+      "override": true
+    },
+    {
+      "line": {
+        "startTime": 7,
+        "endTime": 8,
+        "fullText": "xy z",
+        "words": [],
+        "autoWordSegments": [
+          "xy ",
+          "z"
+        ]
+      },
+      "out": [
+        {
+          "segment": "xy ",
+          "index": 0,
+          "isWordLike": true
+        },
+        {
+          "segment": "z",
+          "index": 3,
+          "isWordLike": true
+        }
+      ],
+      "key": "a3,1",
+      "override": false
+    }
+  ]
+}

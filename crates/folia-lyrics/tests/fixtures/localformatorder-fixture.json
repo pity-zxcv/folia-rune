@@ -1,0 +1,304 @@
+{
+  "orders": [
+    {
+      "out": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ]
+    },
+    {
+      "input": null,
+      "out": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ]
+    },
+    {
+      "input": [],
+      "out": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ]
+    },
+    {
+      "input": [
+        "ttml",
+        "lrc"
+      ],
+      "out": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ]
+    },
+    {
+      "input": [
+        "lrc",
+        "bad",
+        "lrc",
+        "vtt"
+      ],
+      "out": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ]
+    },
+    {
+      "input": "lrc",
+      "out": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ]
+    },
+    {
+      "input": [
+        "qrc"
+      ],
+      "out": [
+        "qrc",
+        "lrc",
+        "vtt",
+        "ttml",
+        "yrc",
+        "krc"
+      ]
+    }
+  ],
+  "same": [
+    {
+      "l": [
+        "lrc"
+      ],
+      "r": [
+        "lrc"
+      ],
+      "out": true
+    },
+    {
+      "l": [
+        "lrc"
+      ],
+      "r": [
+        "vtt"
+      ],
+      "out": false
+    }
+  ],
+  "priorities": [
+    {
+      "file": "a.lrc",
+      "order": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 0
+    },
+    {
+      "file": "a.lrc",
+      "order": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 1
+    },
+    {
+      "file": "a.t.vtt",
+      "order": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 1
+    },
+    {
+      "file": "a.t.vtt",
+      "order": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 2
+    },
+    {
+      "file": "a.fia",
+      "order": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": -1
+    },
+    {
+      "file": "a.fia",
+      "order": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": -1
+    },
+    {
+      "file": "a.xyz",
+      "order": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 9007199254740991
+    },
+    {
+      "file": "a.xyz",
+      "order": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 9007199254740991
+    },
+    {
+      "file": "a.ttml",
+      "order": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 2
+    },
+    {
+      "file": "a.ttml",
+      "order": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 0
+    },
+    {
+      "file": "A.KRC",
+      "order": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 5
+    },
+    {
+      "file": "A.KRC",
+      "order": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 5
+    },
+    {
+      "file": "a",
+      "order": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 9007199254740991
+    },
+    {
+      "file": "a",
+      "order": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 9007199254740991
+    },
+    {
+      "file": "a.qrc",
+      "order": [
+        "lrc",
+        "vtt",
+        "ttml",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 3
+    },
+    {
+      "file": "a.qrc",
+      "order": [
+        "ttml",
+        "lrc",
+        "vtt",
+        "qrc",
+        "yrc",
+        "krc"
+      ],
+      "out": 3
+    }
+  ]
+}

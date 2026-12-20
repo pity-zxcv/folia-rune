@@ -1,0 +1,235 @@
+{
+  "builtinModes": [
+    "cadenza",
+    "cappella",
+    "claddagh",
+    "classic",
+    "diorama",
+    "nebbia",
+    "fume",
+    "hanabi",
+    "lumiere",
+    "machi",
+    "metaphor",
+    "monet",
+    "partita",
+    "pendolo",
+    "sonnet",
+    "still",
+    "tempera",
+    "tilt",
+    "tune"
+  ],
+  "builtinBackgroundModes": [
+    "common",
+    "latent",
+    "monet",
+    "nomand",
+    "sora",
+    "url"
+  ],
+  "defaultMode": "classic",
+  "defaultBackgroundMode": "latent",
+  "modeChecks": [
+    {
+      "input": "cadenza",
+      "result": true
+    },
+    {
+      "input": "cappella",
+      "result": true
+    },
+    {
+      "input": "claddagh",
+      "result": true
+    },
+    {
+      "input": "classic",
+      "result": true
+    },
+    {
+      "input": "diorama",
+      "result": true
+    },
+    {
+      "input": "nebbia",
+      "result": true
+    },
+    {
+      "input": "fume",
+      "result": true
+    },
+    {
+      "input": "hanabi",
+      "result": true
+    },
+    {
+      "input": "lumiere",
+      "result": true
+    },
+    {
+      "input": "machi",
+      "result": true
+    },
+    {
+      "input": "metaphor",
+      "result": true
+    },
+    {
+      "input": "monet",
+      "result": true
+    },
+    {
+      "input": "partita",
+      "result": true
+    },
+    {
+      "input": "pendolo",
+      "result": true
+    },
+    {
+      "input": "sonnet",
+      "result": true
+    },
+    {
+      "input": "still",
+      "result": true
+    },
+    {
+      "input": "tempera",
+      "result": true
+    },
+    {
+      "input": "tilt",
+      "result": true
+    },
+    {
+      "input": "tune",
+      "result": true
+    },
+    {
+      "input": "",
+      "result": false
+    },
+    {
+      "input": "Classic",
+      "result": false
+    },
+    {
+      "input": "mod:classic",
+      "result": false
+    },
+    {
+      "input": "unknown",
+      "result": false
+    },
+    {
+      "input": "common",
+      "result": false
+    },
+    {
+      "input": "latent",
+      "result": false
+    },
+    {
+      "input": "url",
+      "result": false
+    }
+  ],
+  "bgChecks": [
+    {
+      "input": "common",
+      "result": true
+    },
+    {
+      "input": "latent",
+      "result": true
+    },
+    {
+      "input": "monet",
+      "result": true
+    },
+    {
+      "input": "nomand",
+      "result": true
+    },
+    {
+      "input": "sora",
+      "result": true
+    },
+    {
+      "input": "url",
+      "result": true
+    },
+    {
+      "input": "",
+      "result": false
+    },
+    {
+      "input": "Latent",
+      "result": false
+    },
+    {
+      "input": "mod:sora",
+      "result": false
+    },
+    {
+      "input": "classic",
+      "result": false
+    },
+    {
+      "input": "unknown",
+      "result": false
+    }
+  ],
+  "assertCases": [
+    {
+      "label": "ok",
+      "discovered": [
+        "a",
+        "b"
+      ],
+      "declared": [
+        "b",
+        "a"
+      ],
+      "error": null
+    },
+    {
+      "label": "missing",
+      "discovered": [
+        "a",
+        "b",
+        "c"
+      ],
+      "declared": [
+        "a"
+      ],
+      "error": "[missing] src/types/visualizerModes.ts 的清单与 entry 目录不一致： 缺少 b, c； 改完模式目录请同步这份清单。"
+    },
+    {
+      "label": "stale",
+      "discovered": [
+        "a"
+      ],
+      "declared": [
+        "a",
+        "x",
+        "y"
+      ],
+      "error": "[stale] src/types/visualizerModes.ts 的清单与 entry 目录不一致： 多出 x, y； 改完模式目录请同步这份清单。"
+    },
+    {
+      "label": "both",
+      "discovered": [
+        "a",
+        "m1"
+      ],
+      "declared": [
+        "a",
+        "s1"
+      ],
+      "error": "[both] src/types/visualizerModes.ts 的清单与 entry 目录不一致： 缺少 m1； 多出 s1； 改完模式目录请同步这份清单。"
+    }
+  ]
+}

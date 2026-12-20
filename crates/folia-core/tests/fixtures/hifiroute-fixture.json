@@ -1,0 +1,206 @@
+{
+  "web": [
+    {
+      "input": {
+        "source": null,
+        "representation": null
+      },
+      "out": {
+        "active": false,
+        "transcode": "noSource",
+        "mimeType": null
+      }
+    },
+    {
+      "input": {
+        "source": "",
+        "representation": null
+      },
+      "out": {
+        "active": false,
+        "transcode": "noSource",
+        "mimeType": null
+      }
+    },
+    {
+      "input": {
+        "source": "file:///a",
+        "representation": null
+      },
+      "out": {
+        "active": true,
+        "transcode": "notTranscoded",
+        "mimeType": null
+      }
+    },
+    {
+      "input": {
+        "source": "file:///a",
+        "representation": {
+          "url": "file:///a",
+          "kind": "transcoded",
+          "mimeType": "audio/mp4"
+        }
+      },
+      "out": {
+        "active": true,
+        "transcode": "transcoded",
+        "mimeType": "audio/mp4"
+      }
+    },
+    {
+      "input": {
+        "source": "file:///a",
+        "representation": {
+          "url": "file:///a",
+          "kind": "original",
+          "mimeType": "audio/flac"
+        }
+      },
+      "out": {
+        "active": true,
+        "transcode": "notTranscoded",
+        "mimeType": "audio/flac"
+      }
+    },
+    {
+      "input": {
+        "source": "file:///a",
+        "representation": {
+          "url": "file:///b",
+          "kind": "transcoded",
+          "mimeType": "audio/mp4"
+        }
+      },
+      "out": {
+        "active": true,
+        "transcode": "notTranscoded",
+        "mimeType": null
+      }
+    },
+    {
+      "input": {
+        "source": "folia-transcode:x",
+        "representation": {
+          "url": "other",
+          "kind": "original",
+          "mimeType": ""
+        }
+      },
+      "out": {
+        "active": true,
+        "transcode": "transcoded",
+        "mimeType": null
+      }
+    }
+  ],
+  "summary": [
+    {
+      "input": {
+        "hifi": null,
+        "web": {
+          "transcode": "noSource"
+        }
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "hifi": null,
+        "web": {
+          "transcode": "transcoded"
+        }
+      },
+      "out": "transcoded"
+    },
+    {
+      "input": {
+        "hifi": null,
+        "web": {
+          "transcode": "notTranscoded"
+        }
+      },
+      "out": "webEngine"
+    },
+    {
+      "input": {
+        "hifi": null,
+        "web": {
+          "transcode": "unknown"
+        }
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "hifi": {
+          "verdict": "bit-perfect"
+        },
+        "web": {
+          "transcode": "transcoded"
+        }
+      },
+      "out": "nativePassthrough"
+    },
+    {
+      "input": {
+        "hifi": {
+          "verdict": "dop"
+        },
+        "web": {
+          "transcode": "notTranscoded"
+        }
+      },
+      "out": "nativePassthrough"
+    },
+    {
+      "input": {
+        "hifi": {
+          "verdict": "unknown"
+        },
+        "web": {
+          "transcode": "notTranscoded"
+        }
+      },
+      "out": "nativeUnconfirmed"
+    },
+    {
+      "input": {
+        "hifi": {
+          "verdict": "converted"
+        },
+        "web": {
+          "transcode": "notTranscoded"
+        }
+      },
+      "out": "nativeProcessed"
+    }
+  ],
+  "snippets": [
+    {
+      "input": null,
+      "out": "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }"
+    },
+    {
+      "input": 44100,
+      "out": "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }"
+    },
+    {
+      "input": 352800,
+      "out": "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 352800 ] }"
+    },
+    {
+      "input": 0,
+      "out": "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }"
+    },
+    {
+      "input": "NaN",
+      "out": "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }"
+    },
+    {
+      "input": 48000,
+      "out": "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }"
+    }
+  ],
+  "unforce": "pw-metadata -n settings 0 clock.force-rate 0"
+}

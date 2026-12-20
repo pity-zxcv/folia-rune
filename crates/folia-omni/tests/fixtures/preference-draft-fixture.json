@@ -1,0 +1,54 @@
+[
+  [
+    "drafts",
+    {
+      "draft": {
+        "mood": "a",
+        "familiar": 50,
+        "new": 50
+      },
+      "defaults": {
+        "mood": "a",
+        "familiar": 50,
+        "new": 50
+      }
+    }
+  ],
+  [
+    "snap",
+    [
+      0,
+      0,
+      50,
+      50,
+      53.1,
+      100,
+      52.9
+    ]
+  ],
+  [
+    "changes",
+    [
+      {},
+      {},
+      {
+        "mood": "b",
+        "familiar": 60,
+        "new": 0
+      },
+      {},
+      {
+        "mood": "b"
+      },
+      {}
+    ]
+  ],
+  [
+    "ratio-sides",
+    [
+      "less",
+      "default",
+      "more"
+    ]
+  ]
+]

@@ -1,0 +1,137 @@
+{
+  "setValid": {
+    "value": {
+      "ok": true,
+      "state": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "error": null
+  },
+  "modKind": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: a curve of your own is put in place with applyCurve, not setMode"
+    }
+  },
+  "noKind": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: mode.kind must be a string"
+    }
+  },
+  "futureKind": {
+    "value": {
+      "ok": false,
+      "reason": "unknown-mode"
+    },
+    "error": null
+  },
+  "gainValid": {
+    "value": {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    "error": null
+  },
+  "gainEmpty": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: gains must be an array of 1-10 numbers"
+    }
+  },
+  "gainMany": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: gains must be an array of 1-10 numbers"
+    }
+  },
+  "gainBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: gains[1] must be a finite number"
+    }
+  },
+  "firstWrites": 1,
+  "immediate": {
+    "ok": false,
+    "reason": "rate-limited"
+  },
+  "afterWait": {
+    "ok": true,
+    "state": {
+      "bands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "burstEnd": [
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    }
+  ],
+  "writes": 20,
+  "noChange": {
+    "ok": true,
+    "state": {
+      "bands": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "panelOpen": {
+    "ok": false,
+    "reason": "panel-open"
+  },
+  "noPermission": {
+    "name": "Error",
+    "message": "permission-denied:equalizer.control"
+  },
+  "exportContext": {
+    "name": "Error",
+    "message": "equalizer-unavailable-in-export-context"
+  }
+}

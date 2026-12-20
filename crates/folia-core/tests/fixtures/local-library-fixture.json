@@ -1,0 +1,188 @@
+{
+  "names": {
+    "normalize": [
+      "å b",
+      "kb",
+      "i̇",
+      "全角 空白"
+    ],
+    "clean": [
+      null,
+      null,
+      null,
+      "A B"
+    ],
+    "split": [
+      [],
+      [],
+      [
+        "A",
+        "B",
+        "唐"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "parent": "sub/album",
+    "context": "root\u0000sub/album\u0000album name"
+  },
+  "indexOut": {
+    "entitiesById": [
+      "a1",
+      "a2",
+      "old",
+      "alb1"
+    ],
+    "entityIdsByAlias": [
+      [
+        "artist:alpha",
+        [
+          "a1",
+          "a2"
+        ]
+      ],
+      [
+        "artist:old",
+        [
+          "old"
+        ]
+      ],
+      [
+        "album:alb",
+        [
+          "alb1"
+        ]
+      ]
+    ],
+    "assignmentsBySongId": [
+      "s1"
+    ],
+    "follow": [
+      "a1",
+      null
+    ],
+    "active": [
+      "a1",
+      "a2"
+    ]
+  },
+  "resolutions": [
+    {
+      "created": true,
+      "entity": {
+        "id": "created-0",
+        "kind": "artist",
+        "displayName": "alpha",
+        "aliases": [
+          "alpha"
+        ],
+        "normalizedAliases": [
+          "alpha"
+        ],
+        "needsReview": true,
+        "createdAt": 50,
+        "updatedAt": 50
+      }
+    },
+    {
+      "created": false,
+      "entity": {
+        "id": "a2",
+        "kind": "artist",
+        "displayName": "Alpha2",
+        "aliases": [
+          "Alpha"
+        ],
+        "normalizedAliases": [
+          "alpha"
+        ],
+        "createdAt": 1,
+        "updatedAt": 1
+      }
+    },
+    {
+      "created": false,
+      "entity": {
+        "id": "a1",
+        "kind": "artist",
+        "displayName": "Alpha",
+        "aliases": [
+          "Alpha"
+        ],
+        "normalizedAliases": [
+          "alpha"
+        ],
+        "createdAt": 1,
+        "updatedAt": 1
+      }
+    },
+    {
+      "created": true,
+      "entity": {
+        "id": "created-3",
+        "kind": "artist",
+        "displayName": "new",
+        "aliases": [
+          "new"
+        ],
+        "normalizedAliases": [
+          "new"
+        ],
+        "createdAt": 53,
+        "updatedAt": 53
+      }
+    },
+    null
+  ],
+  "catalog": {
+    "appendUnique": [
+      "a",
+      "b",
+      "c"
+    ],
+    "resolvedIds": [
+      "uuid-0",
+      "uuid-1"
+    ],
+    "entitiesForNames": [
+      {
+        "id": "uuid-0",
+        "kind": "artist",
+        "displayName": "One",
+        "aliases": [
+          "One"
+        ],
+        "normalizedAliases": [
+          "one"
+        ],
+        "createdAt": 123456,
+        "updatedAt": 123456
+      },
+      {
+        "id": "uuid-1",
+        "kind": "artist",
+        "displayName": "Two",
+        "aliases": [
+          "Two"
+        ],
+        "normalizedAliases": [
+          "two"
+        ],
+        "createdAt": 123456,
+        "updatedAt": 123456
+      }
+    ],
+    "assignment": {
+      "songId": "song",
+      "artistEntityIds": [
+        "a1",
+        "a2"
+      ],
+      "artistOrigin": "matched",
+      "albumEntityId": "alb1",
+      "albumOrigin": "matched",
+      "updatedAt": 123456
+    }
+  }
+}

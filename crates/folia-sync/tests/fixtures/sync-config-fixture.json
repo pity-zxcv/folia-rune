@@ -1,0 +1,70 @@
+{
+  "absentConfig": {
+    "provider": "sync-server",
+    "enabled": false,
+    "workerBaseUrl": "",
+    "authToken": ""
+  },
+  "absentStatus": {
+    "state": "idle",
+    "lastSyncAt": null,
+    "lastError": null
+  },
+  "absentConfigured": false,
+  "partialConfig": {
+    "provider": "sync-server",
+    "enabled": true,
+    "workerBaseUrl": "https://worker.example.com///",
+    "authToken": "token-value",
+    "extra": "kept?"
+  },
+  "partialConfigured": true,
+  "malformedConfig": {
+    "provider": "sync-server",
+    "enabled": false,
+    "workerBaseUrl": "",
+    "authToken": ""
+  },
+  "numericConfig": {
+    "provider": "sync-server",
+    "enabled": false,
+    "workerBaseUrl": "",
+    "authToken": ""
+  },
+  "savedConfigRaw": "{\"provider\":\"sync-server\",\"enabled\":true,\"workerBaseUrl\":\"https://worker.example.com\",\"authToken\":\"token-value\"}",
+  "savedConfig": {
+    "provider": "sync-server",
+    "enabled": true,
+    "workerBaseUrl": "https://worker.example.com",
+    "authToken": "token-value"
+  },
+  "disabledConfigured": false,
+  "initialStatus": {
+    "state": "success",
+    "lastSyncAt": "2024-01-02T00:00:00.000Z",
+    "lastError": null
+  },
+  "patchedStatus": {
+    "state": "error",
+    "lastSyncAt": "2024-01-02T00:00:00.000Z",
+    "lastError": "failed"
+  },
+  "patchedStatusRaw": "{\"state\":\"error\",\"lastSyncAt\":\"2024-01-02T00:00:00.000Z\",\"lastError\":\"failed\"}",
+  "clearedStatus": {
+    "state": "idle",
+    "lastSyncAt": null,
+    "lastError": null
+  },
+  "events": [
+    "config",
+    "config",
+    "status",
+    "status"
+  ],
+  "eventsAfterUnsubscribe": [
+    "config",
+    "config",
+    "status",
+    "status"
+  ]
+}

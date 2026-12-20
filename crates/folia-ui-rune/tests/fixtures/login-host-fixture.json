@@ -1,0 +1,226 @@
+{
+  "scenarios": [
+    {
+      "label": "leads",
+      "steps": [
+        {
+          "state": {
+            "chosen": {
+              "providerId": "code-a",
+              "lead": "sign-in"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "start code-a"
+          ]
+        },
+        {
+          "state": {
+            "chosen": {
+              "providerId": "out",
+              "lead": "sign-in"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "start code-a",
+            "stop",
+            "stop",
+            "start out"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "closed",
+      "steps": [
+        {
+          "state": {
+            "chosen": {
+              "providerId": "code-a",
+              "lead": "sign-in"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "start code-a",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "rechoose",
+      "steps": [
+        {
+          "before": [
+            "stop",
+            "start code-a"
+          ],
+          "state": {
+            "chosen": {
+              "providerId": "code-a",
+              "lead": "sign-in"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "start code-a",
+            "start code-a",
+            "start code-a",
+            "start code-a",
+            "start code-a"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "staleSwitch",
+      "steps": [
+        {
+          "state": {
+            "chosen": {
+              "providerId": "in",
+              "lead": "account"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "stop",
+            "switch in"
+          ]
+        },
+        {
+          "state": {
+            "chosen": {
+              "providerId": "free",
+              "lead": "accountless"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "stop",
+            "switch in",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "switchYes",
+      "steps": [
+        {
+          "state": {
+            "chosen": {
+              "providerId": "in",
+              "lead": "account"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "stop",
+            "switch in",
+            "close",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "completionMotion",
+      "steps": [
+        {
+          "state": {
+            "chosen": {
+              "providerId": "code-a",
+              "lead": "sign-in"
+            },
+            "done": true
+          },
+          "said": [
+            "stop",
+            "start code-a"
+          ]
+        },
+        {
+          "state": {
+            "chosen": {
+              "providerId": "code-a",
+              "lead": "sign-in"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "start code-a"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "completionNoMotion",
+      "steps": [
+        {
+          "state": {
+            "chosen": {
+              "providerId": "code-a",
+              "lead": "sign-in"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "start code-a",
+            "close",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "lateAccount",
+      "steps": [
+        {
+          "state": {
+            "chosen": {
+              "providerId": "code-a",
+              "lead": "account"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "start code-a",
+            "stop"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ownConfirmedRows",
+      "steps": [
+        {
+          "state": {
+            "chosen": {
+              "providerId": "code-a",
+              "lead": "sign-in"
+            },
+            "done": false
+          },
+          "said": [
+            "stop",
+            "start code-a"
+          ]
+        }
+      ]
+    }
+  ]
+}

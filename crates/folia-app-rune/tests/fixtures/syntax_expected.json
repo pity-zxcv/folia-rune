@@ -1,0 +1,470 @@
+[
+ {
+  "input": "",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "plain text",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "plain text",
+   "filterInput": "plain text"
+  }
+ },
+ {
+  "input": "--remove",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "--rm",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "--delete",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "--next",
+  "result": {
+   "flag": "next",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "--end",
+  "result": {
+   "flag": "end",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "--remove 有些人",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "有些人",
+   "filterInput": "有些人"
+  }
+ },
+ {
+  "input": "有些人 --remove",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "有些人",
+   "filterInput": "有些人"
+  }
+ },
+ {
+  "input": "--rm hypocrisy",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "hypocrisy",
+   "filterInput": "hypocrisy"
+  }
+ },
+ {
+  "input": "--  dash",
+  "result": {
+   "flag": null,
+   "flagDraft": "",
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "dash",
+   "filterInput": "dash"
+  }
+ },
+ {
+  "input": "--unknown",
+  "result": {
+   "flag": null,
+   "flagDraft": "unknown",
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "--r",
+  "result": {
+   "flag": null,
+   "flagDraft": "r",
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "--",
+  "result": {
+   "flag": null,
+   "flagDraft": "",
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": ""
+  }
+ },
+ {
+  "input": "--rm --next",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "--next",
+   "filterInput": "--next"
+  }
+ },
+ {
+  "input": "--next --rm",
+  "result": {
+   "flag": "next",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "--rm",
+   "filterInput": "--rm"
+  }
+ },
+ {
+  "input": "@artist:洛天依",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "洛天依",
+   "facetDraft": "洛天依",
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": "@artist:洛天依"
+  }
+ },
+ {
+  "input": "@artist: 洛天依",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "",
+   "facetDraft": "",
+   "isBareFacet": false,
+   "text": "洛天依",
+   "filterInput": "@artist: 洛天依"
+  }
+ },
+ {
+  "input": "@album:\"the end\" vocaloid",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "album",
+   "facetValue": "the end",
+   "facetDraft": "the end",
+   "isBareFacet": false,
+   "text": "vocaloid",
+   "filterInput": "@album:\"the end\" vocaloid"
+  }
+ },
+ {
+  "input": "@artist:",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "",
+   "facetDraft": "",
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": "@artist:"
+  }
+ },
+ {
+  "input": "@",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": "",
+   "isBareFacet": true,
+   "text": "",
+   "filterInput": "@"
+  }
+ },
+ {
+  "input": "@unknown:x",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": "unknown:x",
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": "@unknown:x"
+  }
+ },
+ {
+  "input": "@ARTIST:Hatsune",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "Hatsune",
+   "facetDraft": "Hatsune",
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": "@ARTIST:Hatsune"
+  }
+ },
+ {
+  "input": "song @artist:lia rest",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "lia",
+   "facetDraft": "lia",
+   "isBareFacet": false,
+   "text": "song rest",
+   "filterInput": "song @artist:lia rest"
+  }
+ },
+ {
+  "input": "--rm @artist:x song",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "x",
+   "facetDraft": "x",
+   "isBareFacet": false,
+   "text": "song",
+   "filterInput": "@artist:x song"
+  }
+ },
+ {
+  "input": "@album:y --next words",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "album",
+   "facetValue": "y",
+   "facetDraft": "y",
+   "isBareFacet": false,
+   "text": "--next words",
+   "filterInput": "@album:y --next words"
+  }
+ },
+ {
+  "input": "\\@notafacet",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "@notafacet",
+   "filterInput": "\\@notafacet"
+  }
+ },
+ {
+  "input": "\\--notaflag",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "--notaflag",
+   "filterInput": "\\--notaflag"
+  }
+ },
+ {
+  "input": "escaped \\@ mid text",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "escaped @ mid text",
+   "filterInput": "escaped \\@ mid text"
+  }
+ },
+ {
+  "input": "multi   spaces    here",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "multi spaces here",
+   "filterInput": "multi spaces here"
+  }
+ },
+ {
+  "input": "@artist:\"unclosed quote",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "unclosed",
+   "facetDraft": "unclosed",
+   "isBareFacet": false,
+   "text": "quote",
+   "filterInput": "@artist:\"unclosed quote"
+  }
+ },
+ {
+  "input": "@artist:\"a\\\"b\" rest",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "a\"b",
+   "facetDraft": "a\"b",
+   "isBareFacet": false,
+   "text": "rest",
+   "filterInput": "@artist:\"a\\\"b\" rest"
+  }
+ },
+ {
+  "input": "洛天依",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "洛天依",
+   "filterInput": "洛天依"
+  }
+ },
+ {
+  "input": "@album:  ",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "album",
+   "facetValue": "",
+   "facetDraft": "",
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": "@album:"
+  }
+ },
+ {
+  "input": "--REMOVE caps",
+  "result": {
+   "flag": "remove",
+   "flagDraft": null,
+   "facetKind": null,
+   "facetValue": "",
+   "facetDraft": null,
+   "isBareFacet": false,
+   "text": "caps",
+   "filterInput": "caps"
+  }
+ },
+ {
+  "input": "@Artist:case",
+  "result": {
+   "flag": null,
+   "flagDraft": null,
+   "facetKind": "artist",
+   "facetValue": "case",
+   "facetDraft": "case",
+   "isBareFacet": false,
+   "text": "",
+   "filterInput": "@Artist:case"
+  }
+ }
+]

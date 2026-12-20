@@ -1,0 +1,99 @@
+{
+  "audio": [
+    {
+      "power": 0,
+      "bands": {
+        "bass": 0,
+        "lowMid": 0,
+        "mid": 0,
+        "vocal": 0,
+        "treble": 0
+      },
+      "spectrum": null
+    },
+    {
+      "power": 0,
+      "bands": {
+        "bass": 0,
+        "lowMid": 1,
+        "mid": 0.5,
+        "vocal": 1,
+        "treble": 1
+      },
+      "spectrum": [
+        1,
+        2
+      ]
+    },
+    {
+      "power": 0.5,
+      "bands": {
+        "bass": 0.4,
+        "lowMid": 0,
+        "mid": 0,
+        "vocal": 0,
+        "treble": 0.00784313725490196
+      },
+      "spectrum": null
+    },
+    {
+      "power": 0,
+      "bands": {
+        "bass": 0,
+        "lowMid": 0,
+        "mid": 0,
+        "vocal": 1,
+        "treble": 0.0039219607843137255
+      },
+      "spectrum": null
+    }
+  ],
+  "account": [
+    [
+      "no-source-read",
+      null,
+      {
+        "thrown": "account-unavailable-in-main-context"
+      }
+    ],
+    [
+      "main",
+      {
+        "signedIn": true,
+        "user": {
+          "id": "u"
+        },
+        "providerId": "active"
+      },
+      null,
+      {
+        "value": {
+          "signedIn": true,
+          "user": {
+            "id": "u"
+          },
+          "providerId": "active"
+        }
+      },
+      {
+        "value": null
+      }
+    ],
+    [
+      "export",
+      {
+        "thrown": "account-unavailable-in-export-context"
+      },
+      {
+        "thrown": "account-unavailable-in-settingsPanel-context"
+      }
+    ],
+    [
+      "removed",
+      null,
+      {
+        "thrown": "account-unavailable-in-main-context"
+      }
+    ]
+  ]
+}

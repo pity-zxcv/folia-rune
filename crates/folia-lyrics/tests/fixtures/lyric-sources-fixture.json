@@ -1,0 +1,306 @@
+{
+  "initial": {
+    "ids": [
+      "amll"
+    ],
+    "version": 1
+  },
+  "afterMains": {
+    "ids": [
+      "netease",
+      "amll",
+      "qq",
+      "zsource"
+    ],
+    "entries": [
+      {
+        "id": "netease",
+        "labelKey": "n",
+        "platform": true
+      },
+      {
+        "id": "amll",
+        "labelKey": "lyricProvider.amll",
+        "platform": false
+      },
+      {
+        "id": "qq",
+        "labelKey": "q",
+        "platform": true,
+        "needsAccount": true
+      },
+      {
+        "id": "zsource",
+        "labelKey": "z",
+        "platform": false,
+        "metadataMatch": true
+      }
+    ],
+    "version": 4
+  },
+  "afterReplace": {
+    "ids": [
+      "netease",
+      "amll",
+      "qq",
+      "zsource"
+    ],
+    "entries": [
+      {
+        "id": "netease",
+        "labelKey": "n",
+        "platform": true
+      },
+      {
+        "id": "amll",
+        "labelKey": "lyricProvider.amll",
+        "platform": false
+      },
+      {
+        "id": "qq",
+        "labelKey": "q2",
+        "platform": true,
+        "linesOnly": true
+      },
+      {
+        "id": "zsource",
+        "labelKey": "z",
+        "platform": false,
+        "metadataMatch": true
+      }
+    ]
+  },
+  "afterFallback": {
+    "ids": [
+      "netease",
+      "amll",
+      "qq",
+      "kugou",
+      "zsource"
+    ],
+    "entries": [
+      {
+        "id": "netease",
+        "labelKey": "n",
+        "platform": true
+      },
+      {
+        "id": "amll",
+        "labelKey": "lyricProvider.amll",
+        "platform": false
+      },
+      {
+        "id": "qq",
+        "labelKey": "q2",
+        "platform": true,
+        "linesOnly": true
+      },
+      {
+        "id": "kugou",
+        "labelKey": "kf",
+        "platform": true
+      },
+      {
+        "id": "zsource",
+        "labelKey": "z",
+        "platform": false,
+        "metadataMatch": true
+      }
+    ],
+    "fallbacks": [
+      {
+        "id": "kugou",
+        "labelKey": "kf",
+        "platform": true
+      }
+    ],
+    "fb": {
+      "id": "kugou",
+      "labelKey": "kf",
+      "platform": true
+    }
+  },
+  "hiddenFallback": {
+    "ids": [
+      "netease",
+      "amll",
+      "qq",
+      "kugou",
+      "zsource"
+    ],
+    "entries": [
+      {
+        "id": "netease",
+        "labelKey": "n",
+        "platform": true
+      },
+      {
+        "id": "amll",
+        "labelKey": "lyricProvider.amll",
+        "platform": false
+      },
+      {
+        "id": "qq",
+        "labelKey": "q2",
+        "platform": true,
+        "linesOnly": true
+      },
+      {
+        "id": "kugou",
+        "labelKey": "main",
+        "platform": true
+      },
+      {
+        "id": "zsource",
+        "labelKey": "z",
+        "platform": false,
+        "metadataMatch": true
+      }
+    ],
+    "fallback": {
+      "id": "kugou",
+      "labelKey": "kf",
+      "platform": true
+    },
+    "merged": {
+      "id": "kugou",
+      "labelKey": "main",
+      "platform": true
+    }
+  },
+  "revealed": {
+    "entries": [
+      {
+        "id": "netease",
+        "labelKey": "n",
+        "platform": true
+      },
+      {
+        "id": "amll",
+        "labelKey": "lyricProvider.amll",
+        "platform": false
+      },
+      {
+        "id": "qq",
+        "labelKey": "q2",
+        "platform": true,
+        "linesOnly": true
+      },
+      {
+        "id": "kugou",
+        "labelKey": "kf",
+        "platform": true
+      },
+      {
+        "id": "zsource",
+        "labelKey": "z",
+        "platform": false,
+        "metadataMatch": true
+      }
+    ],
+    "merged": {
+      "id": "kugou",
+      "labelKey": "kf",
+      "platform": true
+    }
+  },
+  "staleBefore": {
+    "qq": {
+      "id": "qq",
+      "labelKey": "q2",
+      "platform": true,
+      "linesOnly": true
+    }
+  },
+  "staleAfter": {},
+  "policy": {
+    "same": true,
+    "availability": [
+      "on",
+      "off"
+    ],
+    "version": 10
+  },
+  "closed": {
+    "same": false,
+    "availability": "off"
+  },
+  "access": {
+    "version": 13
+  },
+  "accessAfterWrong": 13,
+  "accessAfter": 14,
+  "predicates": {
+    "provider": [
+      [
+        "amll",
+        true
+      ],
+      [
+        "missing",
+        false
+      ],
+      [
+        "null",
+        false
+      ],
+      [
+        "zsource",
+        true
+      ]
+    ],
+    "ids": [
+      [
+        "abc",
+        true
+      ],
+      [
+        "A1.-_",
+        true
+      ],
+      [
+        "1abc",
+        false
+      ],
+      [
+        "129",
+        false
+      ],
+      [
+        "",
+        false
+      ]
+    ],
+    "platform": [
+      null,
+      null,
+      null
+    ],
+    "registered": {
+      "id": "amll",
+      "labelKey": "lyricProvider.amll",
+      "platform": false
+    }
+  },
+  "final": {
+    "ids": [
+      "amll"
+    ],
+    "version": 17,
+    "notices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  }
+}

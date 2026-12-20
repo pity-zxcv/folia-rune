@@ -1,0 +1,396 @@
+{
+  "versions": {
+    "search": [
+      1
+    ],
+    "songs": [
+      1
+    ],
+    "playback.audio": [
+      1
+    ],
+    "playback.external": [
+      1
+    ],
+    "playback.surface": [
+      1
+    ],
+    "reports": [
+      1
+    ],
+    "lyrics": [
+      1
+    ],
+    "auth": [
+      1
+    ],
+    "library": [
+      1
+    ],
+    "catalog": [
+      1
+    ],
+    "recommendations": [
+      1
+    ],
+    "explore": [
+      1
+    ],
+    "mutations": [
+      1
+    ],
+    "covers": [
+      1
+    ],
+    "raw": [
+      1
+    ]
+  },
+  "members": {
+    "search": [
+      "access",
+      "searchSongs",
+      "searchAlbums",
+      "searchPlaylists"
+    ],
+    "songs": [
+      "access",
+      "metadataMatch",
+      "getSong",
+      "getSongs",
+      "songsPerRequest",
+      "getAvailability",
+      "getReplacement",
+      "getPlayedSong",
+      "getPageUrl",
+      "counterpartSources",
+      "getCounterparts"
+    ],
+    "playback.audio": [
+      "getAudioSource",
+      "audioQualityLevels",
+      "audioQualityNotice",
+      "previewNotice",
+      "keepAudio",
+      "hasKeptAudio"
+    ],
+    "playback.external": [
+      "canPlay",
+      "prepareNext",
+      "isPrepared",
+      "play",
+      "adopt",
+      "pause",
+      "resume",
+      "seek",
+      "setVolume",
+      "setRepeatOne",
+      "getStatus",
+      "isStatusForSong"
+    ],
+    "playback.surface": [
+      "canPlay",
+      "prepareNext",
+      "isPrepared",
+      "play",
+      "adopt",
+      "pause",
+      "resume",
+      "seek",
+      "setVolume",
+      "setRepeatOne",
+      "getStatus",
+      "isStatusForSong",
+      "mount"
+    ],
+    "reports": [
+      "canReport",
+      "report"
+    ],
+    "lyrics": [
+      "access",
+      "crossSource",
+      "getLyrics",
+      "prefersOwnWordByWord",
+      "getChorusRanges",
+      "getSearchAlias",
+      "getAlternateArtistName",
+      "getArtistAliases",
+      "songIdOf"
+    ],
+    "auth": [
+      "getLoginStatus",
+      "logout",
+      "signInRanOut",
+      "showsKeptAccountAtStart",
+      "oldKeptAccount",
+      "forgetOldKeptAccount",
+      "getLoginTexts",
+      "localService",
+      "getLoginMethods",
+      "resolveLoginMethods",
+      "startLogin",
+      "getLoginForm",
+      "submitLoginForm",
+      "describeLoginFailure",
+      "createQr",
+      "openLoginPage",
+      "opensLoginPageItself",
+      "checkLogin",
+      "cancelLogin",
+      "getLoginTtlMs",
+      "getLoginDiagnostics",
+      "canRunLoginSelfCheck",
+      "runLoginSelfCheck",
+      "checkAfterLogin",
+      "getSetup",
+      "runSetupAction"
+    ],
+    "library": [
+      "getSongLikeId",
+      "getUserPlaylists",
+      "getLikedSongIds",
+      "getLikedSongCount",
+      "areSongsLiked",
+      "getUserAlbums",
+      "getCloudCollection",
+      "getListeningRankCollections"
+    ],
+    "catalog": [
+      "canResolveSongCatalogRefs",
+      "resolveSongCatalogRefs",
+      "getPlaylistTracks",
+      "getPlaylistDetail",
+      "getCloudTracks",
+      "getListeningRankTracks",
+      "getAlbumTracks",
+      "getAlbumDetail",
+      "getArtistSongs",
+      "getArtistAlbums",
+      "getArtistDetail",
+      "getSubscriptionStatus"
+    ],
+    "recommendations": [
+      "personalFmModes",
+      "getPersonalFmCatalog",
+      "getDailySongs",
+      "getPersonalFm",
+      "getRecommendedCollections",
+      "getHistoryEntries",
+      "getHistoryDates",
+      "getHistorySongs",
+      "dislikeSong",
+      "getDailyStyleGroups",
+      "getDailyStyleSongs",
+      "setDailyStyle",
+      "preferenceEntries",
+      "getRecommendationPreferences",
+      "saveRecommendationPreferences"
+    ],
+    "explore": [
+      "getFeed",
+      "getSectionItems",
+      "songsShownAs"
+    ],
+    "mutations": [
+      "canAddToPlaylist",
+      "canEditPlaylistTracks",
+      "likeSong",
+      "updatePlaylistTracks",
+      "createPlaylist",
+      "canSubscribe",
+      "subscribePlaylist",
+      "subscribeAlbum"
+    ],
+    "covers": [
+      "hosts",
+      "sized",
+      "identity",
+      "original",
+      "requestedSize"
+    ],
+    "raw": [
+      "backend",
+      "reservedParams",
+      "credentialFields",
+      "describeEndpoint",
+      "checkParams",
+      "request"
+    ]
+  },
+  "required": {
+    "search": [
+      "searchSongs"
+    ],
+    "songs": [
+      "getSong"
+    ],
+    "playback.audio": [
+      "getAudioSource"
+    ],
+    "playback.external": [
+      "play",
+      "pause",
+      "resume",
+      "seek",
+      "getStatus",
+      "isStatusForSong"
+    ],
+    "playback.surface": [
+      "play",
+      "pause",
+      "resume",
+      "seek",
+      "getStatus",
+      "isStatusForSong",
+      "mount"
+    ],
+    "reports": [
+      "report"
+    ],
+    "lyrics": [
+      "getLyrics"
+    ],
+    "auth": [
+      "getLoginStatus",
+      "logout"
+    ],
+    "library": [
+      "getUserPlaylists"
+    ],
+    "catalog": [],
+    "recommendations": [],
+    "explore": [
+      "getFeed"
+    ],
+    "mutations": [],
+    "covers": [
+      "hosts",
+      "sized",
+      "identity"
+    ],
+    "raw": [
+      "backend",
+      "reservedParams",
+      "describeEndpoint",
+      "request"
+    ]
+  },
+  "custom": [
+    [
+      "search@1",
+      false
+    ],
+    [
+      "x.mod.name@2",
+      true
+    ],
+    [
+      "x.mod.name-with-hyphen@12",
+      true
+    ],
+    [
+      "x.bad@0",
+      false
+    ],
+    [
+      "search",
+      false
+    ],
+    [
+      "search@x",
+      false
+    ],
+    [
+      "a@1",
+      false
+    ]
+  ],
+  "parsed": [
+    [
+      "search@1",
+      {
+        "id": "search",
+        "version": 1
+      }
+    ],
+    [
+      "x.mod.name@2",
+      {
+        "id": "x.mod.name",
+        "version": 2
+      }
+    ],
+    [
+      "x.mod.name-with-hyphen@12",
+      {
+        "id": "x.mod.name-with-hyphen",
+        "version": 12
+      }
+    ],
+    [
+      "x.bad@0",
+      null
+    ],
+    [
+      "search",
+      null
+    ],
+    [
+      "search@x",
+      null
+    ],
+    [
+      "a@1",
+      {
+        "id": "a",
+        "version": 1
+      }
+    ]
+  ],
+  "standard": [
+    [
+      "search",
+      true
+    ],
+    [
+      "x.mod.name",
+      false
+    ],
+    [
+      "bad",
+      false
+    ],
+    [
+      "raw",
+      true
+    ]
+  ],
+  "supports": [
+    [
+      "search",
+      1,
+      true
+    ],
+    [
+      "search",
+      2,
+      false
+    ],
+    [
+      "raw",
+      1,
+      true
+    ],
+    [
+      "x.mod.name",
+      1,
+      false
+    ],
+    [
+      "bad",
+      1,
+      false
+    ]
+  ]
+}

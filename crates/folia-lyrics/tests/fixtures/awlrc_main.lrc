@@ -1,0 +1,8 @@
+[ti:Song Title]
+[ar:Artist Name]
+[02:43.97]<0,500>credits
+[00:01.5]<0,400>he<400,300>llo <800,200>world
+[00:05.181]<0,1000>second line
+[00:09.0]<500,300>starts at 500ms
+[00:12.0]<0,500>backward<200,300>repair
+[00:15.0]<0,0>zero duration fix

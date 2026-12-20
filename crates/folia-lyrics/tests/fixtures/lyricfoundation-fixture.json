@@ -1,0 +1,168 @@
+{
+  "durations": [
+    {
+      "input": "undefined",
+      "out": 0
+    },
+    {
+      "input": null,
+      "out": 0
+    },
+    {
+      "input": 0,
+      "out": 0
+    },
+    {
+      "input": -1,
+      "out": 0
+    },
+    {
+      "input": 1,
+      "out": 1
+    },
+    {
+      "input": 286000,
+      "out": 286000
+    },
+    {
+      "input": 286000000,
+      "out": 286000
+    },
+    {
+      "input": 43200000,
+      "out": 43200000
+    },
+    {
+      "input": 43200001,
+      "out": 43200.001
+    },
+    {
+      "input": null,
+      "out": 0
+    },
+    {
+      "input": null,
+      "out": 0
+    }
+  ],
+  "identities": [
+    {
+      "source": "qq",
+      "song": {
+        "id": 1,
+        "qqMid": "mid"
+      },
+      "out": "mid"
+    },
+    {
+      "source": "qq",
+      "song": {
+        "id": 1
+      },
+      "out": 1
+    },
+    {
+      "source": "kugou",
+      "song": {
+        "id": 2,
+        "kgHash": "hash"
+      },
+      "out": "hash"
+    },
+    {
+      "source": "kugou",
+      "song": {
+        "id": 2
+      },
+      "out": 2
+    },
+    {
+      "source": "netease",
+      "song": {
+        "id": 3,
+        "qqMid": "mid",
+        "kgHash": "hash"
+      },
+      "out": 3
+    },
+    {
+      "source": "qq",
+      "song": {
+        "id": "x",
+        "qqMid": ""
+      },
+      "out": "x"
+    }
+  ],
+  "renderable": [
+    {
+      "lyrics": null,
+      "out": false
+    },
+    {
+      "lyrics": {},
+      "out": false
+    },
+    {
+      "lyrics": {
+        "lines": []
+      },
+      "out": false
+    },
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "fullText": "  "
+          }
+        ]
+      },
+      "out": false
+    },
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "fullText": "  ",
+            "translation": "  "
+          }
+        ]
+      },
+      "out": false
+    },
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "fullText": "  ",
+            "translation": " yes "
+          }
+        ]
+      },
+      "out": true
+    },
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "fullText": "yes"
+          }
+        ]
+      },
+      "out": true
+    },
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "fullText": " "
+          },
+          {
+            "fullText": "yes"
+          }
+        ]
+      },
+      "out": true
+    }
+  ]
+}

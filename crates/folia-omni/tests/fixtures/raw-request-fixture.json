@@ -1,0 +1,100 @@
+{
+  "describeRead": {
+    "access": "read"
+  },
+  "describeMissing": null,
+  "checkBad": "n must be numeric",
+  "checkOk": null,
+  "success": {
+    "value": {
+      "ok": true,
+      "nested": {
+        "keep": 1
+      },
+      "items": [
+        {
+          "v": 2
+        }
+      ]
+    },
+    "error": null
+  },
+  "self": {
+    "value": {
+      "ok": true,
+      "nested": {
+        "keep": 1
+      },
+      "items": [
+        {
+          "v": 2
+        }
+      ]
+    },
+    "error": null
+  },
+  "reserved": {
+    "value": null,
+    "error": {
+      "name": "OnlineProviderError",
+      "message": "The parameter host is set by the host",
+      "code": "unsupported",
+      "providerId": "rawp",
+      "httpStatus": null
+    }
+  },
+  "denied": {
+    "value": null,
+    "error": {
+      "name": "OnlineProviderError",
+      "message": "denied is not open to raw requests",
+      "code": "unsupported",
+      "providerId": "rawp",
+      "httpStatus": null
+    }
+  },
+  "unknown": {
+    "value": null,
+    "error": {
+      "name": "OnlineProviderError",
+      "message": "none is not open to raw requests",
+      "code": "unsupported",
+      "providerId": "rawp",
+      "httpStatus": null
+    }
+  },
+  "providerBad": {
+    "value": null,
+    "error": {
+      "name": "OnlineProviderError",
+      "message": "Refused parameters for bad: n must be numeric",
+      "code": "unsupported",
+      "providerId": "rawp",
+      "httpStatus": null
+    }
+  },
+  "selfSignedOut": {
+    "value": null,
+    "error": {
+      "name": "OnlineProviderError",
+      "message": "self is about the signed-in account, and nobody is signed in",
+      "code": "auth-required",
+      "providerId": "rawp",
+      "httpStatus": null
+    }
+  },
+  "calls": [
+    [
+      "read",
+      {
+        "a": 1
+      }
+    ],
+    [
+      "self",
+      {
+        "uid": "user1"
+      }
+    ]
+  ]
+}

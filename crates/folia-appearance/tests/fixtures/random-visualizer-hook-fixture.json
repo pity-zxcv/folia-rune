@@ -1,0 +1,70 @@
+{
+  "events": [
+    [
+      "initial",
+      []
+    ],
+    [
+      "same-song",
+      []
+    ],
+    [
+      "song-b",
+      [
+        [
+          "cadenza",
+          {
+            "notify": false,
+            "preserveRandom": true
+          }
+        ]
+      ]
+    ],
+    [
+      "accept-fume",
+      []
+    ],
+    [
+      "song-c",
+      [
+        [
+          "classic",
+          {
+            "notify": false,
+            "preserveRandom": true
+          }
+        ]
+      ]
+    ],
+    [
+      "accept-cadenza",
+      []
+    ],
+    [
+      "disabled-song-d",
+      []
+    ],
+    [
+      "re-enabled-same-song",
+      []
+    ],
+    [
+      "mode-outside-pool",
+      [
+        [
+          "fume",
+          {
+            "notify": false,
+            "preserveRandom": true
+          }
+        ]
+      ]
+    ]
+  ],
+  "randomValues": [
+    0.99,
+    0,
+    0.99,
+    0.99
+  ]
+}

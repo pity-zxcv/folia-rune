@@ -1,0 +1,1077 @@
+{
+  "single": [
+    {},
+    {
+      "input": "none",
+      "out": "none"
+    },
+    {
+      "input": "translation",
+      "out": "translation"
+    },
+    {
+      "input": "romanization",
+      "out": "romanization"
+    },
+    {
+      "input": "both",
+      "out": "translation"
+    }
+  ],
+  "resolved": [
+    {
+      "source": null,
+      "out": null
+    },
+    {
+      "source": {},
+      "out": null
+    },
+    {
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "out": "roma"
+    },
+    {
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "out": null
+    },
+    {
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "out": "same"
+    },
+    {
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "out": "roma"
+    },
+    {
+      "mode": "none",
+      "source": null,
+      "out": null
+    },
+    {
+      "mode": "none",
+      "source": {},
+      "out": null
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "out": null
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "out": null
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "out": null
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "out": null
+    },
+    {
+      "mode": "translation",
+      "source": null,
+      "out": null
+    },
+    {
+      "mode": "translation",
+      "source": {},
+      "out": null
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "out": "訳"
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "out": "alt訳"
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "out": "same"
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "out": "//"
+    },
+    {
+      "mode": "romanization",
+      "source": null,
+      "out": null
+    },
+    {
+      "mode": "romanization",
+      "source": {},
+      "out": null
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "out": "roma"
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "out": "altローマ"
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "out": "same"
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "out": "roma"
+    },
+    {
+      "mode": "both",
+      "source": null,
+      "out": null
+    },
+    {
+      "mode": "both",
+      "source": {},
+      "out": null
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "out": "訳"
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "out": "alt訳"
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "out": "same"
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "out": "//"
+    }
+  ],
+  "tracks": [
+    {
+      "source": null,
+      "readable": "all",
+      "out": []
+    },
+    {
+      "source": null,
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "source": {},
+      "readable": "all",
+      "out": []
+    },
+    {
+      "source": {},
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "all",
+      "out": [
+        {
+          "text": "roma"
+        }
+      ]
+    },
+    {
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "text": "roma"
+        }
+      ]
+    },
+    {
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "all",
+      "out": []
+    },
+    {
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "all",
+      "out": [
+        {
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "all",
+      "out": [
+        {
+          "text": "roma"
+        }
+      ]
+    },
+    {
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "text": "roma"
+        }
+      ]
+    },
+    {
+      "mode": "none",
+      "source": null,
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": null,
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {},
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {},
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "none",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "translation",
+      "source": null,
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "translation",
+      "source": null,
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "translation",
+      "source": {},
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "translation",
+      "source": {},
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "translation",
+          "text": "訳"
+        }
+      ]
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "translation",
+          "text": "訳"
+        }
+      ]
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "translation",
+          "text": "alt訳"
+        }
+      ]
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "translation",
+          "text": "alt訳"
+        }
+      ]
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "translation",
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "translation",
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "translation",
+          "text": "//"
+        }
+      ]
+    },
+    {
+      "mode": "translation",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "romanization",
+      "source": null,
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "romanization",
+      "source": null,
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "romanization",
+      "source": {},
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "romanization",
+      "source": {},
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "roma"
+        }
+      ]
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "roma"
+        }
+      ]
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "altローマ"
+        }
+      ]
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "altローマ"
+        }
+      ]
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "roma"
+        }
+      ]
+    },
+    {
+      "mode": "romanization",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "roma"
+        }
+      ]
+    },
+    {
+      "mode": "both",
+      "source": null,
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "both",
+      "source": null,
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "both",
+      "source": {},
+      "readable": "all",
+      "out": []
+    },
+    {
+      "mode": "both",
+      "source": {},
+      "readable": "noSlashes",
+      "out": []
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "roma"
+        },
+        {
+          "role": "translation",
+          "text": "訳"
+        }
+      ]
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": " 訳 ",
+        "romanization": " roma "
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "roma"
+        },
+        {
+          "role": "translation",
+          "text": "訳"
+        }
+      ]
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "altローマ"
+        },
+        {
+          "role": "translation",
+          "text": "alt訳"
+        }
+      ]
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "",
+        "romanization": "",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "text": " alt訳 "
+          },
+          {
+            "role": "romanization",
+            "text": " altローマ "
+          }
+        ]
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "altローマ"
+        },
+        {
+          "role": "translation",
+          "text": "alt訳"
+        }
+      ]
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "same",
+        "romanization": "same"
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "same"
+        }
+      ]
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "all",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "roma"
+        },
+        {
+          "role": "translation",
+          "text": "//"
+        }
+      ]
+    },
+    {
+      "mode": "both",
+      "source": {
+        "translation": "//",
+        "romanization": "roma"
+      },
+      "readable": "noSlashes",
+      "out": [
+        {
+          "role": "romanization",
+          "text": "roma"
+        }
+      ]
+    }
+  ],
+  "contentMode": [
+    {
+      "legacy": true,
+      "out": "translation"
+    },
+    {
+      "legacy": false,
+      "out": "none"
+    },
+    {
+      "input": "romanization",
+      "legacy": false,
+      "out": "romanization"
+    }
+  ],
+  "cycle": [
+    {
+      "input": "translation",
+      "out": "romanization"
+    },
+    {
+      "input": "romanization",
+      "out": "both"
+    },
+    {
+      "input": "both",
+      "out": "translation"
+    },
+    {
+      "input": "none",
+      "out": "translation"
+    }
+  ],
+  "direction": [
+    {
+      "input": "",
+      "out": "ltr"
+    },
+    {
+      "input": "123 abc",
+      "out": "ltr"
+    },
+    {
+      "input": "abc",
+      "out": "ltr"
+    },
+    {
+      "input": "123 مرحبا",
+      "out": "rtl"
+    },
+    {
+      "input": "שלום",
+      "out": "rtl"
+    },
+    {
+      "input": "اۇيغۇر",
+      "out": "rtl"
+    },
+    {
+      "input": "😀 abc",
+      "out": "ltr"
+    },
+    {
+      "input": "١٢٣abc",
+      "out": "ltr"
+    },
+    {
+      "input": "ᚠ abc",
+      "out": "ltr"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[package]
+name = "folia-os-seal"
+description = "OS credential sealing (Windows DPAPI), the host primitive Electron safeStorage provides upstream"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+
+[target.'cfg(windows)'.dependencies]
+windows.workspace = true
+
+# NOTE: like folia-shell-rune this crate deliberately does not inherit `[lints] workspace` — the
+# workspace forbids `unsafe_code`, which CryptProtectData/CryptUnprotectData cannot satisfy. The
+# clippy restriction set is kept at crate level instead.
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+dbg_macro = "deny"
+print_stdout = "deny"
+print_stderr = "deny"

@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "label": "albumlessRetry",
+      "candidate": {
+        "source": "netease",
+        "songId": 1,
+        "score": 90,
+        "titleMatched": true,
+        "artistMatched": true,
+        "durationMatched": null
+      },
+      "calls": [
+        {
+          "source": "netease",
+          "query": "Song - A - X",
+          "limit": 10,
+          "target": {
+            "title": "Song",
+            "artist": "A",
+            "album": "X",
+            "durationMs": 123000
+          }
+        },
+        {
+          "source": "netease",
+          "query": "Song - A",
+          "limit": 10,
+          "target": {
+            "title": "Song",
+            "artist": "A",
+            "album": "X",
+            "durationMs": 123000
+          }
+        }
+      ]
+    },
+    {
+      "label": "failureFallsThrough",
+      "candidate": {
+        "source": "qq",
+        "songId": 1,
+        "score": 90,
+        "titleMatched": true,
+        "artistMatched": true,
+        "durationMatched": null
+      },
+      "calls": [
+        {
+          "source": "netease",
+          "query": "Song - A - X"
+        },
+        {
+          "source": "qq",
+          "query": "Song - A - X"
+        }
+      ]
+    },
+    {
+      "label": "noneAccepted",
+      "candidate": null,
+      "callCount": 4,
+      "queries": [
+        {
+          "source": "netease",
+          "query": "Song - A - X"
+        },
+        {
+          "source": "netease",
+          "query": "Song - A"
+        },
+        {
+          "source": "qq",
+          "query": "Song - A - X"
+        },
+        {
+          "source": "qq",
+          "query": "Song - A"
+        }
+      ]
+    },
+    {
+      "label": "switchesOff",
+      "candidate": null,
+      "callCount": 0
+    }
+  ]
+}

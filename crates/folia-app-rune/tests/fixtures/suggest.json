@@ -1,0 +1,368 @@
+{
+ "cases": [
+  {
+   "input": "",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": null,
+    "facetValue": "",
+    "facetDraft": null,
+    "isBareFacet": false,
+    "text": "",
+    "filterInput": ""
+   },
+   "flags": [],
+   "facets": []
+  },
+  {
+   "input": "@",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": null,
+    "facetValue": "",
+    "facetDraft": "",
+    "isBareFacet": true,
+    "text": "",
+    "filterInput": "@"
+   },
+   "flags": [],
+   "facets": [
+    {
+     "id": "facet:album:xenon",
+     "type": "facet",
+     "facetKind": "album",
+     "label": "Xenon",
+     "count": 4,
+     "isPreferred": true,
+     "replacement": "@album:Xenon"
+    },
+    {
+     "id": "facet:artist:lia",
+     "type": "facet",
+     "facetKind": "artist",
+     "label": "Lia",
+     "count": 3,
+     "isPreferred": true,
+     "replacement": "@artist:Lia"
+    }
+   ]
+  },
+  {
+   "input": "@artist:",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": "artist",
+    "facetValue": "",
+    "facetDraft": "",
+    "isBareFacet": false,
+    "text": "",
+    "filterInput": "@artist:"
+   },
+   "flags": [],
+   "facets": [
+    {
+     "id": "facet:artist:lia",
+     "type": "facet",
+     "facetKind": "artist",
+     "label": "Lia",
+     "count": 3,
+     "isPreferred": true,
+     "replacement": "@artist:Lia"
+    },
+    {
+     "id": "facet:artist:bob dylan",
+     "type": "facet",
+     "facetKind": "artist",
+     "label": "Bob Dylan",
+     "count": 5,
+     "isPreferred": false,
+     "replacement": "@artist:\"Bob Dylan\""
+    },
+    {
+     "id": "facet:artist:liane",
+     "type": "facet",
+     "facetKind": "artist",
+     "label": "liane",
+     "count": 2,
+     "isPreferred": false,
+     "replacement": "@artist:liane"
+    }
+   ]
+  },
+  {
+   "input": "@artist:li",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": "artist",
+    "facetValue": "li",
+    "facetDraft": "li",
+    "isBareFacet": false,
+    "text": "",
+    "filterInput": "@artist:li"
+   },
+   "flags": [],
+   "facets": [
+    {
+     "id": "facet:artist:lia",
+     "type": "facet",
+     "facetKind": "artist",
+     "label": "Lia",
+     "count": 3,
+     "isPreferred": true,
+     "replacement": "@artist:Lia"
+    },
+    {
+     "id": "facet:artist:liane",
+     "type": "facet",
+     "facetKind": "artist",
+     "label": "liane",
+     "count": 2,
+     "isPreferred": false,
+     "replacement": "@artist:liane"
+    }
+   ]
+  },
+  {
+   "input": "@ar",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": null,
+    "facetValue": "",
+    "facetDraft": "ar",
+    "isBareFacet": false,
+    "text": "",
+    "filterInput": "@ar"
+   },
+   "flags": [],
+   "facets": [
+    {
+     "id": "facet:album:xeno paradox",
+     "type": "facet",
+     "facetKind": "album",
+     "label": "xeno paradox",
+     "count": 2,
+     "isPreferred": false,
+     "replacement": "@album:\"xeno paradox\""
+    }
+   ]
+  },
+  {
+   "input": "@xe",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": null,
+    "facetValue": "",
+    "facetDraft": "xe",
+    "isBareFacet": false,
+    "text": "",
+    "filterInput": "@xe"
+   },
+   "flags": [],
+   "facets": [
+    {
+     "id": "facet:album:xenon",
+     "type": "facet",
+     "facetKind": "album",
+     "label": "Xenon",
+     "count": 4,
+     "isPreferred": true,
+     "replacement": "@album:Xenon"
+    },
+    {
+     "id": "facet:album:xeno paradox",
+     "type": "facet",
+     "facetKind": "album",
+     "label": "xeno paradox",
+     "count": 2,
+     "isPreferred": false,
+     "replacement": "@album:\"xeno paradox\""
+    }
+   ]
+  },
+  {
+   "input": "--r",
+   "parsed": {
+    "flag": null,
+    "flagDraft": "r",
+    "facetKind": null,
+    "facetValue": "",
+    "facetDraft": null,
+    "isBareFacet": false,
+    "text": "",
+    "filterInput": ""
+   },
+   "flags": [
+    {
+     "id": "flag:remove",
+     "type": "flag",
+     "flag": "remove",
+     "aliases": [
+      "rm",
+      "delete"
+     ],
+     "descriptionKey": "commandPalette.syntax.queue.remove",
+     "descriptionFallback": "Remove every matching song from the queue",
+     "replacement": "--remove"
+    }
+   ],
+   "facets": []
+  },
+  {
+   "input": "--remove @artist:li",
+   "parsed": {
+    "flag": "remove",
+    "flagDraft": null,
+    "facetKind": "artist",
+    "facetValue": "li",
+    "facetDraft": "li",
+    "isBareFacet": false,
+    "text": "",
+    "filterInput": "@artist:li"
+   },
+   "flags": [],
+   "facets": [
+    {
+     "id": "facet:artist:lia",
+     "type": "facet",
+     "facetKind": "artist",
+     "label": "Lia",
+     "count": 3,
+     "isPreferred": true,
+     "replacement": "--remove @artist:Lia"
+    },
+    {
+     "id": "facet:artist:liane",
+     "type": "facet",
+     "facetKind": "artist",
+     "label": "liane",
+     "count": 2,
+     "isPreferred": false,
+     "replacement": "--remove @artist:liane"
+    }
+   ]
+  },
+  {
+   "input": "@album:xe text",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": "album",
+    "facetValue": "xe",
+    "facetDraft": "xe",
+    "isBareFacet": false,
+    "text": "text",
+    "filterInput": "@album:xe text"
+   },
+   "flags": [],
+   "facets": [
+    {
+     "id": "facet:album:xenon",
+     "type": "facet",
+     "facetKind": "album",
+     "label": "Xenon",
+     "count": 4,
+     "isPreferred": true,
+     "replacement": "@album:Xenon text"
+    },
+    {
+     "id": "facet:album:xeno paradox",
+     "type": "facet",
+     "facetKind": "album",
+     "label": "xeno paradox",
+     "count": 2,
+     "isPreferred": false,
+     "replacement": "@album:\"xeno paradox\" text"
+    }
+   ]
+  },
+  {
+   "input": "plain",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": null,
+    "facetValue": "",
+    "facetDraft": null,
+    "isBareFacet": false,
+    "text": "plain",
+    "filterInput": "plain"
+   },
+   "flags": [],
+   "facets": []
+  },
+  {
+   "input": "--rm x",
+   "parsed": {
+    "flag": "remove",
+    "flagDraft": null,
+    "facetKind": null,
+    "facetValue": "",
+    "facetDraft": null,
+    "isBareFacet": false,
+    "text": "x",
+    "filterInput": "x"
+   },
+   "flags": [],
+   "facets": []
+  },
+  {
+   "input": "@artist:Lia",
+   "parsed": {
+    "flag": null,
+    "flagDraft": null,
+    "facetKind": "artist",
+    "facetValue": "Lia",
+    "facetDraft": "Lia",
+    "isBareFacet": false,
+    "text": "",
+    "filterInput": "@artist:Lia"
+   },
+   "flags": [],
+   "facets": []
+  }
+ ],
+ "formats": [
+  {
+   "in": {
+    "flag": "remove",
+    "facetKind": "artist",
+    "facetValue": "Bob Dylan",
+    "text": "hello"
+   },
+   "out": "--remove @artist:\"Bob Dylan\" hello"
+  },
+  {
+   "in": {
+    "flag": null,
+    "facetKind": "album",
+    "facetValue": "xe\"no",
+    "text": ""
+   },
+   "out": "@album:\"xe\\\"no\""
+  },
+  {
+   "in": {
+    "flag": "next",
+    "facetKind": null,
+    "facetValue": "",
+    "text": "a  b   c"
+   },
+   "out": "--next a b c"
+  },
+  {
+   "in": {
+    "flag": null,
+    "facetKind": null,
+    "facetValue": "",
+    "text": ""
+   },
+   "out": ""
+  }
+ ]
+}

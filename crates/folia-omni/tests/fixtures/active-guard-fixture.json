@@ -1,0 +1,25 @@
+{
+  "normal": {
+    "value": {
+      "items": [
+        {
+          "id": "normal"
+        }
+      ],
+      "hasMore": false,
+      "nextOffset": 5
+    },
+    "error": null
+  },
+  "invalidated": {
+    "value": null,
+    "error": {
+      "name": "AbortError",
+      "message": "Active online provider changed"
+    }
+  },
+  "generation": {
+    "initial": 0,
+    "afterInvalidation": 1
+  }
+}

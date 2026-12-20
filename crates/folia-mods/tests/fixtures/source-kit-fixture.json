@@ -1,0 +1,121 @@
+{
+  "record": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+  ],
+  "text": [
+    "x",
+    "",
+    "0",
+    "-1.5",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "optionalText": [
+    "x",
+    null,
+    null,
+    null
+  ],
+  "finite": [
+    0,
+    -1.5,
+    null,
+    null,
+    null,
+    null
+  ],
+  "list": [
+    [
+      1,
+      "x"
+    ],
+    [],
+    [],
+    []
+  ],
+  "lastOf": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "label": "source host",
+  "songs": [
+    {
+      "id": "s",
+      "name": "Title",
+      "artists": [],
+      "album": {
+        "id": "",
+        "name": ""
+      },
+      "durationMs": 0,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "host",
+        "mediaId": "s"
+      }
+    },
+    {
+      "id": "s",
+      "name": "Title",
+      "artists": [],
+      "album": {
+        "id": "",
+        "name": ""
+      },
+      "durationMs": 0,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "host",
+        "mediaId": "s"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "providerId": "host",
+      "id": "c",
+      "name": "Collection",
+      "type": "playlist"
+    },
+    {
+      "providerId": "host",
+      "id": "c",
+      "name": "Collection",
+      "type": "playlist"
+    }
+  ],
+  "key": [
+    "key:Hello",
+    null,
+    null
+  ],
+  "labelOf": [
+    {
+      "labelKey": "key:Hello",
+      "labelFallback": "now:Hello"
+    },
+    {
+      "labelKey": "",
+      "labelFallback": "now:"
+    },
+    {
+      "labelKey": "",
+      "labelFallback": ""
+    }
+  ],
+  "now": [
+    "now:Hello",
+    "now:",
+    ""
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "built": {
+    "followSystemTheme": true,
+    "visualizerMode": "tune",
+    "randomVisualizerModePerSong": true,
+    "randomVisualizerModes": [
+      "classic",
+      "tune"
+    ],
+    "visualizerBackgroundMode": "sora",
+    "backgroundOpacity": 0.65,
+    "visualizerOpacity": 0.8,
+    "hidePlayerTranslationSubtitle": false,
+    "showSubtitleTranslation": true,
+    "subtitleContentMode": "both",
+    "subtitleOverlayLayout": "split",
+    "subtitleOverlayBackground": true,
+    "subtitleUpcomingLyricsBlur": false,
+    "lyricsFontStyle": "serif",
+    "lyricsFontScale": 1.25,
+    "lyricsFontWeight": 650,
+    "lyricsFontFallbackFamilies": [
+      "Lyric Fallback"
+    ],
+    "subtitleFontInheritsLyrics": false,
+    "subtitleFontStyle": "sans",
+    "subtitleFontWeight": null,
+    "subtitleFontFamily": "Subtitle Font",
+    "subtitleFontFallbackFamilies": [
+      "Subtitle Fallback"
+    ],
+    "visualizerTunings": {
+      "cadenza": {
+        "id": "cadenza",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "cappella": {
+        "id": "cappella",
+        "nested": {
+          "value": 8
+        },
+        "enabled": true
+      },
+      "claddagh": {
+        "id": "claddagh",
+        "nested": {
+          "value": 8
+        },
+        "enabled": true
+      },
+      "classic": {
+        "id": "classic",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "diorama": {
+        "id": "diorama",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "fume": {
+        "id": "fume",
+        "nested": {
+          "value": 4
+        },
+        "enabled": true
+      },
+      "hanabi": {
+        "id": "hanabi",
+        "nested": {
+          "value": 6
+        },
+        "enabled": true
+      },
+      "lumiere": {
+        "id": "lumiere",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "machi": {
+        "id": "machi",
+        "nested": {
+          "value": 5
+        },
+        "enabled": true
+      },
+      "metaphor": {
+        "id": "metaphor",
+        "nested": {
+          "value": 8
+        },
+        "enabled": true
+      },
+      "monet": {
+        "id": "monet",
+        "nested": {
+          "value": 5
+        },
+        "enabled": true
+      },
+      "nebbia": {
+        "id": "nebbia",
+        "nested": {
+          "value": 6
+        },
+        "enabled": true
+      },
+      "partita": {
+        "id": "partita",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "pendolo": {
+        "id": "pendolo",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "sonnet": {
+        "id": "sonnet",
+        "nested": {
+          "value": 6
+        },
+        "enabled": true
+      },
+      "tempera": {
+        "id": "tempera",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "tilt": {
+        "id": "tilt",
+        "nested": {
+          "value": 4
+        },
+        "enabled": true
+      },
+      "tune": {
+        "id": "tune",
+        "nested": {
+          "value": 4
+        },
+        "enabled": true
+      }
+    },
+    "classicTuning": {
+      "id": "classic",
+      "nested": {
+        "value": 7
+      },
+      "enabled": true
+    },
+    "cadenzaTuning": {
+      "id": "cadenza",
+      "nested": {
+        "value": 7
+      },
+      "enabled": true
+    },
+    "partitaTuning": {
+      "id": "partita",
+      "nested": {
+        "value": 7
+      },
+      "enabled": true
+    },
+    "fumeTuning": {
+      "id": "fume",
+      "nested": {
+        "value": 4
+      },
+      "enabled": true
+    },
+    "claddaghTuning": {
+      "id": "claddagh",
+      "nested": {
+        "value": 8
+      },
+      "enabled": true
+    },
+    "cappellaTuning": {
+      "id": "cappella",
+      "nested": {
+        "value": 8
+      },
+      "enabled": true
+    },
+    "tiltTuning": {
+      "id": "tilt",
+      "nested": {
+        "value": 4
+      },
+      "enabled": true
+    },
+    "dioramaTuning": {
+      "id": "diorama",
+      "nested": {
+        "value": 7
+      },
+      "enabled": true
+    },
+    "monetBackgroundTuning": {
+      "id": "monetBackground",
+      "nested": {
+        "value": 15
+      },
+      "enabled": true
+    },
+    "nomandBackgroundTuning": {
+      "id": "nomandBackground",
+      "nested": {
+        "value": 16
+      },
+      "enabled": true
+    },
+    "latentBackgroundTuning": {
+      "id": "latentBackground",
+      "nested": {
+        "value": 16
+      },
+      "enabled": true
+    },
+    "soraBackgroundTuning": {
+      "id": "soraBackground",
+      "nested": {
+        "value": 14
+      },
+      "enabled": true
+    },
+    "monetTuning": {
+      "id": "monet",
+      "nested": {
+        "value": 5
+      },
+      "enabled": true
+    },
+    "pendoloTuning": {
+      "id": "pendolo",
+      "nested": {
+        "value": 7
+      },
+      "enabled": true
+    },
+    "sonnetTuning": {
+      "id": "sonnet",
+      "nested": {
+        "value": 6
+      },
+      "enabled": true
+    },
+    "smartBeat": {
+      "mode": "cached",
+      "enabled": false,
+      "effects": {
+        "pulse.ring": {
+          "on": true,
+          "strength": 1.5,
+          "parts": {
+            "beat": 0.75
+          }
+        }
+      }
+    },
+    "temperaTuning": {
+      "id": "tempera",
+      "nested": {
+        "value": 7
+      },
+      "enabled": true
+    },
+    "lumiereTuning": {
+      "id": "lumiere",
+      "nested": {
+        "value": 7
+      },
+      "enabled": true
+    },
+    "urlBackgroundList": [
+      {
+        "id": "url-1",
+        "url": "https://example.test"
+      }
+    ],
+    "urlBackgroundSelectedId": "url-1",
+    "homeLayoutStyle": "wall",
+    "grid3dCardStyle": "poster"
+  },
+  "record": {
+    "schemaVersion": 1,
+    "updatedAt": "2024-01-02T03:04:05.000Z",
+    "data": {
+      "followSystemTheme": true,
+      "visualizerMode": "tune",
+      "randomVisualizerModePerSong": true,
+      "randomVisualizerModes": [
+        "classic",
+        "tune"
+      ],
+      "visualizerBackgroundMode": "sora",
+      "backgroundOpacity": 0.65,
+      "visualizerOpacity": 0.8,
+      "hidePlayerTranslationSubtitle": false,
+      "showSubtitleTranslation": true,
+      "subtitleContentMode": "both",
+      "subtitleOverlayLayout": "split",
+      "subtitleOverlayBackground": true,
+      "subtitleUpcomingLyricsBlur": false,
+      "lyricsFontStyle": "serif",
+      "lyricsFontScale": 1.25,
+      "lyricsFontWeight": 650,
+      "lyricsFontFallbackFamilies": [
+        "Lyric Fallback"
+      ],
+      "subtitleFontInheritsLyrics": false,
+      "subtitleFontStyle": "sans",
+      "subtitleFontWeight": null,
+      "subtitleFontFamily": "Subtitle Font",
+      "subtitleFontFallbackFamilies": [
+        "Subtitle Fallback"
+      ],
+      "visualizerTunings": {
+        "cadenza": {
+          "id": "cadenza",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        },
+        "cappella": {
+          "id": "cappella",
+          "nested": {
+            "value": 8
+          },
+          "enabled": true
+        },
+        "claddagh": {
+          "id": "claddagh",
+          "nested": {
+            "value": 8
+          },
+          "enabled": true
+        },
+        "classic": {
+          "id": "classic",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        },
+        "diorama": {
+          "id": "diorama",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        },
+        "fume": {
+          "id": "fume",
+          "nested": {
+            "value": 4
+          },
+          "enabled": true
+        },
+        "hanabi": {
+          "id": "hanabi",
+          "nested": {
+            "value": 6
+          },
+          "enabled": true
+        },
+        "lumiere": {
+          "id": "lumiere",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        },
+        "machi": {
+          "id": "machi",
+          "nested": {
+            "value": 5
+          },
+          "enabled": true
+        },
+        "metaphor": {
+          "id": "metaphor",
+          "nested": {
+            "value": 8
+          },
+          "enabled": true
+        },
+        "monet": {
+          "id": "monet",
+          "nested": {
+            "value": 5
+          },
+          "enabled": true
+        },
+        "nebbia": {
+          "id": "nebbia",
+          "nested": {
+            "value": 6
+          },
+          "enabled": true
+        },
+        "partita": {
+          "id": "partita",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        },
+        "pendolo": {
+          "id": "pendolo",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        },
+        "sonnet": {
+          "id": "sonnet",
+          "nested": {
+            "value": 6
+          },
+          "enabled": true
+        },
+        "tempera": {
+          "id": "tempera",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        },
+        "tilt": {
+          "id": "tilt",
+          "nested": {
+            "value": 4
+          },
+          "enabled": true
+        },
+        "tune": {
+          "id": "tune",
+          "nested": {
+            "value": 4
+          },
+          "enabled": true
+        }
+      },
+      "classicTuning": {
+        "id": "classic",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "cadenzaTuning": {
+        "id": "cadenza",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "partitaTuning": {
+        "id": "partita",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "fumeTuning": {
+        "id": "fume",
+        "nested": {
+          "value": 4
+        },
+        "enabled": true
+      },
+      "claddaghTuning": {
+        "id": "claddagh",
+        "nested": {
+          "value": 8
+        },
+        "enabled": true
+      },
+      "cappellaTuning": {
+        "id": "cappella",
+        "nested": {
+          "value": 8
+        },
+        "enabled": true
+      },
+      "tiltTuning": {
+        "id": "tilt",
+        "nested": {
+          "value": 4
+        },
+        "enabled": true
+      },
+      "dioramaTuning": {
+        "id": "diorama",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "monetBackgroundTuning": {
+        "id": "monetBackground",
+        "nested": {
+          "value": 15
+        },
+        "enabled": true
+      },
+      "nomandBackgroundTuning": {
+        "id": "nomandBackground",
+        "nested": {
+          "value": 16
+        },
+        "enabled": true
+      },
+      "latentBackgroundTuning": {
+        "id": "latentBackground",
+        "nested": {
+          "value": 16
+        },
+        "enabled": true
+      },
+      "soraBackgroundTuning": {
+        "id": "soraBackground",
+        "nested": {
+          "value": 14
+        },
+        "enabled": true
+      },
+      "monetTuning": {
+        "id": "monet",
+        "nested": {
+          "value": 5
+        },
+        "enabled": true
+      },
+      "pendoloTuning": {
+        "id": "pendolo",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "sonnetTuning": {
+        "id": "sonnet",
+        "nested": {
+          "value": 6
+        },
+        "enabled": true
+      },
+      "smartBeat": {
+        "mode": "cached",
+        "enabled": false,
+        "effects": {
+          "pulse.ring": {
+            "on": true,
+            "strength": 1.5,
+            "parts": {
+              "beat": 0.75
+            }
+          }
+        }
+      },
+      "temperaTuning": {
+        "id": "tempera",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "lumiereTuning": {
+        "id": "lumiere",
+        "nested": {
+          "value": 7
+        },
+        "enabled": true
+      },
+      "urlBackgroundList": [
+        {
+          "id": "url-1",
+          "url": "https://example.test"
+        }
+      ],
+      "urlBackgroundSelectedId": "url-1",
+      "homeLayoutStyle": "wall",
+      "grid3dCardStyle": "poster"
+    }
+  },
+  "signature": "{\"followSystemTheme\":true,\"visualizerMode\":\"tune\",\"randomVisualizerModePerSong\":true,\"randomVisualizerModes\":[\"classic\",\"tune\"],\"visualizerBackgroundMode\":\"sora\",\"backgroundOpacity\":0.65,\"visualizerOpacity\":0.8,\"hidePlayerTranslationSubtitle\":false,\"showSubtitleTranslation\":true,\"subtitleContentMode\":\"both\",\"subtitleOverlayLayout\":\"split\",\"subtitleOverlayBackground\":true,\"subtitleUpcomingLyricsBlur\":false,\"lyricsFontStyle\":\"serif\",\"lyricsFontScale\":1.25,\"lyricsFontWeight\":650,\"lyricsFontFallbackFamilies\":[\"Lyric Fallback\"],\"subtitleFontInheritsLyrics\":false,\"subtitleFontStyle\":\"sans\",\"subtitleFontWeight\":null,\"subtitleFontFamily\":\"Subtitle Font\",\"subtitleFontFallbackFamilies\":[\"Subtitle Fallback\"],\"visualizerTunings\":{\"cadenza\":{\"id\":\"cadenza\",\"nested\":{\"value\":7},\"enabled\":true},\"cappella\":{\"id\":\"cappella\",\"nested\":{\"value\":8},\"enabled\":true},\"claddagh\":{\"id\":\"claddagh\",\"nested\":{\"value\":8},\"enabled\":true},\"classic\":{\"id\":\"classic\",\"nested\":{\"value\":7},\"enabled\":true},\"diorama\":{\"id\":\"diorama\",\"nested\":{\"value\":7},\"enabled\":true},\"fume\":{\"id\":\"fume\",\"nested\":{\"value\":4},\"enabled\":true},\"hanabi\":{\"id\":\"hanabi\",\"nested\":{\"value\":6},\"enabled\":true},\"lumiere\":{\"id\":\"lumiere\",\"nested\":{\"value\":7},\"enabled\":true},\"machi\":{\"id\":\"machi\",\"nested\":{\"value\":5},\"enabled\":true},\"metaphor\":{\"id\":\"metaphor\",\"nested\":{\"value\":8},\"enabled\":true},\"monet\":{\"id\":\"monet\",\"nested\":{\"value\":5},\"enabled\":true},\"nebbia\":{\"id\":\"nebbia\",\"nested\":{\"value\":6},\"enabled\":true},\"partita\":{\"id\":\"partita\",\"nested\":{\"value\":7},\"enabled\":true},\"pendolo\":{\"id\":\"pendolo\",\"nested\":{\"value\":7},\"enabled\":true},\"sonnet\":{\"id\":\"sonnet\",\"nested\":{\"value\":6},\"enabled\":true},\"tempera\":{\"id\":\"tempera\",\"nested\":{\"value\":7},\"enabled\":true},\"tilt\":{\"id\":\"tilt\",\"nested\":{\"value\":4},\"enabled\":true},\"tune\":{\"id\":\"tune\",\"nested\":{\"value\":4},\"enabled\":true}},\"classicTuning\":{\"id\":\"classic\",\"nested\":{\"value\":7},\"enabled\":true},\"cadenzaTuning\":{\"id\":\"cadenza\",\"nested\":{\"value\":7},\"enabled\":true},\"partitaTuning\":{\"id\":\"partita\",\"nested\":{\"value\":7},\"enabled\":true},\"fumeTuning\":{\"id\":\"fume\",\"nested\":{\"value\":4},\"enabled\":true},\"claddaghTuning\":{\"id\":\"claddagh\",\"nested\":{\"value\":8},\"enabled\":true},\"cappellaTuning\":{\"id\":\"cappella\",\"nested\":{\"value\":8},\"enabled\":true},\"tiltTuning\":{\"id\":\"tilt\",\"nested\":{\"value\":4},\"enabled\":true},\"dioramaTuning\":{\"id\":\"diorama\",\"nested\":{\"value\":7},\"enabled\":true},\"monetBackgroundTuning\":{\"id\":\"monetBackground\",\"nested\":{\"value\":15},\"enabled\":true},\"nomandBackgroundTuning\":{\"id\":\"nomandBackground\",\"nested\":{\"value\":16},\"enabled\":true},\"latentBackgroundTuning\":{\"id\":\"latentBackground\",\"nested\":{\"value\":16},\"enabled\":true},\"soraBackgroundTuning\":{\"id\":\"soraBackground\",\"nested\":{\"value\":14},\"enabled\":true},\"monetTuning\":{\"id\":\"monet\",\"nested\":{\"value\":5},\"enabled\":true},\"pendoloTuning\":{\"id\":\"pendolo\",\"nested\":{\"value\":7},\"enabled\":true},\"sonnetTuning\":{\"id\":\"sonnet\",\"nested\":{\"value\":6},\"enabled\":true},\"smartBeat\":{\"mode\":\"cached\",\"enabled\":false,\"effects\":{\"pulse.ring\":{\"on\":true,\"strength\":1.5,\"parts\":{\"beat\":0.75}}}},\"temperaTuning\":{\"id\":\"tempera\",\"nested\":{\"value\":7},\"enabled\":true},\"lumiereTuning\":{\"id\":\"lumiere\",\"nested\":{\"value\":7},\"enabled\":true},\"urlBackgroundList\":[{\"id\":\"url-1\",\"url\":\"https://example.test\"}],\"urlBackgroundSelectedId\":\"url-1\",\"homeLayoutStyle\":\"wall\",\"grid3dCardStyle\":\"poster\"}",
+  "applyWithBundle": [
+    {
+      "name": "setFollowSystemTheme",
+      "args": [
+        true
+      ]
+    },
+    {
+      "name": "handleSetVisualizerMode",
+      "args": [
+        "tune",
+        {
+          "preserveRandom": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetRandomVisualizerModes",
+      "args": [
+        [
+          "classic",
+          "tune"
+        ]
+      ]
+    },
+    {
+      "name": "handleToggleRandomVisualizerModePerSong",
+      "args": [
+        true
+      ]
+    },
+    {
+      "name": "handleSetVisualizerBackgroundMode",
+      "args": [
+        "sora"
+      ]
+    },
+    {
+      "name": "handleSetBackgroundOpacity",
+      "args": [
+        0.65
+      ]
+    },
+    {
+      "name": "handleSetVisualizerOpacity",
+      "args": [
+        0.8
+      ]
+    },
+    {
+      "name": "handleToggleHidePlayerTranslationSubtitle",
+      "args": [
+        false
+      ]
+    },
+    {
+      "name": "handleToggleShowSubtitleTranslation",
+      "args": [
+        true
+      ]
+    },
+    {
+      "name": "handleSetSubtitleContentMode",
+      "args": [
+        "both"
+      ]
+    },
+    {
+      "name": "handleSetSubtitleOverlayLayout",
+      "args": [
+        "split"
+      ]
+    },
+    {
+      "name": "handleToggleSubtitleOverlayBackground",
+      "args": [
+        true
+      ]
+    },
+    {
+      "name": "handleToggleSubtitleUpcomingLyricsBlur",
+      "args": [
+        false
+      ]
+    },
+    {
+      "name": "handleSetLyricsFontStyle",
+      "args": [
+        "serif"
+      ]
+    },
+    {
+      "name": "handleSetLyricsFontScale",
+      "args": [
+        1.25
+      ]
+    },
+    {
+      "name": "handleSetLyricsFontWeight",
+      "args": [
+        650
+      ]
+    },
+    {
+      "name": "handleSetLyricsFontFallbackFamilies",
+      "args": [
+        [
+          "Lyric Fallback"
+        ]
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontInheritsLyrics",
+      "args": [
+        false
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontStyle",
+      "args": [
+        "sans"
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontWeight",
+      "args": [
+        null
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontFamily",
+      "args": [
+        "Subtitle Font"
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontFallbackFamilies",
+      "args": [
+        [
+          "Subtitle Fallback"
+        ]
+      ]
+    },
+    {
+      "name": "handleSetClassicTuning",
+      "args": [
+        {
+          "id": "classic-remote",
+          "nested": {
+            "value": 14
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetTuneTuning",
+      "args": [
+        {
+          "id": "tune-remote",
+          "nested": {
+            "value": 11
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetMonetBackgroundTuning",
+      "args": [
+        {
+          "id": "monetBackground",
+          "nested": {
+            "value": 15
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetNomandBackgroundTuning",
+      "args": [
+        {
+          "id": "nomandBackground",
+          "nested": {
+            "value": 16
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetLatentBackgroundTuning",
+      "args": [
+        {
+          "id": "latentBackground",
+          "nested": {
+            "value": 16
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetSoraBackgroundTuning",
+      "args": [
+        {
+          "id": "soraBackground",
+          "nested": {
+            "value": 14
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetSmartBeat",
+      "args": [
+        {
+          "mode": "cached",
+          "enabled": false,
+          "effects": {
+            "pulse.ring": {
+              "on": true,
+              "strength": 1.5,
+              "parts": {
+                "beat": 0.75
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "handleSetUrlBackgroundList",
+      "args": [
+        [
+          {
+            "id": "url-1",
+            "url": "https://example.test"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "handleSetUrlBackgroundSelectedId",
+      "args": [
+        "url-1"
+      ]
+    },
+    {
+      "name": "handleSetHomeLayoutStyle",
+      "args": [
+        "wall"
+      ]
+    },
+    {
+      "name": "handleSetGrid3dCardStyle",
+      "args": [
+        "poster"
+      ]
+    }
+  ],
+  "applyLegacyTunings": [
+    {
+      "name": "setFollowSystemTheme",
+      "args": [
+        true
+      ]
+    },
+    {
+      "name": "handleSetVisualizerMode",
+      "args": [
+        "tune",
+        {
+          "preserveRandom": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetRandomVisualizerModes",
+      "args": [
+        [
+          "classic",
+          "tune"
+        ]
+      ]
+    },
+    {
+      "name": "handleToggleRandomVisualizerModePerSong",
+      "args": [
+        true
+      ]
+    },
+    {
+      "name": "handleSetVisualizerBackgroundMode",
+      "args": [
+        "sora"
+      ]
+    },
+    {
+      "name": "handleSetBackgroundOpacity",
+      "args": [
+        0.65
+      ]
+    },
+    {
+      "name": "handleSetVisualizerOpacity",
+      "args": [
+        0.8
+      ]
+    },
+    {
+      "name": "handleToggleHidePlayerTranslationSubtitle",
+      "args": [
+        false
+      ]
+    },
+    {
+      "name": "handleToggleShowSubtitleTranslation",
+      "args": [
+        true
+      ]
+    },
+    {
+      "name": "handleSetSubtitleContentMode",
+      "args": [
+        "both"
+      ]
+    },
+    {
+      "name": "handleSetSubtitleOverlayLayout",
+      "args": [
+        "split"
+      ]
+    },
+    {
+      "name": "handleToggleSubtitleOverlayBackground",
+      "args": [
+        true
+      ]
+    },
+    {
+      "name": "handleToggleSubtitleUpcomingLyricsBlur",
+      "args": [
+        false
+      ]
+    },
+    {
+      "name": "handleSetLyricsFontStyle",
+      "args": [
+        "serif"
+      ]
+    },
+    {
+      "name": "handleSetLyricsFontScale",
+      "args": [
+        1.25
+      ]
+    },
+    {
+      "name": "handleSetLyricsFontWeight",
+      "args": [
+        650
+      ]
+    },
+    {
+      "name": "handleSetLyricsFontFallbackFamilies",
+      "args": [
+        [
+          "Lyric Fallback"
+        ]
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontInheritsLyrics",
+      "args": [
+        false
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontStyle",
+      "args": [
+        "sans"
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontWeight",
+      "args": [
+        null
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontFamily",
+      "args": [
+        "Subtitle Font"
+      ]
+    },
+    {
+      "name": "handleSetSubtitleFontFallbackFamilies",
+      "args": [
+        [
+          "Subtitle Fallback"
+        ]
+      ]
+    },
+    {
+      "name": "handleSetClassicTuning",
+      "args": [
+        {
+          "id": "classic",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetCadenzaTuning",
+      "args": [
+        {
+          "id": "cadenza",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetPartitaTuning",
+      "args": [
+        {
+          "id": "partita",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetFumeTuning",
+      "args": [
+        {
+          "id": "fume",
+          "nested": {
+            "value": 4
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetCladdaghTuning",
+      "args": [
+        {
+          "id": "claddagh",
+          "nested": {
+            "value": 8
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetCappellaTuning",
+      "args": [
+        {
+          "id": "cappella",
+          "nested": {
+            "value": 8
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetTiltTuning",
+      "args": [
+        {
+          "id": "tilt",
+          "nested": {
+            "value": 4
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetDioramaTuning",
+      "args": [
+        {
+          "id": "diorama",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetMonetBackgroundTuning",
+      "args": [
+        {
+          "id": "monetBackground",
+          "nested": {
+            "value": 15
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetNomandBackgroundTuning",
+      "args": [
+        {
+          "id": "nomandBackground",
+          "nested": {
+            "value": 16
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetLatentBackgroundTuning",
+      "args": [
+        {
+          "id": "latentBackground",
+          "nested": {
+            "value": 16
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetSoraBackgroundTuning",
+      "args": [
+        {
+          "id": "soraBackground",
+          "nested": {
+            "value": 14
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetMonetTuning",
+      "args": [
+        {
+          "id": "monet",
+          "nested": {
+            "value": 5
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetPendoloTuning",
+      "args": [
+        {
+          "id": "pendolo",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetSonnetTuning",
+      "args": [
+        {
+          "id": "sonnet",
+          "nested": {
+            "value": 6
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetSmartBeat",
+      "args": [
+        {
+          "mode": "cached",
+          "enabled": false,
+          "effects": {
+            "pulse.ring": {
+              "on": true,
+              "strength": 1.5,
+              "parts": {
+                "beat": 0.75
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "handleSetTemperaTuning",
+      "args": [
+        {
+          "id": "tempera",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetLumiereTuning",
+      "args": [
+        {
+          "id": "lumiere",
+          "nested": {
+            "value": 7
+          },
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "name": "handleSetUrlBackgroundList",
+      "args": [
+        [
+          {
+            "id": "url-1",
+            "url": "https://example.test"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "handleSetUrlBackgroundSelectedId",
+      "args": [
+        "url-1"
+      ]
+    },
+    {
+      "name": "handleSetHomeLayoutStyle",
+      "args": [
+        "wall"
+      ]
+    },
+    {
+      "name": "handleSetGrid3dCardStyle",
+      "args": [
+        "poster"
+      ]
+    }
+  ]
+}

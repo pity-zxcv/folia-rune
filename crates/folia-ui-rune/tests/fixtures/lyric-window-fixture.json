@@ -1,0 +1,334 @@
+{
+  "input": {
+    "sections": [
+      "visualizer",
+      "background",
+      "common",
+      "subtitle",
+      "global"
+    ],
+    "sectionKeys": {
+      "visualizer": "options.previewVisualizerSettings",
+      "background": "options.previewBackgroundSettings",
+      "common": "options.previewCommonSettings",
+      "subtitle": "options.previewSubtitleSettings",
+      "global": "options.previewGlobalSettings"
+    },
+    "styles": [
+      {
+        "labelKey": "ui.visualizerTune",
+        "labelFallback": "Tune"
+      },
+      {
+        "labelKey": "ui.visualizerSonnet",
+        "labelFallback": "商籁"
+      },
+      {
+        "labelKey": "ui.visualizerTempera",
+        "labelFallback": "Tempera"
+      },
+      {
+        "labelKey": "ui.visualizerLumiere",
+        "labelFallback": "绘光"
+      },
+      {
+        "labelKey": "ui.visualizerHanabi",
+        "labelFallback": "花火"
+      },
+      {
+        "labelKey": "ui.visualizerMachi",
+        "labelFallback": "町景"
+      },
+      {
+        "labelKey": "ui.visualizerNebbia",
+        "labelFallback": "雾笺"
+      },
+      {
+        "labelKey": "ui.visualizerMetaphor",
+        "labelFallback": "隐喻"
+      },
+      {
+        "labelKey": "ui.visualizerClassic",
+        "labelFallback": "Luminous"
+      },
+      {
+        "labelKey": "ui.visualizerCadenze",
+        "labelFallback": "Mindscape"
+      },
+      {
+        "labelKey": "ui.visualizerPartita",
+        "labelFallback": "云阶"
+      },
+      {
+        "labelKey": "ui.visualizerFume",
+        "labelFallback": "Fume"
+      },
+      {
+        "labelKey": "ui.visualizerTilt",
+        "labelFallback": "Tilt"
+      },
+      {
+        "labelKey": "ui.visualizerCladdagh",
+        "labelFallback": "Claddagh"
+      },
+      {
+        "labelKey": "ui.visualizerMonet",
+        "labelFallback": "Monet"
+      },
+      {
+        "labelKey": "ui.visualizerPendolo",
+        "labelFallback": "Pendolo"
+      },
+      {
+        "labelKey": "ui.visualizerCappella",
+        "labelFallback": "Cappella"
+      },
+      {
+        "labelKey": "ui.visualizerDiorama",
+        "labelFallback": "镜台"
+      },
+      {
+        "labelKey": "ui.visualizerStill",
+        "labelFallback": "Still"
+      }
+    ],
+    "backgrounds": [
+      {
+        "labelKey": "options.visualizerBackgroundModeCommon",
+        "labelFallback": "Common"
+      },
+      {
+        "labelKey": "options.visualizerBackgroundModeMonet",
+        "labelFallback": "Monet"
+      },
+      {
+        "labelKey": "options.visualizerBackgroundModeNomand",
+        "labelFallback": "Nomand"
+      },
+      {
+        "labelKey": "options.visualizerBackgroundModeLatent",
+        "labelFallback": "Latent"
+      },
+      {
+        "labelKey": "options.visualizerBackgroundModeUrl",
+        "labelFallback": "Embed"
+      },
+      {
+        "labelKey": "options.visualizerBackgroundModeSora",
+        "labelFallback": "Sora"
+      }
+    ]
+  },
+  "out": [
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:options.previewVisualizerSettings",
+      "path": "Window Path"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "background",
+      "label": "T:options.previewBackgroundSettings",
+      "path": "Window Path"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "common",
+      "label": "T:options.previewCommonSettings",
+      "path": "Window Path"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "subtitle",
+      "label": "T:options.previewSubtitleSettings",
+      "path": "Window Path"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "global",
+      "label": "T:options.previewGlobalSettings",
+      "path": "Window Path"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerTune",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerSonnet",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerTempera",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerLumiere",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerHanabi",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerMachi",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerNebbia",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerMetaphor",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerClassic",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerCadenze",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerPartita",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerFume",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerTilt",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerCladdagh",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerMonet",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerPendolo",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerCappella",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerDiorama",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "visualizer",
+      "label": "T:ui.visualizerStill",
+      "path": "Window Path › T:options.previewVisualizerSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "background",
+      "label": "T:options.visualizerBackgroundModeCommon",
+      "path": "Window Path › T:options.previewBackgroundSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "background",
+      "label": "T:options.visualizerBackgroundModeMonet",
+      "path": "Window Path › T:options.previewBackgroundSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "background",
+      "label": "T:options.visualizerBackgroundModeNomand",
+      "path": "Window Path › T:options.previewBackgroundSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "background",
+      "label": "T:options.visualizerBackgroundModeLatent",
+      "path": "Window Path › T:options.previewBackgroundSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "background",
+      "label": "T:options.visualizerBackgroundModeUrl",
+      "path": "Window Path › T:options.previewBackgroundSettings"
+    },
+    {
+      "sectionId": "appearance",
+      "targetId": null,
+      "workWindowSection": "background",
+      "label": "T:options.visualizerBackgroundModeSora",
+      "path": "Window Path › T:options.previewBackgroundSettings"
+    }
+  ]
+}

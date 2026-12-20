@@ -1,0 +1,2213 @@
+{
+  "cardCases": [
+    {
+      "name": "middle-default",
+      "length": 10,
+      "current": 5,
+      "options": {},
+      "cards": [
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "played",
+          "offset": -2
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t5",
+          "id": "t5",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t6",
+          "id": "t6",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t7",
+          "id": "t7",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t8",
+          "id": "t8",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ]
+    },
+    {
+      "name": "first-default",
+      "length": 3,
+      "current": 0,
+      "options": {},
+      "cards": [
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 2
+        }
+      ]
+    },
+    {
+      "name": "last-default",
+      "length": 4,
+      "current": 3,
+      "options": {},
+      "cards": [
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "played",
+          "offset": -2
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "now",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "name": "no-current",
+      "length": 5,
+      "current": null,
+      "options": {},
+      "cards": [
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "length": 0,
+      "current": null,
+      "options": {},
+      "cards": []
+    },
+    {
+      "name": "wrap-middle",
+      "length": 4,
+      "current": 1,
+      "options": {
+        "wrap": true
+      },
+      "cards": [
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ]
+    },
+    {
+      "name": "wrap-short-upcoming-first",
+      "length": 2,
+      "current": 0,
+      "options": {
+        "wrap": true
+      },
+      "cards": [
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "upcoming",
+          "offset": 1
+        }
+      ]
+    },
+    {
+      "name": "wrap-short-played-first",
+      "length": 2,
+      "current": 0,
+      "options": {
+        "wrap": true,
+        "prefer": "played"
+      },
+      "cards": [
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "now",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "name": "collection-filtered",
+      "length": 5,
+      "current": 2,
+      "collectionAt": 1,
+      "options": {
+        "wrap": true
+      },
+      "cards": [
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ]
+    },
+    {
+      "name": "custom-counts",
+      "length": 8,
+      "current": 4,
+      "options": {
+        "played": 1,
+        "upcoming": 2
+      },
+      "cards": [
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t5",
+          "id": "t5",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t6",
+          "id": "t6",
+          "role": "upcoming",
+          "offset": 2
+        }
+      ]
+    }
+  ],
+  "rowCases": [
+    {
+      "name": "initial",
+      "input": [
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "played",
+          "offset": -2
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t5",
+          "id": "t5",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t6",
+          "id": "t6",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t7",
+          "id": "t7",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t8",
+          "id": "t8",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ],
+      "previous": null,
+      "output": {
+        "anchor": 0,
+        "positions": {
+          "t3": -2,
+          "t4": -1,
+          "t5": 0,
+          "t6": 1,
+          "t7": 2,
+          "t8": 3
+        }
+      }
+    },
+    {
+      "name": "advance-keeps-rail",
+      "input": [
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "played",
+          "offset": -2
+        },
+        {
+          "key": "t5",
+          "id": "t5",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t6",
+          "id": "t6",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t7",
+          "id": "t7",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t8",
+          "id": "t8",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t9",
+          "id": "t9",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ],
+      "previous": {
+        "anchor": 0,
+        "positions": {
+          "t3": -2,
+          "t4": -1,
+          "t5": 0,
+          "t6": 1,
+          "t7": 2,
+          "t8": 3
+        }
+      },
+      "output": {
+        "anchor": 1,
+        "positions": {
+          "t4": -1,
+          "t5": 0,
+          "t6": 1,
+          "t7": 2,
+          "t8": 3,
+          "t9": 4
+        }
+      }
+    },
+    {
+      "name": "queue-reset",
+      "input": [
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ],
+      "previous": {
+        "anchor": 1,
+        "positions": {
+          "t4": -1,
+          "t5": 0,
+          "t6": 1,
+          "t7": 2,
+          "t8": 3,
+          "t9": 4
+        }
+      },
+      "output": {
+        "anchor": 1,
+        "positions": {
+          "t0": 2,
+          "t1": 3,
+          "t2": 4
+        }
+      }
+    }
+  ],
+  "redactions": [
+    {
+      "title": "",
+      "artist": "",
+      "output": {
+        "title": 24,
+        "artist": 14
+      }
+    },
+    {
+      "title": "Hello world",
+      "artist": "Artist",
+      "output": {
+        "title": 51,
+        "artist": 21
+      }
+    },
+    {
+      "title": "桜の歌",
+      "artist": "歌手名",
+      "output": {
+        "title": 32,
+        "artist": 20
+      }
+    },
+    {
+      "title": "가수 테스트",
+      "artist": "한국어",
+      "output": {
+        "title": 48,
+        "artist": 20
+      }
+    },
+    {
+      "title": "A very long latin title with many words",
+      "artist": "A very long artist name",
+      "output": {
+        "title": 72,
+        "artist": 46
+      }
+    },
+    {
+      "title": "混ざったTitle 123 가나다豈Ｘ",
+      "artist": "Mix あいうえお",
+      "output": {
+        "title": 72,
+        "artist": 37
+      }
+    }
+  ],
+  "ranges": [
+    {
+      "name": "plain",
+      "length": 6,
+      "current": 2,
+      "wrap": false,
+      "output": {
+        "min": -2,
+        "max": 3
+      }
+    },
+    {
+      "name": "wrap",
+      "length": 6,
+      "current": 2,
+      "wrap": true,
+      "output": {
+        "min": -5,
+        "max": 5
+      }
+    },
+    {
+      "name": "short-wrap",
+      "length": 2,
+      "current": 0,
+      "wrap": true,
+      "output": {
+        "min": -1,
+        "max": 1
+      }
+    },
+    {
+      "name": "no-current",
+      "length": 4,
+      "current": null,
+      "wrap": false,
+      "output": {
+        "min": 0,
+        "max": 4
+      }
+    }
+  ],
+  "browseCases": [
+    {
+      "name": "plain-browse-left",
+      "length": 8,
+      "current": 4,
+      "from": -3,
+      "to": 0,
+      "wrap": false,
+      "cards": [
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "played",
+          "offset": -4
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "played",
+          "offset": -3
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "played",
+          "offset": -2
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t5",
+          "id": "t5",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t6",
+          "id": "t6",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t7",
+          "id": "t7",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ]
+    },
+    {
+      "name": "plain-browse-right",
+      "length": 8,
+      "current": 2,
+      "from": 0,
+      "to": 4,
+      "wrap": false,
+      "cards": [
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "played",
+          "offset": -2
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t5",
+          "id": "t5",
+          "role": "upcoming",
+          "offset": 3
+        },
+        {
+          "key": "t6",
+          "id": "t6",
+          "role": "upcoming",
+          "offset": 4
+        },
+        {
+          "key": "t7",
+          "id": "t7",
+          "role": "upcoming",
+          "offset": 5
+        }
+      ]
+    },
+    {
+      "name": "wrap-browse-left",
+      "length": 6,
+      "current": 2,
+      "from": -5,
+      "to": 0,
+      "wrap": true,
+      "cards": [
+        {
+          "key": "t0@-1",
+          "id": "t0",
+          "role": "played",
+          "offset": -8
+        },
+        {
+          "key": "t1@-1",
+          "id": "t1",
+          "role": "played",
+          "offset": -7
+        },
+        {
+          "key": "t2@-1",
+          "id": "t2",
+          "role": "played",
+          "offset": -6
+        },
+        {
+          "key": "t3@-1",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": -5
+        },
+        {
+          "key": "t4@-1",
+          "id": "t4",
+          "role": "upcoming",
+          "offset": -4
+        },
+        {
+          "key": "t5@-1",
+          "id": "t5",
+          "role": "upcoming",
+          "offset": -3
+        },
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "played",
+          "offset": -2
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t5",
+          "id": "t5",
+          "role": "upcoming",
+          "offset": 3
+        }
+      ]
+    },
+    {
+      "name": "wrap-browse-right",
+      "length": 6,
+      "current": 2,
+      "from": 0,
+      "to": 7,
+      "wrap": true,
+      "cards": [
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "played",
+          "offset": -2
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "played",
+          "offset": -1
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t5",
+          "id": "t5",
+          "role": "upcoming",
+          "offset": 3
+        },
+        {
+          "key": "t0@1",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 4
+        },
+        {
+          "key": "t1@1",
+          "id": "t1",
+          "role": "upcoming",
+          "offset": 5
+        },
+        {
+          "key": "t2@1",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 6
+        },
+        {
+          "key": "t3@1",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 7
+        },
+        {
+          "key": "t4@1",
+          "id": "t4",
+          "role": "upcoming",
+          "offset": 8
+        },
+        {
+          "key": "t5@1",
+          "id": "t5",
+          "role": "upcoming",
+          "offset": 9
+        },
+        {
+          "key": "t0@2",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 10
+        }
+      ]
+    },
+    {
+      "name": "wrap-browse-both-laps",
+      "length": 4,
+      "current": 1,
+      "from": -7,
+      "to": 8,
+      "wrap": true,
+      "cards": [
+        {
+          "key": "t3@-3",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": -10
+        },
+        {
+          "key": "t0@-3",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": -9
+        },
+        {
+          "key": "t1@-2",
+          "id": "t1",
+          "role": "played",
+          "offset": -8
+        },
+        {
+          "key": "t2@-2",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": -7
+        },
+        {
+          "key": "t3@-2",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": -6
+        },
+        {
+          "key": "t0@-2",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": -5
+        },
+        {
+          "key": "t1@-1",
+          "id": "t1",
+          "role": "played",
+          "offset": -4
+        },
+        {
+          "key": "t2@-1",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": -3
+        },
+        {
+          "key": "t3@-1",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": -2
+        },
+        {
+          "key": "t0@-1",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": -1
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "now",
+          "offset": 0
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 3
+        },
+        {
+          "key": "t1@1",
+          "id": "t1",
+          "role": "upcoming",
+          "offset": 4
+        },
+        {
+          "key": "t2@1",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 5
+        },
+        {
+          "key": "t3@1",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 6
+        },
+        {
+          "key": "t0@1",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 7
+        },
+        {
+          "key": "t1@2",
+          "id": "t1",
+          "role": "upcoming",
+          "offset": 8
+        },
+        {
+          "key": "t2@2",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 9
+        },
+        {
+          "key": "t3@2",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 10
+        },
+        {
+          "key": "t0@2",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 11
+        }
+      ]
+    },
+    {
+      "name": "no-current-browse",
+      "length": 5,
+      "current": null,
+      "from": -2,
+      "to": 4,
+      "wrap": true,
+      "cards": [
+        {
+          "key": "t0",
+          "id": "t0",
+          "role": "upcoming",
+          "offset": 1
+        },
+        {
+          "key": "t1",
+          "id": "t1",
+          "role": "upcoming",
+          "offset": 2
+        },
+        {
+          "key": "t2",
+          "id": "t2",
+          "role": "upcoming",
+          "offset": 3
+        },
+        {
+          "key": "t3",
+          "id": "t3",
+          "role": "upcoming",
+          "offset": 4
+        },
+        {
+          "key": "t4",
+          "id": "t4",
+          "role": "upcoming",
+          "offset": 5
+        }
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "width": 1600,
+      "height": 900,
+      "metrics": {
+        "nowSize": 504,
+        "cardSize": 292,
+        "gap": 30,
+        "centerX": 800,
+        "centerY": {
+          "$f64bits": "4647415748283596801"
+        },
+        "width": 1600,
+        "radius": 2400,
+        "sideDrop": 60
+      },
+      "step": 428,
+      "waveCenter": {
+        "x": 800,
+        "y": 2955
+      },
+      "stationRadius": {
+        "$f64bits": "4657217248416456618"
+      },
+      "upperRings": [
+        {
+          "$f64bits": "4658609656263658701"
+        },
+        {
+          "$f64bits": "4658476065600883917"
+        },
+        {
+          "$f64bits": "4658342474938109133"
+        }
+      ],
+      "rects": [
+        {
+          "offset": -7,
+          "rect": {
+            "x": {
+              "$f64bits": "13874605836071960230"
+            },
+            "y": {
+              "$f64bits": "4651138888701344972"
+            },
+            "width": 172,
+            "height": 172,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4642770069891797736"
+          }
+        },
+        {
+          "offset": -6,
+          "rect": {
+            "x": {
+              "$f64bits": "13874605836071960230"
+            },
+            "y": {
+              "$f64bits": "4651138888701344972"
+            },
+            "width": 172,
+            "height": 172,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4642770069891797736"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "13838435755002691584"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "13869713694099991157"
+            },
+            "y": {
+              "$f64bits": "4648569410592175669"
+            },
+            "width": 225,
+            "height": 225,
+            "rotate": {
+              "$f64bits": "13841363094760482407"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4638826202342231488"
+          }
+        },
+        {
+          "offset": -1,
+          "rect": {
+            "x": {
+              "$f64bits": "4642161233433642452"
+            },
+            "y": {
+              "$f64bits": "4646016297656032248"
+            },
+            "width": 292,
+            "height": 292,
+            "rotate": {
+              "$f64bits": "13833256615431215514"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624171498009685760"
+          }
+        },
+        {
+          "offset": 0,
+          "rect": {
+            "x": 548,
+            "y": {
+              "$f64bits": "4642753818981826562"
+            },
+            "width": 504,
+            "height": 504,
+            "rotate": 0
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": {
+            "$f64bits": "4602678819172646912"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4650379338034915142"
+            },
+            "y": {
+              "$f64bits": "4644499407528218108"
+            },
+            "width": 398,
+            "height": 398,
+            "rotate": {
+              "$f64bits": "4605380978949069210"
+            }
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": 1,
+          "rect": {
+            "x": {
+              "$f64bits": "4652472808174200646"
+            },
+            "y": {
+              "$f64bits": "4646016297656032248"
+            },
+            "width": 292,
+            "height": 292,
+            "rotate": {
+              "$f64bits": "4609884578576439706"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624171498009685760"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4612248968380809216"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4654186975433793903"
+            },
+            "y": {
+              "$f64bits": "4647385127425304924"
+            },
+            "width": {
+              "$f64bits": "4643220011912003584"
+            },
+            "height": {
+              "$f64bits": "4643220011912003584"
+            },
+            "rotate": {
+              "$f64bits": "4615288898129284302"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4634843477252436608"
+          }
+        },
+        {
+          "offset": 6,
+          "rect": {
+            "x": {
+              "$f64bits": "4657364266132201386"
+            },
+            "y": {
+              "$f64bits": "4651138888701344972"
+            },
+            "width": 172,
+            "height": 172,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4642770069891797744"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4619004367821864960"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4657364266132201386"
+            },
+            "y": {
+              "$f64bits": "4651138888701344972"
+            },
+            "width": 172,
+            "height": 172,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4642770069891797744"
+          }
+        }
+      ]
+    },
+    {
+      "width": 500,
+      "height": 700,
+      "metrics": {
+        "nowSize": 434,
+        "cardSize": 174,
+        "gap": 12,
+        "centerX": 250,
+        "centerY": {
+          "$f64bits": "4645480607818711041"
+        },
+        "width": 500,
+        "radius": 900,
+        "sideDrop": 52
+      },
+      "step": 316,
+      "waveCenter": {
+        "x": 250,
+        "y": 1337
+      },
+      "stationRadius": {
+        "$f64bits": "4650707793882616074"
+      },
+      "upperRings": [
+        {
+          "$f64bits": "4653447229268924826"
+        },
+        {
+          "$f64bits": "4653262511315458458"
+        },
+        {
+          "$f64bits": "4653077793361992089"
+        }
+      ],
+      "rects": [
+        {
+          "offset": -7,
+          "rect": {
+            "x": {
+              "$f64bits": "13873089361325444097"
+            },
+            "y": {
+              "$f64bits": "4649782325579755922"
+            },
+            "width": 103,
+            "height": 103,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4646910913241746787"
+          }
+        },
+        {
+          "offset": -6,
+          "rect": {
+            "x": {
+              "$f64bits": "13873089361325444097"
+            },
+            "y": {
+              "$f64bits": "4649782325579755922"
+            },
+            "width": 103,
+            "height": 103,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4646910913241746787"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "13838435755002691584"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "13871121794001328432"
+            },
+            "y": {
+              "$f64bits": "4647727468814285962"
+            },
+            "width": 134,
+            "height": 134,
+            "rotate": {
+              "$f64bits": "13841363094760482407"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4640231688607106120"
+          }
+        },
+        {
+          "offset": -1,
+          "rect": {
+            "x": {
+              "$f64bits": "13862952242037354526"
+            },
+            "y": {
+              "$f64bits": "4644960574211418495"
+            },
+            "width": 174,
+            "height": 174,
+            "rotate": {
+              "$f64bits": "13833256615431215514"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624564810751810944"
+          }
+        },
+        {
+          "offset": 0,
+          "rect": {
+            "x": 33,
+            "y": {
+              "$f64bits": "4640114991075164162"
+            },
+            "width": 434,
+            "height": 434,
+            "rotate": 0
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": {
+            "$f64bits": "4602678819172646912"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4643207705663354896"
+            },
+            "y": {
+              "$f64bits": "4643311838829245632"
+            },
+            "width": 304,
+            "height": 304,
+            "rotate": {
+              "$f64bits": "4605380978949069210"
+            }
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": 1,
+          "rect": {
+            "x": {
+              "$f64bits": "4647130763151259664"
+            },
+            "y": {
+              "$f64bits": "4644960574211418495"
+            },
+            "width": 174,
+            "height": 174,
+            "rotate": {
+              "$f64bits": "4609884578576439706"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624564810751810944"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4612248968380809216"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4649366248018567432"
+            },
+            "y": {
+              "$f64bits": "4646064143225374836"
+            },
+            "width": 153,
+            "height": 153,
+            "rotate": {
+              "$f64bits": "4615288898129284302"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4635878629082129408"
+          }
+        },
+        {
+          "offset": 6,
+          "rect": {
+            "x": {
+              "$f64bits": "4652713894237103616"
+            },
+            "y": {
+              "$f64bits": "4649782325579755922"
+            },
+            "width": 103,
+            "height": 103,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4646910913241746775"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4619004367821864960"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4652713894237103616"
+            },
+            "y": {
+              "$f64bits": "4649782325579755922"
+            },
+            "width": 103,
+            "height": 103,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4646910913241746775"
+          }
+        }
+      ]
+    },
+    {
+      "width": 640,
+      "height": 900,
+      "metrics": {
+        "nowSize": 294,
+        "cardSize": 171,
+        "gap": 18,
+        "centerX": 320,
+        "centerY": {
+          "$f64bits": "4647415748283596801"
+        },
+        "width": 640,
+        "radius": 960,
+        "sideDrop": 35
+      },
+      "step": {
+        "$f64bits": "4643017701772492800"
+      },
+      "waveCenter": {
+        "x": 320,
+        "y": 1490
+      },
+      "stationRadius": {
+        "$f64bits": "4651036502772697515"
+      },
+      "upperRings": [
+        {
+          "$f64bits": "4653961800710723994"
+        },
+        {
+          "$f64bits": "4653579170664257946"
+        },
+        {
+          "$f64bits": "4653196540617791898"
+        }
+      ],
+      "rects": [
+        {
+          "offset": -7,
+          "rect": {
+            "x": {
+              "$f64bits": "13872095661581881317"
+            },
+            "y": {
+              "$f64bits": "4650593213991551833"
+            },
+            "width": 101,
+            "height": 101,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4643448376750907402"
+          }
+        },
+        {
+          "offset": -6,
+          "rect": {
+            "x": {
+              "$f64bits": "13872095661581881317"
+            },
+            "y": {
+              "$f64bits": "4650593213991551833"
+            },
+            "width": 101,
+            "height": 101,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4643448376750907402"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "13838435755002691584"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "13868930385734482569"
+            },
+            "y": {
+              "$f64bits": "4648539333706214664"
+            },
+            "width": 132,
+            "height": 132,
+            "rotate": {
+              "$f64bits": "13841363094760482407"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4638164805958302424"
+          }
+        },
+        {
+          "offset": -1,
+          "rect": {
+            "x": {
+              "$f64bits": "13848456044913437312"
+            },
+            "y": {
+              "$f64bits": "4646625399881007964"
+            },
+            "width": 171,
+            "height": 171,
+            "rotate": {
+              "$f64bits": "13833256615431215514"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624327943947830912"
+          }
+        },
+        {
+          "offset": 0,
+          "rect": {
+            "x": 173,
+            "y": {
+              "$f64bits": "4644829696935067649"
+            },
+            "width": 294,
+            "height": 294,
+            "rotate": 0
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": {
+            "$f64bits": "4602678819172646912"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4644493682755679402"
+            },
+            "y": {
+              "$f64bits": "4645727548408037806"
+            },
+            "width": {
+              "$f64bits": "4642384383074893824"
+            },
+            "height": {
+              "$f64bits": "4642384383074893824"
+            },
+            "rotate": {
+              "$f64bits": "4605380978949069210"
+            }
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": 1,
+          "rect": {
+            "x": {
+              "$f64bits": "4647236301134063956"
+            },
+            "y": {
+              "$f64bits": "4646625399881007964"
+            },
+            "width": 171,
+            "height": 171,
+            "rotate": {
+              "$f64bits": "4609884578576439706"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624327943947830912"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4612248968380809216"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4649455317472712340"
+            },
+            "y": {
+              "$f64bits": "4647712544293472203"
+            },
+            "width": {
+              "$f64bits": "4639490468470587392"
+            },
+            "height": {
+              "$f64bits": "4639490468470587392"
+            },
+            "rotate": {
+              "$f64bits": "4615288898129284302"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4634233368581257544"
+          }
+        },
+        {
+          "offset": 6,
+          "rect": {
+            "x": {
+              "$f64bits": "4652841566969898994"
+            },
+            "y": {
+              "$f64bits": "4650593213991551833"
+            },
+            "width": 101,
+            "height": 101,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4643448376750907397"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4619004367821864960"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4652841566969898994"
+            },
+            "y": {
+              "$f64bits": "4650593213991551833"
+            },
+            "width": 101,
+            "height": 101,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4643448376750907397"
+          }
+        }
+      ]
+    },
+    {
+      "width": 639,
+      "height": 500,
+      "metrics": {
+        "nowSize": 310,
+        "cardSize": 124,
+        "gap": 12,
+        "centerX": {
+          "$f64bits": "4644328319632801792"
+        },
+        "centerY": 275,
+        "width": 639,
+        "radius": {
+          "$f64bits": "4652204341324886836"
+        },
+        "sideDrop": 37
+      },
+      "step": 229,
+      "waveCenter": {
+        "x": {
+          "$f64bits": "4644328319632801792"
+        },
+        "y": {
+          "$f64bits": "4653583568710769050"
+        }
+      },
+      "stationRadius": {
+        "$f64bits": "4651746311674413240"
+      },
+      "upperRings": [
+        {
+          "$f64bits": "4653478015594502554"
+        },
+        {
+          "$f64bits": "4653346074199169434"
+        },
+        {
+          "$f64bits": "4653214132803836314"
+        }
+      ],
+      "rects": [
+        {
+          "offset": -7,
+          "rect": {
+            "x": {
+              "$f64bits": "13870013543939020976"
+            },
+            "y": {
+              "$f64bits": "4646716313627076790"
+            },
+            "width": 73,
+            "height": 73,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4639173505085597832"
+          }
+        },
+        {
+          "offset": -6,
+          "rect": {
+            "x": {
+              "$f64bits": "13870013543939020976"
+            },
+            "y": {
+              "$f64bits": "4646716313627076790"
+            },
+            "width": 73,
+            "height": 73,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4639173505085597832"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "13838435755002691584"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "13866358509486066027"
+            },
+            "y": {
+              "$f64bits": "4644583230491545693"
+            },
+            "width": 95,
+            "height": 95,
+            "rotate": {
+              "$f64bits": "13841363094760482407"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4635330914208436096"
+          }
+        },
+        {
+          "offset": -1,
+          "rect": {
+            "x": {
+              "$f64bits": "4628733435957746032"
+            },
+            "y": {
+              "$f64bits": "4643094292648390338"
+            },
+            "width": 124,
+            "height": 124,
+            "rotate": {
+              "$f64bits": "13833256615431215514"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624241980143829248"
+          }
+        },
+        {
+          "offset": 0,
+          "rect": {
+            "x": {
+              "$f64bits": "4639991845772853248"
+            },
+            "y": 120,
+            "width": 310,
+            "height": 310,
+            "rotate": 0
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": {
+            "$f64bits": "4602678819172646912"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4644433304579088180"
+            },
+            "y": {
+              "$f64bits": "4640760216931645281"
+            },
+            "width": 217,
+            "height": 217,
+            "rotate": {
+              "$f64bits": "4605380978949069210"
+            }
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": 1,
+          "rect": {
+            "x": {
+              "$f64bits": "4647265078362259048"
+            },
+            "y": {
+              "$f64bits": "4643094292648390338"
+            },
+            "width": 124,
+            "height": 124,
+            "rotate": {
+              "$f64bits": "4609884578576439706"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624241980143829184"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4612248968380809216"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4648938902453047320"
+            },
+            "y": {
+              "$f64bits": "4643726413867371710"
+            },
+            "width": 109,
+            "height": 109,
+            "rotate": {
+              "$f64bits": "4615288898129284302"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4631866416412926112"
+          }
+        },
+        {
+          "offset": 6,
+          "rect": {
+            "x": {
+              "$f64bits": "4652156749915868248"
+            },
+            "y": {
+              "$f64bits": "4646716313627076790"
+            },
+            "width": 73,
+            "height": 73,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4639173505085597832"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4619004367821864960"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4652156749915868248"
+            },
+            "y": {
+              "$f64bits": "4646716313627076790"
+            },
+            "width": 73,
+            "height": 73,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4639173505085597832"
+          }
+        }
+      ]
+    },
+    {
+      "width": 100,
+      "height": 100,
+      "metrics": {
+        "nowSize": 160,
+        "cardSize": 88,
+        "gap": 12,
+        "centerX": 50,
+        "centerY": {
+          "$f64bits": "4632937379169042433"
+        },
+        "width": 100,
+        "radius": 900,
+        "sideDrop": 19
+      },
+      "step": 136,
+      "waveCenter": {
+        "x": 50,
+        "y": 974
+      },
+      "stationRadius": {
+        "$f64bits": "4650695242931688655"
+      },
+      "upperRings": [
+        979,
+        {
+          "$f64bits": "4651877566469111808"
+        },
+        {
+          "$f64bits": "4651932542050500608"
+        }
+      ],
+      "rects": [
+        {
+          "offset": -7,
+          "rect": {
+            "x": {
+              "$f64bits": "13870844643001215902"
+            },
+            "y": {
+              "$f64bits": "4639869355080122181"
+            },
+            "width": 56,
+            "height": 56,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4634802446573071992"
+          }
+        },
+        {
+          "offset": -6,
+          "rect": {
+            "x": {
+              "$f64bits": "13870844643001215902"
+            },
+            "y": {
+              "$f64bits": "4639869355080122181"
+            },
+            "width": 56,
+            "height": 56,
+            "rotate": {
+              "$f64bits": "13844965974462378804"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4634802446573071992"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "13838435755002691584"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "13868013873577076688"
+            },
+            "y": {
+              "$f64bits": "4635594316332011774"
+            },
+            "width": {
+              "$f64bits": "4634450307168862208"
+            },
+            "height": {
+              "$f64bits": "4634450307168862208"
+            },
+            "rotate": {
+              "$f64bits": "13841363094760482407"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4631633248756401472"
+          }
+        },
+        {
+          "offset": -1,
+          "rect": {
+            "x": {
+              "$f64bits": "13862148750650095519"
+            },
+            "y": {
+              "$f64bits": "4629627700746296096"
+            },
+            "width": 88,
+            "height": 88,
+            "rotate": {
+              "$f64bits": "13833256615431215514"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624137534156015936"
+          }
+        },
+        {
+          "offset": 0,
+          "rect": {
+            "x": -30,
+            "y": {
+              "$f64bits": "13851102128954671102"
+            },
+            "width": 160,
+            "height": 160,
+            "rotate": 0
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": {
+            "$f64bits": "4602678819172646912"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4633075574376460094"
+            },
+            "y": {
+              "$f64bits": "4614772853385620616"
+            },
+            "width": 124,
+            "height": 124,
+            "rotate": {
+              "$f64bits": "4605380978949069210"
+            }
+          },
+          "inView": true,
+          "stationDrop": 0
+        },
+        {
+          "offset": 1,
+          "rect": {
+            "x": {
+              "$f64bits": "4639198926260385695"
+            },
+            "y": {
+              "$f64bits": "4629627700746296096"
+            },
+            "width": 88,
+            "height": 88,
+            "rotate": {
+              "$f64bits": "4609884578576439706"
+            }
+          },
+          "inView": true,
+          "stationDrop": {
+            "$f64bits": "4624137534156015936"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4612248968380809216"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4643343486715888771"
+            },
+            "y": {
+              "$f64bits": "4632641135702549104"
+            },
+            "width": 77,
+            "height": 77,
+            "rotate": {
+              "$f64bits": "4615288898129284302"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4629210569185194048"
+          }
+        },
+        {
+          "offset": 6,
+          "rect": {
+            "x": {
+              "$f64bits": "4647980738889373135"
+            },
+            "y": {
+              "$f64bits": "4639869355080122181"
+            },
+            "width": 56,
+            "height": 56,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4634802446573071992"
+          }
+        },
+        {
+          "offset": {
+            "$f64bits": "4619004367821864960"
+          },
+          "rect": {
+            "x": {
+              "$f64bits": "4647980738889373135"
+            },
+            "y": {
+              "$f64bits": "4639869355080122181"
+            },
+            "width": 56,
+            "height": 56,
+            "rotate": {
+              "$f64bits": "4621593937607602996"
+            }
+          },
+          "inView": false,
+          "stationDrop": {
+            "$f64bits": "4634802446573071992"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "windowButtons": [
+    [
+      "no-electron",
+      false
+    ],
+    [
+      "electron-left",
+      true
+    ],
+    [
+      "electron-native-lights",
+      true
+    ],
+    [
+      "electron-right-no-lights",
+      false
+    ]
+  ],
+  "updateIndicator": [
+    [
+      "available-unseen",
+      true
+    ],
+    [
+      "seen",
+      false
+    ],
+    [
+      "check-off",
+      false
+    ],
+    [
+      "none",
+      false
+    ]
+  ]
+}

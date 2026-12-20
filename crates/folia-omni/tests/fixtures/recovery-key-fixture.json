@@ -1,0 +1,37 @@
+[
+  {
+    "src": null,
+    "key": null
+  },
+  {
+    "key": null
+  },
+  {
+    "src": "not a url",
+    "key": "not a url"
+  },
+  {
+    "src": "blob:https://app/id?x=1",
+    "key": "blob:https://app/id?x=1"
+  },
+  {
+    "src": "folia-mod://m/_media/n/file.mp3?once=abc&x=1",
+    "key": "folia-mod://m/_media/n/file.mp3?x=1"
+  },
+  {
+    "src": "https://cdn.example.com/a/b.mp3?vkey=one",
+    "key": "https://cdn.example.com/a/b.mp3"
+  },
+  {
+    "src": "https://cdn.example.com/a/b.mp3?vkey=two#frag",
+    "key": "https://cdn.example.com/a/b.mp3"
+  },
+  {
+    "src": "http://cdn.example.com/a%20b.mp3?q=1",
+    "key": "http://cdn.example.com/a%20b.mp3"
+  },
+  {
+    "src": "custom://x/y?z=1",
+    "key": "custom://x/y?z=1"
+  }
+]

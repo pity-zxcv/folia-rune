@@ -1,0 +1,1716 @@
+[
+ {
+  "name": "simple-verse",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 8.38,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "outro",
+     "startTime": 0,
+     "endTime": 40,
+     "lyricEndTime": 8.38,
+     "lineIndices": [
+      0,
+      1,
+      2
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "kiku-marker",
+       "startTime": 0,
+       "endTime": 3.5,
+       "lyricEndTime": 3.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "obi-band",
+       "startTime": 3.5,
+       "endTime": 6,
+       "lyricEndTime": 5.88,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p0-hb2",
+       "kind": "senrin-strobe",
+       "startTime": 6,
+       "endTime": 8.98,
+       "lyricEndTime": 8.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2
+        }
+       ]
+      },
+      {
+       "id": "p0-hb3",
+       "kind": "kiku-spokes",
+       "startTime": 8.98,
+       "endTime": 16.735,
+       "lyricEndTime": 16.735,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb4",
+       "kind": "senrin-heart",
+       "startTime": 16.735,
+       "endTime": 24.49,
+       "lyricEndTime": 24.49,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb5",
+       "kind": "uchiage-crossette",
+       "startTime": 24.49,
+       "endTime": 32.245,
+       "lyricEndTime": 32.245,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb6",
+       "kind": "senrin-stagger",
+       "startTime": 32.245,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "simple-verse:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 8.38,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "outro",
+     "startTime": 0,
+     "endTime": 40,
+     "lyricEndTime": 8.38,
+     "lineIndices": [
+      0,
+      1,
+      2
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "senko-type",
+       "startTime": 0,
+       "endTime": 3.5,
+       "lyricEndTime": 3.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "yanagi-kamuro",
+       "startTime": 3.5,
+       "endTime": 6,
+       "lyricEndTime": 5.88,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p0-hb2",
+       "kind": "senkohanabi-tama",
+       "startTime": 6,
+       "endTime": 8.98,
+       "lyricEndTime": 8.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2
+        }
+       ]
+      },
+      {
+       "id": "p0-hb3",
+       "kind": "senrin-heart",
+       "startTime": 8.98,
+       "endTime": 16.735,
+       "lyricEndTime": 16.735,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb4",
+       "kind": "uchiage-palm",
+       "startTime": 16.735,
+       "endTime": 24.49,
+       "lyricEndTime": 24.49,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb5",
+       "kind": "kiku-halo",
+       "startTime": 24.49,
+       "endTime": 32.245,
+       "lyricEndTime": 32.245,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb6",
+       "kind": "senrin-stagger",
+       "startTime": 32.245,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "chorus-break-outro",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 14.38,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "breath",
+     "startTime": 0,
+     "endTime": 4,
+     "lyricEndTime": 2.33,
+     "lineIndices": [
+      0
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "kiku-marker",
+       "startTime": 0,
+       "endTime": 4,
+       "lyricEndTime": 2.33,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      }
+     ],
+     "transitionOut": {
+      "kind": "ascend",
+      "startTime": 2.998,
+      "endTime": 4
+     }
+    },
+    {
+     "kind": "chorus",
+     "startTime": 4,
+     "endTime": 12,
+     "lyricEndTime": 9.38,
+     "lineIndices": [
+      1,
+      2
+     ],
+     "shots": [
+      {
+       "id": "p1-hb0",
+       "kind": "uchiage-botan",
+       "startTime": 4,
+       "endTime": 6.8,
+       "lyricEndTime": 6.8,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p1-hb1",
+       "kind": "obi-marker",
+       "startTime": 6.8,
+       "endTime": 12,
+       "lyricEndTime": 9.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2
+        }
+       ]
+      }
+     ],
+     "transitionOut": {
+      "kind": "flash",
+      "startTime": 11.5,
+      "endTime": 12
+     }
+    },
+    {
+     "kind": "outro",
+     "startTime": 12,
+     "endTime": 40,
+     "lyricEndTime": 14.38,
+     "lineIndices": [
+      3
+     ],
+     "shots": [
+      {
+       "id": "p2-hb0",
+       "kind": "yanagi-kaze",
+       "startTime": 12,
+       "endTime": 14.98,
+       "lyricEndTime": 14.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3
+        }
+       ]
+      },
+      {
+       "id": "p2-hb1",
+       "kind": "uchiage-palm",
+       "startTime": 14.98,
+       "endTime": 21.235,
+       "lyricEndTime": 21.235,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb2",
+       "kind": "senrin-strobe",
+       "startTime": 21.235,
+       "endTime": 27.49,
+       "lyricEndTime": 27.49,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb3",
+       "kind": "kiku-spokes",
+       "startTime": 27.49,
+       "endTime": 33.745,
+       "lyricEndTime": 33.745,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb4",
+       "kind": "senrin-heart",
+       "startTime": 33.745,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": [
+    {
+     "startTime": 4,
+     "endTime": 12
+    }
+   ]
+  }
+ },
+ {
+  "name": "chorus-break-outro:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 14.38,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "breath",
+     "startTime": 0,
+     "endTime": 4,
+     "lyricEndTime": 2.33,
+     "lineIndices": [
+      0
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "senko-type",
+       "startTime": 0,
+       "endTime": 4,
+       "lyricEndTime": 2.33,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      }
+     ],
+     "transitionOut": {
+      "kind": "bloom",
+      "startTime": 2.998,
+      "endTime": 4
+     }
+    },
+    {
+     "kind": "chorus",
+     "startTime": 4,
+     "endTime": 12,
+     "lyricEndTime": 9.38,
+     "lineIndices": [
+      1,
+      2
+     ],
+     "shots": [
+      {
+       "id": "p1-hb0",
+       "kind": "botan-band",
+       "startTime": 4,
+       "endTime": 6.8,
+       "lyricEndTime": 6.8,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p1-hb1",
+       "kind": "shakudama-nishiki",
+       "startTime": 6.8,
+       "endTime": 12,
+       "lyricEndTime": 9.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2
+        }
+       ]
+      }
+     ],
+     "transitionOut": {
+      "kind": "ascend",
+      "startTime": 10.9,
+      "endTime": 12
+     }
+    },
+    {
+     "kind": "outro",
+     "startTime": 12,
+     "endTime": 40,
+     "lyricEndTime": 14.38,
+     "lineIndices": [
+      3
+     ],
+     "shots": [
+      {
+       "id": "p2-hb0",
+       "kind": "yanagi-kaze",
+       "startTime": 12,
+       "endTime": 14.98,
+       "lyricEndTime": 14.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3
+        }
+       ]
+      },
+      {
+       "id": "p2-hb1",
+       "kind": "uchiage-palm",
+       "startTime": 14.98,
+       "endTime": 21.235,
+       "lyricEndTime": 21.235,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb2",
+       "kind": "kiku-marker",
+       "startTime": 21.235,
+       "endTime": 27.49,
+       "lyricEndTime": 27.49,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb3",
+       "kind": "uchiage-double",
+       "startTime": 27.49,
+       "endTime": 33.745,
+       "lyricEndTime": 33.745,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb4",
+       "kind": "kiku-spokes",
+       "startTime": 33.745,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": [
+    {
+     "startTime": 4,
+     "endTime": 12
+    }
+   ]
+  }
+ },
+ {
+  "name": "oversized-split",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 17.83,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "lift",
+     "startTime": 0,
+     "endTime": 4,
+     "lyricEndTime": 3.83,
+     "lineIndices": [
+      0,
+      1
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "kiku-spokes",
+       "startTime": 0,
+       "endTime": 0.782608696,
+       "lyricEndTime": 0.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "obi-stair",
+       "startTime": 0.782608696,
+       "endTime": 2,
+       "lyricEndTime": 1.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb2",
+       "kind": "senrin-scatter",
+       "startTime": 2,
+       "endTime": 2.782608696,
+       "lyricEndTime": 2.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p0-hb3",
+       "kind": "senko-type",
+       "startTime": 2.782608696,
+       "endTime": 4,
+       "lyricEndTime": 3.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      }
+     ],
+     "transitionOut": {
+      "kind": "ascend",
+      "startTime": 3.5,
+      "endTime": 4
+     }
+    },
+    {
+     "kind": "lift",
+     "startTime": 4,
+     "endTime": 8,
+     "lyricEndTime": 7.83,
+     "lineIndices": [
+      2,
+      3
+     ],
+     "shots": [
+      {
+       "id": "p1-hb0",
+       "kind": "uchiage-botan",
+       "startTime": 4,
+       "endTime": 4.782608696,
+       "lyricEndTime": 4.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2
+        }
+       ]
+      },
+      {
+       "id": "p1-hb1",
+       "kind": "obi-marker",
+       "startTime": 4.782608696,
+       "endTime": 6,
+       "lyricEndTime": 5.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2
+        }
+       ]
+      },
+      {
+       "id": "p1-hb2",
+       "kind": "shakudama-asahi",
+       "startTime": 6,
+       "endTime": 6.782608696,
+       "lyricEndTime": 6.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3
+        }
+       ]
+      },
+      {
+       "id": "p1-hb3",
+       "kind": "kiku-center",
+       "startTime": 6.782608696,
+       "endTime": 8,
+       "lyricEndTime": 7.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3
+        }
+       ]
+      }
+     ],
+     "transitionOut": {
+      "kind": "flash",
+      "startTime": 7.72,
+      "endTime": 8
+     }
+    },
+    {
+     "kind": "outro",
+     "startTime": 8,
+     "endTime": 40,
+     "lyricEndTime": 17.83,
+     "lineIndices": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "shots": [
+      {
+       "id": "p2-hb0",
+       "kind": "senrin-stagger",
+       "startTime": 8,
+       "endTime": 8.782608696,
+       "lyricEndTime": 8.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4
+        }
+       ]
+      },
+      {
+       "id": "p2-hb1",
+       "kind": "uchiage-double",
+       "startTime": 8.782608696,
+       "endTime": 10,
+       "lyricEndTime": 9.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4
+        }
+       ]
+      },
+      {
+       "id": "p2-hb2",
+       "kind": "obi-stair",
+       "startTime": 10,
+       "endTime": 10.782608696,
+       "lyricEndTime": 10.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 5
+        }
+       ]
+      },
+      {
+       "id": "p2-hb3",
+       "kind": "hoshikuzu-orbit",
+       "startTime": 10.782608696,
+       "endTime": 12,
+       "lyricEndTime": 11.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 5
+        }
+       ]
+      },
+      {
+       "id": "p2-hb4",
+       "kind": "senkohanabi-matsuba",
+       "startTime": 12,
+       "endTime": 12.782608696,
+       "lyricEndTime": 12.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 6
+        }
+       ]
+      },
+      {
+       "id": "p2-hb5",
+       "kind": "hoshikuzu-star",
+       "startTime": 12.782608696,
+       "endTime": 14,
+       "lyricEndTime": 13.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 6
+        }
+       ]
+      },
+      {
+       "id": "p2-hb6",
+       "kind": "obi-marker",
+       "startTime": 14,
+       "endTime": 14.782608696,
+       "lyricEndTime": 14.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7
+        }
+       ]
+      },
+      {
+       "id": "p2-hb7",
+       "kind": "yanagi-kaze",
+       "startTime": 14.782608696,
+       "endTime": 16,
+       "lyricEndTime": 15.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7
+        }
+       ]
+      },
+      {
+       "id": "p2-hb8",
+       "kind": "hoshikuzu-dust",
+       "startTime": 16,
+       "endTime": 16.782608696,
+       "lyricEndTime": 16.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 8
+        }
+       ]
+      },
+      {
+       "id": "p2-hb9",
+       "kind": "senkohanabi-chiri",
+       "startTime": 16.782608696,
+       "endTime": 18.43,
+       "lyricEndTime": 17.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 8
+        }
+       ]
+      },
+      {
+       "id": "p2-hb10",
+       "kind": "uchiage-kiku",
+       "startTime": 18.43,
+       "endTime": 25.62,
+       "lyricEndTime": 25.62,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb11",
+       "kind": "kiku-halo",
+       "startTime": 25.62,
+       "endTime": 32.81,
+       "lyricEndTime": 32.81,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb12",
+       "kind": "uchiage-crossette",
+       "startTime": 32.81,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "oversized-split:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 17.83,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "lift",
+     "startTime": 0,
+     "endTime": 4,
+     "lyricEndTime": 3.83,
+     "lineIndices": [
+      0,
+      1
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "senko-type",
+       "startTime": 0,
+       "endTime": 0.782608696,
+       "lyricEndTime": 0.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "botan-band",
+       "startTime": 0.782608696,
+       "endTime": 2,
+       "lyricEndTime": 1.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb2",
+       "kind": "shakudama-nishiki",
+       "startTime": 2,
+       "endTime": 2.782608696,
+       "lyricEndTime": 2.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p0-hb3",
+       "kind": "senko-strobe",
+       "startTime": 2.782608696,
+       "endTime": 4,
+       "lyricEndTime": 3.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      }
+     ],
+     "transitionOut": {
+      "kind": "bloom",
+      "startTime": 3.5,
+      "endTime": 4
+     }
+    },
+    {
+     "kind": "lift",
+     "startTime": 4,
+     "endTime": 8,
+     "lyricEndTime": 7.83,
+     "lineIndices": [
+      2,
+      3
+     ],
+     "shots": [
+      {
+       "id": "p1-hb0",
+       "kind": "botan-tile",
+       "startTime": 4,
+       "endTime": 4.782608696,
+       "lyricEndTime": 4.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2
+        }
+       ]
+      },
+      {
+       "id": "p1-hb1",
+       "kind": "shakudama-asahi",
+       "startTime": 4.782608696,
+       "endTime": 6,
+       "lyricEndTime": 5.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2
+        }
+       ]
+      },
+      {
+       "id": "p1-hb2",
+       "kind": "senrin-strobe",
+       "startTime": 6,
+       "endTime": 6.782608696,
+       "lyricEndTime": 6.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3
+        }
+       ]
+      },
+      {
+       "id": "p1-hb3",
+       "kind": "obi-slant",
+       "startTime": 6.782608696,
+       "endTime": 8,
+       "lyricEndTime": 7.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3
+        }
+       ]
+      }
+     ],
+     "transitionOut": {
+      "kind": "ascend",
+      "startTime": 7.5,
+      "endTime": 8
+     }
+    },
+    {
+     "kind": "outro",
+     "startTime": 8,
+     "endTime": 40,
+     "lyricEndTime": 17.83,
+     "lineIndices": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "shots": [
+      {
+       "id": "p2-hb0",
+       "kind": "yanagi-ame",
+       "startTime": 8,
+       "endTime": 8.782608696,
+       "lyricEndTime": 8.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4
+        }
+       ]
+      },
+      {
+       "id": "p2-hb1",
+       "kind": "kiku-halo",
+       "startTime": 8.782608696,
+       "endTime": 10,
+       "lyricEndTime": 9.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4
+        }
+       ]
+      },
+      {
+       "id": "p2-hb2",
+       "kind": "senrin-stagger",
+       "startTime": 10,
+       "endTime": 10.782608696,
+       "lyricEndTime": 10.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 5
+        }
+       ]
+      },
+      {
+       "id": "p2-hb3",
+       "kind": "hoshikuzu-orbit",
+       "startTime": 10.782608696,
+       "endTime": 12,
+       "lyricEndTime": 11.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 5
+        }
+       ]
+      },
+      {
+       "id": "p2-hb4",
+       "kind": "uchiage-kiku",
+       "startTime": 12,
+       "endTime": 12.782608696,
+       "lyricEndTime": 12.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 6
+        }
+       ]
+      },
+      {
+       "id": "p2-hb5",
+       "kind": "obi-ticket",
+       "startTime": 12.782608696,
+       "endTime": 14,
+       "lyricEndTime": 13.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 6
+        }
+       ]
+      },
+      {
+       "id": "p2-hb6",
+       "kind": "botan-tile",
+       "startTime": 14,
+       "endTime": 14.782608696,
+       "lyricEndTime": 14.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7
+        }
+       ]
+      },
+      {
+       "id": "p2-hb7",
+       "kind": "yanagi-palm",
+       "startTime": 14.782608696,
+       "endTime": 16,
+       "lyricEndTime": 15.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7
+        }
+       ]
+      },
+      {
+       "id": "p2-hb8",
+       "kind": "hoshikuzu-star",
+       "startTime": 16,
+       "endTime": 16.782608696,
+       "lyricEndTime": 16.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 8
+        }
+       ]
+      },
+      {
+       "id": "p2-hb9",
+       "kind": "yanagi-shidare",
+       "startTime": 16.782608696,
+       "endTime": 18.43,
+       "lyricEndTime": 17.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 8
+        }
+       ]
+      },
+      {
+       "id": "p2-hb10",
+       "kind": "kiku-marker",
+       "startTime": 18.43,
+       "endTime": 25.62,
+       "lyricEndTime": 25.62,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb11",
+       "kind": "senrin-heart",
+       "startTime": 25.62,
+       "endTime": 32.81,
+       "lyricEndTime": 32.81,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p2-hb12",
+       "kind": "kiku-halo",
+       "startTime": 32.81,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "cjk-text",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 7.88,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "chorus",
+     "startTime": 0,
+     "endTime": 40,
+     "lyricEndTime": 7.88,
+     "lineIndices": [
+      0,
+      1
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "kiku-spokes",
+       "startTime": 0,
+       "endTime": 5,
+       "lyricEndTime": 3.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "obi-stair",
+       "startTime": 5,
+       "endTime": 8.48,
+       "lyricEndTime": 7.88,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p0-hb2",
+       "kind": "senrin-scatter",
+       "startTime": 8.48,
+       "endTime": 14.784,
+       "lyricEndTime": 14.784,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb3",
+       "kind": "shakudama-asahi",
+       "startTime": 14.784,
+       "endTime": 21.088,
+       "lyricEndTime": 21.088,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb4",
+       "kind": "senrin-heart",
+       "startTime": 21.088,
+       "endTime": 27.392,
+       "lyricEndTime": 27.392,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb5",
+       "kind": "kiku-halo",
+       "startTime": 27.392,
+       "endTime": 33.696,
+       "lyricEndTime": 33.696,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb6",
+       "kind": "shakudama-mine",
+       "startTime": 33.696,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "cjk-text:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 7.88,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "chorus",
+     "startTime": 0,
+     "endTime": 40,
+     "lyricEndTime": 7.88,
+     "lineIndices": [
+      0,
+      1
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "senko-type",
+       "startTime": 0,
+       "endTime": 5,
+       "lyricEndTime": 3.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "botan-band",
+       "startTime": 5,
+       "endTime": 8.48,
+       "lyricEndTime": 7.88,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p0-hb2",
+       "kind": "shakudama-asahi",
+       "startTime": 8.48,
+       "endTime": 14.784,
+       "lyricEndTime": 14.784,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb3",
+       "kind": "senrin-heart",
+       "startTime": 14.784,
+       "endTime": 21.088,
+       "lyricEndTime": 21.088,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb4",
+       "kind": "uchiage-crossette",
+       "startTime": 21.088,
+       "endTime": 27.392,
+       "lyricEndTime": 27.392,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb5",
+       "kind": "kiku-halo",
+       "startTime": 27.392,
+       "endTime": 33.696,
+       "lyricEndTime": 33.696,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb6",
+       "kind": "shakudama-kamuro",
+       "startTime": 33.696,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "long-gap-transition",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 11.38,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "breath",
+     "startTime": 0,
+     "endTime": 9,
+     "lyricEndTime": 2.83,
+     "lineIndices": [
+      0
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "kiku-marker",
+       "startTime": 0,
+       "endTime": 3.43,
+       "lyricEndTime": 2.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "senrin-stagger",
+       "startTime": 3.43,
+       "endTime": 9,
+       "lyricEndTime": 9,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": {
+      "kind": "ascend",
+      "startTime": 7.9,
+      "endTime": 9
+     }
+    },
+    {
+     "kind": "outro",
+     "startTime": 9,
+     "endTime": 40,
+     "lyricEndTime": 11.38,
+     "lineIndices": [
+      1
+     ],
+     "shots": [
+      {
+       "id": "p1-hb0",
+       "kind": "uchiage-palm",
+       "startTime": 9,
+       "endTime": 11.98,
+       "lyricEndTime": 11.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p1-hb1",
+       "kind": "senrin-strobe",
+       "startTime": 11.98,
+       "endTime": 18.985,
+       "lyricEndTime": 18.985,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p1-hb2",
+       "kind": "kiku-halo",
+       "startTime": 18.985,
+       "endTime": 25.99,
+       "lyricEndTime": 25.99,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p1-hb3",
+       "kind": "uchiage-kiku",
+       "startTime": 25.99,
+       "endTime": 32.995,
+       "lyricEndTime": 32.995,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p1-hb4",
+       "kind": "senrin-heart",
+       "startTime": 32.995,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "long-gap-transition:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": 11.38,
+   "instrumental": false,
+   "paragraphs": [
+    {
+     "kind": "breath",
+     "startTime": 0,
+     "endTime": 9,
+     "lyricEndTime": 2.83,
+     "lineIndices": [
+      0
+     ],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "senko-type",
+       "startTime": 0,
+       "endTime": 3.43,
+       "lyricEndTime": 2.83,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0
+        }
+       ]
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "uchiage-double",
+       "startTime": 3.43,
+       "endTime": 9,
+       "lyricEndTime": 9,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": {
+      "kind": "bloom",
+      "startTime": 7.9,
+      "endTime": 9
+     }
+    },
+    {
+     "kind": "outro",
+     "startTime": 9,
+     "endTime": 40,
+     "lyricEndTime": 11.38,
+     "lineIndices": [
+      1
+     ],
+     "shots": [
+      {
+       "id": "p1-hb0",
+       "kind": "senrin-stagger",
+       "startTime": 9,
+       "endTime": 11.98,
+       "lyricEndTime": 11.38,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1
+        }
+       ]
+      },
+      {
+       "id": "p1-hb1",
+       "kind": "kiku-marker",
+       "startTime": 11.98,
+       "endTime": 18.985,
+       "lyricEndTime": 18.985,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p1-hb2",
+       "kind": "uchiage-crossette",
+       "startTime": 18.985,
+       "endTime": 25.99,
+       "lyricEndTime": 25.99,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p1-hb3",
+       "kind": "senrin-strobe",
+       "startTime": 25.99,
+       "endTime": 32.995,
+       "lyricEndTime": 32.995,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p1-hb4",
+       "kind": "uchiage-kiku",
+       "startTime": 32.995,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "instrumental",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": null,
+   "instrumental": true,
+   "paragraphs": [
+    {
+     "kind": "break",
+     "startTime": 0,
+     "endTime": 40,
+     "lyricEndTime": 40,
+     "lineIndices": [],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "uchiage-double",
+       "startTime": 0,
+       "endTime": 6.666666667,
+       "lyricEndTime": 6.666666667,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "senrin-heart",
+       "startTime": 6.666666667,
+       "endTime": 13.333333333,
+       "lyricEndTime": 13.333333333,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb2",
+       "kind": "kiku-halo",
+       "startTime": 13.333333333,
+       "endTime": 20,
+       "lyricEndTime": 20,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb3",
+       "kind": "shakudama-asahi",
+       "startTime": 20,
+       "endTime": 26.666666667,
+       "lyricEndTime": 26.666666667,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb4",
+       "kind": "senrin-hachi",
+       "startTime": 26.666666667,
+       "endTime": 33.333333333,
+       "lyricEndTime": 33.333333333,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb5",
+       "kind": "kiku-marker",
+       "startTime": 33.333333333,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ },
+ {
+  "name": "instrumental:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "duration": 40,
+   "lyricEndTime": null,
+   "instrumental": true,
+   "paragraphs": [
+    {
+     "kind": "break",
+     "startTime": 0,
+     "endTime": 40,
+     "lyricEndTime": 40,
+     "lineIndices": [],
+     "shots": [
+      {
+       "id": "p0-hb0",
+       "kind": "shakudama-nishiki",
+       "startTime": 0,
+       "endTime": 6.666666667,
+       "lyricEndTime": 6.666666667,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb1",
+       "kind": "kiku-center",
+       "startTime": 6.666666667,
+       "endTime": 13.333333333,
+       "lyricEndTime": 13.333333333,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb2",
+       "kind": "shakudama-heart",
+       "startTime": 13.333333333,
+       "endTime": 20,
+       "lyricEndTime": 20,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb3",
+       "kind": "senrin-heart",
+       "startTime": 20,
+       "endTime": 26.666666667,
+       "lyricEndTime": 26.666666667,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb4",
+       "kind": "uchiage-palm",
+       "startTime": 26.666666667,
+       "endTime": 33.333333333,
+       "lyricEndTime": 33.333333333,
+       "isBridge": true,
+       "slices": []
+      },
+      {
+       "id": "p0-hb5",
+       "kind": "kiku-halo",
+       "startTime": 33.333333333,
+       "endTime": 40,
+       "lyricEndTime": 40,
+       "isBridge": true,
+       "slices": []
+      }
+     ],
+     "transitionOut": null
+    }
+   ],
+   "chorus": []
+  }
+ }
+]

@@ -1,0 +1,35 @@
+{
+  "ids": [
+    "folium:zz:zed",
+    "folium:aa:one"
+  ],
+  "commands": [
+    {
+      "id": "folium:aa:one",
+      "modId": "aa",
+      "modName": "Alpha",
+      "title": "One"
+    },
+    {
+      "id": "folium:zz:zed",
+      "modId": "zz",
+      "modName": "Zulu",
+      "title": "Zed"
+    }
+  ],
+  "missingInactive": null,
+  "missingRunning": {
+    "modId": "aa",
+    "name": "gone",
+    "modName": "Alpha",
+    "reason": "command-missing"
+  },
+  "malformed": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "offeredMissing": null
+}

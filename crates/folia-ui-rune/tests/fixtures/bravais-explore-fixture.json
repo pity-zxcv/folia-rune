@@ -1,0 +1,195 @@
+{
+  "tiles": [
+    {
+      "id": "collection:album:1",
+      "kind": "collection",
+      "entryKind": "album",
+      "title": "Al",
+      "artist": "Ar",
+      "coverUrl": "cover",
+      "label": "Album"
+    },
+    {
+      "id": "collection:playlist:2",
+      "kind": "collection",
+      "entryKind": "playlist",
+      "title": "Pl",
+      "artist": "Ar2",
+      "label": "Playlist"
+    },
+    {
+      "id": "collection:mix:3",
+      "kind": "collection",
+      "entryKind": "mix",
+      "title": "Mix",
+      "artist": "Ar3"
+    },
+    {
+      "id": "collection:artist:4",
+      "kind": "collection",
+      "entryKind": "artist",
+      "title": "Art",
+      "artist": "",
+      "coverUrl": null
+    },
+    {
+      "id": "qq:1",
+      "kind": "song",
+      "entryKind": "song",
+      "title": "Song 1",
+      "artist": "A, B",
+      "coverUrl": "c",
+      "label": "Song",
+      "song": {
+        "id": "1",
+        "name": "Song 1",
+        "album": {
+          "name": "Album 1"
+        },
+        "artists": [
+          {
+            "name": "A"
+          },
+          {
+            "name": "B"
+          }
+        ],
+        "durationMs": 61000
+      }
+    },
+    {
+      "id": "qq:2",
+      "kind": "song",
+      "entryKind": "song",
+      "title": "Song 2",
+      "artist": "A, B",
+      "song": {
+        "id": "2",
+        "name": "Song 2",
+        "album": {
+          "name": "Album 2"
+        },
+        "artists": [
+          {
+            "name": "A"
+          },
+          {
+            "name": "B"
+          }
+        ],
+        "durationMs": 0
+      }
+    }
+  ],
+  "sections": [
+    {
+      "key": "s1",
+      "heading": "First",
+      "entries": [
+        {
+          "index": 0,
+          "kind": "album"
+        },
+        {
+          "index": 1,
+          "kind": "song"
+        }
+      ]
+    },
+    {
+      "key": "s2",
+      "heading": "Second",
+      "entries": [
+        {
+          "index": 2,
+          "kind": "playlist"
+        },
+        {
+          "index": 3,
+          "kind": "mix"
+        },
+        {
+          "index": 4,
+          "kind": "artist"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "key": "collection:album:1",
+      "kind": "album",
+      "title": "Al",
+      "subtitle": "Ar",
+      "coverUrl": "cover",
+      "badge": "Album"
+    },
+    {
+      "key": "collection:playlist:2",
+      "kind": "playlist",
+      "title": "Pl",
+      "subtitle": "Ar2",
+      "badge": "Playlist"
+    },
+    {
+      "key": "collection:mix:3",
+      "kind": "playlist",
+      "title": "Mix",
+      "subtitle": "Ar3",
+      "badge": ""
+    },
+    {
+      "key": "collection:artist:4",
+      "kind": "artist",
+      "title": "Art",
+      "subtitle": "",
+      "coverUrl": null,
+      "badge": ""
+    },
+    {
+      "key": "qq:1",
+      "kind": "track",
+      "title": "Song 1",
+      "subtitle": "A, B",
+      "coverUrl": "c",
+      "badge": "Song",
+      "playbackKey": "online:netease:1",
+      "album": "Album 1",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "durationLabel": "1:01"
+    },
+    {
+      "key": "qq:2",
+      "kind": "track",
+      "title": "Song 2",
+      "subtitle": "A, B",
+      "badge": "",
+      "playbackKey": "online:netease:2",
+      "album": "Album 2",
+      "artists": [
+        "A",
+        "B"
+      ],
+      "durationLabel": ""
+    }
+  ],
+  "headings": [
+    {
+      "key": "heading:s1",
+      "kind": "feed",
+      "title": "First",
+      "subtitle": "2 · T:home.exploreAlbum · T:home.exploreSong",
+      "badge": "01 / 02"
+    },
+    {
+      "key": "heading:s2",
+      "kind": "feed",
+      "title": "Second",
+      "subtitle": "3 · T:home.explorePlaylist · T:home.exploreMix · T:home.exploreArtist",
+      "badge": "02 / 02"
+    }
+  ]
+}

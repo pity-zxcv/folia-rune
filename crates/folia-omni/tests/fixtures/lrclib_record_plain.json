@@ -1,0 +1,12 @@
+{
+  "id": 103,
+  "trackName": "Plain Song",
+  "artistName": "Fixture Artist",
+  "albumName": "Fixture Album",
+  "duration": 12.0,
+  "instrumental": false,
+  "hasWordSync": false,
+  "plainLyrics": "first plain line\nsecond plain line\n",
+  "syncedLyrics": null,
+  "lyricsfile": null
+}

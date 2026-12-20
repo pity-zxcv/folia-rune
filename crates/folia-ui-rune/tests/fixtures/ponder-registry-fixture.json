@@ -1,0 +1,130 @@
+{
+  "before": {
+    "count": 56,
+    "ids": [
+      "audio-equalizer",
+      "bravais-seam",
+      "bravais-wall",
+      "command-palette",
+      "custom-shortcut-settings",
+      "folia-desktop",
+      "folia-shortcuts",
+      "folia-transport"
+    ],
+    "categories": [
+      "basics",
+      "playback",
+      "browsing",
+      "appearance",
+      "desktop"
+    ],
+    "grouped": [
+      {
+        "category": "basics",
+        "count": 8,
+        "ids": [
+          "command-palette",
+          "custom-shortcut-settings",
+          "folia-shortcuts",
+          "help-page",
+          "pinned-commands",
+          "ponder-basics",
+          "settings-page",
+          "sign-in"
+        ]
+      },
+      {
+        "category": "playback",
+        "count": 21,
+        "ids": [
+          "audio-equalizer",
+          "folia-transport",
+          "lattice-chrome",
+          "lattice-page",
+          "lyric-export",
+          "lyric-match",
+          "lyrics-settings",
+          "panel-account-tab",
+          "panel-controls-tab",
+          "panel-cover-actions",
+          "panel-cover-tab",
+          "panel-queue-tab",
+          "panel-slide",
+          "panel-source-tab",
+          "player-bar",
+          "player-page",
+          "queue-command-surface",
+          "queue-settings",
+          "queue-shuffle",
+          "replay-gain-settings",
+          "side-panel"
+        ]
+      },
+      {
+        "category": "browsing",
+        "count": 16,
+        "ids": [
+          "bravais-seam",
+          "bravais-wall",
+          "grid-action-button",
+          "grid-page",
+          "grid-palette-hotkey",
+          "grid-view-edit-mode",
+          "grid-view-page",
+          "local-folder-actions",
+          "local-grid-controls",
+          "local-grid-map-directory-tree",
+          "local-grid-map-page",
+          "local-library-watch",
+          "local-metadata-match",
+          "local-track-sorting",
+          "online-collection-actions",
+          "scratchpad"
+        ]
+      },
+      {
+        "category": "appearance",
+        "count": 10,
+        "ids": [
+          "grid-view-card-settings",
+          "grid3d-card-style",
+          "import-export-settings",
+          "lattice-style-settings",
+          "lyric-style",
+          "lyrics-animation-settings",
+          "theme-park",
+          "theme-settings",
+          "transition-settings",
+          "vis-playground"
+        ]
+      },
+      {
+        "category": "desktop",
+        "count": 1,
+        "ids": [
+          "folia-desktop"
+        ]
+      }
+    ]
+  },
+  "registrations": [
+    true,
+    true,
+    false
+  ],
+  "after": {
+    "find": "t-zz-mod:test",
+    "missing": null,
+    "firstIds": [
+      "aa-mod:test",
+      "zz-mod:test"
+    ],
+    "grouped": []
+  },
+  "unreg": [
+    true,
+    false,
+    true
+  ],
+  "final": []
+}

@@ -1,0 +1,43 @@
+{
+  "defaultConfig": {
+    "provider": "sync-server",
+    "enabled": false,
+    "workerBaseUrl": "",
+    "authToken": ""
+  },
+  "storedConfig": {
+    "provider": "sync-server",
+    "enabled": true,
+    "workerBaseUrl": "https://sync/",
+    "authToken": "token",
+    "extra": "kept?"
+  },
+  "badJsonConfig": {
+    "provider": "sync-server",
+    "enabled": false,
+    "workerBaseUrl": "",
+    "authToken": ""
+  },
+  "savedValue": "{\"provider\":\"sync-server\",\"enabled\":true,\"workerBaseUrl\":\"https://x\",\"authToken\":\"abc\"}",
+  "configuredMatrix": [
+    true,
+    false,
+    false,
+    false
+  ],
+  "statusBefore": {
+    "state": "running",
+    "lastSyncAt": 10,
+    "lastError": "old"
+  },
+  "statusAfter": {
+    "state": "running",
+    "lastSyncAt": 10,
+    "lastError": null
+  },
+  "statusStored": "{\"state\":\"running\",\"lastSyncAt\":10,\"lastError\":null}",
+  "events": [
+    "folia-sync-config-changed",
+    "folia-sync-status-changed"
+  ]
+}

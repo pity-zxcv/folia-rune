@@ -1,0 +1,375 @@
+[
+  [
+    "owner-no-support",
+    null
+  ],
+  [
+    "open-no-owner",
+    {
+      "openTicket": 1,
+      "owner": null,
+      "phase": "idle",
+      "preferences": null,
+      "draft": {},
+      "saving": false,
+      "reads": [],
+      "saves": []
+    }
+  ],
+  [
+    "owner",
+    "netease:u1"
+  ],
+  [
+    "account-key",
+    "netease:authenticated:u1"
+  ],
+  [
+    "open-ready",
+    {
+      "openTicket": 1,
+      "owner": "netease:u1",
+      "phase": "ready",
+      "preferences": {
+        "items": [
+          {
+            "key": "mood",
+            "kind": "choice",
+            "value": "a",
+            "defaultValue": "a",
+            "options": [
+              {
+                "value": "a"
+              },
+              {
+                "value": "b"
+              }
+            ]
+          },
+          {
+            "key": "familiar",
+            "kind": "ratio",
+            "value": 50,
+            "defaultValue": 50,
+            "min": 0,
+            "max": 100,
+            "snapWithin": 3
+          }
+        ]
+      },
+      "draft": {
+        "mood": "a",
+        "familiar": 50
+      },
+      "saving": false,
+      "reads": [
+        "read"
+      ],
+      "saves": []
+    }
+  ],
+  [
+    "save-unchanged",
+    {
+      "outcome": "unchanged",
+      "state": {
+        "openTicket": 1,
+        "owner": "netease:u1",
+        "phase": "ready",
+        "preferences": {
+          "items": [
+            {
+              "key": "mood",
+              "kind": "choice",
+              "value": "a",
+              "defaultValue": "a",
+              "options": [
+                {
+                  "value": "a"
+                },
+                {
+                  "value": "b"
+                }
+              ]
+            },
+            {
+              "key": "familiar",
+              "kind": "ratio",
+              "value": 50,
+              "defaultValue": 50,
+              "min": 0,
+              "max": 100,
+              "snapWithin": 3
+            }
+          ]
+        },
+        "draft": {
+          "mood": "a",
+          "familiar": 50
+        },
+        "saving": false,
+        "reads": [
+          "read"
+        ],
+        "saves": []
+      }
+    }
+  ],
+  [
+    "set-values",
+    {
+      "openTicket": 1,
+      "owner": "netease:u1",
+      "phase": "ready",
+      "preferences": {
+        "items": [
+          {
+            "key": "mood",
+            "kind": "choice",
+            "value": "a",
+            "defaultValue": "a",
+            "options": [
+              {
+                "value": "a"
+              },
+              {
+                "value": "b"
+              }
+            ]
+          },
+          {
+            "key": "familiar",
+            "kind": "ratio",
+            "value": 50,
+            "defaultValue": 50,
+            "min": 0,
+            "max": 100,
+            "snapWithin": 3
+          }
+        ]
+      },
+      "draft": {
+        "mood": "b",
+        "familiar": 50
+      },
+      "saving": false,
+      "reads": [
+        "read"
+      ],
+      "saves": []
+    }
+  ],
+  [
+    "save-confirmed",
+    {
+      "outcome": "confirmed",
+      "state": {
+        "openTicket": 1,
+        "owner": "netease:u1",
+        "phase": "ready",
+        "preferences": {
+          "items": [
+            {
+              "key": "mood",
+              "kind": "choice",
+              "value": "b",
+              "defaultValue": "a",
+              "options": [
+                {
+                  "value": "a"
+                },
+                {
+                  "value": "b"
+                }
+              ]
+            },
+            {
+              "key": "familiar",
+              "kind": "ratio",
+              "value": 50,
+              "defaultValue": 50,
+              "min": 0,
+              "max": 100,
+              "snapWithin": 3
+            }
+          ]
+        },
+        "draft": {
+          "mood": "b",
+          "familiar": 50
+        },
+        "saving": false,
+        "reads": [
+          "read"
+        ],
+        "saves": [
+          {
+            "mood": "b"
+          }
+        ]
+      }
+    }
+  ],
+  [
+    "save-unconfirmed",
+    {
+      "outcome": "unconfirmed",
+      "state": {
+        "openTicket": 1,
+        "owner": "netease:u1",
+        "phase": "ready",
+        "preferences": {
+          "items": [
+            {
+              "key": "mood",
+              "kind": "choice",
+              "value": "b",
+              "defaultValue": "a",
+              "options": [
+                {
+                  "value": "a"
+                },
+                {
+                  "value": "b"
+                }
+              ]
+            },
+            {
+              "key": "familiar",
+              "kind": "ratio",
+              "value": 50,
+              "defaultValue": 50,
+              "min": 0,
+              "max": 100,
+              "snapWithin": 3
+            }
+          ]
+        },
+        "draft": {
+          "mood": "b",
+          "familiar": 60
+        },
+        "saving": false,
+        "reads": [
+          "read"
+        ],
+        "saves": [
+          {
+            "mood": "b"
+          },
+          {
+            "familiar": 60
+          }
+        ]
+      }
+    }
+  ],
+  [
+    "save-reset",
+    {
+      "outcome": "confirmed",
+      "state": {
+        "openTicket": 1,
+        "owner": "netease:u1",
+        "phase": "ready",
+        "preferences": {
+          "items": [
+            {
+              "key": "mood",
+              "kind": "choice",
+              "value": "a",
+              "defaultValue": "a",
+              "options": [
+                {
+                  "value": "a"
+                },
+                {
+                  "value": "b"
+                }
+              ]
+            },
+            {
+              "key": "familiar",
+              "kind": "ratio",
+              "value": 50,
+              "defaultValue": 50,
+              "min": 0,
+              "max": 100,
+              "snapWithin": 3
+            }
+          ]
+        },
+        "draft": {
+          "mood": "a",
+          "familiar": 50
+        },
+        "saving": false,
+        "reads": [
+          "read"
+        ],
+        "saves": [
+          {
+            "mood": "b"
+          },
+          {
+            "familiar": 60
+          },
+          {
+            "mood": "a"
+          }
+        ]
+      }
+    }
+  ],
+  [
+    "save-stale-owner",
+    {
+      "outcome": "stale",
+      "state": {
+        "openTicket": 1,
+        "owner": "netease:u1",
+        "phase": "ready",
+        "preferences": {
+          "items": [
+            {
+              "key": "mood",
+              "kind": "choice",
+              "value": "a",
+              "defaultValue": "a",
+              "options": [
+                {
+                  "value": "a"
+                },
+                {
+                  "value": "b"
+                }
+              ]
+            },
+            {
+              "key": "familiar",
+              "kind": "ratio",
+              "value": 50,
+              "defaultValue": 50,
+              "min": 0,
+              "max": 100,
+              "snapWithin": 3
+            }
+          ]
+        },
+        "draft": {
+          "mood": "b",
+          "familiar": 50
+        },
+        "saving": false,
+        "reads": [
+          "read"
+        ],
+        "saves": [
+          {
+            "mood": "b"
+          }
+        ]
+      }
+    }
+  ]
+]

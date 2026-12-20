@@ -1,0 +1,253 @@
+{
+ "c1": {
+  "detected": {
+   "staffIndexes": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "memberIndexes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "firstLyricIndex": 6,
+   "headerLineCount": 1,
+   "absorbedIndexes": []
+  },
+  "absorbed": {
+   "staffIndexes": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "memberIndexes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "firstLyricIndex": 6,
+   "headerLineCount": 1,
+   "absorbedIndexes": []
+  },
+  "decision": {
+   "blockLineCount": 4,
+   "requiredSeconds": 7,
+   "staffIndexes": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "memberIndexes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "absorbedLineCount": 0,
+   "absorbedIndexes": [],
+   "verdict": "keep",
+   "windowSeconds": 19.5
+  },
+  "rebuilt": [
+   {
+    "t": "Test Song - Test Artist",
+    "s": 0,
+    "e": 3
+   },
+   {
+    "t": "第一家歌词在这里",
+    "s": 20,
+    "e": 24
+   },
+   {
+    "t": "第二句歌词",
+    "s": 24,
+    "e": 28
+   }
+  ]
+ },
+ "c2": {
+  "detected": {
+   "staffIndexes": [
+    0,
+    1,
+    2
+   ],
+   "memberIndexes": [
+    0,
+    1,
+    2
+   ],
+   "firstLyricIndex": 3,
+   "headerLineCount": 0,
+   "absorbedIndexes": []
+  },
+  "absorbed": {
+   "staffIndexes": [
+    0,
+    1,
+    2
+   ],
+   "memberIndexes": [
+    0,
+    1,
+    2
+   ],
+   "firstLyricIndex": 3,
+   "headerLineCount": 0,
+   "absorbedIndexes": []
+  },
+  "decision": {
+   "blockLineCount": 3,
+   "requiredSeconds": 5.5,
+   "staffIndexes": [
+    0,
+    1,
+    2
+   ],
+   "memberIndexes": [
+    0,
+    1,
+    2
+   ],
+   "absorbedLineCount": 0,
+   "absorbedIndexes": [],
+   "verdict": "hide",
+   "windowSeconds": 4
+  },
+  "rebuilt": [
+   {
+    "t": "歌词第一句",
+    "s": 4,
+    "e": 8
+   },
+   {
+    "t": "歌词第二句",
+    "s": 8,
+    "e": 12
+   }
+  ]
+ },
+ "c3": {
+  "detected": null,
+  "absorbed": null,
+  "decision": null,
+  "rebuilt": null
+ },
+ "c4": {
+  "detected": {
+   "staffIndexes": [
+    0,
+    1
+   ],
+   "memberIndexes": [
+    0,
+    1
+   ],
+   "firstLyricIndex": 2,
+   "headerLineCount": 0,
+   "absorbedIndexes": []
+  },
+  "absorbed": {
+   "staffIndexes": [
+    0,
+    1
+   ],
+   "memberIndexes": [
+    0,
+    1
+   ],
+   "firstLyricIndex": 2,
+   "headerLineCount": 0,
+   "absorbedIndexes": []
+  },
+  "decision": {
+   "blockLineCount": 2,
+   "requiredSeconds": 4,
+   "staffIndexes": [
+    0,
+    1
+   ],
+   "memberIndexes": [
+    0,
+    1
+   ],
+   "absorbedLineCount": 0,
+   "absorbedIndexes": [],
+   "verdict": "retime",
+   "windowSeconds": 4
+  },
+  "rebuilt": [
+   {
+    "t": "作词：张三",
+    "s": 0,
+    "e": 1.5
+   },
+   {
+    "t": "作曲：李四",
+    "s": 1.5,
+    "e": 3
+   },
+   {
+    "t": "他说：我爱你",
+    "s": 4,
+    "e": 6
+   },
+   {
+    "t": "歌词第一句",
+    "s": 8,
+    "e": 12
+   }
+  ]
+ },
+ "c5": {
+  "detected": null,
+  "absorbed": null,
+  "decision": null,
+  "rebuilt": null
+ },
+ "retimeNested": [
+  {
+   "s": 0,
+   "e": 14.5,
+   "w": [
+    {
+     "s": 0,
+     "e": 14.5,
+     "sy": [
+      {
+       "s": 3.625,
+       "e": 10.875,
+       "rb": [
+        {
+         "s": 4.35,
+         "e": 6.525
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bg": [
+    {
+     "s": 1.4500000000000002,
+     "e": 13.05
+    }
+   ]
+  },
+  {
+   "s": 14.5,
+   "e": 29,
+   "w": []
+  }
+ ]
+}

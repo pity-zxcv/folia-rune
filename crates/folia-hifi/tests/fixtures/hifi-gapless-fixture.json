@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "label": "noCurrent",
+      "promoted": false,
+      "current": null,
+      "next": null,
+      "loadState": "idle"
+    },
+    {
+      "label": "nextMismatch",
+      "promoted": false,
+      "current": {
+        "trackKey": "cur",
+        "songKey": "a",
+        "localSourceKey": null
+      },
+      "next": {
+        "trackKey": "n",
+        "songKey": "b"
+      },
+      "loadState": "idle"
+    },
+    {
+      "label": "promotes",
+      "promoted": true,
+      "current": {
+        "trackKey": "n",
+        "songKey": "b",
+        "origin": "navidrome",
+        "localSourceKey": null,
+        "promotedByGapless": true
+      },
+      "next": null,
+      "loadState": "ready"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "searchValid": {
+    "value": {
+      "items": [],
+      "nextCursor": null
+    },
+    "error": null
+  },
+  "searchDefault": {
+    "value": {
+      "items": [],
+      "nextCursor": null
+    },
+    "error": null
+  },
+  "searchLong": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: query must be 1-200 characters after trimming",
+      "code": null
+    }
+  },
+  "searchBlank": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: query must be 1-200 characters after trimming",
+      "code": null
+    }
+  },
+  "limitZero": {
+    "value": {
+      "items": [],
+      "nextCursor": null
+    },
+    "error": null
+  },
+  "limitHuge": {
+    "value": {
+      "items": [],
+      "nextCursor": null
+    },
+    "error": null
+  },
+  "limitBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: options.limit must be a finite number",
+      "code": null
+    }
+  },
+  "cursorEmpty": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: options.cursor must be a non-empty string",
+      "code": null
+    }
+  },
+  "optionsBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: options must be an object",
+      "code": null
+    }
+  },
+  "resolveValid": {
+    "value": [],
+    "error": null
+  },
+  "resolveEmpty": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: keys must be an array of 1-50 { source, id }",
+      "code": null
+    }
+  },
+  "resolveBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: keys[0] must be { source, id }, both non-empty strings",
+      "code": null
+    }
+  },
+  "resolveMany": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: keys must be an array of 1-50 { source, id }",
+      "code": null
+    }
+  },
+  "describeValid": {
+    "value": null,
+    "error": null
+  },
+  "describeBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: pass a song DTO that came from the host",
+      "code": null
+    }
+  },
+  "collectionValid": {
+    "value": null,
+    "error": null
+  },
+  "collectionBadKind": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: key must be { source, kind: 'album' | 'artist', id }, source and id non-empty strings",
+      "code": null
+    }
+  },
+  "tracksValid": {
+    "value": {
+      "items": [],
+      "nextCursor": null
+    },
+    "error": null
+  },
+  "tracksBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: pass a collection DTO that came from the host",
+      "code": null
+    }
+  },
+  "exportUnavailable": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "omni-unavailable-in-export-context",
+      "code": null
+    }
+  },
+  "stopped": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "aborted",
+      "code": "aborted"
+    }
+  },
+  "calls": [
+    [
+      "search",
+      "abc",
+      "p",
+      {
+        "cursor": "c",
+        "limit": 12
+      },
+      "searchSongs"
+    ],
+    [
+      "search",
+      "x",
+      null,
+      {
+        "cursor": null,
+        "limit": 30
+      },
+      "searchSongs"
+    ],
+    [
+      "search",
+      "x",
+      null,
+      {
+        "cursor": null,
+        "limit": 1
+      },
+      "searchSongs"
+    ],
+    [
+      "search",
+      "x",
+      null,
+      {
+        "cursor": null,
+        "limit": 50
+      },
+      "searchSongs"
+    ],
+    [
+      "resolve",
+      [
+        {
+          "source": "p",
+          "id": "1"
+        }
+      ],
+      "resolveSongs"
+    ],
+    [
+      "describe",
+      "song-1"
+    ],
+    [
+      "collection",
+      {
+        "source": "p",
+        "kind": "album",
+        "id": "a"
+      },
+      "resolveCollection"
+    ],
+    [
+      "tracks",
+      "collection-c",
+      {
+        "cursor": null,
+        "limit": 100
+      }
+    ]
+  ]
+}

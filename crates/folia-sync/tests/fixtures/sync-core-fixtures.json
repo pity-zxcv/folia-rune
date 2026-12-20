@@ -1,0 +1,2401 @@
+{
+  "hashes": [
+    {
+      "input": "",
+      "hash": 2166136261,
+      "bucket": 197
+    },
+    {
+      "input": "abc",
+      "hash": 440920331,
+      "bucket": 11
+    },
+    {
+      "input": "hello world",
+      "hash": 3582672807,
+      "bucket": 167
+    },
+    {
+      "input": "🚀",
+      "hash": 1261604408,
+      "bucket": 56
+    },
+    {
+      "input": "é",
+      "hash": 1812687940,
+      "bucket": 68
+    },
+    {
+      "input": "e\u0000x",
+      "hash": 1801020936,
+      "bucket": 8
+    },
+    {
+      "input": "日本語",
+      "hash": 1409693518,
+      "bucket": 78
+    }
+  ],
+  "bucketSummaries": [
+    {
+      "bucketId": 0,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 1,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 2,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 3,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 4,
+      "count": 1,
+      "hash": "713469822",
+      "updatedAt": "not-a-date"
+    },
+    {
+      "bucketId": 5,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 6,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 7,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 8,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 9,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 10,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 11,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 12,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 13,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 14,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 15,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 16,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 17,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 18,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 19,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 20,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 21,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 22,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 23,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 24,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 25,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 26,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 27,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 28,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 29,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 30,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 31,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 32,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 33,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 34,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 35,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 36,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 37,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 38,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 39,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 40,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 41,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 42,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 43,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 44,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 45,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 46,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 47,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 48,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 49,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 50,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 51,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 52,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 53,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 54,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 55,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 56,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 57,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 58,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 59,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 60,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 61,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 62,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 63,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 64,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 65,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 66,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 67,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 68,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 69,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 70,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 71,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 72,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 73,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 74,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 75,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 76,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 77,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 78,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 79,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 80,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 81,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 82,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 83,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 84,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 85,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 86,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 87,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 88,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 89,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 90,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 91,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 92,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 93,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 94,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 95,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 96,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 97,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 98,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 99,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 100,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 101,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 102,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 103,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 104,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 105,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 106,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 107,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 108,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 109,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 110,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 111,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 112,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 113,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 114,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 115,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 116,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 117,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 118,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 119,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 120,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 121,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 122,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 123,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 124,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 125,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 126,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 127,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 128,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 129,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 130,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 131,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 132,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 133,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 134,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 135,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 136,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 137,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 138,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 139,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 140,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 141,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 142,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 143,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 144,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 145,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 146,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 147,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 148,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 149,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 150,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 151,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 152,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 153,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 154,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 155,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 156,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 157,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 158,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 159,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 160,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 161,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 162,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 163,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 164,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 165,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 166,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 167,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 168,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 169,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 170,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 171,
+      "count": 2,
+      "hash": "2947105985",
+      "updatedAt": "2025-01-02T00:00:00.000Z"
+    },
+    {
+      "bucketId": 172,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 173,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 174,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 175,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 176,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 177,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 178,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 179,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 180,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 181,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 182,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 183,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 184,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 185,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 186,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 187,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 188,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 189,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 190,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 191,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 192,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 193,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 194,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 195,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 196,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 197,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 198,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 199,
+      "count": 1,
+      "hash": "3234482692",
+      "updatedAt": "2025-01-03T00:00:00.000Z"
+    },
+    {
+      "bucketId": 200,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 201,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 202,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 203,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 204,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 205,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 206,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 207,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 208,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 209,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 210,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 211,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 212,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 213,
+      "count": 1,
+      "hash": "4282978590",
+      "updatedAt": "2024-12-31T23:59:59.999Z"
+    },
+    {
+      "bucketId": 214,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 215,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 216,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 217,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 218,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 219,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 220,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 221,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 222,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 223,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 224,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 225,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 226,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 227,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 228,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 229,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 230,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 231,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 232,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 233,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 234,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 235,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 236,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 237,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 238,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 239,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 240,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 241,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 242,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 243,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 244,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 245,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 246,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 247,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 248,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 249,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 250,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 251,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 252,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 253,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 254,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    },
+    {
+      "bucketId": 255,
+      "count": 0,
+      "hash": "0",
+      "updatedAt": null
+    }
+  ],
+  "settingsCases": [
+    [
+      "valid",
+      {
+        "schemaVersion": 1,
+        "updatedAt": "2025-01-02T03:04:05.006Z",
+        "data": {
+          "followSystemTheme": true,
+          "visualizerMode": " tune ",
+          "randomVisualizerModePerSong": true,
+          "randomVisualizerModes": [
+            "classic",
+            "bogus",
+            "tune",
+            "classic"
+          ],
+          "visualizerBackgroundMode": "sora",
+          "backgroundOpacity": 0.4,
+          "visualizerOpacity": 0.8,
+          "hidePlayerTranslationSubtitle": true,
+          "showSubtitleTranslation": false,
+          "subtitleContentMode": "both",
+          "subtitleOverlayLayout": "current+romanization|only",
+          "subtitleOverlayBackground": true,
+          "subtitleUpcomingLyricsBlur": true,
+          "lyricsFontStyle": "mono",
+          "lyricsFontScale": 1.25,
+          "lyricsFontWeight": 650,
+          "lyricsFontFallbackFamilies": [
+            "A",
+            "B"
+          ],
+          "subtitleFontInheritsLyrics": false,
+          "subtitleFontStyle": "serif",
+          "subtitleFontWeight": null,
+          "subtitleFontFamily": "Subset Caption",
+          "subtitleFontFallbackFamilies": [
+            "C"
+          ],
+          "visualizerTunings": {
+            "tune": {
+              "rows": 40
+            },
+            "bogus": [
+              1
+            ]
+          },
+          "classicTuning": {
+            "x": 1
+          },
+          "urlBackgroundList": [
+            {
+              "id": "u"
+            }
+          ],
+          "urlBackgroundSelectedId": "u",
+          "homeLayoutStyle": "carousel",
+          "grid3dCardStyle": "image",
+          "unknownDropped": "drop-me"
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "updatedAt": "2025-01-02T03:04:05.006Z",
+        "data": {
+          "followSystemTheme": true,
+          "visualizerMode": " tune ",
+          "randomVisualizerModePerSong": true,
+          "randomVisualizerModes": [
+            "classic",
+            "tune"
+          ],
+          "visualizerBackgroundMode": "sora",
+          "backgroundOpacity": 0.4,
+          "visualizerOpacity": 0.8,
+          "hidePlayerTranslationSubtitle": true,
+          "showSubtitleTranslation": false,
+          "subtitleContentMode": "both",
+          "subtitleOverlayLayout": "current+romanization|only",
+          "subtitleOverlayBackground": true,
+          "subtitleUpcomingLyricsBlur": true,
+          "lyricsFontStyle": "mono",
+          "lyricsFontScale": 1.25,
+          "lyricsFontWeight": 650,
+          "lyricsFontFallbackFamilies": [
+            "A",
+            "B"
+          ],
+          "subtitleFontInheritsLyrics": false,
+          "subtitleFontStyle": "serif",
+          "subtitleFontWeight": null,
+          "subtitleFontFamily": "Subset Caption",
+          "subtitleFontFallbackFamilies": [
+            "C"
+          ],
+          "visualizerTunings": {
+            "tune": {
+              "rows": 40
+            },
+            "bogus": [
+              1
+            ]
+          },
+          "classicTuning": {
+            "x": 1
+          },
+          "urlBackgroundList": [
+            {
+              "id": "u"
+            }
+          ],
+          "urlBackgroundSelectedId": "u",
+          "homeLayoutStyle": "grid",
+          "grid3dCardStyle": "image"
+        }
+      }
+    ],
+    [
+      "bad-schema",
+      {
+        "schemaVersion": 2,
+        "updatedAt": "2025-01-02T03:04:05.006Z",
+        "data": {
+          "followSystemTheme": true,
+          "visualizerMode": " tune ",
+          "randomVisualizerModePerSong": true,
+          "randomVisualizerModes": [
+            "classic",
+            "bogus",
+            "tune",
+            "classic"
+          ],
+          "visualizerBackgroundMode": "sora",
+          "backgroundOpacity": 0.4,
+          "visualizerOpacity": 0.8,
+          "hidePlayerTranslationSubtitle": true,
+          "showSubtitleTranslation": false,
+          "subtitleContentMode": "both",
+          "subtitleOverlayLayout": "current+romanization|only",
+          "subtitleOverlayBackground": true,
+          "subtitleUpcomingLyricsBlur": true,
+          "lyricsFontStyle": "mono",
+          "lyricsFontScale": 1.25,
+          "lyricsFontWeight": 650,
+          "lyricsFontFallbackFamilies": [
+            "A",
+            "B"
+          ],
+          "subtitleFontInheritsLyrics": false,
+          "subtitleFontStyle": "serif",
+          "subtitleFontWeight": null,
+          "subtitleFontFamily": "Subset Caption",
+          "subtitleFontFallbackFamilies": [
+            "C"
+          ],
+          "visualizerTunings": {
+            "tune": {
+              "rows": 40
+            },
+            "bogus": [
+              1
+            ]
+          },
+          "classicTuning": {
+            "x": 1
+          },
+          "urlBackgroundList": [
+            {
+              "id": "u"
+            }
+          ],
+          "urlBackgroundSelectedId": "u",
+          "homeLayoutStyle": "carousel",
+          "grid3dCardStyle": "image",
+          "unknownDropped": "drop-me"
+        }
+      },
+      null
+    ],
+    [
+      "bad-date",
+      {
+        "schemaVersion": 1,
+        "updatedAt": "not-a-date",
+        "data": {
+          "followSystemTheme": true,
+          "visualizerMode": " tune ",
+          "randomVisualizerModePerSong": true,
+          "randomVisualizerModes": [
+            "classic",
+            "bogus",
+            "tune",
+            "classic"
+          ],
+          "visualizerBackgroundMode": "sora",
+          "backgroundOpacity": 0.4,
+          "visualizerOpacity": 0.8,
+          "hidePlayerTranslationSubtitle": true,
+          "showSubtitleTranslation": false,
+          "subtitleContentMode": "both",
+          "subtitleOverlayLayout": "current+romanization|only",
+          "subtitleOverlayBackground": true,
+          "subtitleUpcomingLyricsBlur": true,
+          "lyricsFontStyle": "mono",
+          "lyricsFontScale": 1.25,
+          "lyricsFontWeight": 650,
+          "lyricsFontFallbackFamilies": [
+            "A",
+            "B"
+          ],
+          "subtitleFontInheritsLyrics": false,
+          "subtitleFontStyle": "serif",
+          "subtitleFontWeight": null,
+          "subtitleFontFamily": "Subset Caption",
+          "subtitleFontFallbackFamilies": [
+            "C"
+          ],
+          "visualizerTunings": {
+            "tune": {
+              "rows": 40
+            },
+            "bogus": [
+              1
+            ]
+          },
+          "classicTuning": {
+            "x": 1
+          },
+          "urlBackgroundList": [
+            {
+              "id": "u"
+            }
+          ],
+          "urlBackgroundSelectedId": "u",
+          "homeLayoutStyle": "carousel",
+          "grid3dCardStyle": "image",
+          "unknownDropped": "drop-me"
+        }
+      },
+      null
+    ],
+    [
+      "font-weight-edges",
+      {
+        "schemaVersion": 1,
+        "updatedAt": "2025-01-02T03:04:05Z",
+        "data": {
+          "lyricsFontWeight": 99,
+          "subtitleFontWeight": 901,
+          "homeLayoutStyle": "grid",
+          "visualizerBackgroundMode": "mod:x",
+          "randomVisualizerModes": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "updatedAt": "2025-01-02T03:04:05Z",
+        "data": {
+          "randomVisualizerModes": [
+            "cadenza",
+            "cappella",
+            "claddagh",
+            "classic",
+            "diorama",
+            "nebbia",
+            "fume",
+            "hanabi",
+            "lumiere",
+            "machi",
+            "metaphor",
+            "monet",
+            "partita",
+            "pendolo",
+            "sonnet",
+            "still",
+            "tempera",
+            "tilt",
+            "tune"
+          ],
+          "homeLayoutStyle": "grid"
+        }
+      }
+    ]
+  ],
+  "themeCases": [
+    [
+      "loose",
+      {
+        "fingerprint": "fp🚀é",
+        "updatedAt": "2025-02-03T04:05:06.007Z",
+        "source": "bogus",
+        "theme": {
+          "light": {
+            "name": "  Light Name  ",
+            "backgroundColor": "#ABC",
+            "primaryColor": "bad",
+            "accentColor": " #d4E500 ",
+            "secondaryColor": "#123456",
+            "fontStyle": "mono",
+            "animationIntensity": "chaotic",
+            "wordColors": [
+              {
+                "word": " hello ",
+                "color": "#abc"
+              },
+              {
+                "word": "",
+                "color": "#fff"
+              },
+              "bad",
+              {
+                "word": "world",
+                "color": "not-a-color"
+              }
+            ],
+            "lyricsIcons": [
+              " a ",
+              "",
+              4,
+              "b"
+            ],
+            "provider": " Synced ",
+            "description": "  desc  "
+          },
+          "dark": {
+            "name": "",
+            "backgroundColor": "#000000",
+            "primaryColor": "#ffffff",
+            "accentColor": "#112233",
+            "secondaryColor": "#445566",
+            "fontStyle": "bad",
+            "animationIntensity": "bad",
+            "provider": ""
+          }
+        }
+      },
+      {
+        "fingerprint": "fp🚀é",
+        "theme": {
+          "light": {
+            "name": "Light Name",
+            "backgroundColor": "#aabbcc",
+            "primaryColor": "#111827",
+            "accentColor": "#d4e500",
+            "secondaryColor": "#123456",
+            "fontStyle": "mono",
+            "animationIntensity": "chaotic",
+            "wordColors": [
+              {
+                "word": "hello",
+                "color": "#aabbcc"
+              },
+              {
+                "word": "world",
+                "color": "#d4e500"
+              }
+            ],
+            "lyricsIcons": [
+              "a",
+              "b"
+            ],
+            "provider": "Synced",
+            "description": "desc"
+          },
+          "dark": {
+            "name": "AI Dark",
+            "backgroundColor": "#000000",
+            "primaryColor": "#ffffff",
+            "accentColor": "#112233",
+            "secondaryColor": "#445566",
+            "fontStyle": "sans",
+            "animationIntensity": "normal",
+            "wordColors": [],
+            "lyricsIcons": [],
+            "provider": "AI"
+          }
+        },
+        "updatedAt": "2025-02-03T04:05:06.007Z",
+        "source": "manual"
+      }
+    ],
+    [
+      "missing-fp",
+      {
+        "fingerprint": "",
+        "updatedAt": "2025-02-03T04:05:06.007Z",
+        "source": "bogus",
+        "theme": {
+          "light": {
+            "name": "  Light Name  ",
+            "backgroundColor": "#ABC",
+            "primaryColor": "bad",
+            "accentColor": " #d4E500 ",
+            "secondaryColor": "#123456",
+            "fontStyle": "mono",
+            "animationIntensity": "chaotic",
+            "wordColors": [
+              {
+                "word": " hello ",
+                "color": "#abc"
+              },
+              {
+                "word": "",
+                "color": "#fff"
+              },
+              "bad",
+              {
+                "word": "world",
+                "color": "not-a-color"
+              }
+            ],
+            "lyricsIcons": [
+              " a ",
+              "",
+              4,
+              "b"
+            ],
+            "provider": " Synced ",
+            "description": "  desc  "
+          },
+          "dark": {
+            "name": "",
+            "backgroundColor": "#000000",
+            "primaryColor": "#ffffff",
+            "accentColor": "#112233",
+            "secondaryColor": "#445566",
+            "fontStyle": "bad",
+            "animationIntensity": "bad",
+            "provider": ""
+          }
+        }
+      },
+      null
+    ]
+  ],
+  "stateCases": [
+    [
+      "valid",
+      {
+        "schemaVersion": 1,
+        "settingsUpdatedAt": null,
+        "themesUpdatedAt": "2025-01-02T03:04:05Z",
+        "themeCount": 4.9
+      },
+      {
+        "schemaVersion": 1,
+        "settingsUpdatedAt": null,
+        "themesUpdatedAt": "2025-01-02T03:04:05Z",
+        "themeCount": 4
+      }
+    ],
+    [
+      "negative-count",
+      {
+        "schemaVersion": 1,
+        "settingsUpdatedAt": "bad",
+        "themesUpdatedAt": null,
+        "themeCount": -2.2
+      },
+      null
+    ]
+  ],
+  "manifestCases": [
+    [
+      "valid",
+      {
+        "schemaVersion": 1,
+        "bucketCount": 256,
+        "buckets": [
+          {
+            "bucketId": 0,
+            "count": 2.9,
+            "hash": "123",
+            "updatedAt": "2025-01-02T03:04:05Z"
+          },
+          {
+            "bucketId": 5,
+            "count": -1.2,
+            "hash": "0",
+            "updatedAt": null
+          }
+        ]
+      },
+      {
+        "schemaVersion": 1,
+        "bucketCount": 256,
+        "buckets": [
+          {
+            "bucketId": 0,
+            "count": 2,
+            "hash": "123",
+            "updatedAt": "2025-01-02T03:04:05Z"
+          },
+          {
+            "bucketId": 5,
+            "count": 0,
+            "hash": "0",
+            "updatedAt": null
+          }
+        ]
+      }
+    ],
+    [
+      "bad-bucket",
+      {
+        "schemaVersion": 1,
+        "bucketCount": 256,
+        "buckets": [
+          {
+            "bucketId": -1,
+            "count": 1,
+            "hash": "x",
+            "updatedAt": null
+          }
+        ]
+      },
+      null
+    ]
+  ],
+  "sanitizedLooseTheme": {
+    "light": {
+      "name": "Light Name",
+      "backgroundColor": "#aabbcc",
+      "primaryColor": "#111827",
+      "accentColor": "#d4e500",
+      "secondaryColor": "#123456",
+      "fontStyle": "mono",
+      "animationIntensity": "chaotic",
+      "wordColors": [
+        {
+          "word": "hello",
+          "color": "#aabbcc"
+        },
+        {
+          "word": "world",
+          "color": "#d4e500"
+        }
+      ],
+      "lyricsIcons": [
+        "a",
+        "b"
+      ],
+      "provider": "Synced",
+      "description": "desc"
+    },
+    "dark": {
+      "name": "AI Dark",
+      "backgroundColor": "#000000",
+      "primaryColor": "#ffffff",
+      "accentColor": "#112233",
+      "secondaryColor": "#445566",
+      "fontStyle": "sans",
+      "animationIntensity": "normal",
+      "wordColors": [],
+      "lyricsIcons": [],
+      "provider": "AI"
+    }
+  },
+  "fallbackTheme": {
+    "light": {
+      "name": "AI Light",
+      "backgroundColor": "#ffffff",
+      "primaryColor": "#111827",
+      "accentColor": "#2563eb",
+      "secondaryColor": "#475569",
+      "fontStyle": "sans",
+      "animationIntensity": "normal",
+      "wordColors": [],
+      "lyricsIcons": [],
+      "provider": "AI"
+    },
+    "dark": {
+      "name": "AI Dark",
+      "backgroundColor": "#0f172a",
+      "primaryColor": "#f8fafc",
+      "accentColor": "#7dd3fc",
+      "secondaryColor": "#cbd5e1",
+      "fontStyle": "sans",
+      "animationIntensity": "normal",
+      "wordColors": [],
+      "lyricsIcons": [],
+      "provider": "AI"
+    }
+  },
+  "bundle": [
+    {
+      "kind": "folia-sync-export",
+      "schemaVersion": 1,
+      "exportedAt": "2025-03-04T05:06:07.008Z",
+      "settings": {
+        "schemaVersion": 1,
+        "updatedAt": "2025-01-02T03:04:05.006Z",
+        "data": {
+          "followSystemTheme": true,
+          "visualizerMode": " tune ",
+          "randomVisualizerModePerSong": true,
+          "randomVisualizerModes": [
+            "classic",
+            "bogus",
+            "tune",
+            "classic"
+          ],
+          "visualizerBackgroundMode": "sora",
+          "backgroundOpacity": 0.4,
+          "visualizerOpacity": 0.8,
+          "hidePlayerTranslationSubtitle": true,
+          "showSubtitleTranslation": false,
+          "subtitleContentMode": "both",
+          "subtitleOverlayLayout": "current+romanization|only",
+          "subtitleOverlayBackground": true,
+          "subtitleUpcomingLyricsBlur": true,
+          "lyricsFontStyle": "mono",
+          "lyricsFontScale": 1.25,
+          "lyricsFontWeight": 650,
+          "lyricsFontFallbackFamilies": [
+            "A",
+            "B"
+          ],
+          "subtitleFontInheritsLyrics": false,
+          "subtitleFontStyle": "serif",
+          "subtitleFontWeight": null,
+          "subtitleFontFamily": "Subset Caption",
+          "subtitleFontFallbackFamilies": [
+            "C"
+          ],
+          "visualizerTunings": {
+            "tune": {
+              "rows": 40
+            },
+            "bogus": [
+              1
+            ]
+          },
+          "classicTuning": {
+            "x": 1
+          },
+          "urlBackgroundList": [
+            {
+              "id": "u"
+            }
+          ],
+          "urlBackgroundSelectedId": "u",
+          "homeLayoutStyle": "carousel",
+          "grid3dCardStyle": "image",
+          "unknownDropped": "drop-me"
+        }
+      },
+      "themes": [
+        {
+          "fingerprint": "fp🚀é",
+          "updatedAt": "2025-02-03T04:05:06.007Z",
+          "source": "bogus",
+          "theme": {
+            "light": {
+              "name": "  Light Name  ",
+              "backgroundColor": "#ABC",
+              "primaryColor": "bad",
+              "accentColor": " #d4E500 ",
+              "secondaryColor": "#123456",
+              "fontStyle": "mono",
+              "animationIntensity": "chaotic",
+              "wordColors": [
+                {
+                  "word": " hello ",
+                  "color": "#abc"
+                },
+                {
+                  "word": "",
+                  "color": "#fff"
+                },
+                "bad",
+                {
+                  "word": "world",
+                  "color": "not-a-color"
+                }
+              ],
+              "lyricsIcons": [
+                " a ",
+                "",
+                4,
+                "b"
+              ],
+              "provider": " Synced ",
+              "description": "  desc  "
+            },
+            "dark": {
+              "name": "",
+              "backgroundColor": "#000000",
+              "primaryColor": "#ffffff",
+              "accentColor": "#112233",
+              "secondaryColor": "#445566",
+              "fontStyle": "bad",
+              "animationIntensity": "bad",
+              "provider": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "folia-sync-export",
+      "schemaVersion": 1,
+      "exportedAt": "2025-03-04T05:06:07.008Z",
+      "settings": {
+        "schemaVersion": 1,
+        "updatedAt": "2025-01-02T03:04:05.006Z",
+        "data": {
+          "followSystemTheme": true,
+          "visualizerMode": " tune ",
+          "randomVisualizerModePerSong": true,
+          "randomVisualizerModes": [
+            "classic",
+            "tune"
+          ],
+          "visualizerBackgroundMode": "sora",
+          "backgroundOpacity": 0.4,
+          "visualizerOpacity": 0.8,
+          "hidePlayerTranslationSubtitle": true,
+          "showSubtitleTranslation": false,
+          "subtitleContentMode": "both",
+          "subtitleOverlayLayout": "current+romanization|only",
+          "subtitleOverlayBackground": true,
+          "subtitleUpcomingLyricsBlur": true,
+          "lyricsFontStyle": "mono",
+          "lyricsFontScale": 1.25,
+          "lyricsFontWeight": 650,
+          "lyricsFontFallbackFamilies": [
+            "A",
+            "B"
+          ],
+          "subtitleFontInheritsLyrics": false,
+          "subtitleFontStyle": "serif",
+          "subtitleFontWeight": null,
+          "subtitleFontFamily": "Subset Caption",
+          "subtitleFontFallbackFamilies": [
+            "C"
+          ],
+          "visualizerTunings": {
+            "tune": {
+              "rows": 40
+            },
+            "bogus": [
+              1
+            ]
+          },
+          "classicTuning": {
+            "x": 1
+          },
+          "urlBackgroundList": [
+            {
+              "id": "u"
+            }
+          ],
+          "urlBackgroundSelectedId": "u",
+          "homeLayoutStyle": "grid",
+          "grid3dCardStyle": "image"
+        }
+      },
+      "themes": [
+        {
+          "fingerprint": "fp🚀é",
+          "theme": {
+            "light": {
+              "name": "Light Name",
+              "backgroundColor": "#aabbcc",
+              "primaryColor": "#111827",
+              "accentColor": "#d4e500",
+              "secondaryColor": "#123456",
+              "fontStyle": "mono",
+              "animationIntensity": "chaotic",
+              "wordColors": [
+                {
+                  "word": "hello",
+                  "color": "#aabbcc"
+                },
+                {
+                  "word": "world",
+                  "color": "#d4e500"
+                }
+              ],
+              "lyricsIcons": [
+                "a",
+                "b"
+              ],
+              "provider": "Synced",
+              "description": "desc"
+            },
+            "dark": {
+              "name": "AI Dark",
+              "backgroundColor": "#000000",
+              "primaryColor": "#ffffff",
+              "accentColor": "#112233",
+              "secondaryColor": "#445566",
+              "fontStyle": "sans",
+              "animationIntensity": "normal",
+              "wordColors": [],
+              "lyricsIcons": [],
+              "provider": "AI"
+            }
+          },
+          "updatedAt": "2025-02-03T04:05:06.007Z",
+          "source": "manual"
+        }
+      ]
+    }
+  ],
+  "dateParse": [
+    [
+      "2025-01-02T03:04:05.006Z",
+      1735787045006
+    ],
+    [
+      "2025-01-02T03:04:05Z",
+      1735787045000
+    ],
+    [
+      "2025-01-02",
+      1735776000000
+    ],
+    [
+      "not-a-date",
+      null
+    ]
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "format": "folia-lyricdata",
+  "version": 1,
+  "exportedAt": "2026-12-12T05:57:20.216Z",
+  "song": {},
+  "lyrics": {
+    "lines": [
+      {
+        "fullText": "second line",
+        "startTime": 5,
+        "endTime": 9,
+        "words": [
+          {
+            "text": "second ",
+            "startTime": 5,
+            "endTime": 7,
+            "syllables": [
+              {
+                "text": "sec",
+                "startTime": 5,
+                "endTime": 6
+              },
+              {
+                "text": "ond ",
+                "startTime": 6,
+                "endTime": 7
+              }
+            ]
+          },
+          {
+            "text": "line",
+            "startTime": 7,
+            "endTime": 9
+          }
+        ],
+        "translation": "二行目",
+        "romanization": "second line",
+        "wordSegments": [
+          "second ",
+          "line"
+        ],
+        "alternateTexts": [
+          {
+            "text": "alt",
+            "role": "x-alternate"
+          },
+          {
+            "bogus": true
+          },
+          "junk",
+          {
+            "text": 5,
+            "role": "bad"
+          }
+        ],
+        "backgroundVocal": {
+          "text": "(ooh)",
+          "startTime": 5.5,
+          "endTime": 8.5,
+          "words": [
+            {
+              "text": "ooh",
+              "startTime": 5.5,
+              "endTime": 8.5
+            }
+          ],
+          "translation": "woo"
+        },
+        "backgroundVocals": [
+          {
+            "text": "bg1",
+            "startTime": 6,
+            "endTime": 7,
+            "words": [
+              {
+                "text": "bg1",
+                "startTime": 6,
+                "endTime": 7
+              }
+            ]
+          },
+          {
+            "text": "bad-vocal",
+            "startTime": 6,
+            "endTime": 7,
+            "words": [
+              {
+                "text": 5
+              }
+            ]
+          }
+        ],
+        "agent": "v1",
+        "songPart": "verse"
+      },
+      {
+        "fullText": "first line",
+        "startTime": 0,
+        "endTime": 4,
+        "words": [
+          {
+            "text": "first ",
+            "startTime": 0,
+            "endTime": 2
+          },
+          {
+            "text": "line",
+            "startTime": 2,
+            "endTime": 4,
+            "syllables": "not-an-array"
+          }
+        ],
+        "wordSegments": [
+          "BAD",
+          "SEGMENTS"
+        ]
+      }
+    ],
+    "title": "T",
+    "artist": "A",
+    "isWordByWord": true,
+    "duration": 10,
+    "offset": 0,
+    "source": "test"
+  },
+  "source": "test"
+}

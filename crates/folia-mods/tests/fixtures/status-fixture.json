@@ -1,0 +1,335 @@
+{
+  "initial": {
+    "issues": [
+      {
+        "where": "place one",
+        "message": "first",
+        "count": 1,
+        "firstAt": 1000000,
+        "lastAt": 1000000
+      }
+    ],
+    "store": [
+      {
+        "where": "place one",
+        "message": "first",
+        "count": 1,
+        "firstAt": 1000000,
+        "lastAt": 1000000
+      }
+    ],
+    "notices": []
+  },
+  "repeatBeforeFlush": {
+    "issues": [
+      {
+        "where": "place one",
+        "message": "second",
+        "count": 2,
+        "firstAt": 1000000,
+        "lastAt": 1000100
+      }
+    ],
+    "store": [
+      {
+        "where": "place one",
+        "message": "first",
+        "count": 1,
+        "firstAt": 1000000,
+        "lastAt": 1000000
+      }
+    ]
+  },
+  "repeatAfterFlush": {
+    "issues": [
+      {
+        "where": "place one",
+        "message": "second",
+        "count": 2,
+        "firstAt": 1000000,
+        "lastAt": 1000100
+      }
+    ],
+    "store": [
+      {
+        "where": "place one",
+        "message": "second",
+        "count": 2,
+        "firstAt": 1000000,
+        "lastAt": 1000100
+      }
+    ]
+  },
+  "longMessage": 500,
+  "placeRows": [
+    {
+      "where": "place one",
+      "count": 2
+    },
+    {
+      "where": "long",
+      "count": 1
+    },
+    {
+      "where": "p0",
+      "count": 1
+    },
+    {
+      "where": "p1",
+      "count": 1
+    },
+    {
+      "where": "p2",
+      "count": 1
+    },
+    {
+      "where": "p3",
+      "count": 1
+    },
+    {
+      "where": "p4",
+      "count": 1
+    },
+    {
+      "where": "p5",
+      "count": 1
+    },
+    {
+      "where": "p6",
+      "count": 1
+    },
+    {
+      "where": "p7",
+      "count": 1
+    },
+    {
+      "where": "p8",
+      "count": 1
+    },
+    {
+      "where": "p9",
+      "count": 1
+    },
+    {
+      "where": "p10",
+      "count": 1
+    },
+    {
+      "where": "p11",
+      "count": 1
+    },
+    {
+      "where": "p12",
+      "count": 1
+    },
+    {
+      "where": "p13",
+      "count": 1
+    },
+    {
+      "where": "p14",
+      "count": 1
+    },
+    {
+      "where": "p15",
+      "count": 1
+    },
+    {
+      "where": "p16",
+      "count": 1
+    },
+    {
+      "where": "p17",
+      "count": 1
+    },
+    {
+      "where": "p18",
+      "count": 1
+    },
+    {
+      "where": "p19",
+      "count": 1
+    },
+    {
+      "where": "p20",
+      "count": 1
+    },
+    {
+      "where": "p21",
+      "count": 1
+    },
+    {
+      "where": "p22",
+      "count": 1
+    },
+    {
+      "where": "p23",
+      "count": 1
+    },
+    {
+      "where": "p24",
+      "count": 1
+    },
+    {
+      "where": "p25",
+      "count": 1
+    },
+    {
+      "where": "p26",
+      "count": 1
+    },
+    {
+      "where": "p27",
+      "count": 1
+    },
+    {
+      "where": "p28",
+      "count": 1
+    },
+    {
+      "where": "p29",
+      "count": 1
+    },
+    {
+      "where": "p30",
+      "count": 1
+    },
+    {
+      "where": "p31",
+      "count": 1
+    },
+    {
+      "where": "p32",
+      "count": 1
+    },
+    {
+      "where": "p33",
+      "count": 1
+    },
+    {
+      "where": "p34",
+      "count": 1
+    },
+    {
+      "where": "p35",
+      "count": 1
+    },
+    {
+      "where": "p36",
+      "count": 1
+    },
+    {
+      "where": "p37",
+      "count": 1
+    },
+    {
+      "where": "p38",
+      "count": 1
+    },
+    {
+      "where": "p39",
+      "count": 1
+    },
+    {
+      "where": "p40",
+      "count": 1
+    },
+    {
+      "where": "p41",
+      "count": 1
+    },
+    {
+      "where": "p42",
+      "count": 1
+    },
+    {
+      "where": "p43",
+      "count": 1
+    },
+    {
+      "where": "p44",
+      "count": 1
+    },
+    {
+      "where": "p45",
+      "count": 1
+    },
+    {
+      "where": "p46",
+      "count": 1
+    },
+    {
+      "where": "p47",
+      "count": 1
+    },
+    {
+      "where": "other places",
+      "count": 7
+    }
+  ],
+  "placeCount": 51,
+  "other": {
+    "where": "other places",
+    "count": 7
+  },
+  "faultOnce": {
+    "notices": [
+      [
+        "sm",
+        "visualizer"
+      ]
+    ]
+  },
+  "faultTwiceNotices": [
+    [
+      "sm",
+      "visualizer"
+    ]
+  ],
+  "slowNotices": [
+    [
+      "sm",
+      "visualizer"
+    ],
+    [
+      "sm",
+      "slow-start"
+    ]
+  ],
+  "muted": {
+    "notices": [
+      [
+        "sm",
+        "visualizer"
+      ],
+      [
+        "sm",
+        "slow-start"
+      ]
+    ],
+    "stored": "[\"sm\"]",
+    "isMuted": true
+  },
+  "unmuted": {
+    "notices": [
+      [
+        "sm",
+        "visualizer"
+      ],
+      [
+        "sm",
+        "slow-start"
+      ],
+      [
+        "sm",
+        "start"
+      ]
+    ],
+    "stored": "[]",
+    "isMuted": false
+  },
+  "cleared": {
+    "issues": [],
+    "store": null
+  }
+}

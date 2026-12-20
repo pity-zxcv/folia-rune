@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "label": "initialRead",
+      "out": "normal",
+      "events": 0
+    },
+    {
+      "label": "modWriteReturn",
+      "out": true
+    },
+    {
+      "label": "afterModWrite",
+      "stored": "calm",
+      "events": [
+        {
+          "intensity": "calm",
+          "origin": {
+            "kind": "mod",
+            "modId": "intensity-mod"
+          }
+        }
+      ]
+    },
+    {
+      "label": "sameWriteReturn",
+      "out": false
+    },
+    {
+      "label": "afterSameWrite",
+      "events": 0
+    },
+    {
+      "label": "afterUserWrite",
+      "stored": "chaotic",
+      "events": [
+        {
+          "intensity": "chaotic",
+          "origin": {
+            "kind": "user",
+            "modId": null
+          }
+        }
+      ]
+    },
+    {
+      "label": "writeAfterUnmountThrows",
+      "out": "visualizer-unavailable-in-main-context"
+    }
+  ]
+}

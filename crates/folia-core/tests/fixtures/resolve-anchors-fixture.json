@@ -1,0 +1,89 @@
+{
+  "resolved": {
+    "domOk": {
+      "left": 100,
+      "top": 120,
+      "width": 400,
+      "height": 200,
+      "radius": "3px"
+    },
+    "domFallback": {
+      "left": 400,
+      "top": 150,
+      "width": 200,
+      "height": 100
+    },
+    "syn": {
+      "left": -200,
+      "top": 0,
+      "width": 300,
+      "height": 160,
+      "radius": "8px"
+    },
+    "rel": {
+      "left": 140,
+      "top": 160,
+      "width": 200,
+      "height": 80
+    },
+    "square": {
+      "left": 360,
+      "top": 180,
+      "width": 100,
+      "height": 100
+    },
+    "expanded": {
+      "left": 135,
+      "top": 157,
+      "width": 212,
+      "height": 87
+    },
+    "pointed": {
+      "left": 180,
+      "top": 205,
+      "width": 40,
+      "height": 20
+    },
+    "chain": {
+      "left": 136,
+      "top": 157,
+      "width": 210,
+      "height": 87
+    }
+  },
+  "cycle": "[ponder] derived 锚点成环：a -> b -> a",
+  "point": {
+    "x": 200,
+    "y": 215
+  },
+  "pointMissing": null,
+  "relatives": [
+    [
+      "explicit",
+      {
+        "left": 140,
+        "top": 160,
+        "width": 200,
+        "height": 80
+      }
+    ],
+    [
+      "square",
+      {
+        "left": 360,
+        "top": 180,
+        "width": 100,
+        "height": 100
+      }
+    ],
+    [
+      "aspect",
+      {
+        "left": 180,
+        "top": 140,
+        "width": 320,
+        "height": 640
+      }
+    ]
+  ]
+}

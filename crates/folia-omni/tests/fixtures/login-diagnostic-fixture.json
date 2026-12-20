@@ -1,0 +1,27 @@
+{
+  "constants": {
+    "timelineLimit": 60
+  },
+  "clock": "19:33:20.123",
+  "lineText": "token one / two count 3 ok true none - part nested 42 line",
+  "ordinaryText": "plain 7 text / next",
+  "report": "### Folia QR login diagnostics\n\n```text\ngenerated: 2025-12-17T19:33:22.123Z\napp: 1.2.3\nbuild: official repo\norigin: https://folia.example\nuser agent: Fixture Agent/1.0\nprovider: fixture (method qr)\nfailure: expired-after-scan\ncase: expired-after-scan (kind retry) at 19:33:21.999\nfacts: step=\"wait scan\" scanned=true detail={\"reason\":\"too slow\"} missing=undefined\nQR session timeline (2, UTC):\n  19:33:20.123 open step=qr spaces=\"a b\" empty=\"\" number=1.5 yes=true nothing=null object={\"a\":1} array=[1,\"x\"]\n  19:33:21.999 error message=\"line one\\n line two\"\nself-check: desktop, 123ms\n  verdict: proxy-problem (backend said no / really); proxy: system\n  backend: running http://127.0.0.1:8787; GET / → HTTP 200 in 4ms\n  credential store: encryption=yes backend=wincred\n  proxy: env HTTPS_PROXY=http://***@proxy.local:8080 NO_PROXY=localhost,127.0.0.1; system http://***@system.proxy:443\n  music.example.test\n    dns: 11ms → 1.2.3.4 (v4), ::1 (v6) [fake-ip]\n    v4 1.2.3.4: tcp 10ms, tls 20ms TLSv1.3\n    v6 ::1: tcp -ms → ECONNREFUSED at tcp: refused / now\n    https: HTTP 200 in 30ms via 1.2.3.4 (v4), clock skew 1.2s\n  broken.example.test\n    dns: ENOTFOUND at lookup: not found (5ms)\n    https: error at tls: bad certificate (8ms)\nfixture details:\n  token one / two count 3 ok true none - part nested 42 line\n  raw mod line / next\n  plain 7 text / next\n```",
+  "minimal": "### Folia QR login diagnostics\n\n```text\ngenerated: 1970-01-01T00:00:00.000Z\napp: unknown\nuser agent: unknown\nprovider: fixture\nfailure: none\nQR session timeline (0, UTC):\n  (none)\nself-check: not run\nfixture details:\n  (none)\n```",
+  "selfCheckVariants": {
+    "missing": [
+      "self-check: not run"
+    ],
+    "running": [
+      "self-check: still running when the report was generated"
+    ],
+    "failed": [
+      "self-check: failed (exploded / badly)"
+    ]
+  },
+  "issue": {
+    "short": "https://github.com/chthollyphile/folia-major/issues/new?title=%5BQR+login%5D+fixture+login+failed&body=short+report+body",
+    "empty": "https://github.com/chthollyphile/folia-major/issues/new?title=%5BQR+login%5D+fixture+login+failed&body=paste+it",
+    "longIsLonger": "https://github.com/chthollyphile/folia-major/issues/new?title=%5BQR+login%5D+fixture+login+failed&body=paste+it",
+    "paste": "https://github.com/chthollyphile/folia-major/issues/new?title=%5BQR+login%5D+fixture+login+failed&body=paste+it"
+  }
+}

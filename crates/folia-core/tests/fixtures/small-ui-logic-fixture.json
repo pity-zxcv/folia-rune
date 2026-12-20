@@ -1,0 +1,186 @@
+[
+  [
+    "external-known",
+    "网易云"
+  ],
+  [
+    "external-missing",
+    "missing"
+  ],
+  [
+    "icons",
+    [
+      "folia-mod://x/a.png",
+      "https://x/a.png",
+      "data:image/png;base64,aa",
+      "",
+      ""
+    ]
+  ],
+  [
+    "marks",
+    [
+      {
+        "letter": "N",
+        "color": "#f00"
+      },
+      {
+        "letter": "A",
+        "color": "#5d5d66"
+      },
+      {
+        "letter": "A",
+        "color": "#5d5d66"
+      },
+      {
+        "letter": "?",
+        "color": "#5d5d66"
+      },
+      {
+        "letter": "猫",
+        "color": "#5d5d66"
+      }
+    ]
+  ],
+  [
+    "provider-ids",
+    [
+      "folium.abc.def.ghi",
+      [
+        true,
+        false,
+        false,
+        false
+      ]
+    ]
+  ],
+  [
+    "perf-labels",
+    [
+      "perfCheck.frameRateCap:{\"fps\":\"120\"}",
+      "perfCheck.scale:{\"percent\":76}",
+      "perfCheck.antialias_msaa"
+    ]
+  ],
+  [
+    "perf-off",
+    [
+      "perfCheck.frameRateOff",
+      "perfCheck.scale:{\"percent\":76}",
+      "perfCheck.antialias_msaa"
+    ]
+  ],
+  [
+    "perf-line",
+    "perfCheck.frameRateCap:{\"fps\":\"120\"} / perfCheck.scale:{\"percent\":76} / perfCheck.antialias_msaa"
+  ],
+  [
+    "landing",
+    {
+      "hit": [
+        "one"
+      ],
+      "repeat": false,
+      "missing": false
+    }
+  ],
+  [
+    "timeline",
+    [
+      [
+        0,
+        true
+      ],
+      [
+        100,
+        true
+      ],
+      [
+        100,
+        true
+      ],
+      [
+        400,
+        true
+      ]
+    ]
+  ],
+  [
+    "loop-icons",
+    [
+      {
+        "mode": "off",
+        "icon": "off",
+        "label": "loopOff"
+      },
+      {
+        "mode": "one",
+        "icon": "one",
+        "label": "loopOne"
+      },
+      {
+        "mode": "all",
+        "icon": "all",
+        "label": "loopAll"
+      }
+    ]
+  ],
+  [
+    "routes",
+    [
+      "nativePassthrough",
+      "nativePassthrough",
+      "nativeUnconfirmed",
+      "nativeProcessed",
+      "transcoded",
+      "webEngine",
+      null
+    ]
+  ],
+  [
+    "queue-search",
+    {
+      "normalize": [
+        "ab cd ef",
+        [
+          "ab",
+          "cd",
+          "ef"
+        ]
+      ],
+      "empty": [
+        0,
+        1
+      ],
+      "match": [
+        0,
+        1
+      ],
+      "every": [
+        0,
+        2
+      ]
+    }
+  ],
+  [
+    "number-text",
+    [
+      1,
+      1.5,
+      0.5,
+      1,
+      2,
+      -0.25,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ]
+]

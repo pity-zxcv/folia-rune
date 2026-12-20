@@ -1,0 +1,60 @@
+{
+  "keys": [
+    "online_provider:ytm:account",
+    "online_provider:netease:cookie",
+    "online_provider:x:a.b-c_1"
+  ],
+  "movedYtm": {
+    "value": "oldytm",
+    "old": null,
+    "keys": [
+      "account"
+    ]
+  },
+  "movedNetease": {
+    "cookie": "oldcookie",
+    "anon": "oldanon",
+    "oldCookie": null,
+    "keys": [
+      "cookie",
+      "anonymous_cookie"
+    ]
+  },
+  "afterSet": {
+    "abc": "v",
+    "keys": [
+      "abc",
+      "a.b-c_1"
+    ],
+    "storage": "v"
+  },
+  "afterRemove": {
+    "abc": null,
+    "keys": [
+      "a.b-c_1"
+    ]
+  },
+  "errors": [
+    {
+      "error": "pageStore: a key is 1 to 128 letters, digits, _, . and -"
+    },
+    {
+      "error": "pageStore: a key is 1 to 128 letters, digits, _, . and -"
+    },
+    {
+      "error": "pageStore: a key is 1 to 128 letters, digits, _, . and -"
+    },
+    {
+      "error": "pageStore: a key is 1 to 128 letters, digits, _, . and -"
+    }
+  ],
+  "valueError": {
+    "error": "pageStore.set: a value is a string, or null to remove it"
+  },
+  "forget": {
+    "count": 2,
+    "ytm": null,
+    "netease": null,
+    "none": 0
+  }
+}

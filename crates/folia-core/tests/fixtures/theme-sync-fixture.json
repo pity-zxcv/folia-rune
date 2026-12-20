@@ -1,0 +1,127 @@
+[
+  [
+    "initial",
+    "idle",
+    [],
+    []
+  ],
+  [
+    "unconfigured",
+    "idle",
+    [],
+    [
+      {
+        "type": "info",
+        "text": "commandPalette.syncNotConfigured"
+      }
+    ]
+  ],
+  [
+    "syncing",
+    "syncing",
+    [
+      [
+        "syncNow",
+        {
+          "syncThemes": true,
+          "applyRemoteSettings": false,
+          "pushSettings": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "commandPalette.syncNotConfigured"
+      }
+    ]
+  ],
+  [
+    "complete",
+    "complete",
+    [
+      [
+        "syncNow",
+        {
+          "syncThemes": true,
+          "applyRemoteSettings": false,
+          "pushSettings": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "commandPalette.syncNotConfigured"
+      }
+    ]
+  ],
+  [
+    "complete-held",
+    "complete",
+    [
+      [
+        "syncNow",
+        {
+          "syncThemes": true,
+          "applyRemoteSettings": false,
+          "pushSettings": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "commandPalette.syncNotConfigured"
+      }
+    ]
+  ],
+  [
+    "complete-expired",
+    "idle",
+    [
+      [
+        "syncNow",
+        {
+          "syncThemes": true,
+          "applyRemoteSettings": false,
+          "pushSettings": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "commandPalette.syncNotConfigured"
+      }
+    ]
+  ],
+  [
+    "failed-result",
+    "idle",
+    [
+      [
+        "syncNow",
+        {
+          "syncThemes": true,
+          "applyRemoteSettings": false,
+          "pushSettings": false
+        }
+      ],
+      [
+        "syncNow",
+        {
+          "syncThemes": true,
+          "applyRemoteSettings": false,
+          "pushSettings": false
+        }
+      ]
+    ],
+    [
+      {
+        "type": "info",
+        "text": "commandPalette.syncNotConfigured"
+      }
+    ]
+  ]
+]

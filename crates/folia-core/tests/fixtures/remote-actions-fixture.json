@@ -1,0 +1,192 @@
+[
+  [
+    "no-registrations",
+    null
+  ],
+  [
+    "no-actions",
+    null
+  ],
+  [
+    "first",
+    {
+      "epoch": "95d9d639-4c3d-4042-91b9-9df97f8c6047",
+      "revision": 1,
+      "trackKey": "track-a",
+      "items": [
+        {
+          "id": "mod:like",
+          "handle": "reg-epoch:mod:like",
+          "label": {
+            "en": "mod:like"
+          },
+          "icon": "heart",
+          "disabled": false,
+          "pressed": false,
+          "count": 2,
+          "tone": "normal"
+        },
+        {
+          "id": "mod:session",
+          "handle": "reg-epoch:mod:session",
+          "label": {
+            "en": "mod:session"
+          },
+          "icon": "heart",
+          "disabled": false,
+          "pressed": false,
+          "count": 2,
+          "tone": "normal"
+        }
+      ]
+    }
+  ],
+  [
+    "repeat-same",
+    {
+      "sameObject": true,
+      "revision": 1,
+      "serialized": {
+        "epoch": "95d9d639-4c3d-4042-91b9-9df97f8c6047",
+        "revision": 1,
+        "trackKey": "track-a",
+        "items": [
+          {
+            "id": "mod:like",
+            "handle": "reg-epoch:mod:like",
+            "label": {
+              "en": "mod:like"
+            },
+            "icon": "heart",
+            "disabled": false,
+            "pressed": false,
+            "count": 2,
+            "tone": "normal"
+          },
+          {
+            "id": "mod:session",
+            "handle": "reg-epoch:mod:session",
+            "label": {
+              "en": "mod:session"
+            },
+            "icon": "heart",
+            "disabled": false,
+            "pressed": false,
+            "count": 2,
+            "tone": "normal"
+          }
+        ]
+      }
+    }
+  ],
+  [
+    "no-track-disables-track-actions",
+    {
+      "epoch": "95d9d639-4c3d-4042-91b9-9df97f8c6047",
+      "revision": 2,
+      "trackKey": null,
+      "items": [
+        {
+          "id": "mod:like",
+          "handle": "reg-epoch:mod:like",
+          "label": {
+            "en": "mod:like"
+          },
+          "icon": "heart",
+          "disabled": true,
+          "pressed": false,
+          "count": 2,
+          "tone": "normal"
+        },
+        {
+          "id": "mod:session",
+          "handle": "reg-epoch:mod:session",
+          "label": {
+            "en": "mod:session"
+          },
+          "icon": "heart",
+          "disabled": false,
+          "pressed": false,
+          "count": 2,
+          "tone": "normal"
+        }
+      ]
+    }
+  ],
+  [
+    "track-restored",
+    {
+      "epoch": "95d9d639-4c3d-4042-91b9-9df97f8c6047",
+      "revision": 3,
+      "trackKey": "track-a",
+      "items": [
+        {
+          "id": "mod:like",
+          "handle": "reg-epoch:mod:like",
+          "label": {
+            "en": "mod:like"
+          },
+          "icon": "heart",
+          "disabled": false,
+          "pressed": false,
+          "count": 2,
+          "tone": "normal"
+        },
+        {
+          "id": "mod:session",
+          "handle": "reg-epoch:mod:session",
+          "label": {
+            "en": "mod:session"
+          },
+          "icon": "heart",
+          "disabled": false,
+          "pressed": false,
+          "count": 2,
+          "tone": "normal"
+        }
+      ]
+    }
+  ],
+  [
+    "activate-wrong-epoch",
+    false
+  ],
+  [
+    "activate-unknown-handle",
+    false
+  ],
+  [
+    "activate-valid",
+    true
+  ],
+  [
+    "runs-after-valid",
+    [
+      "mod:like"
+    ]
+  ],
+  [
+    "activate-track-mismatch",
+    false
+  ],
+  [
+    "activate-session-despite-mismatch",
+    true
+  ],
+  [
+    "activate-currently-disabled",
+    false
+  ],
+  [
+    "activate-run-throws",
+    false
+  ],
+  [
+    "activate-after-dispose",
+    false
+  ],
+  [
+    "read-after-dispose",
+    null
+  ]
+]

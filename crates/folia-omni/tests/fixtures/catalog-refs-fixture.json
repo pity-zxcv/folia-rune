@@ -1,0 +1,135 @@
+{
+  "canResolve": {
+    "noRequested": false,
+    "local": false,
+    "direct": true,
+    "fallbackId": true,
+    "fallbackEmptyId": false,
+    "wrongProvider": true
+  },
+  "directResolve": {
+    "album": {
+      "providerId": "fixture",
+      "kind": "album",
+      "id": "album-id"
+    },
+    "fallbackAlbum": {
+      "providerId": "fixture",
+      "kind": "album",
+      "id": "legacy-album"
+    },
+    "emptyFallback": null,
+    "missingRequested": null
+  },
+  "resolving": {
+    "canResolve": true,
+    "album": {
+      "providerId": "fixture",
+      "kind": "album",
+      "id": "resolved-album-id"
+    },
+    "artistByName": {
+      "providerId": "fixture",
+      "kind": "artist",
+      "id": "resolved-first"
+    },
+    "artistById": {
+      "providerId": "fixture",
+      "kind": "artist",
+      "id": "resolved-second"
+    },
+    "set": {
+      "album": {
+        "providerId": "fixture",
+        "kind": "album",
+        "id": "resolved-album-id",
+        "name": "Resolved Album"
+      },
+      "artists": [
+        {
+          "providerId": "fixture",
+          "kind": "artist",
+          "id": "resolved-first",
+          "name": "FIRST"
+        },
+        {
+          "providerId": "fixture",
+          "kind": "artist",
+          "id": "resolved-second",
+          "name": "Second"
+        },
+        {
+          "providerId": "fixture",
+          "kind": "artist",
+          "id": "collaborator",
+          "name": "Collaborator"
+        }
+      ]
+    },
+    "artistsOnly": {
+      "album": null,
+      "artists": [
+        {
+          "providerId": "fixture",
+          "kind": "artist",
+          "id": "resolved-first",
+          "name": "FIRST"
+        },
+        {
+          "providerId": "fixture",
+          "kind": "artist",
+          "id": "resolved-second",
+          "name": "Second"
+        },
+        {
+          "providerId": "fixture",
+          "kind": "artist",
+          "id": "collaborator",
+          "name": "Collaborator"
+        }
+      ]
+    },
+    "noneKinds": {
+      "album": null,
+      "artists": []
+    },
+    "collectionArtistWithRef": "catalog-id"
+  },
+  "nullResolver": {
+    "set": {
+      "album": {
+        "providerId": "fixture",
+        "kind": "album",
+        "id": "legacy-album",
+        "name": "Album"
+      },
+      "artists": [
+        {
+          "providerId": "fixture",
+          "kind": "artist",
+          "id": "a1",
+          "name": "One"
+        }
+      ]
+    }
+  },
+  "noResolver": {
+    "set": {
+      "album": {
+        "providerId": "fixture",
+        "kind": "album",
+        "id": "legacy-album",
+        "name": "Album"
+      },
+      "artists": [
+        {
+          "providerId": "fixture",
+          "kind": "artist",
+          "id": "a1",
+          "name": "One"
+        }
+      ]
+    },
+    "collectionNumeric": 42
+  }
+}

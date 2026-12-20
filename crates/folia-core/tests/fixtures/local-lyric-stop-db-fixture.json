@@ -1,0 +1,117 @@
+{
+  "record1": {
+    "inputs": "in",
+    "count": 2,
+    "sources": [
+      "a"
+    ],
+    "bestLyric": false,
+    "at": 2000000
+  },
+  "forgetIds": [
+    "f1",
+    "f2"
+  ],
+  "afterForgetIds": [
+    {
+      "id": "f1",
+      "keep": 1
+    },
+    {
+      "id": "f2",
+      "keep": 2
+    },
+    {
+      "id": "f3",
+      "keep": 3
+    }
+  ],
+  "forgetAll": [
+    "s1",
+    "matched",
+    "gap"
+  ],
+  "epochs": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "events": [
+    [
+      "put",
+      {
+        "id": "s1",
+        "lyricSearchMisses": {
+          "inputs": "in",
+          "count": 2,
+          "sources": [
+            "a"
+          ],
+          "bestLyric": false,
+          "at": 2000000
+        }
+      }
+    ],
+    [
+      "event",
+      "folia-local-lyric-search-stop",
+      {
+        "songIds": [
+          "s1"
+        ]
+      }
+    ],
+    [
+      "bulkPut",
+      [
+        {
+          "id": "f1",
+          "keep": 1
+        },
+        {
+          "id": "f2",
+          "keep": 2
+        }
+      ]
+    ],
+    [
+      "event",
+      "folia-local-lyric-search-stop",
+      {
+        "songIds": [
+          "f1",
+          "f2"
+        ]
+      }
+    ],
+    [
+      "bulkPut",
+      [
+        {
+          "id": "s1"
+        },
+        {
+          "id": "matched",
+          "matchedLyrics": {
+            "lines": []
+          }
+        },
+        {
+          "id": "gap"
+        }
+      ]
+    ],
+    [
+      "event",
+      "folia-local-lyric-search-stop",
+      {
+        "songIds": [
+          "s1",
+          "matched",
+          "gap"
+        ]
+      }
+    ]
+  ]
+}

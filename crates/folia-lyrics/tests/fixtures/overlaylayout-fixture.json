@@ -1,0 +1,820 @@
+{
+  "parse": [
+    {
+      "out": null
+    },
+    {
+      "input": null,
+      "out": null
+    },
+    {
+      "input": "",
+      "out": null
+    },
+    {
+      "input": "translation",
+      "out": "translation"
+    },
+    {
+      "input": "romanization",
+      "out": "romanization"
+    },
+    {
+      "input": "current",
+      "out": "current"
+    },
+    {
+      "input": "next",
+      "out": null
+    },
+    {
+      "input": "current+next",
+      "out": "current+next"
+    },
+    {
+      "input": "current+romanization+translation",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "translation|only",
+      "out": "translation|only"
+    },
+    {
+      "input": "current+next+romanization|only",
+      "out": "current+next+romanization|only"
+    },
+    {
+      "input": "bad",
+      "out": null
+    },
+    {
+      "input": "current+current",
+      "out": null
+    },
+    {
+      "input": "translation+next+romanization+current",
+      "out": null
+    },
+    {
+      "input": "next+translation",
+      "out": null
+    },
+    {
+      "input": "translation|onlyx",
+      "out": null
+    }
+  ],
+  "flags": [
+    {
+      "input": "translation",
+      "previews": true,
+      "rows": [
+        "translation"
+      ],
+      "count": 1,
+      "withPreviewOn": "translation",
+      "withPreviewOff": "translation|only"
+    },
+    {
+      "input": "current+romanization+translation",
+      "previews": true,
+      "rows": [
+        "current",
+        "romanization",
+        "translation"
+      ],
+      "count": 3,
+      "withPreviewOn": "current+romanization+translation",
+      "withPreviewOff": "current+romanization+translation|only"
+    },
+    {
+      "input": "current+next",
+      "previews": true,
+      "rows": [
+        "current",
+        "next"
+      ],
+      "count": 2,
+      "withPreviewOn": "current+next",
+      "withPreviewOff": "current+next|only"
+    },
+    {
+      "input": "romanization|only",
+      "previews": false,
+      "rows": [
+        "romanization"
+      ],
+      "count": 1,
+      "withPreviewOn": "romanization",
+      "withPreviewOff": "romanization|only"
+    },
+    {
+      "input": "current+translation",
+      "previews": true,
+      "rows": [
+        "current",
+        "translation"
+      ],
+      "count": 2,
+      "withPreviewOn": "current+translation",
+      "withPreviewOff": "current+translation|only"
+    }
+  ],
+  "counts": [
+    {
+      "input": "translation",
+      "count": 1,
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "count": 2,
+      "out": "current+translation"
+    },
+    {
+      "input": "translation",
+      "count": 3,
+      "out": "current+translation+romanization"
+    },
+    {
+      "input": "current+romanization+translation",
+      "count": 1,
+      "out": "romanization"
+    },
+    {
+      "input": "current+romanization+translation",
+      "count": 2,
+      "out": "current+romanization"
+    },
+    {
+      "input": "current+romanization+translation",
+      "count": 3,
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+next",
+      "count": 1,
+      "out": "current"
+    },
+    {
+      "input": "current+next",
+      "count": 2,
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "count": 3,
+      "out": "current+next+translation"
+    },
+    {
+      "input": "romanization|only",
+      "count": 1,
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "count": 2,
+      "out": "current+romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "count": 3,
+      "out": "current+romanization+translation|only"
+    },
+    {
+      "input": "current+translation",
+      "count": 1,
+      "out": "translation"
+    },
+    {
+      "input": "current+translation",
+      "count": 2,
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "count": 3,
+      "out": "current+translation+romanization"
+    }
+  ],
+  "rows": [
+    {
+      "input": "translation",
+      "index": -1,
+      "source": "current",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": -1,
+      "source": "next",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": -1,
+      "source": "translation",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": -1,
+      "source": "romanization",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 0,
+      "source": "current",
+      "out": "current"
+    },
+    {
+      "input": "translation",
+      "index": 0,
+      "source": "next",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 0,
+      "source": "translation",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 0,
+      "source": "romanization",
+      "out": "romanization"
+    },
+    {
+      "input": "translation",
+      "index": 1,
+      "source": "current",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 1,
+      "source": "next",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 1,
+      "source": "translation",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 1,
+      "source": "romanization",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 2,
+      "source": "current",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 2,
+      "source": "next",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 2,
+      "source": "translation",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 2,
+      "source": "romanization",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 3,
+      "source": "current",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 3,
+      "source": "next",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 3,
+      "source": "translation",
+      "out": "translation"
+    },
+    {
+      "input": "translation",
+      "index": 3,
+      "source": "romanization",
+      "out": "translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": -1,
+      "source": "current",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": -1,
+      "source": "next",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": -1,
+      "source": "translation",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": -1,
+      "source": "romanization",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 0,
+      "source": "current",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 0,
+      "source": "next",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 0,
+      "source": "translation",
+      "out": "translation+romanization+next"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 0,
+      "source": "romanization",
+      "out": "romanization+next+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 1,
+      "source": "current",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 1,
+      "source": "next",
+      "out": "current+next+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 1,
+      "source": "translation",
+      "out": "current+translation+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 1,
+      "source": "romanization",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 2,
+      "source": "current",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 2,
+      "source": "next",
+      "out": "current+romanization+next"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 2,
+      "source": "translation",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 2,
+      "source": "romanization",
+      "out": "current+romanization+romanization"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 3,
+      "source": "current",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 3,
+      "source": "next",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 3,
+      "source": "translation",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+romanization+translation",
+      "index": 3,
+      "source": "romanization",
+      "out": "current+romanization+translation"
+    },
+    {
+      "input": "current+next",
+      "index": -1,
+      "source": "current",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": -1,
+      "source": "next",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": -1,
+      "source": "translation",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": -1,
+      "source": "romanization",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 0,
+      "source": "current",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 0,
+      "source": "next",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 0,
+      "source": "translation",
+      "out": "translation+next"
+    },
+    {
+      "input": "current+next",
+      "index": 0,
+      "source": "romanization",
+      "out": "romanization+next"
+    },
+    {
+      "input": "current+next",
+      "index": 1,
+      "source": "current",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 1,
+      "source": "next",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 1,
+      "source": "translation",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+next",
+      "index": 1,
+      "source": "romanization",
+      "out": "current+romanization"
+    },
+    {
+      "input": "current+next",
+      "index": 2,
+      "source": "current",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 2,
+      "source": "next",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 2,
+      "source": "translation",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 2,
+      "source": "romanization",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 3,
+      "source": "current",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 3,
+      "source": "next",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 3,
+      "source": "translation",
+      "out": "current+next"
+    },
+    {
+      "input": "current+next",
+      "index": 3,
+      "source": "romanization",
+      "out": "current+next"
+    },
+    {
+      "input": "romanization|only",
+      "index": -1,
+      "source": "current",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": -1,
+      "source": "next",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": -1,
+      "source": "translation",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": -1,
+      "source": "romanization",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 0,
+      "source": "current",
+      "out": "current|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 0,
+      "source": "next",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 0,
+      "source": "translation",
+      "out": "translation|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 0,
+      "source": "romanization",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 1,
+      "source": "current",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 1,
+      "source": "next",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 1,
+      "source": "translation",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 1,
+      "source": "romanization",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 2,
+      "source": "current",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 2,
+      "source": "next",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 2,
+      "source": "translation",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 2,
+      "source": "romanization",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 3,
+      "source": "current",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 3,
+      "source": "next",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 3,
+      "source": "translation",
+      "out": "romanization|only"
+    },
+    {
+      "input": "romanization|only",
+      "index": 3,
+      "source": "romanization",
+      "out": "romanization|only"
+    },
+    {
+      "input": "current+translation",
+      "index": -1,
+      "source": "current",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": -1,
+      "source": "next",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": -1,
+      "source": "translation",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": -1,
+      "source": "romanization",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 0,
+      "source": "current",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 0,
+      "source": "next",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 0,
+      "source": "translation",
+      "out": "translation+romanization"
+    },
+    {
+      "input": "current+translation",
+      "index": 0,
+      "source": "romanization",
+      "out": "romanization+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 1,
+      "source": "current",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 1,
+      "source": "next",
+      "out": "current+next"
+    },
+    {
+      "input": "current+translation",
+      "index": 1,
+      "source": "translation",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 1,
+      "source": "romanization",
+      "out": "current+romanization"
+    },
+    {
+      "input": "current+translation",
+      "index": 2,
+      "source": "current",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 2,
+      "source": "next",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 2,
+      "source": "translation",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 2,
+      "source": "romanization",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 3,
+      "source": "current",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 3,
+      "source": "next",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 3,
+      "source": "translation",
+      "out": "current+translation"
+    },
+    {
+      "input": "current+translation",
+      "index": 3,
+      "source": "romanization",
+      "out": "current+translation"
+    }
+  ],
+  "contentMode": [
+    {
+      "input": "none",
+      "out": "current+next"
+    },
+    {
+      "input": "translation",
+      "out": "translation"
+    },
+    {
+      "input": "romanization",
+      "out": "romanization"
+    },
+    {
+      "input": "both",
+      "out": "current+romanization+translation"
+    }
+  ]
+}

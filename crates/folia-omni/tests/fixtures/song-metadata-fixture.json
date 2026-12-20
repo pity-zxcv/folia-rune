@@ -1,0 +1,109 @@
+{
+  "nullSong": {
+    "metadata": {
+      "artists": [],
+      "album": {
+        "id": 0,
+        "name": ""
+      },
+      "durationMs": 0,
+      "aliases": [],
+      "translatedNames": []
+    },
+    "artist": "",
+    "album": "",
+    "duration": 0,
+    "page": null
+  },
+  "custom": {
+    "metadata": {
+      "artists": [
+        {
+          "name": "Custom A"
+        },
+        {
+          "name": ""
+        },
+        {
+          "name": "Custom B"
+        }
+      ],
+      "album": {
+        "id": 9,
+        "name": "Custom Album"
+      },
+      "durationMs": 1234,
+      "aliases": [
+        "a"
+      ],
+      "translatedNames": [
+        "t"
+      ],
+      "coverUrl": "cover"
+    },
+    "artist": "Custom A, Custom B",
+    "album": "Custom Album",
+    "duration": 1234,
+    "cover": "cover",
+    "page": "https://example.test/song"
+  },
+  "fallback": {
+    "metadata": {
+      "artists": [
+        {
+          "name": "A"
+        },
+        {
+          "name": ""
+        },
+        {
+          "name": "B"
+        }
+      ],
+      "album": {
+        "name": "Album",
+        "coverUrl": "album-cover"
+      },
+      "durationMs": 0,
+      "coverUrl": "album-cover",
+      "aliases": [],
+      "translatedNames": []
+    },
+    "artist": "A, B",
+    "album": "Album",
+    "duration": 0,
+    "cover": "album-cover",
+    "page": null
+  },
+  "missingProvider": {
+    "metadata": {
+      "artists": [],
+      "album": {
+        "id": 0,
+        "name": ""
+      },
+      "durationMs": 0,
+      "aliases": [],
+      "translatedNames": []
+    },
+    "page": null
+  },
+  "falsyPage": null,
+  "local": {
+    "metadata": {
+      "artists": [
+        {
+          "name": "L"
+        }
+      ],
+      "album": {
+        "id": 0,
+        "name": ""
+      },
+      "durationMs": 0,
+      "aliases": [],
+      "translatedNames": []
+    },
+    "page": null
+  }
+}

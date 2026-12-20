@@ -1,0 +1,59 @@
+{
+  "day": {
+    "card": "bg-black/[0.025] border-black/10",
+    "divider": "border-black/5",
+    "toggleOff": "bg-zinc-300/90",
+    "ghostButton": "border-black/10 bg-black/[0.025] hover:bg-black/[0.06]",
+    "activeButton": "border-black/20 bg-black/10",
+    "rowHover": "hover:bg-black/[0.03]",
+    "expandedRow": "bg-black/[0.03]",
+    "chip": "bg-black/[0.05]",
+    "muted": "text-zinc-400",
+    "warning": "border-amber-500/30 bg-amber-500/10 text-amber-800",
+    "danger": "border-red-500/25 bg-red-500/10 text-red-700",
+    "preview": "border-violet-500/25 bg-violet-500/10 text-violet-700",
+    "success": "border-emerald-500/25 bg-emerald-500/10 text-emerald-700"
+  },
+  "night": {
+    "card": "bg-white/5 border-white/5",
+    "divider": "border-white/5",
+    "toggleOff": "bg-white/10",
+    "ghostButton": "border-white/10 bg-white/5 hover:bg-white/10",
+    "activeButton": "border-white/25 bg-white/15",
+    "rowHover": "hover:bg-white/[0.03]",
+    "expandedRow": "bg-white/[0.03]",
+    "chip": "bg-white/[0.06]",
+    "muted": "text-white/35",
+    "warning": "border-amber-400/20 bg-amber-400/10 text-amber-200",
+    "danger": "border-red-400/20 bg-red-500/10 text-red-300",
+    "preview": "border-violet-400/20 bg-violet-500/10 text-violet-300",
+    "success": "border-emerald-400/20 bg-emerald-500/10 text-emerald-300"
+  },
+  "kit": {
+    "card": "border-transparent bg-[var(--st-card)] shadow-[0_0_0_1px_var(--st-line)]",
+    "divider": "border-[color:var(--st-line)]",
+    "toggleOff": "bg-[var(--st-track)]",
+    "ghostButton": "border-transparent bg-[var(--st-fill)] hover:bg-[var(--st-fill2)]",
+    "activeButton": "border-transparent bg-[var(--st-track)]",
+    "rowHover": "hover:bg-[var(--st-fill)]",
+    "expandedRow": "bg-[var(--st-fill)]",
+    "chip": "bg-[var(--st-fill)]",
+    "muted": "text-[color:var(--st-t3)]",
+    "warning": "border-[color:var(--st-warn)]/25 bg-[var(--st-warn)]/10 text-[color:var(--st-t1)]",
+    "danger": "border-[color:var(--st-err)]/25 bg-[var(--st-err)]/10 text-[color:var(--st-t1)]",
+    "preview": "border-violet-400/25 bg-violet-500/10 text-[color:var(--st-t1)]",
+    "success": "border-[color:var(--st-ok)]/25 bg-[var(--st-ok)]/10 text-[color:var(--st-t1)]"
+  },
+  "card": [
+    "bg-black/[0.025] border-black/10",
+    "bg-white/5 border-white/5"
+  ],
+  "toggle": [
+    "bg-zinc-300/90",
+    "bg-white/10"
+  ],
+  "divider": [
+    "border-black/5",
+    "border-white/5"
+  ]
+}

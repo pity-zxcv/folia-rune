@@ -1,0 +1,262 @@
+{
+  "constants": {
+    "slice": 50
+  },
+  "events": [
+    {
+      "event": "begin",
+      "providerId": "p",
+      "userId": "u1",
+      "read": "read1"
+    },
+    {
+      "event": "ask",
+      "providerId": "p",
+      "ids": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "event": "apply",
+      "read": "read1",
+      "liked": [
+        "a"
+      ],
+      "notLiked": [
+        "b"
+      ]
+    },
+    {
+      "event": "begin",
+      "providerId": "p",
+      "userId": "u1",
+      "read": "read2"
+    },
+    {
+      "event": "ask",
+      "providerId": "p",
+      "ids": [
+        "a"
+      ]
+    },
+    {
+      "event": "apply",
+      "read": "read2",
+      "liked": [
+        "a"
+      ],
+      "notLiked": []
+    },
+    {
+      "event": "begin",
+      "providerId": "p",
+      "userId": "u1",
+      "read": "read3"
+    },
+    {
+      "event": "ask",
+      "providerId": "p",
+      "ids": [
+        "c"
+      ]
+    },
+    {
+      "event": "begin",
+      "providerId": "p",
+      "userId": "u1",
+      "read": "read4"
+    },
+    {
+      "event": "ask",
+      "providerId": "p",
+      "ids": [
+        "c"
+      ]
+    },
+    {
+      "event": "apply",
+      "read": "read4",
+      "liked": [
+        "c"
+      ],
+      "notLiked": []
+    },
+    {
+      "event": "begin",
+      "providerId": "q",
+      "userId": "u1",
+      "read": "read5"
+    },
+    {
+      "event": "ask",
+      "providerId": "q",
+      "ids": [
+        "x"
+      ]
+    },
+    {
+      "event": "begin",
+      "providerId": "many",
+      "userId": "u1",
+      "read": "read6"
+    },
+    {
+      "event": "ask",
+      "providerId": "many",
+      "ids": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8",
+        "m9",
+        "m10",
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m17",
+        "m18",
+        "m19",
+        "m20",
+        "m21",
+        "m22",
+        "m23",
+        "m24",
+        "m25",
+        "m26",
+        "m27",
+        "m28",
+        "m29",
+        "m30",
+        "m31",
+        "m32",
+        "m33",
+        "m34",
+        "m35",
+        "m36",
+        "m37",
+        "m38",
+        "m39",
+        "m40",
+        "m41",
+        "m42",
+        "m43",
+        "m44",
+        "m45",
+        "m46",
+        "m47",
+        "m48",
+        "m49"
+      ]
+    },
+    {
+      "event": "apply",
+      "read": "read6",
+      "liked": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8",
+        "m9",
+        "m10",
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m17",
+        "m18",
+        "m19",
+        "m20",
+        "m21",
+        "m22",
+        "m23",
+        "m24",
+        "m25",
+        "m26",
+        "m27",
+        "m28",
+        "m29",
+        "m30",
+        "m31",
+        "m32",
+        "m33",
+        "m34",
+        "m35",
+        "m36",
+        "m37",
+        "m38",
+        "m39",
+        "m40",
+        "m41",
+        "m42",
+        "m43",
+        "m44",
+        "m45",
+        "m46",
+        "m47",
+        "m48",
+        "m49"
+      ],
+      "notLiked": []
+    },
+    {
+      "event": "begin",
+      "providerId": "many",
+      "userId": "u1",
+      "read": "read7"
+    },
+    {
+      "event": "ask",
+      "providerId": "many",
+      "ids": [
+        "m50",
+        "m51",
+        "m52",
+        "m53",
+        "m54"
+      ]
+    },
+    {
+      "event": "apply",
+      "read": "read7",
+      "liked": [],
+      "notLiked": [
+        "m50",
+        "m51",
+        "m52",
+        "m53",
+        "m54"
+      ]
+    }
+  ],
+  "afterFirstAsk": 2,
+  "afterRepeat": 3,
+  "afterWhole": 3,
+  "afterNewPartial": 5,
+  "afterC": 8,
+  "afterReplacementRead": 8,
+  "afterDroppedAnswer": 10,
+  "afterReplacementAnswer": 11,
+  "afterUserMismatch": 11,
+  "beforeFailure": 13,
+  "afterFailure": 13,
+  "afterFailureRepeat": 13,
+  "beforeSliceResolve": 15,
+  "afterSliceFirst": 18,
+  "finalEventCount": 19
+}

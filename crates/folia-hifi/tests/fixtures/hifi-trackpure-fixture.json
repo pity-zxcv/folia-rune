@@ -1,0 +1,187 @@
+{
+  "rows": [
+    {
+      "label": "duration:undefined",
+      "out": null
+    },
+    {
+      "label": "duration:null",
+      "out": null
+    },
+    {
+      "label": "duration:0",
+      "out": null
+    },
+    {
+      "label": "duration:-1",
+      "out": null
+    },
+    {
+      "label": "duration:NaN",
+      "out": null
+    },
+    {
+      "label": "duration:1234",
+      "out": 1.234
+    },
+    {
+      "label": "start:-1/null",
+      "out": 0
+    },
+    {
+      "label": "start:0/null",
+      "out": 0
+    },
+    {
+      "label": "start:5/null",
+      "out": 5
+    },
+    {
+      "label": "start:9.4/10",
+      "out": 9.4
+    },
+    {
+      "label": "start:9.5/10",
+      "out": 0
+    },
+    {
+      "label": "start:9.6/10",
+      "out": 0
+    },
+    {
+      "label": "start:Infinity/10",
+      "out": 0
+    },
+    {
+      "label": "localSource",
+      "out": {
+        "kind": "local",
+        "sourceKey": "key",
+        "size": 1,
+        "mimeType": "audio/flac",
+        "fileName": "a.flac"
+      }
+    },
+    {
+      "label": "navidromeSource",
+      "out": {
+        "kind": "navidrome",
+        "url": "url",
+        "fileName": "n1.flac"
+      }
+    },
+    {
+      "label": "wrongStateIgnored",
+      "out": {
+        "clock": {
+          "baseSec": 1,
+          "startedAtMs": 2610.0597,
+          "paused": false,
+          "durationSec": null,
+          "floorSec": null
+        },
+        "position": 1.0002526000000003,
+        "paused": true,
+        "ended": false,
+        "duration": null
+      }
+    },
+    {
+      "label": "playingState",
+      "out": {
+        "clock": {
+          "baseSec": 1,
+          "startedAtMs": 2610.0597,
+          "paused": false,
+          "durationSec": 9,
+          "floorSec": null
+        },
+        "position": 1.0005777000000002,
+        "paused": false,
+        "ended": false,
+        "duration": 9
+      }
+    },
+    {
+      "label": "pausedState",
+      "out": {
+        "clock": {
+          "baseSec": 1,
+          "startedAtMs": 2610.0597,
+          "paused": false,
+          "durationSec": 9,
+          "floorSec": null
+        },
+        "position": 1.0007486000000003,
+        "paused": true,
+        "ended": false,
+        "duration": 9
+      }
+    },
+    {
+      "label": "endedState",
+      "out": {
+        "clock": {
+          "baseSec": 9,
+          "startedAtMs": null,
+          "paused": true,
+          "durationSec": 9,
+          "floorSec": null
+        },
+        "position": 9,
+        "paused": true,
+        "ended": true,
+        "duration": 9
+      }
+    },
+    {
+      "label": "clockAge",
+      "out": {
+        "clock": {
+          "baseSec": 3,
+          "startedAtMs": 2611.0723,
+          "paused": false,
+          "durationSec": 9,
+          "floorSec": null
+        },
+        "position": 3.0000122,
+        "paused": true,
+        "ended": false,
+        "duration": null
+      }
+    },
+    {
+      "label": "clockPausedNoAge",
+      "out": {
+        "clock": {
+          "baseSec": 2,
+          "startedAtMs": null,
+          "paused": true,
+          "durationSec": 9,
+          "floorSec": null
+        },
+        "position": 2,
+        "paused": true,
+        "ended": false,
+        "duration": null
+      }
+    },
+    {
+      "label": "clockSeek",
+      "out": {
+        "clock": {
+          "baseSec": 6,
+          "startedAtMs": 2611.1146,
+          "paused": false,
+          "durationSec": 9,
+          "floorSec": null
+        },
+        "position": 6.0000418,
+        "paused": true,
+        "ended": false,
+        "duration": null,
+        "seeked": true
+      }
+    }
+  ]
+}

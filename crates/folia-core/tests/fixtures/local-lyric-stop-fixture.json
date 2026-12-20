@@ -1,0 +1,140 @@
+{
+  "inputs": "[\"T\",\"A\",\"Al\",1000,[\"netease\",\"42\"],\"sig\"]",
+  "inputsNoCandidate": "[\"T\",\"A\",\"Al\",1000,null,null]",
+  "rows": [
+    [
+      "malformed-null",
+      0,
+      false
+    ],
+    [
+      "malformed-count",
+      0,
+      true
+    ],
+    [
+      "same",
+      1,
+      true
+    ],
+    [
+      "changed-input",
+      0,
+      0
+    ],
+    [
+      "source-added",
+      0,
+      0
+    ],
+    [
+      "source-removed",
+      1,
+      0
+    ],
+    [
+      "best-on",
+      0,
+      0
+    ],
+    [
+      "best-off-against-on",
+      1,
+      0
+    ],
+    [
+      "legacy-no-sources",
+      2,
+      0
+    ]
+  ],
+  "nextRows": [
+    [
+      "first",
+      {
+        "inputs": "[\"T\",\"A\",\"Al\",1000,[\"netease\",\"42\"],\"sig\"]",
+        "count": 1,
+        "sources": [
+          "a",
+          "b"
+        ],
+        "bestLyric": false,
+        "at": 1000
+      }
+    ],
+    [
+      "second-after-gap",
+      {
+        "inputs": "[\"T\",\"A\",\"Al\",1000,[\"netease\",\"42\"],\"sig\"]",
+        "count": 2,
+        "sources": [
+          "a",
+          "b"
+        ],
+        "bestLyric": false,
+        "at": 1801000
+      }
+    ],
+    [
+      "inside-gap",
+      null
+    ],
+    [
+      "clock-back",
+      {
+        "inputs": "[\"T\",\"A\",\"Al\",1000,[\"netease\",\"42\"],\"sig\"]",
+        "count": 2,
+        "sources": [
+          "a",
+          "b"
+        ],
+        "bestLyric": false,
+        "at": 500
+      }
+    ],
+    [
+      "changed-input",
+      {
+        "inputs": "other",
+        "count": 1,
+        "sources": [
+          "a",
+          "b"
+        ],
+        "bestLyric": false,
+        "at": 1001
+      }
+    ]
+  ],
+  "copies": [
+    {
+      "id": "one",
+      "lyricSearchMisses": {
+        "inputs": "[\"T\",\"A\",\"Al\",1000,[\"netease\",\"42\"],\"sig\"]",
+        "count": 1,
+        "sources": [
+          "a",
+          "b"
+        ],
+        "bestLyric": false,
+        "at": 1000
+      },
+      "keep": true
+    },
+    {
+      "id": "two",
+      "keep": true
+    },
+    {
+      "id": "three",
+      "keep": true
+    }
+  ],
+  "epochs": [
+    0,
+    1,
+    0,
+    1,
+    2
+  ]
+}

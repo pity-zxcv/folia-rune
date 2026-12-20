@@ -1,0 +1,110 @@
+{
+  "warnings": [],
+  "presence": [
+    "capabilities",
+    "displayName",
+    "externalPlayback",
+    "getAvailability",
+    "id",
+    "mark",
+    "normalizeSong",
+    "playback",
+    "routeOf",
+    "search",
+    "shortName",
+    "shortNameKey",
+    "watch"
+  ],
+  "id": "host",
+  "names": {
+    "displayName": "now:Display",
+    "shortName": "now:Short",
+    "shortNameKey": "key:Short"
+  },
+  "mark": {
+    "letter": "D",
+    "color": "#fff"
+  },
+  "capabilities": {
+    "search": true,
+    "playback": false,
+    "lyrics": false,
+    "auth": false,
+    "userLibrary": false,
+    "playlists": false,
+    "albums": false,
+    "artists": false,
+    "recommendations": false,
+    "mutations": false,
+    "personalFmModes": false,
+    "wordByWordLyrics": false,
+    "historyRecommendations": false,
+    "dailyStyleRecommendations": false,
+    "recommendationPreferences": false,
+    "playlistSubscription": false,
+    "playlistTrackMutations": false,
+    "likes": false,
+    "userAlbums": false,
+    "playbackReports": false,
+    "explore": false,
+    "externalPlayback": true,
+    "songDetail": true
+  },
+  "availability": {
+    "configured": true,
+    "messageKey": "key:Message"
+  },
+  "routes": [
+    "external",
+    "surface"
+  ],
+  "externalHasMount": "function",
+  "has": {
+    "search": true,
+    "playback": true,
+    "externalPlayback": true,
+    "routeOf": true,
+    "raw": false,
+    "auth": false
+  },
+  "normalizedAlready": {
+    "id": "hostsong",
+    "sourceRef": {
+      "kind": "online",
+      "providerId": "host",
+      "mediaId": "m"
+    }
+  },
+  "normalizedDto": {
+    "id": "s",
+    "name": "Song",
+    "artists": [],
+    "album": {
+      "id": "",
+      "name": ""
+    },
+    "durationMs": 0,
+    "sourceRef": {
+      "kind": "online",
+      "providerId": "host",
+      "mediaId": "s"
+    }
+  },
+  "normalizeError": "host: cannot normalize song",
+  "plain": {
+    "names": {
+      "displayName": "now:",
+      "shortName": "now:",
+      "shortNameKey": null
+    },
+    "mark": null,
+    "presence": [
+      "capabilities",
+      "displayName",
+      "id",
+      "normalizeSong",
+      "shortName",
+      "watch"
+    ]
+  }
+}

@@ -1,0 +1,531 @@
+{
+ "boxes": [
+  {
+   "tiltDeg": 0,
+   "anchorX": null,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 184,
+    "right": 275.2,
+    "top": 324,
+    "bottom": 415.2
+   }
+  },
+  {
+   "tiltDeg": 0,
+   "anchorX": 512,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 30.960000000000036,
+    "right": 122.16000000000003,
+    "top": 324,
+    "bottom": 415.2
+   }
+  },
+  {
+   "tiltDeg": 0,
+   "anchorX": 2048,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 184,
+    "right": 275.20000000000005,
+    "top": 324,
+    "bottom": 415.2
+   }
+  },
+  {
+   "tiltDeg": -4,
+   "anchorX": null,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 184,
+    "right": 275.2,
+    "top": 324,
+    "bottom": 415.2
+   }
+  },
+  {
+   "tiltDeg": -4,
+   "anchorX": 512,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 26.60404624659313,
+    "right": 123.94367803575335,
+    "top": 344.90001462330883,
+    "bottom": 442.23964641246897
+   }
+  },
+  {
+   "tiltDeg": -4,
+   "anchorX": 2048,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 181.74948632602187,
+    "right": 279.08911811518203,
+    "top": 405.19193000983125,
+    "bottom": 502.5315617989914
+   }
+  },
+  {
+   "tiltDeg": -10,
+   "anchorX": null,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 184,
+    "right": 275.2,
+    "top": 324,
+    "bottom": 415.2
+   }
+  },
+  {
+   "tiltDeg": -10,
+   "anchorX": 512,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 23.659761088094648,
+    "right": 129.31094196603206,
+    "top": 376.7211736110438,
+    "bottom": 482.3723544889812
+   }
+  },
+  {
+   "tiltDeg": -10,
+   "anchorX": 2048,
+   "rect": {
+    "x": 400,
+    "y": -600,
+    "width": 120,
+    "height": 120
+   },
+   "result": {
+    "left": 189.830724004583,
+    "right": 295.4819048825204,
+    "top": 526.808766532125,
+    "bottom": 632.4599474100625
+   }
+  }
+ ],
+ "reveals": [
+  {
+   "label": "near-centre",
+   "tiltDeg": 0,
+   "anchorX": null,
+   "result": {
+    "x": 1000,
+    "y": -500
+   }
+  },
+  {
+   "label": "near-centre",
+   "tiltDeg": 0,
+   "anchorX": 512,
+   "result": {
+    "x": 1000,
+    "y": -500
+   }
+  },
+  {
+   "label": "near-centre",
+   "tiltDeg": -4,
+   "anchorX": null,
+   "result": {
+    "x": 1000,
+    "y": -500
+   }
+  },
+  {
+   "label": "near-centre",
+   "tiltDeg": -4,
+   "anchorX": 512,
+   "result": {
+    "x": 1000,
+    "y": -500
+   }
+  },
+  {
+   "label": "near-centre",
+   "tiltDeg": -10,
+   "anchorX": null,
+   "result": {
+    "x": 1000,
+    "y": -500
+   }
+  },
+  {
+   "label": "near-centre",
+   "tiltDeg": -10,
+   "anchorX": 512,
+   "result": {
+    "x": 1000,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-right",
+   "tiltDeg": 0,
+   "anchorX": null,
+   "result": {
+    "x": 4309.473684210527,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-right",
+   "tiltDeg": 0,
+   "anchorX": 512,
+   "result": {
+    "x": 4510.8421052631575,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-right",
+   "tiltDeg": -4,
+   "anchorX": null,
+   "result": {
+    "x": 4309.473684210527,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-right",
+   "tiltDeg": -4,
+   "anchorX": 512,
+   "result": {
+    "x": 4507.978281910761,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-right",
+   "tiltDeg": -10,
+   "anchorX": null,
+   "result": {
+    "x": 4309.473684210527,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-right",
+   "tiltDeg": -10,
+   "anchorX": 512,
+   "result": {
+    "x": 4461.613243475493,
+    "y": -810.8510796734403
+   }
+  },
+  {
+   "label": "far-left",
+   "tiltDeg": 0,
+   "anchorX": null,
+   "result": {
+    "x": -2189.4736842105262,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-left",
+   "tiltDeg": 0,
+   "anchorX": 512,
+   "result": {
+    "x": -2390.842105263158,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-left",
+   "tiltDeg": -4,
+   "anchorX": null,
+   "result": {
+    "x": -2189.4736842105262,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-left",
+   "tiltDeg": -4,
+   "anchorX": 512,
+   "result": {
+    "x": -2381.3157468687355,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-left",
+   "tiltDeg": -10,
+   "anchorX": null,
+   "result": {
+    "x": -2189.4736842105262,
+    "y": -500
+   }
+  },
+  {
+   "label": "far-left",
+   "tiltDeg": -10,
+   "anchorX": 512,
+   "result": {
+    "x": -2331.429225253637,
+    "y": -224.86663917345635
+   }
+  },
+  {
+   "label": "far-below",
+   "tiltDeg": 0,
+   "anchorX": null,
+   "result": {
+    "x": 1000,
+    "y": 1593.6842105263154
+   }
+  },
+  {
+   "label": "far-below",
+   "tiltDeg": 0,
+   "anchorX": 512,
+   "result": {
+    "x": 1000,
+    "y": 1593.6842105263154
+   }
+  },
+  {
+   "label": "far-below",
+   "tiltDeg": -4,
+   "anchorX": null,
+   "result": {
+    "x": 1000,
+    "y": 1598.79677398258
+   }
+  },
+  {
+   "label": "far-below",
+   "tiltDeg": -4,
+   "anchorX": 512,
+   "result": {
+    "x": 1000,
+    "y": 1564.9876907280532
+   }
+  },
+  {
+   "label": "far-below",
+   "tiltDeg": -10,
+   "anchorX": null,
+   "result": {
+    "x": 1000,
+    "y": 1625.9826642534176
+   }
+  },
+  {
+   "label": "far-below",
+   "tiltDeg": -10,
+   "anchorX": 512,
+   "result": {
+    "x": 1000,
+    "y": 1516.4447646750477
+   }
+  }
+ ],
+ "periodCount": [
+  {
+   "itemCount": 50,
+   "totalCount": 500,
+   "sync": {
+    "status": "syncing"
+   },
+   "result": 500
+  },
+  {
+   "itemCount": 50,
+   "totalCount": 500,
+   "sync": {
+    "status": "none"
+   },
+   "result": 50
+  },
+  {
+   "itemCount": 50,
+   "sync": {
+    "status": "syncing"
+   },
+   "result": 50
+  },
+  {
+   "itemCount": 600,
+   "totalCount": 500,
+   "sync": {
+    "status": "interrupted"
+   },
+   "result": 600
+  },
+  {
+   "itemCount": 50,
+   "totalCount": 45.7,
+   "sync": {
+    "status": "syncing"
+   },
+   "result": 50
+  },
+  {
+   "itemCount": 50,
+   "totalCount": "NaN",
+   "sync": {
+    "status": "syncing"
+   },
+   "result": 50
+  }
+ ],
+ "mutations": [
+  {
+   "ok": true,
+   "isDailyRemoval": false,
+   "result": null
+  },
+  {
+   "ok": true,
+   "isDailyRemoval": true,
+   "result": null
+  },
+  {
+   "ok": false,
+   "reason": "busy",
+   "isDailyRemoval": false,
+   "result": null
+  },
+  {
+   "ok": false,
+   "reason": "busy",
+   "isDailyRemoval": true,
+   "result": null
+  },
+  {
+   "ok": false,
+   "reason": "limit-reached",
+   "isDailyRemoval": false,
+   "result": {
+    "text": "LIMIT",
+    "tone": "info"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "limit-reached",
+   "isDailyRemoval": true,
+   "result": {
+    "text": "LIMIT",
+    "tone": "info"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "stale",
+   "isDailyRemoval": false,
+   "result": {
+    "text": "STALE",
+    "tone": "info"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "stale",
+   "isDailyRemoval": true,
+   "result": {
+    "text": "STALE",
+    "tone": "info"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "unsupported",
+   "isDailyRemoval": false,
+   "result": {
+    "text": "UNSUP",
+    "tone": "info"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "unsupported",
+   "isDailyRemoval": true,
+   "result": {
+    "text": "UNSUP",
+    "tone": "info"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "error",
+   "message": "boom",
+   "isDailyRemoval": false,
+   "result": {
+    "text": "FAILED · boom",
+    "tone": "error"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "error",
+   "message": "boom",
+   "isDailyRemoval": true,
+   "result": {
+    "text": "DISLIKE",
+    "tone": "error"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "error",
+   "isDailyRemoval": false,
+   "result": {
+    "text": "FAILED",
+    "tone": "error"
+   }
+  },
+  {
+   "ok": false,
+   "reason": "error",
+   "isDailyRemoval": true,
+   "result": {
+    "text": "DISLIKE",
+    "tone": "error"
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "label": "twoUserWritesOneTask",
+      "events": [
+        {
+          "mode": "sonnet",
+          "mgDensity": 0.8,
+          "textureResolution": null,
+          "origin": {
+            "kind": "user",
+            "modId": null
+          }
+        }
+      ]
+    },
+    {
+      "label": "modInvisibleKeyOnly",
+      "events": []
+    }
+  ]
+}

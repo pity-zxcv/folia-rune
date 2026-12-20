@@ -1,0 +1,40 @@
+{
+  "hit": {
+    "at": 1000,
+    "read": {
+      "providerId": "p",
+      "song": {
+        "id": "a"
+      },
+      "at": 1000
+    }
+  },
+  "beforeExpiry": {
+    "at": 600999,
+    "read": {
+      "providerId": "p",
+      "song": {
+        "id": "a"
+      },
+      "at": 1000
+    }
+  },
+  "atExpiry": {
+    "at": 601000
+  },
+  "afterExpiry": {
+    "at": 601001
+  },
+  "nullHit": {
+    "providerId": "p",
+    "song": null,
+    "at": 2000
+  },
+  "replaced": {
+    "providerId": "p",
+    "song": {
+      "id": "new"
+    },
+    "at": 3000
+  }
+}

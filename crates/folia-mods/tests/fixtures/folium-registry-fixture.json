@@ -1,0 +1,240 @@
+{
+  "listenerFirst": {
+    "calls": [
+      "a",
+      "bad",
+      "c"
+    ],
+    "warnings": [
+      [
+        "[Folium] test listener failed",
+        "Error: bad listener"
+      ]
+    ]
+  },
+  "listenerRemoveFirst": true,
+  "listenerRemoveAgain": false,
+  "listenerSecond": {
+    "calls": [
+      "bad",
+      "c"
+    ],
+    "warnings": [
+      [
+        "[Folium] test listener failed",
+        "Error: bad listener"
+      ]
+    ]
+  },
+  "foliumId": "mod:name",
+  "registerBadId": {
+    "thrown": "[Folium] testRegistry.register: id must match /^[a-z0-9][a-z0-9-]*$/"
+  },
+  "registerValidateFailure": {
+    "thrown": "validate no"
+  },
+  "registerOne": {
+    "thrown": null,
+    "handleId": "m:one"
+  },
+  "duplicate": {
+    "thrown": "[Folium] testRegistry.register: duplicate id \"m:one\""
+  },
+  "rollback": {
+    "thrown": "add no"
+  },
+  "afterFailures": {
+    "list": [
+      [
+        "m:one",
+        "m",
+        "one",
+        {
+          "id": "one",
+          "x": 1,
+          "stored": true
+        }
+      ]
+    ],
+    "events": [
+      [
+        "validate",
+        "bad",
+        "m",
+        "m:bad"
+      ],
+      [
+        "validate",
+        "one",
+        "m",
+        "m:one"
+      ],
+      [
+        "add",
+        "m:one",
+        true
+      ],
+      [
+        "validate",
+        "two",
+        "m",
+        "m:two"
+      ],
+      [
+        "add",
+        "m:two",
+        true
+      ]
+    ],
+    "notifications": [
+      [
+        "m:one"
+      ]
+    ]
+  },
+  "afterDirectRemove": {
+    "list": [],
+    "events": [
+      [
+        "validate",
+        "bad",
+        "m",
+        "m:bad"
+      ],
+      [
+        "validate",
+        "one",
+        "m",
+        "m:one"
+      ],
+      [
+        "add",
+        "m:one",
+        true
+      ],
+      [
+        "validate",
+        "two",
+        "m",
+        "m:two"
+      ],
+      [
+        "add",
+        "m:two",
+        true
+      ],
+      [
+        "remove",
+        "m:one"
+      ]
+    ],
+    "notifications": [
+      [
+        "m:one"
+      ],
+      []
+    ]
+  },
+  "staleUnregister": {},
+  "afterStale": {
+    "list": [],
+    "events": [
+      [
+        "validate",
+        "bad",
+        "m",
+        "m:bad"
+      ],
+      [
+        "validate",
+        "one",
+        "m",
+        "m:one"
+      ],
+      [
+        "add",
+        "m:one",
+        true
+      ],
+      [
+        "validate",
+        "two",
+        "m",
+        "m:two"
+      ],
+      [
+        "add",
+        "m:two",
+        true
+      ],
+      [
+        "remove",
+        "m:one"
+      ]
+    ]
+  },
+  "afterUnregisterAll": {
+    "list": [],
+    "events": [
+      [
+        "validate",
+        "bad",
+        "m",
+        "m:bad"
+      ],
+      [
+        "validate",
+        "one",
+        "m",
+        "m:one"
+      ],
+      [
+        "add",
+        "m:one",
+        true
+      ],
+      [
+        "validate",
+        "two",
+        "m",
+        "m:two"
+      ],
+      [
+        "add",
+        "m:two",
+        true
+      ],
+      [
+        "remove",
+        "m:one"
+      ],
+      [
+        "validate",
+        "one",
+        "m",
+        "m:one"
+      ],
+      [
+        "add",
+        "m:one",
+        true
+      ],
+      [
+        "remove",
+        "m:one"
+      ]
+    ],
+    "notifications": [
+      [
+        "m:one"
+      ],
+      [],
+      [
+        "m:one"
+      ],
+      []
+    ]
+  },
+  "freshStaleAfterTeardown": {},
+  "subscribeReturnType": "function"
+}

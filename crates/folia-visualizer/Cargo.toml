@@ -1,0 +1,87 @@
+[package]
+name = "folia-visualizer"
+description = "Lyric animation styles for Folia"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[features]
+default = [
+    "style-cadenza",
+    "style-cappella",
+    "style-claddagh",
+    "style-classic",
+    "style-diorama",
+    "style-fume",
+    "style-hanabi",
+    "style-lumiere",
+    "style-machi",
+    "style-metaphor",
+    "style-monet",
+    "style-nebbia",
+    "style-partita",
+    "style-pendolo",
+    "style-sonnet",
+    "style-still",
+    "style-tempera",
+    "style-tilt",
+    "style-tune",
+]
+dev = ["folia-render/dev"]
+minimal = ["style-classic"]
+style-cadenza = []
+style-cappella = []
+style-claddagh = []
+style-classic = []
+style-diorama = []
+style-fume = []
+style-hanabi = []
+style-lumiere = []
+style-machi = []
+style-metaphor = []
+style-monet = []
+style-nebbia = []
+style-partita = []
+style-pendolo = []
+style-sonnet = []
+style-still = []
+style-tempera = []
+style-tilt = []
+style-tune = []
+
+[dependencies]
+thiserror.workspace = true
+bytemuck = { workspace = true, features = ["derive"] }
+flate2.workspace = true
+folia-core.workspace = true
+folia-lyrics.workspace = true
+folia-render = { workspace = true, default-features = false }
+folia-render-text.workspace = true
+folia-visualizer-core.workspace = true
+parking_lot.workspace = true
+icu_segmenter.workspace = true
+unicode-script.workspace = true
+unicode-normalization = "0.1"
+serde.workspace = true
+serde_json.workspace = true
+icu_properties.workspace = true
+image.workspace = true
+resvg = "0.50.0"
+lyon_path.workspace = true
+lyon_tessellation.workspace = true
+svgtypes.workspace = true
+lucide-static-svg = { workspace = true, features = ["path-data"] }
+toml.workspace = true
+url.workspace = true
+tracing.workspace = true
+wgpu = "30.0.1"
+pollster = "0.4"
+
+[dev-dependencies]
+serde_json.workspace = true
+naga = { version = "27", features = ["wgsl-in"] }
+folia-render = { workspace = true, default-features = false, features = ["dev"] }
+
+[lints]
+workspace = true

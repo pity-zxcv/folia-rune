@@ -1,0 +1,99 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+  TARGET: x86_64-pc-windows-msvc
+
+jobs:
+  windows-x64:
+    name: Windows x64
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install toolchain and target
+        shell: bash
+        run: |
+          set -euo pipefail
+          rustup toolchain install
+          rustup target add "$TARGET"
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ env.TARGET }}
+      - name: Validate release version
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os, re, tomllib
+          tag = os.environ["GITHUB_REF_NAME"]
+          with open("Cargo.toml", "rb") as stream:
+              version = tomllib.load(stream)["workspace"]["package"]["version"]
+          if tag != "v" + version:
+              raise SystemExit(f"release tag {tag} does not match workspace version v{version}")
+          if not re.fullmatch(r"v(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)([-+][0-9A-Za-z.-]+)?", tag):
+              raise SystemExit(f"release tag {tag} is not semantic versioning with a leading v")
+          PY
+      - name: Build Folia Rune
+        shell: bash
+        run: cargo build --release --locked -p folia-app-rune --target "$TARGET"
+      - name: Set up packaging Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Prepare runtime assets
+        shell: bash
+        run: python .github/fetch_runtime.py --target "$TARGET" --output target/runtime-assets --cache-dir target/runtime-downloads
+      - name: Package zip
+        id: package
+        shell: bash
+        env:
+          VERSION: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          stage="folia-rune-${VERSION}-windows-x64"
+          mkdir -p "$stage/assets/nebbia" "$stage/assets/paper-shaders" "$stage/assets/cinema" "$stage/assets/preview"
+          cp "target/$TARGET/release/folia-rune.exe" "$stage/"
+          cp LICENSE NOTICE README.md "$stage/"
+          cp assets/nebbia/nebbia-strokes.bin.gz assets/nebbia/NOTICE.txt assets/nebbia/COPYING.txt assets/nebbia/ARPHICPL.TXT assets/nebbia/nebbiaRaindrop.LICENSE.txt "$stage/assets/nebbia/"
+          cp assets/paper-shaders/LICENSE assets/paper-shaders/NOTICE "$stage/assets/paper-shaders/"
+          cp assets/cinema/NOTICE assets/cinema/THREE-LICENSE.txt "$stage/assets/cinema/"
+          cp assets/preview/NOTICE.txt "$stage/assets/preview/"
+          cp -R target/runtime-assets/models target/runtime-assets/acoustics target/runtime-assets/analysis "$stage/assets/"
+          cp -R assets/netease-api "$stage/assets/"
+          STAGE="$stage" python - <<'PY'
+          from pathlib import Path
+          import os
+          stage = Path(os.environ["STAGE"])
+          required = [
+              stage / "folia-rune.exe",
+              stage / "LICENSE",
+              stage / "NOTICE",
+              stage / "README.md",
+              stage / "assets/nebbia/nebbia-strokes.bin.gz",
+              stage / "assets/netease-api/LICENSE",
+          ]
+          missing = [f"missing packaged file: {path}" for path in required if not path.is_file()]
+          for directory in [stage / "assets/models", stage / "assets/acoustics", stage / "assets/analysis"]:
+              if not directory.is_dir() or not any(directory.iterdir()):
+                  missing.append(f"missing or empty packaged directory: {directory}")
+          if missing:
+              raise SystemExit("\n".join(missing))
+          PY
+          7z a -tzip -mx=9 "$stage.zip" "$stage" > /dev/null
+          printf 'file=%s\n' "$stage.zip" >> "$GITHUB_OUTPUT"
+      - name: Attach to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ steps.package.outputs.file }}
+          generate_release_notes: true
+
+  # TODO: Linux and macOS builds. The workspace has platform abstraction in Rune, but this
+  # cutover has only been verified end-to-end on Windows x64; do not publish untested targets.

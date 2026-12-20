@@ -1,0 +1,357 @@
+{
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "children": [
+        {
+          "type": "text",
+          "text": "Title "
+        },
+        {
+          "type": "strong",
+          "children": [
+            {
+              "type": "text",
+              "text": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "text": "para "
+        },
+        {
+          "type": "em",
+          "children": [
+            {
+              "type": "text",
+              "text": "em"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "strong",
+          "children": [
+            {
+              "type": "text",
+              "text": "strong"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "code",
+          "text": "code"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "link",
+          "href": "https://example.com/a",
+          "children": [
+            {
+              "type": "text",
+              "text": "link"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "bad"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "link",
+          "href": "https://example.com/auto",
+          "children": [
+            {
+              "type": "text",
+              "text": "https://example.com/auto"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " snake_case *escaped* second line"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "type": "text",
+            "text": "one"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "two continued continuation"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "type": "text",
+            "text": "first"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "second"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "quote",
+      "children": [
+        {
+          "type": "text",
+          "text": "quote "
+        },
+        {
+          "type": "em",
+          "children": [
+            {
+              "type": "text",
+              "text": "em"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " more"
+        }
+      ]
+    },
+    {
+      "type": "rule"
+    },
+    {
+      "type": "code",
+      "text": "const x=1;\n// close ``` inside?"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "children": [
+        {
+          "type": "text",
+          "text": "After"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "image",
+          "src": "https://market.example/img/a.png",
+          "alt": "ok"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "link",
+          "href": "https://evil.example/a.png",
+          "children": [
+            {
+              "type": "text",
+              "text": "evil"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "image",
+          "src": "https://market.example/img/r.png",
+          "alt": "relative"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "text": "<div>html</div> "
+        },
+        {
+          "type": "em",
+          "children": [
+            {
+              "type": "text",
+              "text": "notword x"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "em",
+          "children": [
+            {
+              "type": "text",
+              "text": "good"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "strong",
+          "children": [
+            {
+              "type": "text",
+              "text": "strong"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inline": [
+    {
+      "type": "link",
+      "href": "https://example.com/",
+      "children": [
+        {
+          "type": "text",
+          "text": "nested "
+        },
+        {
+          "type": "strong",
+          "children": [
+            {
+              "type": "text",
+              "text": "x"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "type": "link",
+      "href": "https://e.co/",
+      "children": [
+        {
+          "type": "text",
+          "text": "deep [x]"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "type": "image",
+      "src": "https://market.example/i.png",
+      "alt": "alt"
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "type": "strong",
+      "children": [
+        {
+          "type": "text",
+          "text": "a "
+        },
+        {
+          "type": "em",
+          "children": [
+            {
+              "type": "text",
+              "text": "b"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " c"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": " `unclosed "
+    },
+    {
+      "type": "em",
+      "children": [
+        {
+          "type": "text",
+          "text": "no"
+        }
+      ]
+    }
+  ],
+  "rel": [
+    {
+      "type": "link",
+      "href": "https://market.example/img/x.png",
+      "children": [
+        {
+          "type": "text",
+          "text": "rel"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": " "
+    },
+    {
+      "type": "text",
+      "text": "cred"
+    }
+  ]
+}

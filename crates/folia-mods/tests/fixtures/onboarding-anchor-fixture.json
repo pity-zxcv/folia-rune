@@ -1,0 +1,78 @@
+{
+  "rows": [
+    {
+      "label": "pickSources",
+      "out": [
+        {
+          "sourceId": "host1",
+          "name": "Host One",
+          "keepForMatching": false,
+          "enableNotice": null
+        },
+        {
+          "sourceId": "builtin1",
+          "name": {
+            "en": "Built"
+          },
+          "keepForMatching": true,
+          "enableNotice": {
+            "en": "notice"
+          }
+        },
+        {
+          "sourceId": "override1",
+          "name": null,
+          "keepForMatching": false,
+          "enableNotice": null
+        }
+      ]
+    },
+    {
+      "label": "pickExternals",
+      "out": [
+        {
+          "sourceId": "gone1",
+          "awesome": "aw1"
+        },
+        {
+          "sourceId": "gone2",
+          "awesome": "aw2"
+        }
+      ]
+    },
+    {
+      "label": "choicesNone",
+      "out": {
+        "host1": "disabled",
+        "builtin1": "matching",
+        "override1": "disabled"
+      }
+    },
+    {
+      "label": "choicesSome",
+      "out": {
+        "host1": "disabled",
+        "builtin1": "enabled",
+        "override1": "enabled"
+      }
+    },
+    {
+      "label": "anchors",
+      "afterB": [
+        "b"
+      ],
+      "sorted": [
+        "a",
+        "b"
+      ],
+      "sameAfterNoop": false,
+      "afterRemove": [
+        "a"
+      ],
+      "afterStrict": [
+        "a"
+      ],
+      "notifications": 7
+    }
+  ]
+}

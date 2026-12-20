@@ -1,0 +1,810 @@
+{
+  "pages": [
+    {
+      "page": "hifi",
+      "groups": [
+        {
+          "id": "hifiEngine",
+          "titleKey": "hifi.settings.groupEngine",
+          "electronOnly": true,
+          "hasAvailable": false
+        },
+        {
+          "id": "hifiOutput",
+          "titleKey": "hifi.settings.groupOutput",
+          "electronOnly": true,
+          "hasAvailable": true
+        }
+      ],
+      "options": [
+        {
+          "key": "engine",
+          "id": "hifiEnabled",
+          "labelKey": "hifi.settings.engine",
+          "group": {
+            "id": "hifiEngine",
+            "titleKey": "hifi.settings.groupEngine",
+            "electronOnly": true,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "runtime",
+          "id": "hifiRuntime",
+          "labelKey": "hifi.settings.runtime",
+          "group": {
+            "id": "hifiEngine",
+            "titleKey": "hifi.settings.groupEngine",
+            "electronOnly": true,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": true
+        },
+        {
+          "key": "mpvPath",
+          "id": "hifiMpvPath",
+          "labelKey": "hifi.settings.mpvPath",
+          "group": {
+            "id": "hifiEngine",
+            "titleKey": "hifi.settings.groupEngine",
+            "electronOnly": true,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": true
+        },
+        {
+          "key": "navidrome",
+          "id": "hifiNavidrome",
+          "labelKey": "hifi.settings.navidrome",
+          "group": {
+            "id": "hifiEngine",
+            "titleKey": "hifi.settings.groupEngine",
+            "electronOnly": true,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": true
+        },
+        {
+          "key": "device",
+          "id": "hifiAudioDevice",
+          "labelKey": "hifi.settings.device",
+          "group": {
+            "id": "hifiOutput",
+            "titleKey": "hifi.settings.groupOutput",
+            "electronOnly": true,
+            "hasAvailable": true
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "exclusive",
+          "id": "hifiExclusive",
+          "labelKey": "hifi.settings.exclusive",
+          "group": {
+            "id": "hifiOutput",
+            "titleKey": "hifi.settings.groupOutput",
+            "electronOnly": true,
+            "hasAvailable": true
+          },
+          "electronOnly": null,
+          "hasAvailable": true
+        },
+        {
+          "key": "softwareVolume",
+          "id": "hifiSoftwareVolume",
+          "labelKey": "hifi.settings.softwareVolume",
+          "group": {
+            "id": "hifiOutput",
+            "titleKey": "hifi.settings.groupOutput",
+            "electronOnly": true,
+            "hasAvailable": true
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "dsdMode",
+          "id": "hifiDsdMode",
+          "labelKey": "hifi.settings.dsdMode",
+          "group": {
+            "id": "hifiOutput",
+            "titleKey": "hifi.settings.groupOutput",
+            "electronOnly": true,
+            "hasAvailable": true
+          },
+          "electronOnly": null,
+          "hasAvailable": true
+        }
+      ],
+      "cacheRows": []
+    },
+    {
+      "page": "integration",
+      "groups": [
+        {
+          "id": "services",
+          "titleKey": "options.settingsHeadingServices",
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "id": "streaming",
+          "titleKey": "options.settingsHeadingStreaming",
+          "electronOnly": null,
+          "hasAvailable": false
+        }
+      ],
+      "options": [
+        {
+          "key": "navidrome",
+          "id": "navidrome",
+          "labelKey": "navidrome.enable",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "navidromeUrl",
+          "id": "navidromeServerUrl",
+          "labelKey": "navidrome.serverUrl",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "navidromeUsername",
+          "id": "navidromeUsername",
+          "labelKey": "navidrome.username",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "navidromePassword",
+          "id": "navidromePassword",
+          "labelKey": "navidrome.password",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "sync",
+          "id": "r2Sync",
+          "labelKey": "options.r2Sync",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "syncUrl",
+          "id": "r2SyncWorkerUrl",
+          "labelKey": "options.r2SyncWorkerUrl",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "syncToken",
+          "id": "r2SyncToken",
+          "labelKey": "options.r2SyncToken",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "discord",
+          "id": "discordRichPresence",
+          "labelKey": "options.discordRichPresence",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": true,
+          "hasAvailable": false
+        },
+        {
+          "key": "scrobble",
+          "id": "scrobbleSettings",
+          "labelKey": "options.neteaseScrobble",
+          "group": {
+            "id": "services",
+            "titleKey": "options.settingsHeadingServices",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": true
+        },
+        {
+          "key": "transparentBackground",
+          "id": "transparentPlayerBackground",
+          "labelKey": "options.transparentPlayerBackground",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "obs",
+          "id": "obsBrowserSource",
+          "labelKey": "options.obsBrowserSource",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": true,
+          "hasAvailable": false
+        },
+        {
+          "key": "obsKeepAnimation",
+          "id": "obsKeepMainWindowAnimation",
+          "labelKey": "options.obsKeepMainWindowAnimation",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": true,
+          "hasAvailable": false
+        },
+        {
+          "key": "lyricApi",
+          "id": "lyricApi",
+          "labelKey": "options.lyricApi",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": true,
+          "hasAvailable": false
+        },
+        {
+          "key": "stage",
+          "id": "stageMode",
+          "labelKey": "options.stageMode",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "stageSource",
+          "id": "stageSource",
+          "labelKey": "options.stageSource",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "playerCapAddress",
+          "id": "playerCapAddress",
+          "labelKey": "options.playerCapAddress",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "playerCapPlayer",
+          "id": "playerCapPlayer",
+          "labelKey": "options.playerCapPlayer",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "playerCapTimeline",
+          "id": "playerCapTimeline",
+          "labelKey": "options.playerCapTimeline",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "playerCapIgnoreClear",
+          "id": "playerCapIgnoreClear",
+          "labelKey": "options.playerCapIgnoreClear",
+          "group": {
+            "id": "streaming",
+            "titleKey": "options.settingsHeadingStreaming",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        }
+      ],
+      "cacheRows": []
+    },
+    {
+      "page": "localLibrary",
+      "groups": [
+        {
+          "id": "localLibraryOnlineFill",
+          "titleKey": "options.localLibraryOnlineFill",
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "id": "localLibraryLyrics",
+          "titleKey": "options.localLibraryLyrics",
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "id": "localLibraryWatch",
+          "titleKey": "options.localLibraryWatch",
+          "electronOnly": null,
+          "hasAvailable": true
+        },
+        {
+          "id": "localLibraryIgnoreRules",
+          "titleKey": "options.localLibraryIgnoreRules",
+          "electronOnly": null,
+          "hasAvailable": false
+        }
+      ],
+      "options": [
+        {
+          "key": "autoMatchLyrics",
+          "id": "localLibraryAutoMatchLyrics",
+          "labelKey": "options.localLibraryAutoMatchLyrics",
+          "group": {
+            "id": "localLibraryOnlineFill",
+            "titleKey": "options.localLibraryOnlineFill",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "autoMatchTitle",
+          "id": "localLibraryAutoMatchTitle",
+          "labelKey": "options.localLibraryAutoMatchTitle",
+          "group": {
+            "id": "localLibraryOnlineFill",
+            "titleKey": "options.localLibraryOnlineFill",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "autoMatchArtists",
+          "id": "localLibraryAutoMatchArtists",
+          "labelKey": "options.localLibraryAutoMatchArtists",
+          "group": {
+            "id": "localLibraryOnlineFill",
+            "titleKey": "options.localLibraryOnlineFill",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "autoMatchAlbum",
+          "id": "localLibraryAutoMatchAlbum",
+          "labelKey": "options.localLibraryAutoMatchAlbum",
+          "group": {
+            "id": "localLibraryOnlineFill",
+            "titleKey": "options.localLibraryOnlineFill",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "autoMatchCover",
+          "id": "localLibraryAutoMatchCover",
+          "labelKey": "options.localLibraryAutoMatchCover",
+          "group": {
+            "id": "localLibraryOnlineFill",
+            "titleKey": "options.localLibraryOnlineFill",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "fillMissing",
+          "id": "localLibraryFillMissing",
+          "labelKey": "options.localLibraryFillMissing",
+          "group": {
+            "id": "localLibraryOnlineFill",
+            "titleKey": "options.localLibraryOnlineFill",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "restoreAll",
+          "id": "localLibraryRestoreAll",
+          "labelKey": "options.localLibraryRestoreAll",
+          "group": {
+            "id": "localLibraryOnlineFill",
+            "titleKey": "options.localLibraryOnlineFill",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "localPriority",
+          "id": "localLyricsPriority",
+          "labelKey": "options.localLyricsPriority",
+          "group": {
+            "id": "localLibraryLyrics",
+            "titleKey": "options.localLibraryLyrics",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "autoScan",
+          "id": "localLibraryAutoScan",
+          "labelKey": "options.localLibraryAutoScan",
+          "group": {
+            "id": "localLibraryWatch",
+            "titleKey": "options.localLibraryWatch",
+            "electronOnly": null,
+            "hasAvailable": true
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "ignoreFiles",
+          "id": "localLibraryIgnoreFiles",
+          "labelKey": "options.localLibraryIgnoreFiles",
+          "group": {
+            "id": "localLibraryIgnoreRules",
+            "titleKey": "options.localLibraryIgnoreRules",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "ignoredFolders",
+          "id": "localLibraryIgnoredFolders",
+          "labelKey": "options.localLibraryIgnoredFolders",
+          "group": {
+            "id": "localLibraryIgnoreRules",
+            "titleKey": "options.localLibraryIgnoreRules",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        }
+      ],
+      "cacheRows": []
+    },
+    {
+      "page": "storage",
+      "groups": [
+        {
+          "id": "mediaCache",
+          "titleKey": "options.mediaCache",
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "id": "cacheDetails",
+          "titleKey": "options.cacheDetails",
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "id": "importExportTitle",
+          "titleKey": "options.importExportTitle",
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "id": "allSettingsTitle",
+          "titleKey": "options.allSettingsTitle",
+          "electronOnly": null,
+          "hasAvailable": false
+        }
+      ],
+      "options": [
+        {
+          "key": "mediaCache",
+          "id": "enableMediaCache",
+          "labelKey": "options.enableMediaCache",
+          "group": {
+            "id": "mediaCache",
+            "titleKey": "options.mediaCache",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "cacheDirectory",
+          "id": "cacheDirectory",
+          "labelKey": "options.cacheDirectory",
+          "group": {
+            "id": "mediaCache",
+            "titleKey": "options.mediaCache",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": true,
+          "hasAvailable": false
+        },
+        {
+          "key": "cacheLimit",
+          "id": "mediaCacheLimit",
+          "labelKey": "options.mediaCacheLimit",
+          "group": {
+            "id": "mediaCache",
+            "titleKey": "options.mediaCache",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": true,
+          "hasAvailable": false
+        },
+        {
+          "key": "exportConfig",
+          "id": "exportConfig",
+          "labelKey": "options.exportThemeLabel",
+          "group": {
+            "id": "importExportTitle",
+            "titleKey": "options.importExportTitle",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "importConfig",
+          "id": "importConfig",
+          "labelKey": "options.importBtn",
+          "group": {
+            "id": "importExportTitle",
+            "titleKey": "options.importExportTitle",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "songNotes",
+          "id": "songNotesTransfer",
+          "labelKey": "songNotes.transferLabel",
+          "group": {
+            "id": "importExportTitle",
+            "titleKey": "options.importExportTitle",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "musicNotesMod",
+          "id": "musicNotesModImport",
+          "labelKey": "songNotes.importModLabel",
+          "group": {
+            "id": "importExportTitle",
+            "titleKey": "options.importExportTitle",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "allSettingsExport",
+          "id": "allSettingsExport",
+          "labelKey": "options.allSettingsExportTitle",
+          "group": {
+            "id": "allSettingsTitle",
+            "titleKey": "options.allSettingsTitle",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        },
+        {
+          "key": "allSettingsImport",
+          "id": "allSettingsImport",
+          "labelKey": "options.allSettingsImportTitle",
+          "group": {
+            "id": "allSettingsTitle",
+            "titleKey": "options.allSettingsTitle",
+            "electronOnly": null,
+            "hasAvailable": false
+          },
+          "electronOnly": null,
+          "hasAvailable": false
+        }
+      ],
+      "cacheRows": [
+        {
+          "category": "playlist",
+          "option": {
+            "id": "cachePlaylist",
+            "labelKey": "options.playlistData",
+            "group": {
+              "id": "cacheDetails",
+              "titleKey": "options.cacheDetails",
+              "electronOnly": null,
+              "hasAvailable": false
+            },
+            "electronOnly": null,
+            "hasAvailable": false
+          }
+        },
+        {
+          "category": "lyrics",
+          "option": {
+            "id": "cacheLyrics",
+            "labelKey": "options.lyrics",
+            "group": {
+              "id": "cacheDetails",
+              "titleKey": "options.cacheDetails",
+              "electronOnly": null,
+              "hasAvailable": false
+            },
+            "electronOnly": null,
+            "hasAvailable": false
+          }
+        },
+        {
+          "category": "cover",
+          "option": {
+            "id": "cacheCover",
+            "labelKey": "options.covers",
+            "group": {
+              "id": "cacheDetails",
+              "titleKey": "options.cacheDetails",
+              "electronOnly": null,
+              "hasAvailable": false
+            },
+            "electronOnly": null,
+            "hasAvailable": false
+          }
+        },
+        {
+          "category": "media",
+          "option": {
+            "id": "cacheMedia",
+            "labelKey": "options.mediaFiles",
+            "group": {
+              "id": "cacheDetails",
+              "titleKey": "options.cacheDetails",
+              "electronOnly": null,
+              "hasAvailable": false
+            },
+            "electronOnly": null,
+            "hasAvailable": false
+          }
+        },
+        {
+          "category": "analysis",
+          "option": {
+            "id": "cacheAnalysis",
+            "labelKey": "options.analysisData",
+            "group": {
+              "id": "cacheDetails",
+              "titleKey": "options.cacheDetails",
+              "electronOnly": null,
+              "hasAvailable": false
+            },
+            "electronOnly": null,
+            "hasAvailable": false
+          }
+        },
+        {
+          "category": "volumeBalance",
+          "option": {
+            "id": "cacheVolumeBalance",
+            "labelKey": "options.volumeBalanceData",
+            "group": {
+              "id": "cacheDetails",
+              "titleKey": "options.cacheDetails",
+              "electronOnly": null,
+              "hasAvailable": false
+            },
+            "electronOnly": null,
+            "hasAvailable": false
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "label": "one",
+      "out": false,
+      "calls": []
+    },
+    {
+      "label": "fm",
+      "out": false,
+      "calls": []
+    },
+    {
+      "label": "stage",
+      "out": false,
+      "calls": []
+    },
+    {
+      "label": "ok",
+      "out": true,
+      "calls": [
+        "shuffle"
+      ]
+    },
+    {
+      "label": "statePlayingLoading",
+      "out": {
+        "song": {
+          "id": "1",
+          "title": "song 1",
+          "artist": "",
+          "album": null,
+          "source": "netease",
+          "ref": "song-1"
+        },
+        "state": "playing",
+        "position": 12.5,
+        "duration": 42,
+        "liked": false,
+        "canLike": false
+      }
+    },
+    {
+      "label": "statePausedNan",
+      "out": {
+        "song": {
+          "id": "1",
+          "title": "song 1",
+          "artist": "",
+          "album": null,
+          "source": "netease",
+          "ref": "song-1"
+        },
+        "state": "paused",
+        "position": 12.5,
+        "duration": 0,
+        "liked": false,
+        "canLike": false
+      }
+    },
+    {
+      "label": "stateNone",
+      "out": {
+        "song": null,
+        "state": "stopped",
+        "position": 12.5,
+        "duration": 0,
+        "liked": false,
+        "canLike": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+[
+  [
+    "held",
+    [
+      false,
+      false,
+      true
+    ]
+  ],
+  [
+    "replacement",
+    [
+      false,
+      false,
+      true,
+      true,
+      false
+    ]
+  ],
+  [
+    "unheld",
+    [
+      {
+        "sourceId": "first",
+        "awesome": "awe-first"
+      },
+      {
+        "sourceId": "last",
+        "awesome": "awe-last"
+      }
+    ]
+  ],
+  [
+    "listed",
+    [
+      [],
+      [],
+      [
+        {
+          "sourceId": "first",
+          "awesome": "awe-first"
+        },
+        {
+          "sourceId": "heldrow",
+          "awesome": "awe-held"
+        },
+        {
+          "sourceId": "heldmod",
+          "awesome": "awe-heldmod"
+        },
+        {
+          "sourceId": "last",
+          "awesome": "awe-last"
+        }
+      ]
+    ]
+  ],
+  [
+    "usage",
+    [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  ],
+  [
+    "hints",
+    [
+      "externalSources.closeWhileInstallingHint",
+      "externalSources.askAgainHint",
+      "externalSources.laterHint",
+      "externalSources.laterHint",
+      "externalSources.laterHint"
+    ]
+  ]
+]

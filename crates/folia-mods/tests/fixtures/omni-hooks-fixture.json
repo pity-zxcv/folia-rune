@@ -1,0 +1,74 @@
+{
+  "unchanged": {
+    "out": {
+      "url": "https://old.test/x",
+      "quality": "high",
+      "preview": true,
+      "fetchedAt": 1,
+      "extra": "x"
+    },
+    "same": true
+  },
+  "replaced": {
+    "out": {
+      "quality": "high",
+      "url": "https://new.test/y",
+      "preview": false,
+      "fetchedAt": 123456789,
+      "extra": "x"
+    },
+    "same": false
+  },
+  "replacedHttp": {
+    "out": {
+      "quality": "standard",
+      "url": "http://new.test/y",
+      "fetchedAt": 123456789,
+      "preview": false
+    },
+    "same": false
+  },
+  "badScheme": {
+    "out": {
+      "url": "https://old.test/x",
+      "quality": "high",
+      "preview": true,
+      "fetchedAt": 1,
+      "extra": "x"
+    },
+    "same": true
+  },
+  "nullReplacement": {
+    "out": {
+      "url": "https://old.test/x",
+      "quality": "high",
+      "preview": true,
+      "fetchedAt": 1,
+      "extra": "x"
+    },
+    "same": true
+  },
+  "nullSource": {
+    "out": {
+      "quality": "standard",
+      "url": "https://new.test/y",
+      "fetchedAt": 123456789,
+      "preview": false
+    },
+    "same": false
+  },
+  "inactive": {
+    "out": {
+      "url": "https://old.test/x",
+      "quality": "high",
+      "preview": true,
+      "fetchedAt": 1,
+      "extra": "x"
+    },
+    "same": true
+  },
+  "badType": {
+    "name": "Error",
+    "message": "omni.hooks.on: unknown hook \"bad\""
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "queries": [
+    {
+      "input": "",
+      "out": []
+    },
+    {
+      "input": "Song",
+      "out": [
+        {
+          "musicName": "Song"
+        },
+        {
+          "q": "Song"
+        }
+      ]
+    },
+    {
+      "input": "Song - Artist",
+      "out": [
+        {
+          "musicName": "Song",
+          "artistName": "Artist"
+        },
+        {
+          "musicName": "Song"
+        }
+      ]
+    },
+    {
+      "input": "Song (TV Size) - Artist",
+      "out": [
+        {
+          "musicName": "Song (TV Size)",
+          "artistName": "Artist"
+        },
+        {
+          "musicName": "Song",
+          "artistName": "Artist"
+        },
+        {
+          "musicName": "Song"
+        }
+      ]
+    },
+    {
+      "input": "Song - AC/DC",
+      "out": [
+        {
+          "musicName": "Song",
+          "artistName": "AC/DC"
+        },
+        {
+          "musicName": "Song"
+        }
+      ]
+    },
+    {
+      "input": "Song - A, B",
+      "out": [
+        {
+          "musicName": "Song",
+          "artistName": "A"
+        },
+        {
+          "musicName": "Song"
+        }
+      ]
+    },
+    {
+      "input": "Song - A feat. B",
+      "out": [
+        {
+          "musicName": "Song",
+          "artistName": "A"
+        },
+        {
+          "musicName": "Song"
+        }
+      ]
+    },
+    {
+      "input": "Song - Artist - Album",
+      "out": [
+        {
+          "musicName": "Song",
+          "artistName": "Artist"
+        },
+        {
+          "musicName": "Song"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "input": {
+        "musicNames": [
+          "One"
+        ],
+        "artistNames": [
+          "A"
+        ],
+        "albumNames": [
+          "Al"
+        ],
+        "ncmMusicIds": [
+          "123"
+        ],
+        "qqMusicIds": [
+          "qq1"
+        ]
+      },
+      "out": {
+        "id": 123,
+        "name": "One",
+        "artists": [
+          {
+            "id": 0,
+            "name": "A"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Al"
+        },
+        "durationMs": 0,
+        "amllDbPlatform": "ncm"
+      }
+    },
+    {
+      "input": {
+        "musicNames": [],
+        "artistNames": [],
+        "albumNames": [],
+        "qqMusicIds": [
+          "abc"
+        ]
+      },
+      "out": {
+        "id": "abc",
+        "name": "Unknown Song",
+        "artists": [],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 0,
+        "amllDbPlatform": "qq",
+        "qqMid": "abc"
+      }
+    },
+    {
+      "input": {
+        "musicNames": [
+          "No ids"
+        ],
+        "artistNames": [
+          "A"
+        ]
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "musicNames": [
+          "Big"
+        ],
+        "artistNames": [
+          "A"
+        ],
+        "ncmMusicIds": [
+          "9007199254740993"
+        ]
+      },
+      "out": {
+        "id": "9007199254740993",
+        "name": "Big",
+        "artists": [
+          {
+            "id": 0,
+            "name": "A"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": ""
+        },
+        "durationMs": 0,
+        "amllDbPlatform": "ncm"
+      }
+    }
+  ],
+  "dedupe": [
+    {
+      "id": 1,
+      "name": "First",
+      "artists": [
+        {
+          "id": 0,
+          "name": "A"
+        }
+      ],
+      "album": {
+        "id": 0,
+        "name": ""
+      },
+      "durationMs": 0,
+      "amllDbPlatform": "ncm"
+    },
+    {
+      "id": "q2",
+      "name": "New",
+      "artists": [
+        {
+          "id": 0,
+          "name": "A"
+        }
+      ],
+      "album": {
+        "id": 0,
+        "name": ""
+      },
+      "durationMs": 0,
+      "amllDbPlatform": "qq",
+      "qqMid": "q2"
+    }
+  ],
+  "seek": [
+    {
+      "lyric": 10,
+      "clock": {
+        "mediaTimeSec": 5,
+        "lyricTimeSec": 7,
+        "durationSec": 100
+      },
+      "out": 8
+    },
+    {
+      "lyric": 1,
+      "clock": {
+        "mediaTimeSec": 5,
+        "lyricTimeSec": 7,
+        "durationSec": 100
+      },
+      "out": 0
+    },
+    {
+      "lyric": 200,
+      "clock": {
+        "mediaTimeSec": 5,
+        "lyricTimeSec": 7,
+        "durationSec": 100
+      },
+      "out": null
+    },
+    {
+      "lyric": 98,
+      "clock": {
+        "mediaTimeSec": 5,
+        "lyricTimeSec": 7,
+        "durationSec": 100
+      },
+      "out": 96
+    },
+    {
+      "lyric": 200,
+      "clock": {
+        "mediaTimeSec": 5,
+        "lyricTimeSec": 7,
+        "durationSec": 0
+      },
+      "out": 198
+    },
+    {
+      "lyric": 200,
+      "clock": {
+        "mediaTimeSec": 5,
+        "lyricTimeSec": 7,
+        "durationSec": null
+      },
+      "out": 198
+    },
+    {
+      "lyric": 10,
+      "clock": {
+        "mediaTimeSec": null,
+        "lyricTimeSec": 7,
+        "durationSec": 100
+      },
+      "out": null
+    }
+  ],
+  "dedupeInput": [
+    {
+      "musicNames": [
+        "First"
+      ],
+      "artistNames": [
+        "A"
+      ],
+      "ncmMusicIds": [
+        "1",
+        "2"
+      ],
+      "qqMusicIds": [
+        "q1"
+      ]
+    },
+    {
+      "musicNames": [
+        "Dupe"
+      ],
+      "artistNames": [
+        "A"
+      ],
+      "ncmMusicIds": [
+        "2"
+      ]
+    },
+    {
+      "musicNames": [
+        "Qdupe"
+      ],
+      "artistNames": [
+        "A"
+      ],
+      "qqMusicIds": [
+        "q1"
+      ]
+    },
+    {
+      "musicNames": [
+        "New"
+      ],
+      "artistNames": [
+        "A"
+      ],
+      "qqMusicIds": [
+        "q2"
+      ]
+    }
+  ]
+}

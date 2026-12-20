@@ -1,0 +1,487 @@
+{
+  "baseline": {
+    "lyrics": {
+      "ready": [
+        "netease",
+        "amll",
+        "qq",
+        "kugou",
+        "amllx"
+      ],
+      "skipped": [],
+      "routes": {
+        "netease": "source",
+        "amll": "source",
+        "qq": "fallback",
+        "kugou": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "qq": "needs-account",
+        "kugou": "not-enabled"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [
+        "netease"
+      ],
+      "skipped": [
+        {
+          "sourceId": "qq",
+          "reason": "needs-account"
+        },
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {
+        "netease": "source"
+      },
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "fallback"
+    }
+  },
+  "qqUser": {
+    "lyrics": {
+      "ready": [
+        "netease",
+        "amll",
+        "qq",
+        "kugou",
+        "amllx"
+      ],
+      "skipped": [],
+      "routes": {
+        "netease": "source",
+        "amll": "source",
+        "qq": "source",
+        "kugou": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "kugou": "not-enabled"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [
+        "netease"
+      ],
+      "skipped": [
+        {
+          "sourceId": "qq",
+          "reason": "needs-account"
+        },
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {
+        "netease": "source"
+      },
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "source"
+    }
+  },
+  "qqAuthenticatedNoUser": {
+    "lyrics": {
+      "ready": [
+        "netease",
+        "amll",
+        "qq",
+        "kugou",
+        "amllx"
+      ],
+      "skipped": [],
+      "routes": {
+        "netease": "source",
+        "amll": "source",
+        "qq": "fallback",
+        "kugou": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "qq": "needs-account",
+        "kugou": "not-enabled"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [
+        "netease",
+        "qq"
+      ],
+      "skipped": [
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {
+        "netease": "source",
+        "qq": "source"
+      },
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "fallback"
+    }
+  },
+  "netPaused": {
+    "lyrics": {
+      "ready": [
+        "netease",
+        "amll",
+        "qq",
+        "kugou",
+        "amllx"
+      ],
+      "skipped": [],
+      "routes": {
+        "netease": "fallback",
+        "amll": "source",
+        "qq": "fallback",
+        "kugou": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "netease": "paused",
+        "qq": "needs-account",
+        "kugou": "not-enabled"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [
+        "netease"
+      ],
+      "skipped": [
+        {
+          "sourceId": "qq",
+          "reason": "needs-account"
+        },
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {
+        "netease": "source"
+      },
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "fallback"
+    }
+  },
+  "netFallbackPaused": {
+    "lyrics": {
+      "ready": [
+        "netease",
+        "amll",
+        "qq",
+        "kugou",
+        "amllx"
+      ],
+      "skipped": [],
+      "routes": {
+        "netease": "source",
+        "amll": "source",
+        "qq": "fallback",
+        "kugou": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "qq": "needs-account",
+        "kugou": "not-enabled"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [
+        "netease"
+      ],
+      "skipped": [
+        {
+          "sourceId": "qq",
+          "reason": "needs-account"
+        },
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {
+        "netease": "source"
+      },
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "fallback"
+    }
+  },
+  "kugouOff": {
+    "lyrics": {
+      "ready": [
+        "netease",
+        "amll",
+        "qq",
+        "amllx"
+      ],
+      "skipped": [
+        {
+          "sourceId": "kugou",
+          "reason": "fallback-off"
+        }
+      ],
+      "routes": {
+        "netease": "source",
+        "amll": "source",
+        "qq": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "qq": "needs-account"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [
+        "netease"
+      ],
+      "skipped": [
+        {
+          "sourceId": "qq",
+          "reason": "needs-account"
+        },
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {
+        "netease": "source"
+      },
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "fallback"
+    }
+  },
+  "netUnavailable": {
+    "lyrics": {
+      "ready": [
+        "netease",
+        "amll",
+        "qq",
+        "amllx"
+      ],
+      "skipped": [
+        {
+          "sourceId": "kugou",
+          "reason": "fallback-off"
+        }
+      ],
+      "routes": {
+        "netease": "source",
+        "amll": "source",
+        "qq": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "qq": "needs-account"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [],
+      "skipped": [
+        {
+          "sourceId": "netease",
+          "reason": "runtime-unavailable"
+        },
+        {
+          "sourceId": "qq",
+          "reason": "needs-account"
+        },
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {},
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "fallback"
+    }
+  },
+  "netDisabled": {
+    "lyrics": {
+      "ready": [
+        "amll",
+        "qq",
+        "amllx"
+      ],
+      "skipped": [
+        {
+          "sourceId": "netease",
+          "reason": "not-enabled"
+        },
+        {
+          "sourceId": "kugou",
+          "reason": "fallback-off"
+        }
+      ],
+      "routes": {
+        "amll": "source",
+        "qq": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "qq": "needs-account"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [],
+      "skipped": [
+        {
+          "sourceId": "netease",
+          "reason": "not-enabled"
+        },
+        {
+          "sourceId": "qq",
+          "reason": "needs-account"
+        },
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {},
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "fallback"
+    }
+  },
+  "qqMatching": {
+    "lyrics": {
+      "ready": [
+        "netease",
+        "amll",
+        "qq",
+        "amllx"
+      ],
+      "skipped": [
+        {
+          "sourceId": "kugou",
+          "reason": "fallback-off"
+        }
+      ],
+      "routes": {
+        "netease": "source",
+        "amll": "source",
+        "qq": "fallback",
+        "amllx": "source"
+      },
+      "standIns": {
+        "qq": "matching-only"
+      }
+    },
+    "meta": {
+      "ready": [],
+      "skipped": [],
+      "routes": {},
+      "standIns": {}
+    },
+    "search": {
+      "ready": [
+        "netease"
+      ],
+      "skipped": [
+        {
+          "sourceId": "qq",
+          "reason": "matching-only"
+        },
+        {
+          "sourceId": "match",
+          "reason": "matching-only"
+        }
+      ],
+      "routes": {
+        "netease": "source"
+      },
+      "standIns": {}
+    },
+    "one": {
+      "ready": true,
+      "skip": null,
+      "route": "fallback"
+    }
+  }
+}

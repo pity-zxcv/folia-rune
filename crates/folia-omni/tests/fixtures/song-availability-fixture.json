@@ -1,0 +1,96 @@
+{
+  "cases": {
+    "local": {
+      "availability": {
+        "state": "playable"
+      },
+      "unavailable": false,
+      "unavailableLabel": "fallback",
+      "sourceMissing": false,
+      "shownUnplayable": false,
+      "tag": ""
+    },
+    "missing": {
+      "availability": {
+        "state": "unknown"
+      },
+      "unavailable": false,
+      "unavailableLabel": "fallback",
+      "sourceMissing": true,
+      "shownUnplayable": true,
+      "tag": "Source not enabled"
+    },
+    "plain": {
+      "availability": {
+        "state": "unknown"
+      },
+      "unavailable": false,
+      "unavailableLabel": "fallback",
+      "sourceMissing": false,
+      "shownUnplayable": false,
+      "tag": ""
+    },
+    "gone": {
+      "availability": {
+        "state": "unavailable",
+        "label": "taken down"
+      },
+      "unavailable": true,
+      "unavailableLabel": "taken down",
+      "sourceMissing": false,
+      "shownUnplayable": true,
+      "tag": "taken down"
+    },
+    "unknowning": {
+      "availability": {
+        "state": "unknown"
+      },
+      "unavailable": false,
+      "unavailableLabel": "fallback",
+      "sourceMissing": false,
+      "shownUnplayable": false,
+      "tag": ""
+    },
+    "video": {
+      "availability": {
+        "state": "unknown"
+      },
+      "unavailable": false,
+      "unavailableLabel": "fallback",
+      "sourceMissing": false,
+      "shownUnplayable": false,
+      "tag": "video-label"
+    }
+  },
+  "states": {
+    "plain": {
+      "sourceMissing": true,
+      "shownUnplayable": true,
+      "tag": "Source not enabled"
+    },
+    "gone": {
+      "sourceMissing": true,
+      "shownUnplayable": true,
+      "tag": "Source not enabled"
+    }
+  },
+  "asyncResults": {
+    "localReplacement": null,
+    "missingReplacement": null,
+    "plainReplacement": null,
+    "replacement": {
+      "reason": "x",
+      "song": {
+        "id": "new"
+      }
+    },
+    "replacementError": "replacement failed",
+    "localAsk": null,
+    "plainAsk": null,
+    "played": {
+      "id": "played",
+      "providerId": "replacement"
+    },
+    "playedFailure": null
+  }
+}

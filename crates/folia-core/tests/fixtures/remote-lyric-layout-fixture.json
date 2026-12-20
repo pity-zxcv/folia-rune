@@ -1,0 +1,192 @@
+{
+  "serializedDefault": "1|original+auto|original+auto",
+  "serializedCustom": "2|translation+none|romanization+original",
+  "parsed": [
+    [
+      "1|original+auto|original+auto",
+      {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "auto",
+          "original",
+          "auto"
+        ]
+      }
+    ],
+    [
+      "2|original+translation|original+none",
+      {
+        "pairs": 2,
+        "rows": [
+          "original",
+          "translation",
+          "original",
+          "none"
+        ]
+      }
+    ],
+    [
+      "3|original+auto|original+auto",
+      null
+    ],
+    [
+      "1|original+auto",
+      null
+    ],
+    [
+      "1|original+auto|original+auto|x",
+      null
+    ],
+    [
+      "1|original|original+auto",
+      null
+    ],
+    [
+      "1|auto+auto|original+auto",
+      null
+    ],
+    [
+      "1|original+none|original+translation",
+      {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "none",
+          "original",
+          "translation"
+        ]
+      }
+    ],
+    [
+      null,
+      null
+    ],
+    [
+      3,
+      null
+    ]
+  ],
+  "read": [
+    [
+      null,
+      {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "auto",
+          "original",
+          "auto"
+        ]
+      }
+    ],
+    [
+      2,
+      {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "auto",
+          "original",
+          "auto"
+        ]
+      }
+    ],
+    [
+      {},
+      {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "auto",
+          "original",
+          "auto"
+        ]
+      }
+    ],
+    [
+      {
+        "pairs": 3,
+        "rows": []
+      },
+      {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "auto",
+          "original",
+          "auto"
+        ]
+      }
+    ],
+    [
+      {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "auto",
+          "original",
+          "auto"
+        ]
+      },
+      {
+        "pairs": 1,
+        "rows": [
+          "original",
+          "auto",
+          "original",
+          "auto"
+        ]
+      }
+    ],
+    [
+      {
+        "pairs": 2,
+        "rows": [
+          "translation",
+          "none",
+          "romanization",
+          "original"
+        ]
+      },
+      {
+        "pairs": 2,
+        "rows": [
+          "translation",
+          "none",
+          "romanization",
+          "original"
+        ]
+      }
+    ]
+  ],
+  "pairsSame": true,
+  "pairsChanged": {
+    "pairs": 1,
+    "rows": [
+      "translation",
+      "none",
+      "romanization",
+      "original"
+    ]
+  },
+  "rowSame": true,
+  "rowMain": {
+    "pairs": 2,
+    "rows": [
+      "original",
+      "none",
+      "romanization",
+      "original"
+    ]
+  },
+  "rowSub": {
+    "pairs": 2,
+    "rows": [
+      "translation",
+      "romanization",
+      "romanization",
+      "original"
+    ]
+  }
+}

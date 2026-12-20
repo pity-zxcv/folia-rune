@@ -1,0 +1,150 @@
+{
+  "initial": {
+    "selection": {
+      "mode": "FAMILIAR",
+      "scene": null
+    },
+    "providerSelections": {
+      "good": {
+        "mode": "SCENE_RCMD",
+        "scene": "SLEEP_HELP"
+      },
+      "long": {
+        "mode": "EXPLORE",
+        "scene": null
+      }
+    },
+    "providerGood": {
+      "mode": "SCENE_RCMD",
+      "scene": "SLEEP_HELP"
+    }
+  },
+  "writesAfterLoad": [],
+  "startNoCatalog": {
+    "mode": "DEFAULT",
+    "scene": null
+  },
+  "afterStartNoCatalog": {
+    "p": {
+      "id": "station-a",
+      "selection": {
+        "mode": "DEFAULT",
+        "scene": null
+      }
+    }
+  },
+  "runsAfterStart": 1,
+  "stationAfterCatalog": {
+    "id": "station-a",
+    "selection": {
+      "mode": "DEFAULT",
+      "scene": null
+    }
+  },
+  "catalogRead": true,
+  "setStation": {
+    "mode": "SCENE_RCMD",
+    "scene": "CUSTOM"
+  },
+  "stationAfterSet": {
+    "id": "station-a",
+    "selection": {
+      "mode": "SCENE_RCMD",
+      "scene": "CUSTOM"
+    }
+  },
+  "setStationMissing": {
+    "mode": "DEFAULT",
+    "scene": null
+  },
+  "endStationRunBefore": 1,
+  "afterEnd": {
+    "stations": {},
+    "run": 2
+  },
+  "capture": {
+    "p": "station-a"
+  },
+  "stationOptions": {
+    "mode": "FAMILIAR",
+    "submode": null,
+    "station": "station-a"
+  },
+  "resetBefore": {
+    "p": {
+      "id": "station-a",
+      "selection": {
+        "mode": "FAMILIAR",
+        "scene": null
+      }
+    }
+  },
+  "resetAfter": {
+    "p": {
+      "id": "station-a",
+      "selection": {
+        "mode": "DEFAULT",
+        "scene": null
+      }
+    }
+  },
+  "restored": {
+    "p": {
+      "id": "station-a",
+      "selection": {
+        "mode": "DEFAULT",
+        "scene": null
+      }
+    },
+    "": {
+      "id": "empty",
+      "selection": {
+        "mode": "DEFAULT",
+        "scene": null
+      }
+    }
+  },
+  "providerDefaultCatalogResult": {
+    "mode": "EXPLORE",
+    "scene": null
+  },
+  "legacyAfterDefaultCatalog": {
+    "mode": "EXPLORE",
+    "scene": null
+  },
+  "noCatalogResult": {
+    "mode": "DEFAULT",
+    "scene": null
+  },
+  "noCatalogState": null,
+  "providerCustomResult": {
+    "mode": "SCENE_RCMD",
+    "scene": "CUSTOM"
+  },
+  "providerCustomState": {
+    "mode": "SCENE_RCMD",
+    "scene": "CUSTOM"
+  },
+  "providerAfterCatalogReplacement": {
+    "mode": "DEFAULT",
+    "scene": null
+  },
+  "requestOptions": {
+    "mode": "DEFAULT",
+    "submode": null
+  },
+  "writes": [
+    [
+      "folia.personalFm.selection",
+      "{\"mode\":\"EXPLORE\",\"scene\":null}"
+    ],
+    [
+      "folia.personalFm.providerSelections",
+      "{\"good\":{\"mode\":\"SCENE_RCMD\",\"scene\":\"SLEEP_HELP\"},\"long\":{\"mode\":\"EXPLORE\",\"scene\":null},\"custom\":{\"mode\":\"SCENE_RCMD\",\"scene\":\"CUSTOM\"}}"
+    ],
+    [
+      "folia.personalFm.providerSelections",
+      "{\"good\":{\"mode\":\"SCENE_RCMD\",\"scene\":\"SLEEP_HELP\"},\"long\":{\"mode\":\"EXPLORE\",\"scene\":null},\"custom\":{\"mode\":\"DEFAULT\",\"scene\":null}}"
+    ]
+  ]
+}

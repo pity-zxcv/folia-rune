@@ -1,0 +1,104 @@
+{
+  "mode": "mod:m:viz",
+  "noMount": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "visualizers.register: mount must be a function"
+    }
+  },
+  "badPanel": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "visualizers.register: settingsPanel must be a mount function"
+    }
+  },
+  "panelNoSchema": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "visualizers.register: settingsPanel needs a settings schema (it decides keys, defaults and validation)"
+    }
+  },
+  "good": {
+    "value": {
+      "id": "m:viz"
+    },
+    "error": null
+  },
+  "stored": {
+    "def": {
+      "id": "viz",
+      "label": {
+        "zh-CN": "可视",
+        "en": "Viz"
+      },
+      "settings": [
+        {
+          "key": "x",
+          "type": "number",
+          "label": {}
+        }
+      ],
+      "order": 30,
+      "hostLayers": {
+        "background": false,
+        "subtitles": false
+      }
+    },
+    "mode": "mod:m:viz",
+    "settings": [
+      {
+        "key": "x",
+        "type": "number",
+        "label": {}
+      }
+    ],
+    "settingsAccess": {
+      "scope": "visualizer:m:viz",
+      "settings": [
+        {
+          "key": "x",
+          "type": "number",
+          "label": {}
+        }
+      ]
+    },
+    "hostBackground": false,
+    "hostSubtitles": false
+  },
+  "appended": [
+    {
+      "mode": "mod:m:viz",
+      "order": 30,
+      "labelKey": "ui.modVisualizer.mod.m.viz",
+      "labelFallback": "可视",
+      "previewSeed": "mod:m:viz",
+      "previewStartOffset": 0,
+      "background": false,
+      "hasSettingsPanel": true
+    }
+  ],
+  "defaults": {
+    "value": {
+      "id": "m:plain"
+    },
+    "error": null
+  },
+  "defaultAppended": [
+    {
+      "mode": "mod:m:plain",
+      "order": 500,
+      "labelKey": "ui.modVisualizer.mod.m.plain",
+      "labelFallback": "Plain",
+      "hasSettingsPanel": false
+    }
+  ],
+  "defaultStored": {
+    "mode": "mod:m:plain",
+    "hostBackground": true,
+    "hostSubtitles": true,
+    "settingsAccess": null
+  }
+}

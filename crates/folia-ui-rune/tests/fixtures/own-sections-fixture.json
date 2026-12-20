@@ -1,0 +1,147 @@
+{
+  "ids": [
+    "folia-recent-plays",
+    "folia-play-again"
+  ],
+  "sections": [
+    {
+      "id": "folia-recent-plays",
+      "title": "<home.exploreRecent>",
+      "items": [
+        {
+          "kind": "song",
+          "song": {
+            "source": {
+              "kind": "online",
+              "providerId": "netease"
+            },
+            "mediaId": "r1",
+            "id": "r1",
+            "name": "Song r1",
+            "artists": [],
+            "album": {}
+          }
+        },
+        {
+          "kind": "song",
+          "song": {
+            "source": {
+              "kind": "online",
+              "providerId": "netease"
+            },
+            "mediaId": "r2",
+            "id": "r2",
+            "name": "Song r2",
+            "artists": [],
+            "album": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "folia-play-again",
+      "title": "<home.exploreAgain>",
+      "items": [
+        {
+          "kind": "song",
+          "song": {
+            "source": {
+              "kind": "online",
+              "providerId": "netease"
+            },
+            "mediaId": "x1",
+            "id": "x1",
+            "name": "Song x1",
+            "artists": [],
+            "album": {}
+          }
+        },
+        {
+          "kind": "song",
+          "song": {
+            "source": {
+              "kind": "online",
+              "providerId": "netease"
+            },
+            "mediaId": "r1",
+            "id": "r1",
+            "name": "Song r1",
+            "artists": [],
+            "album": {}
+          }
+        }
+      ]
+    }
+  ],
+  "empty": [
+    {
+      "id": "folia-recent-plays",
+      "title": "<home.exploreRecent>",
+      "items": [
+        {
+          "kind": "song",
+          "song": {
+            "source": {
+              "kind": "online",
+              "providerId": "netease"
+            },
+            "mediaId": "r1",
+            "id": "r1",
+            "name": "Song r1",
+            "artists": [],
+            "album": {}
+          }
+        },
+        {
+          "kind": "song",
+          "song": {
+            "source": {
+              "kind": "online",
+              "providerId": "netease"
+            },
+            "mediaId": "r2",
+            "id": "r2",
+            "name": "Song r2",
+            "artists": [],
+            "album": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "folia-play-again",
+      "title": "<home.exploreAgain>",
+      "items": [
+        {
+          "kind": "song",
+          "song": {
+            "source": {
+              "kind": "online",
+              "providerId": "netease"
+            },
+            "mediaId": "x1",
+            "id": "x1",
+            "name": "Song x1",
+            "artists": [],
+            "album": {}
+          }
+        },
+        {
+          "kind": "song",
+          "song": {
+            "source": {
+              "kind": "online",
+              "providerId": "netease"
+            },
+            "mediaId": "r1",
+            "id": "r1",
+            "name": "Song r1",
+            "artists": [],
+            "album": {}
+          }
+        }
+      ]
+    }
+  ],
+  "afterEmpty": []
+}

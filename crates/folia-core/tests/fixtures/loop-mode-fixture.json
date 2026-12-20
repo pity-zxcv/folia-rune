@@ -1,0 +1,36 @@
+{
+  "false": [
+    {
+      "mode": "off",
+      "shown": "off",
+      "next": "all"
+    },
+    {
+      "mode": "all",
+      "shown": "all",
+      "next": "one"
+    },
+    {
+      "mode": "one",
+      "shown": "one",
+      "next": "off"
+    }
+  ],
+  "true": [
+    {
+      "mode": "off",
+      "shown": "off",
+      "next": "one"
+    },
+    {
+      "mode": "all",
+      "shown": "off",
+      "next": "one"
+    },
+    {
+      "mode": "one",
+      "shown": "one",
+      "next": "off"
+    }
+  ]
+}

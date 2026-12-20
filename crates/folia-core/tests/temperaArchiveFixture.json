@@ -1,0 +1,179 @@
+{
+  "entryPathCases": [
+    {
+      "id": "img-1",
+      "name": "art.png",
+      "mime": "image/png",
+      "path": "images/img-1.png",
+      "error": null
+    },
+    {
+      "id": "img-2",
+      "name": "photo.JPG",
+      "mime": "image/jpeg",
+      "path": "images/img-2.jpg",
+      "error": null
+    },
+    {
+      "id": "img-3",
+      "name": "pic.webp",
+      "mime": "",
+      "path": "images/img-3.webp",
+      "error": null
+    },
+    {
+      "id": "img-4",
+      "name": "anim.gif",
+      "mime": "image/gif",
+      "path": "images/img-4.gif",
+      "error": null
+    },
+    {
+      "id": "img-5",
+      "name": "vec.svg",
+      "mime": "image/svg+xml",
+      "path": "images/img-5.svg",
+      "error": null
+    },
+    {
+      "id": "img-6",
+      "name": "unknown.bmp",
+      "mime": "image/bmp",
+      "path": null,
+      "error": "Unsupported Tempera image type: image/bmp"
+    },
+    {
+      "id": "img-7",
+      "name": "noext",
+      "mime": "",
+      "path": null,
+      "error": "Unsupported Tempera image type: noext"
+    }
+  ],
+  "filesHex": {
+    "images/p1.png": "89504e470d0a1a0a00",
+    "images/bare-jpg": "ffd8ffe000",
+    "images/bare-gif": "4749463839610100",
+    "images/bare-webp": "524946461000000057454250",
+    "images/bare-svg": "efbbbf3c3f786d6c2076657273696f6e3d22312e30223f3e0a20203c5356472076696577426f783d22302030203130203130223e3c2f5356473e",
+    "images/bare-junk": "01020304"
+  },
+  "manifest": [
+    {
+      "id": "p1",
+      "name": "Art 1",
+      "align": "left",
+      "verticalAlign": "top",
+      "scale": 5,
+      "opacity": -0.5
+    },
+    {
+      "id": "bare-jpg",
+      "name": "  ",
+      "align": "bogus",
+      "verticalAlign": "bogus",
+      "scale": 0.01,
+      "opacity": 2
+    },
+    {
+      "id": "bare-gif",
+      "name": "g",
+      "align": "right",
+      "verticalAlign": "center",
+      "scale": 1,
+      "opacity": 0.5
+    },
+    {
+      "id": "bare-webp",
+      "name": "w",
+      "align": "center",
+      "verticalAlign": "free",
+      "scale": "bad",
+      "opacity": null
+    },
+    {
+      "id": "bare-svg",
+      "name": "s"
+    },
+    {
+      "id": "bare-junk",
+      "name": "noext"
+    },
+    {
+      "id": "../bad",
+      "name": "traversal"
+    },
+    {
+      "id": "   ",
+      "name": "empty"
+    },
+    {
+      "id": "missing-file",
+      "name": "gone.png"
+    },
+    null
+  ],
+  "collected": [
+    {
+      "image": {
+        "id": "p1",
+        "name": "Art 1",
+        "align": "left",
+        "verticalAlign": "top",
+        "scale": 2,
+        "opacity": 0
+      },
+      "mimeType": "image/png",
+      "bytesHex": "89504e470d0a1a0a00"
+    },
+    {
+      "image": {
+        "id": "bare-jpg",
+        "name": "image",
+        "align": "free",
+        "verticalAlign": "bottom",
+        "scale": 0.05,
+        "opacity": 1
+      },
+      "mimeType": "image/jpeg",
+      "bytesHex": "ffd8ffe000"
+    },
+    {
+      "image": {
+        "id": "bare-gif",
+        "name": "g",
+        "align": "right",
+        "verticalAlign": "center",
+        "scale": 1,
+        "opacity": 0.5
+      },
+      "mimeType": "image/gif",
+      "bytesHex": "4749463839610100"
+    },
+    {
+      "image": {
+        "id": "bare-webp",
+        "name": "w",
+        "align": "center",
+        "verticalAlign": "free",
+        "scale": 0.7,
+        "opacity": 1
+      },
+      "mimeType": "image/webp",
+      "bytesHex": "524946461000000057454250"
+    },
+    {
+      "image": {
+        "id": "bare-svg",
+        "name": "s",
+        "align": "free",
+        "verticalAlign": "bottom",
+        "scale": 0.7,
+        "opacity": 1
+      },
+      "mimeType": "image/svg+xml",
+      "bytesHex": "efbbbf3c3f786d6c2076657273696f6e3d22312e30223f3e0a20203c5356472076696577426f783d22302030203130203130223e3c2f5356473e"
+    }
+  ],
+  "sampleZipBase64": "UEsDBBQAAAAIADF4jl35cvHURQAAAEsAAAAJAAAAbWV0YS5qc29uq+ZSUFDKzsxLUbJSUErLz8lM1C1JzS1ILUrULcjPz1HSAckXJ2ek5iaGpRYVZ+bnARUagkUzcxPTU53zS/NKgEJGXLUAUEsDBBQAAAAIADF4jl2+534mpQAAAOQBAAAJAAAAcG9vbC5qc29utc4xC8IwEIbhvb8iZNbSuihuHR0Ed3G41muNJE1IDqFI/7uJUitt6GaGDM8Hx/tMGOMSOrQHBQ06vmdnT4yFITwurt64yflqkBYUBisssR8GKZo2uMSaRn6gJVGBLIaZtBlX55dwLE83X9MGKkGd1yzdvbH/bJOmEiyu76aZl51umnSkrLaIC2WlJtJqHpel20hcvpCmhHOijZQdp8Nf2/x/SfoXUEsDBBQAAAAIADF4jl11j8MDCwAAAAkAAAANAAAAaW1hZ2VzL3AxLnBuZ+sM8HPn5ZLiYgAAUEsDBBQAAAAIADF4jl3mZkAPBwAAAAUAAAAPAAAAaW1hZ2VzL2JhcmUtanBn+3/j/wMGAFBLAQIUABQAAAAIADF4jl35cvHURQAAAEsAAAAJAAAAAAAAAAAAAAAAAAAAAABtZXRhLmpzb25QSwECFAAUAAAACAAxeI5dvud+JqUAAADkAQAACQAAAAAAAAAAAAAAAABsAAAAcG9vbC5qc29uUEsBAhQAFAAAAAgAMXiOXXWPwwMLAAAACQAAAA0AAAAAAAAAAAAAAAAAOAEAAGltYWdlcy9wMS5wbmdQSwECFAAUAAAACAAxeI5d5mZADwcAAAAFAAAADwAAAAAAAAAAAAAAAABuAQAAaW1hZ2VzL2JhcmUtanBnUEsFBgAAAAAEAAQA5gAAAKIBAAAAAA=="
+}

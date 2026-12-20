@@ -1,0 +1,122 @@
+{
+  "byteSizes": [
+    {
+      "input": "NaN",
+      "output": "—"
+    },
+    {
+      "input": null,
+      "output": "—"
+    },
+    {
+      "input": -1,
+      "output": "—"
+    },
+    {
+      "input": 0,
+      "output": "0 B"
+    },
+    {
+      "input": 1,
+      "output": "1 B"
+    },
+    {
+      "input": 512,
+      "output": "512 B"
+    },
+    {
+      "input": 1023,
+      "output": "1023 B"
+    },
+    {
+      "input": 1023.995,
+      "output": "1 KB"
+    },
+    {
+      "input": 1024,
+      "output": "1 KB"
+    },
+    {
+      "input": 1536,
+      "output": "1.5 KB"
+    },
+    {
+      "input": 1048575.995,
+      "output": "1 MB"
+    },
+    {
+      "input": 1048576,
+      "output": "1 MB"
+    },
+    {
+      "input": 1283456,
+      "output": "1.22 MB"
+    },
+    {
+      "input": 1073741824,
+      "output": "1 GB"
+    },
+    {
+      "input": 1099511627776,
+      "output": "1 TB"
+    }
+  ],
+  "endpoints": [
+    {
+      "input": null,
+      "output": "https://api.openai.com"
+    },
+    {
+      "input": null,
+      "output": "https://api.openai.com"
+    },
+    {
+      "input": "",
+      "output": "https://api.openai.com"
+    },
+    {
+      "input": "   ",
+      "output": "https://api.openai.com"
+    },
+    {
+      "input": "https://api.openai.com/v1",
+      "output": "https://api.openai.com"
+    },
+    {
+      "input": " https://api.openai.com/v1 ",
+      "output": "https://api.openai.com"
+    },
+    {
+      "input": "http://localhost:11434/v1",
+      "output": "http://localhost:11434"
+    },
+    {
+      "input": "https://example.test/a/b?x=1#z",
+      "output": "https://example.test"
+    },
+    {
+      "input": "not a url",
+      "output": "not a url"
+    },
+    {
+      "input": "not a url///",
+      "output": "not a url"
+    },
+    {
+      "input": "C:\\proxy\\api",
+      "output": "c://"
+    }
+  ],
+  "shuffled": [
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "shuffledEmpty": [],
+  "shuffledOne": [
+    "a"
+  ]
+}

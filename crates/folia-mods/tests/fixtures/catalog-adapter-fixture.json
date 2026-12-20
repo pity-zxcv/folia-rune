@@ -1,0 +1,95 @@
+{
+  "feed": {
+    "sections": [
+      {
+        "id": "sec",
+        "title": "now:Section",
+        "items": [
+          {
+            "kind": "song",
+            "song": {
+              "id": "s",
+              "name": "Song",
+              "artists": [],
+              "album": {
+                "id": "",
+                "name": ""
+              },
+              "durationMs": 0,
+              "sourceRef": {
+                "kind": "online",
+                "providerId": "host",
+                "mediaId": "s"
+              }
+            },
+            "wideCoverUrl": "wide",
+            "subtitle": "sub"
+          },
+          {
+            "kind": "collection",
+            "collection": {
+              "providerId": "host",
+              "id": "c",
+              "name": "Collection",
+              "type": "playlist"
+            },
+            "isMix": true,
+            "wideCoverUrl": "w2"
+          }
+        ],
+        "moreCursor": "more",
+        "changesWithRead": true
+      },
+      {
+        "id": "7",
+        "title": "now:",
+        "items": []
+      }
+    ],
+    "nextCursor": "next",
+    "refreshReadsAnew": true
+  },
+  "section": {
+    "items": [
+      {
+        "kind": "song",
+        "song": {
+          "id": "s",
+          "name": "Song",
+          "artists": [],
+          "album": {
+            "id": "",
+            "name": ""
+          },
+          "durationMs": 0,
+          "sourceRef": {
+            "kind": "online",
+            "providerId": "host",
+            "mediaId": "s"
+          }
+        }
+      }
+    ],
+    "moreCursor": "m2"
+  },
+  "shown": {
+    "a": {
+      "id": "s",
+      "name": "Song",
+      "artists": [],
+      "album": {
+        "id": "",
+        "name": ""
+      },
+      "durationMs": 0,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "host",
+        "mediaId": "s"
+      }
+    },
+    "gone": null,
+    "bad": null,
+    "none": null
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "input": {
+      "enableNowPlayingStage": false,
+      "enablePlayerCapStage": false,
+      "playerCapHost": "",
+      "playerCapPlayer": "",
+      "playerCapTimeBasis": "play_time",
+      "playerCapSticky": true
+    },
+    "output": null
+  },
+  {
+    "input": {
+      "enableNowPlayingStage": true,
+      "enablePlayerCapStage": false,
+      "playerCapHost": "",
+      "playerCapPlayer": "",
+      "playerCapTimeBasis": "play_time",
+      "playerCapSticky": true
+    },
+    "output": {
+      "source": "now-playing",
+      "host": "",
+      "extra": {}
+    }
+  },
+  {
+    "input": {
+      "enableNowPlayingStage": true,
+      "enablePlayerCapStage": true,
+      "playerCapHost": "localhost:8765",
+      "playerCapPlayer": "",
+      "playerCapTimeBasis": "play_time",
+      "playerCapSticky": true
+    },
+    "output": {
+      "source": "playercap",
+      "host": "",
+      "extra": {}
+    }
+  },
+  {
+    "input": {
+      "enableNowPlayingStage": false,
+      "enablePlayerCapStage": true,
+      "playerCapHost": "example.test:9999",
+      "playerCapPlayer": "vlc",
+      "playerCapTimeBasis": "timestamp",
+      "playerCapSticky": false
+    },
+    "output": {
+      "source": "playercap",
+      "host": "example.test:9999",
+      "extra": {
+        "nxpcPlayer": "vlc",
+        "nxpcBasis": "timestamp",
+        "nxpcSticky": "0"
+      }
+    }
+  }
+]

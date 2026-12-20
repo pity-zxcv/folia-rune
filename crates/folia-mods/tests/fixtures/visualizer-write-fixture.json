@@ -1,0 +1,129 @@
+{
+  "rows": [
+    {
+      "label": "modeChanges:sameNoRandom",
+      "out": false
+    },
+    {
+      "label": "modeChanges:different",
+      "out": true
+    },
+    {
+      "label": "modeChanges:sameRandom",
+      "out": true
+    },
+    {
+      "label": "setMode:sameNoRandom",
+      "out": false,
+      "state": {
+        "mode": "sonnet",
+        "random": false,
+        "background": "latent",
+        "quality": {
+          "scale": 1,
+          "antialias": "auto"
+        }
+      }
+    },
+    {
+      "label": "setMode:sameRandom",
+      "out": true,
+      "state": {
+        "mode": "sonnet",
+        "random": false,
+        "background": "latent",
+        "quality": {
+          "scale": 1,
+          "antialias": "auto"
+        }
+      }
+    },
+    {
+      "label": "setMode:different",
+      "out": true,
+      "state": {
+        "mode": "tempera",
+        "random": false,
+        "background": "latent",
+        "quality": {
+          "scale": 1,
+          "antialias": "auto"
+        }
+      }
+    },
+    {
+      "label": "background:unknown",
+      "out": false
+    },
+    {
+      "label": "background:same",
+      "out": false
+    },
+    {
+      "label": "background:different",
+      "out": true,
+      "state": {
+        "mode": "tempera",
+        "random": false,
+        "background": "sora",
+        "quality": {
+          "scale": 1,
+          "antialias": "auto"
+        }
+      }
+    },
+    {
+      "label": "tuning:empty",
+      "out": false
+    },
+    {
+      "label": "tuning:unknownMode",
+      "out": false
+    },
+    {
+      "label": "tuning:write",
+      "out": true,
+      "tuning": {
+        "cameraIntensity": 1,
+        "typographyMotion": 1,
+        "mgDensity": 0.7,
+        "showOnlyText": false,
+        "showGuide": true,
+        "showBackgroundMg": true,
+        "showFixedGeo": true,
+        "showGiantDecorativeText": true,
+        "showBackgroundDecor": true,
+        "enableTransitions": true,
+        "outerFrameMode": "full",
+        "postProcessEnabled": false,
+        "postProcessGrain": 0.2,
+        "postProcessContrast": 0,
+        "postProcessRgbShift": 0,
+        "postProcessHalftone": 0,
+        "postProcessVignette": 0.85,
+        "postProcessLensDistortion": 0.3,
+        "postProcessLensDispersion": 0.6
+      }
+    },
+    {
+      "label": "tuning:same",
+      "out": false
+    },
+    {
+      "label": "beat:empty",
+      "out": false
+    },
+    {
+      "label": "quality:write",
+      "out": true,
+      "quality": {
+        "scale": 1,
+        "antialias": "off"
+      }
+    },
+    {
+      "label": "quality:same",
+      "out": false
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "rows": [
+    {
+      "label": "stage",
+      "result": {
+        "status": "refused",
+        "reason": "stage",
+        "version": "<v1>",
+        "index": null,
+        "retryAfterMs": null
+      },
+      "after": {
+        "kind": "stage",
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "transition",
+      "result": {
+        "status": "refused",
+        "reason": "transition",
+        "version": "<v2>",
+        "index": null,
+        "retryAfterMs": null
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "staleVersion",
+      "result": {
+        "status": "refused",
+        "reason": "stale-version",
+        "version": "<v3>",
+        "index": null,
+        "retryAfterMs": null
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "staleRef",
+      "result": {
+        "status": "refused",
+        "reason": "stale-ref",
+        "version": "<v4>",
+        "index": 0,
+        "retryAfterMs": null
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "notQueueable",
+      "result": {
+        "status": "refused",
+        "reason": "not-queueable",
+        "version": "<v5>",
+        "index": 0,
+        "retryAfterMs": null
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "sameQueue",
+      "result": {
+        "status": "replaced",
+        "version": "<v6>",
+        "length": 2,
+        "currentIndex": 0
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "success",
+      "result": {
+        "status": "replaced",
+        "version": "<v8>",
+        "length": 2,
+        "currentIndex": 1
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "c",
+          "a"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "rateLimited",
+      "result": {
+        "status": "refused",
+        "reason": "rate-limited",
+        "version": "<v8>",
+        "index": null,
+        "retryAfterMs": 990
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "c",
+          "a"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "afterInterval",
+      "result": {
+        "status": "replaced",
+        "version": "<v9>",
+        "length": 1,
+        "currentIndex": -1
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "c"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "fmSuccess",
+      "result": {
+        "status": "replaced",
+        "version": "<v11>",
+        "length": 1,
+        "currentIndex": -1
+      },
+      "after": {
+        "kind": "queue",
+        "queue": [
+          "c"
+        ],
+        "fm": false
+      }
+    }
+  ]
+}

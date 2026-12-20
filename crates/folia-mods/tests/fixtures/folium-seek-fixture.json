@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "label": "jump",
+      "events": [
+        {
+          "position": 60
+        }
+      ]
+    },
+    {
+      "label": "resume",
+      "events": []
+    },
+    {
+      "label": "trackResetTimeFirst",
+      "events": []
+    },
+    {
+      "label": "trackResetSongFirst",
+      "events": []
+    },
+    {
+      "label": "seekCancelsBlend",
+      "events": [
+        {
+          "position": 120
+        }
+      ]
+    },
+    {
+      "label": "blendEdges",
+      "events": []
+    },
+    {
+      "label": "afterBlendRealSeek",
+      "events": [
+        {
+          "position": 100
+        }
+      ]
+    }
+  ]
+}

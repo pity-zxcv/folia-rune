@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:itunes="http://music.apple.com/lyric-ttml-internal" itunes:timing="Word">
+  <head>
+    <metadata>
+      <ttm:agent type="person" xml:id="v1"/>
+    </metadata>
+  </head>
+  <body>
+    <div itunes:song-part="Verse">
+      <p begin="00:01.000" end="00:04.000" ttm:agent="v1" itunes:key="L1"><span begin="00:01.000" end="00:01.400">un</span><span begin="00:01.400" end="00:01.800">be</span><span begin="00:01.800" end="00:02.200">liev</span><span begin="00:02.200" end="00:02.600">able </span><span begin="00:02.600" end="00:03.000">day</span><span begin="00:03.000" end="00:03.500" ttm:role="x-bg"><span begin="00:03.000" end="00:03.200">(oh </span><span begin="00:03.200" end="00:03.500">yeah)</span></span></p>
+      <p begin="00:05.000" end="00:08.000" ttm:agent="v1" itunes:key="L2"><span begin="00:05.000" end="00:05.500">第二 </span><span begin="00:05.500" end="00:06.000">行</span><span begin="00:06.000" end="00:06.500" ttm:role="x-translation" xml:lang="en">second line</span><span begin="00:06.500" end="00:07.000" ttm:role="x-roman">dì èr háng</span></p>
+    </div>
+  </body>
+</tt>

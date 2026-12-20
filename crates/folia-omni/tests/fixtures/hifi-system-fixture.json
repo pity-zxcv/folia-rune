@@ -1,0 +1,1064 @@
+{
+  "cases": [
+    {
+      "label": "pass",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC Name",
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              0.5,
+              0.5
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "result": {
+        "stage": {
+          "id": "system",
+          "conversions": [],
+          "format": {
+            "sampleRate": 44100,
+            "bitDepth": 32,
+            "sampleFormat": "S32LE",
+            "channels": 2,
+            "dsdRate": null
+          },
+          "detail": "DAC Name"
+        },
+        "report": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "filters",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "deviceVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "channels",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": "DAC Name",
+          "deviceRate": 44100,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        },
+        "ratePasses": true
+      }
+    },
+    {
+      "label": "resample",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC Name",
+          "format": {
+            "rate": 48000,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              0.5,
+              0.5
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "result": {
+        "stage": {
+          "id": "system",
+          "conversions": [
+            "resample"
+          ],
+          "format": {
+            "sampleRate": 48000,
+            "bitDepth": 32,
+            "sampleFormat": "S32LE",
+            "channels": 2,
+            "dsdRate": null
+          },
+          "detail": "DAC Name"
+        },
+        "report": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": "44100 → 48000"
+            },
+            {
+              "id": "filters",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "deviceVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "channels",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": "DAC Name",
+          "deviceRate": 48000,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        },
+        "ratePasses": false
+      }
+    },
+    {
+      "label": "channels",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC Name",
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 8
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              0.5,
+              0.5
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "result": {
+        "stage": {
+          "id": "system",
+          "conversions": [
+            "channels"
+          ],
+          "format": {
+            "sampleRate": 44100,
+            "bitDepth": 32,
+            "sampleFormat": "S32LE",
+            "channels": 8,
+            "dsdRate": null
+          },
+          "detail": "DAC Name"
+        },
+        "report": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "filters",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "deviceVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "channels",
+              "ok": false,
+              "detail": "2 → 8"
+            }
+          ],
+          "deviceName": "DAC Name",
+          "deviceRate": 44100,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        },
+        "ratePasses": true
+      }
+    },
+    {
+      "label": "filter",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [
+          {
+            "name": "easy",
+            "description": "Easy Effects"
+          }
+        ],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC Name",
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              0.5,
+              0.5
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "result": {
+        "stage": {
+          "id": "system",
+          "conversions": [
+            "filter"
+          ],
+          "format": {
+            "sampleRate": 44100,
+            "bitDepth": 32,
+            "sampleFormat": "S32LE",
+            "channels": 2,
+            "dsdRate": null
+          },
+          "detail": "DAC Name"
+        },
+        "report": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "filters",
+              "ok": false,
+              "detail": "Easy Effects"
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "deviceVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "channels",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": "DAC Name",
+          "deviceRate": 44100,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        },
+        "ratePasses": true
+      }
+    },
+    {
+      "label": "streamVolume",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              0.5
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC Name",
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              0.5,
+              0.5
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "result": {
+        "stage": {
+          "id": "system",
+          "conversions": [
+            "volume"
+          ],
+          "format": {
+            "sampleRate": 44100,
+            "bitDepth": 32,
+            "sampleFormat": "S32LE",
+            "channels": 2,
+            "dsdRate": null
+          },
+          "detail": "DAC Name"
+        },
+        "report": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "filters",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "streamVolume",
+              "ok": false,
+              "detail": "100% / 50%"
+            },
+            {
+              "id": "deviceVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "channels",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": "DAC Name",
+          "deviceRate": 44100,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        },
+        "ratePasses": true
+      }
+    },
+    {
+      "label": "deviceVolume",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC Name",
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              0.5,
+              0.5
+            ],
+            "softVolumes": [
+              0.5,
+              0.5
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "result": {
+        "stage": {
+          "id": "system",
+          "conversions": [
+            "volume"
+          ],
+          "format": {
+            "sampleRate": 44100,
+            "bitDepth": 32,
+            "sampleFormat": "S32LE",
+            "channels": 2,
+            "dsdRate": null
+          },
+          "detail": "DAC Name"
+        },
+        "report": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "filters",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "deviceVolume",
+              "ok": false,
+              "detail": "50%"
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "channels",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": "DAC Name",
+          "deviceRate": 44100,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        },
+        "ratePasses": true
+      }
+    },
+    {
+      "label": "otherStreams",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [
+          {
+            "name": "other",
+            "own": false
+          },
+          {
+            "name": "folia",
+            "own": true
+          }
+        ],
+        "device": {
+          "name": "dac",
+          "description": "DAC Name",
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              0.5,
+              0.5
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "result": {
+        "stage": {
+          "id": "system",
+          "conversions": [],
+          "format": {
+            "sampleRate": 44100,
+            "bitDepth": 32,
+            "sampleFormat": "S32LE",
+            "channels": 2,
+            "dsdRate": null
+          },
+          "detail": "DAC Name"
+        },
+        "report": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "filters",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "streamVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "deviceVolume",
+              "ok": true,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": false,
+              "detail": "other, folia (Folia)"
+            },
+            {
+              "id": "channels",
+              "ok": true,
+              "detail": null
+            }
+          ],
+          "deviceName": "DAC Name",
+          "deviceRate": 44100,
+          "deviceFormat": "S32LE",
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        },
+        "ratePasses": true
+      }
+    },
+    {
+      "label": "stale",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 48000,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": {
+          "name": "dac",
+          "description": "DAC Name",
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": null,
+            "channelVolumes": [
+              0.5,
+              0.5
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        }
+      },
+      "result": null
+    },
+    {
+      "label": "noDeviceNoFilters",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              1,
+              1
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [],
+        "otherStreams": [],
+        "device": null
+      },
+      "result": null
+    },
+    {
+      "label": "unknownDevice",
+      "out": {
+        "samplerate": 44100,
+        "format": "s32",
+        "channelCount": 2
+      },
+      "probe": {
+        "backend": "pipewire",
+        "at": 1,
+        "stream": {
+          "format": {
+            "rate": 44100,
+            "format": "S32LE",
+            "channels": 2
+          },
+          "volume": {
+            "volume": 1,
+            "channelVolumes": [
+              1,
+              1
+            ],
+            "softVolumes": [
+              0.5,
+              0.5
+            ],
+            "mute": false,
+            "softMute": false
+          }
+        },
+        "graph": {
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": 0
+        },
+        "filters": [
+          {
+            "name": "ee",
+            "description": "Easy Effects"
+          }
+        ],
+        "otherStreams": [],
+        "device": null
+      },
+      "result": {
+        "stage": {
+          "id": "system",
+          "conversions": [
+            "filter",
+            "volume"
+          ],
+          "format": null,
+          "detail": "Easy Effects"
+        },
+        "report": {
+          "backend": "pipewire",
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": "unknown"
+            },
+            {
+              "id": "filters",
+              "ok": false,
+              "detail": "Easy Effects"
+            },
+            {
+              "id": "streamVolume",
+              "ok": false,
+              "detail": "50%"
+            }
+          ],
+          "deviceName": null,
+          "deviceRate": null,
+          "deviceFormat": null,
+          "allowedRates": [
+            44100
+          ],
+          "forceRate": null
+        },
+        "ratePasses": false
+      }
+    }
+  ],
+  "constants": {
+    "SYSTEM_DEVICE_UNKNOWN": "unknown",
+    "OWN_STREAM_MARK": " (Folia)"
+  },
+  "meta": {
+    "isUnknown": true,
+    "isUnknownNull": false,
+    "listsOwn": [
+      true,
+      false,
+      false
+    ]
+  }
+}

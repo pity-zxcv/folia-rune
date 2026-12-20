@@ -1,0 +1,188 @@
+{
+  "ranges": [
+    "week",
+    "all"
+  ],
+  "collections": {
+    "weekCover": {
+      "providerId": "netease",
+      "id": "listening-rank-week-u-1",
+      "type": "listening_rank",
+      "listeningRank": "week",
+      "name": "Listening ranking · Last week",
+      "description": "Songs ranked by this account's listening on the platform",
+      "coverUrl": "cover://1",
+      "trackCount": 2,
+      "isOwned": false,
+      "creator": {
+        "id": "u-1",
+        "name": "User One",
+        "avatarUrl": "avatar://u1"
+      }
+    },
+    "allFallbackAvatar": {
+      "providerId": "qq",
+      "id": "listening-rank-all-u-1",
+      "type": "listening_rank",
+      "listeningRank": "all",
+      "name": "Listening ranking · All time",
+      "description": "Songs ranked by this account's listening on the platform",
+      "coverUrl": "avatar://u1",
+      "trackCount": 1,
+      "isOwned": false,
+      "creator": {
+        "id": "u-1",
+        "name": "User One",
+        "avatarUrl": "avatar://u1"
+      }
+    },
+    "emptyCoverFallsBack": {
+      "providerId": "qq",
+      "id": "listening-rank-all-u-1",
+      "type": "listening_rank",
+      "listeningRank": "all",
+      "name": "Listening ranking · All time",
+      "description": "Songs ranked by this account's listening on the platform",
+      "coverUrl": "avatar://u1",
+      "trackCount": 1,
+      "isOwned": false,
+      "creator": {
+        "id": "u-1",
+        "name": "User One",
+        "avatarUrl": "avatar://u1"
+      }
+    },
+    "noCoverNoAvatar": {
+      "providerId": "netease",
+      "id": "listening-rank-week-42",
+      "type": "listening_rank",
+      "listeningRank": "week",
+      "name": "Listening ranking · Last week",
+      "description": "Songs ranked by this account's listening on the platform",
+      "trackCount": 1,
+      "isOwned": false,
+      "creator": {
+        "id": 42,
+        "name": "No Avatar"
+      }
+    },
+    "emptySongs": {
+      "providerId": "netease",
+      "id": "listening-rank-week-u-1",
+      "type": "listening_rank",
+      "listeningRank": "week",
+      "name": "Listening ranking · Last week",
+      "description": "Songs ranked by this account's listening on the platform",
+      "coverUrl": "avatar://u1",
+      "trackCount": 0,
+      "isOwned": false,
+      "creator": {
+        "id": "u-1",
+        "name": "User One",
+        "avatarUrl": "avatar://u1"
+      }
+    }
+  },
+  "listenCounts": [
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 5
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 7
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 4
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 4
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 0
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 4
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 4
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 4
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 1
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 4
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 4
+    },
+    {
+      "id": 9,
+      "name": "Song",
+      "listenCount": 9
+    }
+  ],
+  "pages": [
+    {
+      "items": [
+        1,
+        2
+      ],
+      "total": 5,
+      "hasMore": true,
+      "nextOffset": 2
+    },
+    {
+      "items": [
+        3,
+        4
+      ],
+      "total": 5,
+      "hasMore": true,
+      "nextOffset": 4
+    },
+    {
+      "items": [
+        5
+      ],
+      "total": 5,
+      "hasMore": false,
+      "nextOffset": 5
+    },
+    {
+      "items": [],
+      "total": 5,
+      "hasMore": true,
+      "nextOffset": 0
+    },
+    {
+      "items": [],
+      "total": 0,
+      "hasMore": false,
+      "nextOffset": 0
+    }
+  ]
+}

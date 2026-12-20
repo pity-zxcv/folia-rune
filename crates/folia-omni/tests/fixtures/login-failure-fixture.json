@@ -1,0 +1,326 @@
+{
+  "factCases": {
+    "plain": {
+      "step": "check",
+      "inBrowser": false,
+      "scanned": false
+    },
+    "timeout": {
+      "step": "check",
+      "inBrowser": false,
+      "scanned": false,
+      "case": "no-answer"
+    },
+    "explicitValid": {
+      "step": "check",
+      "inBrowser": false,
+      "scanned": false,
+      "case": "device-limit"
+    },
+    "explicitUnknownName": {
+      "step": "check",
+      "inBrowser": false,
+      "scanned": false,
+      "case": "unknown"
+    },
+    "detailNormalization": {
+      "step": "check",
+      "inBrowser": false,
+      "scanned": false,
+      "code": "123",
+      "message": " platform says ",
+      "httpStatus": 429,
+      "upstreamCode": "E1",
+      "retryAfterMs": 2500,
+      "mainCode": "7"
+    },
+    "invalidDetailFields": {
+      "step": "check",
+      "inBrowser": false,
+      "scanned": false
+    },
+    "providerError": {
+      "step": "check",
+      "inBrowser": false,
+      "scanned": false,
+      "errorCode": "network"
+    },
+    "open": {
+      "step": "open",
+      "inBrowser": true,
+      "scanned": false,
+      "errorCode": "network"
+    },
+    "account": {
+      "step": "account",
+      "inBrowser": false,
+      "scanned": true,
+      "errorCode": "network"
+    },
+    "waitBrowser": {
+      "step": "wait",
+      "inBrowser": true,
+      "scanned": false
+    },
+    "waitScanned": {
+      "step": "wait",
+      "inBrowser": false,
+      "scanned": true
+    },
+    "waitUnscanned": {
+      "step": "wait",
+      "inBrowser": false,
+      "scanned": false
+    }
+  },
+  "caseMatrix": {
+    "explicit": {
+      "id": "wrong-scan-app",
+      "kind": "C",
+      "action": "refresh-code",
+      "details": true
+    },
+    "retryAfter": {
+      "id": "retry-later",
+      "kind": "C",
+      "action": "wait-then-retry",
+      "details": true
+    },
+    "status429": {
+      "id": "retry-later",
+      "kind": "C",
+      "action": "wait-then-retry",
+      "details": true
+    },
+    "status500": {
+      "id": "unreachable",
+      "kind": "B",
+      "action": "refresh-code",
+      "details": true
+    },
+    "status400": {
+      "id": "refused",
+      "kind": "C",
+      "action": "refresh-code",
+      "details": true
+    },
+    "network": {
+      "id": "unreachable",
+      "kind": "B",
+      "action": "refresh-code",
+      "details": true
+    },
+    "codeOnly": {
+      "id": "refused",
+      "kind": "C",
+      "action": "refresh-code",
+      "details": true
+    },
+    "messageOnly": {
+      "id": "refused",
+      "kind": "C",
+      "action": "refresh-code",
+      "details": true
+    },
+    "unknown": {
+      "id": "unknown",
+      "kind": "G",
+      "action": "refresh-code",
+      "details": true
+    },
+    "waitRetryBrowser": {
+      "id": "retry-later",
+      "kind": "C",
+      "action": "wait-then-retry",
+      "details": true
+    },
+    "waitActionUnchanged": {
+      "id": "device-limit",
+      "kind": "C",
+      "action": "wait-then-retry",
+      "details": true
+    },
+    "allIds": [
+      [
+        "code-expired",
+        {
+          "id": "code-expired",
+          "kind": "A",
+          "action": "refresh-code",
+          "details": false
+        }
+      ],
+      [
+        "expired-after-scan",
+        {
+          "id": "expired-after-scan",
+          "kind": "A",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "browser-unfinished",
+        {
+          "id": "browser-unfinished",
+          "kind": "A",
+          "action": "sign-in-again",
+          "details": false
+        }
+      ],
+      [
+        "not-authorized",
+        {
+          "id": "not-authorized",
+          "kind": "A",
+          "action": "sign-in-again",
+          "details": true
+        }
+      ],
+      [
+        "unreachable",
+        {
+          "id": "unreachable",
+          "kind": "B",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "no-answer",
+        {
+          "id": "no-answer",
+          "kind": "B",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "refused",
+        {
+          "id": "refused",
+          "kind": "C",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "retry-later",
+        {
+          "id": "retry-later",
+          "kind": "C",
+          "action": "wait-then-retry",
+          "details": true
+        }
+      ],
+      [
+        "device-limit",
+        {
+          "id": "device-limit",
+          "kind": "C",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "wrong-scan-app",
+        {
+          "id": "wrong-scan-app",
+          "kind": "C",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "local-service-stopped",
+        {
+          "id": "local-service-stopped",
+          "kind": "D",
+          "action": "restart-service",
+          "details": true
+        }
+      ],
+      [
+        "local-service-unavailable",
+        {
+          "id": "local-service-unavailable",
+          "kind": "D",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "cannot-listen",
+        {
+          "id": "cannot-listen",
+          "kind": "D",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "no-browser",
+        {
+          "id": "no-browser",
+          "kind": "E",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "browser-still-open",
+        {
+          "id": "browser-still-open",
+          "kind": "E",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "browser-closed-early",
+        {
+          "id": "browser-closed-early",
+          "kind": "E",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "browser-unread",
+        {
+          "id": "browser-unread",
+          "kind": "E",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "browser-not-opened",
+        {
+          "id": "browser-not-opened",
+          "kind": "E",
+          "action": "reopen-browser",
+          "details": true
+        }
+      ],
+      [
+        "account-not-read",
+        {
+          "id": "account-not-read",
+          "kind": "F",
+          "action": "refresh-code",
+          "details": true
+        }
+      ],
+      [
+        "unknown",
+        {
+          "id": "unknown",
+          "kind": "G",
+          "action": "refresh-code",
+          "details": true
+        }
+      ]
+    ]
+  }
+}

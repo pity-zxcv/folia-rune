@@ -1,0 +1,16 @@
+{
+ "plain_lrc": "lrc",
+ "enhanced_angle": "enhanced-lrc",
+ "enhanced_angle_3digit_min": "lrc",
+ "enhanced_inline_brackets": "enhanced-lrc",
+ "enhanced_inline_no_text_between": "lrc",
+ "vtt_header": "vtt",
+ "vtt_timing_only": "vtt",
+ "vtt_hours": "vtt",
+ "vtt_arrow_in_text": "lrc",
+ "ttml_ns": "ttml",
+ "ttml_itunes": "ttml",
+ "ttml_bare": "lrc",
+ "empty": "lrc",
+ "whitespace": "lrc"
+}

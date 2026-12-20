@@ -1,0 +1,192 @@
+{
+  "rows": [
+    {
+      "label": "resumePaused",
+      "input": {
+        "route": "hifi",
+        "current": true,
+        "paused": true,
+        "action": "resume",
+        "arg": null
+      },
+      "calls": {
+        "play": 1,
+        "pause": 0,
+        "seek": []
+      },
+      "shimPaused": false,
+      "clock": {
+        "baseSec": 2,
+        "startedAtMs": 2271.7236,
+        "paused": false,
+        "durationSec": 10,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "resumePlaying",
+      "input": {
+        "route": "hifi",
+        "current": true,
+        "paused": false,
+        "action": "resume",
+        "arg": null
+      },
+      "calls": {
+        "play": 1,
+        "pause": 0,
+        "seek": []
+      },
+      "shimPaused": false,
+      "clock": {
+        "baseSec": 2,
+        "startedAtMs": 2273.331,
+        "paused": false,
+        "durationSec": 10,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "resumeNoTrack",
+      "input": {
+        "route": "hifi",
+        "current": false,
+        "paused": true,
+        "action": "resume",
+        "arg": null
+      },
+      "calls": {
+        "play": 0,
+        "pause": 0,
+        "seek": []
+      },
+      "shimPaused": true,
+      "clock": {
+        "baseSec": 2,
+        "startedAtMs": 2273.6338,
+        "paused": false,
+        "durationSec": 10,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "pause",
+      "input": {
+        "route": "hifi",
+        "current": true,
+        "paused": false,
+        "action": "pause",
+        "arg": null
+      },
+      "calls": {
+        "play": 0,
+        "pause": 1,
+        "seek": []
+      },
+      "shimPaused": true,
+      "clock": {
+        "baseSec": 2.0002123000000003,
+        "startedAtMs": null,
+        "paused": true,
+        "durationSec": 10,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "pauseNoRoute",
+      "input": {
+        "route": "web",
+        "current": true,
+        "paused": false,
+        "action": "pause",
+        "arg": null
+      },
+      "calls": {
+        "play": 0,
+        "pause": 0,
+        "seek": []
+      },
+      "shimPaused": false,
+      "clock": {
+        "baseSec": 2,
+        "startedAtMs": 2274.2707,
+        "paused": false,
+        "durationSec": 10,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "seekPositive",
+      "input": {
+        "route": "hifi",
+        "current": true,
+        "paused": false,
+        "action": "seek",
+        "arg": "3.5"
+      },
+      "calls": {
+        "play": 0,
+        "pause": 0,
+        "seek": [
+          3.5
+        ]
+      },
+      "shimPaused": false,
+      "clock": {
+        "baseSec": 3.5,
+        "startedAtMs": null,
+        "paused": true,
+        "durationSec": 10,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "seekNegative",
+      "input": {
+        "route": "hifi",
+        "current": true,
+        "paused": false,
+        "action": "seek",
+        "arg": "-2"
+      },
+      "calls": {
+        "play": 0,
+        "pause": 0,
+        "seek": [
+          0
+        ]
+      },
+      "shimPaused": false,
+      "clock": {
+        "baseSec": 0,
+        "startedAtMs": null,
+        "paused": true,
+        "durationSec": 10,
+        "floorSec": null
+      }
+    },
+    {
+      "label": "seekNan",
+      "input": {
+        "route": "hifi",
+        "current": true,
+        "paused": false,
+        "action": "seek",
+        "arg": "NaN"
+      },
+      "calls": {
+        "play": 0,
+        "pause": 0,
+        "seek": []
+      },
+      "shimPaused": false,
+      "clock": {
+        "baseSec": 2,
+        "startedAtMs": 2275.0023,
+        "paused": false,
+        "durationSec": 10,
+        "floorSec": null
+      }
+    }
+  ]
+}

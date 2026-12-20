@@ -1,0 +1,161 @@
+{
+  "trace": [
+    {
+      "label": "initial",
+      "states": {},
+      "netease": "enabled",
+      "unknown": "enabled",
+      "version": 0,
+      "owed": false,
+      "events": []
+    },
+    {
+      "label": "mixedInvalidFiltered",
+      "states": {
+        "netease": "matching",
+        "qq": "disabled"
+      },
+      "netease": "matching",
+      "unknown": "enabled",
+      "version": 1,
+      "owed": false,
+      "events": [
+        "heard0"
+      ]
+    },
+    {
+      "label": "sameValuesSameOrder",
+      "states": {
+        "netease": "matching",
+        "qq": "disabled"
+      },
+      "netease": "matching",
+      "unknown": "enabled",
+      "version": 1,
+      "owed": false,
+      "events": [
+        "heard0"
+      ]
+    },
+    {
+      "label": "sameValuesReordered",
+      "states": {
+        "qq": "disabled",
+        "netease": "matching"
+      },
+      "netease": "matching",
+      "unknown": "enabled",
+      "version": 2,
+      "owed": false,
+      "events": [
+        "heard0",
+        "heard1"
+      ]
+    },
+    {
+      "label": "onboardingTrue",
+      "states": {
+        "netease": "enabled"
+      },
+      "netease": "enabled",
+      "unknown": "enabled",
+      "version": 3,
+      "owed": true,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2"
+      ]
+    },
+    {
+      "label": "metaOmittedPreservesOwed",
+      "states": {
+        "netease": "enabled"
+      },
+      "netease": "enabled",
+      "unknown": "enabled",
+      "version": 3,
+      "owed": true,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2"
+      ]
+    },
+    {
+      "label": "onboardingFalse",
+      "states": {},
+      "netease": "enabled",
+      "unknown": "enabled",
+      "version": 4,
+      "owed": false,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3"
+      ]
+    },
+    {
+      "label": "holdOnce",
+      "states": {},
+      "netease": "enabled",
+      "unknown": "enabled",
+      "version": 5,
+      "owed": true,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3",
+        "heard4"
+      ]
+    },
+    {
+      "label": "holdTwice",
+      "states": {},
+      "netease": "enabled",
+      "unknown": "enabled",
+      "version": 5,
+      "owed": true,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3",
+        "heard4"
+      ]
+    },
+    {
+      "label": "afterUnsubscribe",
+      "states": {
+        "netease": "disabled"
+      },
+      "netease": "disabled",
+      "unknown": "enabled",
+      "version": 6,
+      "owed": true,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3",
+        "heard4"
+      ]
+    }
+  ],
+  "matching": {
+    "declaredLyrics": true,
+    "declaredSongs": true,
+    "declaredAccount": false,
+    "hostAnon": true,
+    "hostMeta": true,
+    "hostAccount": false,
+    "unknownSource": false
+  },
+  "known": {
+    "declaredLyrics": true,
+    "hostAnon": true,
+    "unknown": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "off": [
+    {
+      "id": "first",
+      "name": "first",
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "target",
+        "mediaId": "first"
+      }
+    }
+  ],
+  "all": [
+    {
+      "id": "first",
+      "name": "first",
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "target",
+        "mediaId": "first"
+      }
+    }
+  ],
+  "one": [],
+  "fm": [],
+  "defaultPlayable": [
+    {
+      "id": "unplayable",
+      "name": "unplayable",
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "target",
+        "mediaId": "unplayable"
+      }
+    },
+    {
+      "id": "first",
+      "name": "first",
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "target",
+        "mediaId": "first"
+      }
+    }
+  ],
+  "currentMissing": [],
+  "localCurrent": [],
+  "duplicateStop": [],
+  "endOff": []
+}

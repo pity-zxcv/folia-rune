@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "label": "yield-running",
+      "events": [
+        "abort",
+        "pause a",
+        "remove a src",
+        "load a",
+        "pause b",
+        "remove b src",
+        "load b",
+        "suspend running"
+      ]
+    },
+    {
+      "label": "yield-suspended",
+      "events": [
+        "abort",
+        "pause a",
+        "remove a src",
+        "load a",
+        "pause b",
+        "remove b src",
+        "load b"
+      ]
+    },
+    {
+      "label": "yield-null",
+      "events": [
+        "abort",
+        "pause a",
+        "remove a src",
+        "load a",
+        "pause b",
+        "remove b src",
+        "load b"
+      ]
+    },
+    {
+      "label": "resume-running",
+      "events": []
+    },
+    {
+      "label": "resume-suspended",
+      "events": [
+        "resume suspended"
+      ]
+    },
+    {
+      "label": "resume-closed",
+      "events": []
+    },
+    {
+      "label": "findBoth",
+      "ids": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "label": "findActiveDuplicate",
+      "ids": [
+        "a",
+        "b"
+      ]
+    }
+  ]
+}

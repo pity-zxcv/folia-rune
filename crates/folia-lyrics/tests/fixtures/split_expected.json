@@ -1,0 +1,61 @@
+{
+ "cases": {
+  "combined_jp": {
+   "main": "[00:01.00]桜の花が咲く\n[00:05.00]次の行\n[00:09.00]solo line",
+   "trans": "[00:01.00]Cherry blossoms bloom",
+   "romanization": "[00:05.00]next line"
+  },
+  "single": {
+   "main": "[00:01.00]hello world\n[00:05.00]second line here",
+   "trans": "",
+   "romanization": ""
+  },
+  "blank_slot": {
+   "main": "[00:01.00]original text\n[00:05.00]\n[00:05.00]translation text",
+   "trans": "",
+   "romanization": ""
+  },
+  "western_combined": {
+   "main": "[00:01.00]english line\n[00:05.00]end",
+   "trans": "[00:01.00]english translation-ish line",
+   "romanization": ""
+  },
+  "enhanced": {
+   "main": "[00:01.00]word <00:01.50>timed\n[00:05.00]tail",
+   "trans": "[00:01.00]translated words here",
+   "romanization": ""
+  },
+  "meta": {
+   "main": "[ti:Title]\n[ar:Artist]\n[00:01.00]line one\n[00:05.00]two",
+   "trans": "[00:01.00]line one trans",
+   "romanization": ""
+  },
+  "variants": {
+   "main": "[001:01.00]aaa\n[01:05:500]ccc",
+   "trans": "[001:01.00]bbb translation",
+   "romanization": ""
+  },
+  "mixed_alt": {
+   "main": "[00:01.00]日本語のテキスト\n[00:05.00]x",
+   "trans": "[00:01.00]nihongo no tekisuto",
+   "romanization": ""
+  }
+ },
+ "helpers": {
+  "cjk": [
+   true,
+   false,
+   true,
+   false,
+   true
+  ],
+  "roman": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   false
+  ]
+ }
+}

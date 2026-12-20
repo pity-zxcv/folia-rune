@@ -1,0 +1,87 @@
+{
+  "rows": [
+    {
+      "label": "target",
+      "out": {
+        "title": "01 Song.Name",
+        "artist": "A, B",
+        "album": "Album X",
+        "durationMs": 123.4
+      }
+    },
+    {
+      "label": "shownTarget",
+      "out": {
+        "title": "01 Song.Name",
+        "artist": "Shown",
+        "album": "Shown Album",
+        "durationMs": 123.4
+      }
+    },
+    {
+      "label": "query",
+      "out": "01 Song.Name - A, B - Album X"
+    },
+    {
+      "label": "shownQuery",
+      "out": "01 Song.Name - Shown - Shown Album"
+    },
+    {
+      "label": "candidate",
+      "out": {
+        "source": "netease",
+        "songId": 42,
+        "title": "Song Name",
+        "artists": [
+          {
+            "id": 7,
+            "name": "A"
+          },
+          {
+            "id": 8,
+            "name": "B"
+          }
+        ],
+        "album": {
+          "id": 9,
+          "name": "Album X"
+        },
+        "coverUrl": "https://cover",
+        "durationMs": 0,
+        "score": 81,
+        "titleMatched": true,
+        "artistMatched": true,
+        "durationMatched": null,
+        "raw": "<raw>"
+      }
+    },
+    {
+      "label": "accept:fullAccept",
+      "out": true
+    },
+    {
+      "label": "accept:lowScore",
+      "out": true
+    },
+    {
+      "label": "accept:titleNo",
+      "out": false
+    },
+    {
+      "label": "accept:artistNo",
+      "out": false
+    },
+    {
+      "label": "accept:durationNo",
+      "out": false
+    },
+    {
+      "label": "accept:sparseUnknownDuration",
+      "out": false
+    },
+    {
+      "label": "accept:sparseDuration",
+      "out": true
+    }
+  ]
+}

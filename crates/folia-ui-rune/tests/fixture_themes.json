@@ -1,0 +1,120 @@
+{
+ "cases": [
+  {
+   "input": [
+    "#c0392b",
+    "#e74c3c",
+    "#2c3e50",
+    "#ecf0f1",
+    "#8e44ad"
+   ],
+   "light": {
+    "backgroundColor": "#efeaea",
+    "primaryColor": "#3d1f1c",
+    "accentColor": "#3271ba",
+    "secondaryColor": "#8d478a"
+   },
+   "dark": {
+    "backgroundColor": "#1c1413",
+    "primaryColor": "#ede1e0",
+    "accentColor": "#88bdff",
+    "secondaryColor": "#b48da8"
+   }
+  },
+  {
+   "input": [
+    "#1a1a2e",
+    "#16213e",
+    "#0f3460",
+    "#e94560",
+    "#533483"
+   ],
+   "light": {
+    "backgroundColor": "#eaeaf1",
+    "primaryColor": "#1f1f2b",
+    "accentColor": "#526fa3",
+    "secondaryColor": "#3d4c98"
+   },
+   "dark": {
+    "backgroundColor": "#12121f",
+    "primaryColor": "#e6e6f1",
+    "accentColor": "#9fbbee",
+    "secondaryColor": "#b3b4b9"
+   }
+  },
+  {
+   "input": [],
+   "light": {
+    "backgroundColor": "#f3eff3",
+    "primaryColor": "#231123",
+    "accentColor": "#b34868",
+    "secondaryColor": "#824674"
+   },
+   "dark": {
+    "backgroundColor": "#211621",
+    "primaryColor": "#ede9ed",
+    "accentColor": "#ffa7bb",
+    "secondaryColor": "#c993b6"
+   }
+  },
+  {
+   "input": [
+    "#808080",
+    "#909090",
+    "#707070",
+    "#a0a0a0",
+    "#858585"
+   ],
+   "light": {
+    "backgroundColor": "#f3f0f0",
+    "primaryColor": "#231616",
+    "accentColor": "#9a6941",
+    "secondaryColor": "#736c6a"
+   },
+   "dark": {
+    "backgroundColor": "#1b1212",
+    "primaryColor": "#f6efef",
+    "accentColor": "#e1b695",
+    "secondaryColor": "#a29c9a"
+   }
+  }
+ ],
+ "analysis": [
+  {
+   "baseHue": 5.637583892617442,
+   "baseSaturation": 0.6340425531914893,
+   "baseLightness": 0.4607843137254902,
+   "baseChroma": 0.17400641897423155,
+   "accentHue": 209.17264894396067,
+   "scheme": "duotone",
+   "tone": "tinted"
+  },
+  {
+   "baseHue": 240,
+   "baseSaturation": 0.2777777777777778,
+   "baseLightness": 0.1411764705882353,
+   "baseChroma": 0.038429258103648826,
+   "accentHue": 219.52037601615302,
+   "scheme": "analogous",
+   "tone": "rich"
+  },
+  {
+   "baseHue": 301.02488360367715,
+   "baseSaturation": 0.3979143930133432,
+   "baseLightness": 0.5,
+   "baseChroma": 0.17896501075934793,
+   "accentHue": 333.2730385044124,
+   "scheme": "analogous",
+   "tone": "tinted"
+  },
+  {
+   "baseHue": 0,
+   "baseSaturation": 0,
+   "baseLightness": 0.5019607843137255,
+   "baseChroma": 2.2359581628717003e-8,
+   "accentHue": 32.24097316316329,
+   "scheme": "analogous",
+   "tone": "tinted"
+  }
+ ]
+}

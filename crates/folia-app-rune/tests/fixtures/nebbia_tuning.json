@@ -1,0 +1,1295 @@
+[
+ {
+  "name": "null",
+  "input": null,
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "empty-object",
+  "input": {},
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "garbage",
+  "input": "not-an-object",
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "full-default-explicit",
+  "input": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-appear-write",
+  "input": {
+   "appearMode": "write"
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-appear-fade",
+  "input": {
+   "appearMode": "fade"
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-appear-auto",
+  "input": {
+   "appearMode": "auto"
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-fade-fog",
+  "input": {
+   "fadeMode": "fog"
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-fade-fingers",
+  "input": {
+   "fadeMode": "fingers"
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fingers"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-fade-mix",
+  "input": {
+   "fadeMode": "mix"
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog",
+    "fingers"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-resolution-low",
+  "input": {
+   "resolution": 0.75
+  },
+  "expected": {
+   "render": {
+    "scale": 0.75,
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-resolution-high",
+  "input": {
+   "resolution": 1.8
+  },
+  "expected": {
+   "render": {
+    "scale": 2,
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "legacy-resolution-one",
+  "input": {
+   "resolution": 1
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "render-override",
+  "input": {
+   "render": {
+    "scale": 1.5,
+    "quality": "high"
+   }
+  },
+  "expected": {
+   "render": {
+    "scale": 1.5,
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "appear-subset-empty",
+  "input": {
+   "appear": []
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "appear-subset-write",
+  "input": {
+   "appear": [
+    "write"
+   ]
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "appear-garbage-in-list",
+  "input": {
+   "appear": [
+    "write",
+    "bogus",
+    "fade"
+   ]
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "numbers-clamped",
+  "input": {
+   "brushSize": 9999,
+   "breathSpeed": -5
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ },
+ {
+  "name": "numbers-wrong-type",
+  "input": {
+   "brushSize": "big"
+  },
+  "expected": {
+   "render": {
+    "scale": "global",
+    "antialias": "global"
+   },
+   "appear": [
+    "write",
+    "fade"
+   ],
+   "fade": [
+    "fog"
+   ],
+   "layouts": [
+    "ribbon",
+    "lines2",
+    "lines3",
+    "cross",
+    "pillar",
+    "header",
+    "badge",
+    "columns",
+    "orbit"
+   ],
+   "behind": "night",
+   "glass": "rain",
+   "scenery": [
+    "spot",
+    "buildings",
+    "lights",
+    "cars",
+    "road"
+   ],
+   "rain": "slant",
+   "credits": true,
+   "jitter": 0.6,
+   "warp": 0.6,
+   "mist": 0.75,
+   "hold": 1.2,
+   "refog": 4,
+   "strokeWidth": 0.09,
+   "writeSpeed": 1,
+   "doodle": 0.3,
+   "busSpeed": 1,
+   "neon": 1,
+   "spot": 0.5,
+   "spotX": 0.8,
+   "rainHit": 1,
+   "rainBig": 1,
+   "bump": 1,
+   "jellies": 16,
+   "jellySize": 1,
+   "bubbles": 0.6,
+   "dew": 1,
+   "dewSize": 1,
+   "dewGlint": 1,
+   "snow": 1,
+   "snowSize": 1,
+   "snowMelt": 1
+  }
+ }
+]

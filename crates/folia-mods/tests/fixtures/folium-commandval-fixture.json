@@ -1,0 +1,71 @@
+[
+  [
+    "valid",
+    "ok",
+    {
+      "def": {
+        "id": "one",
+        "params": [
+          {
+            "key": "n",
+            "type": "number",
+            "min": 9,
+            "max": 1
+          }
+        ],
+        "globalShortcut": true
+      },
+      "params": [
+        {
+          "key": "n",
+          "type": "number",
+          "label": {},
+          "min": 1,
+          "max": 9
+        }
+      ],
+      "globalShortcut": false
+    }
+  ],
+  [
+    "withparams",
+    "ok",
+    {
+      "def": {
+        "id": "two",
+        "params": [
+          {
+            "key": "n",
+            "type": "number"
+          }
+        ],
+        "globalShortcut": true
+      },
+      "params": [
+        {
+          "key": "n",
+          "type": "number",
+          "label": {}
+        }
+      ],
+      "globalShortcut": false
+    }
+  ],
+  [
+    "norun",
+    "error",
+    "commands.register: run must be a function"
+  ],
+  [
+    "badid",
+    "error",
+    "[Folium] commands.register: id must match /^[a-z0-9][a-z0-9-]*$/"
+  ],
+  [
+    "warnings",
+    [
+      "[Folium] commands.register: tm:one has params, so globalShortcut is ignored",
+      "[Folium] commands.register: tm:two has params, so globalShortcut is ignored"
+    ]
+  ]
+]

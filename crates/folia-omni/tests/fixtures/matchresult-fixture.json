@@ -1,0 +1,349 @@
+{
+  "labels": [
+    {
+      "source": "netease",
+      "platform": null,
+      "out": ""
+    },
+    {
+      "source": "netease",
+      "platform": "netease",
+      "out": ""
+    },
+    {
+      "source": "netease",
+      "platform": "qq",
+      "out": ""
+    },
+    {
+      "source": "amll",
+      "platform": null,
+      "out": "AMLLDB"
+    },
+    {
+      "source": "amll",
+      "platform": "netease",
+      "out": "AMLLDB"
+    },
+    {
+      "source": "amll",
+      "platform": "qq",
+      "out": "AMLLDB"
+    },
+    {
+      "source": "qq",
+      "platform": null,
+      "out": ""
+    },
+    {
+      "source": "qq",
+      "platform": "netease",
+      "out": ""
+    },
+    {
+      "source": "qq",
+      "platform": "qq",
+      "out": ""
+    },
+    {
+      "source": "custom-source",
+      "platform": null,
+      "out": ""
+    },
+    {
+      "source": "custom-source",
+      "platform": "netease",
+      "out": ""
+    },
+    {
+      "source": "custom-source",
+      "platform": "qq",
+      "out": ""
+    }
+  ],
+  "songs": [
+    {
+      "input": null,
+      "artists": "",
+      "artistEntities": [],
+      "albumName": "",
+      "covers": [
+        {
+          "source": "netease",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "amll",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "qq",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "custom-source",
+          "cover": null,
+          "supports": false
+        }
+      ]
+    },
+    {
+      "artists": "",
+      "artistEntities": [],
+      "albumName": "",
+      "covers": [
+        {
+          "source": "netease",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "amll",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "qq",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "custom-source",
+          "cover": null,
+          "supports": false
+        }
+      ]
+    },
+    {
+      "input": {},
+      "artists": "",
+      "artistEntities": [],
+      "albumName": "",
+      "albumId": 0,
+      "covers": [
+        {
+          "source": "netease",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "amll",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "qq",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "custom-source",
+          "cover": null,
+          "supports": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "artists": [
+          {
+            "name": "A"
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": "B"
+          },
+          {}
+        ],
+        "album": {
+          "id": 12,
+          "name": "Album",
+          "coverUrl": "http://example.com/c.jpg"
+        },
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "netease"
+        }
+      },
+      "artists": "A, B",
+      "artistEntities": [
+        {
+          "name": "A"
+        },
+        {
+          "name": ""
+        },
+        {
+          "name": "B"
+        },
+        {}
+      ],
+      "albumName": "Album",
+      "albumId": 12,
+      "covers": [
+        {
+          "source": "netease",
+          "cover": "https://example.com/c.jpg",
+          "supports": true
+        },
+        {
+          "source": "amll",
+          "cover": "https://example.com/c.jpg",
+          "supports": true
+        },
+        {
+          "source": "qq",
+          "cover": "https://example.com/c.jpg",
+          "supports": true
+        },
+        {
+          "source": "custom-source",
+          "cover": "https://example.com/c.jpg",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "artists": [
+          {
+            "name": "A"
+          }
+        ],
+        "album": {
+          "id": "x",
+          "name": "",
+          "coverUrl": "https://example.com/c.jpg"
+        }
+      },
+      "artists": "A",
+      "artistEntities": [
+        {
+          "name": "A"
+        }
+      ],
+      "albumName": "",
+      "albumId": "x",
+      "covers": [
+        {
+          "source": "netease",
+          "cover": "https://example.com/c.jpg",
+          "supports": true
+        },
+        {
+          "source": "amll",
+          "cover": "https://example.com/c.jpg",
+          "supports": true
+        },
+        {
+          "source": "qq",
+          "cover": "https://example.com/c.jpg",
+          "supports": true
+        },
+        {
+          "source": "custom-source",
+          "cover": "https://example.com/c.jpg",
+          "supports": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "artists": "bad",
+        "album": null
+      },
+      "artists": "",
+      "artistEntities": [],
+      "albumName": "",
+      "albumId": 0,
+      "covers": [
+        {
+          "source": "netease",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "amll",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "qq",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "custom-source",
+          "cover": null,
+          "supports": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "artists": [
+          {
+            "name": "A"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "N"
+        }
+      },
+      "artists": "A",
+      "artistEntities": [
+        {
+          "name": "A"
+        }
+      ],
+      "albumName": "N",
+      "albumId": 0,
+      "covers": [
+        {
+          "source": "netease",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "amll",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "qq",
+          "cover": null,
+          "supports": false
+        },
+        {
+          "source": "custom-source",
+          "cover": null,
+          "supports": false
+        }
+      ]
+    }
+  ],
+  "metadataSources": [
+    {
+      "source": "netease",
+      "out": true
+    },
+    {
+      "source": "amll",
+      "out": false
+    },
+    {
+      "source": "qq",
+      "out": true
+    },
+    {
+      "source": "custom-source",
+      "out": true
+    }
+  ]
+}

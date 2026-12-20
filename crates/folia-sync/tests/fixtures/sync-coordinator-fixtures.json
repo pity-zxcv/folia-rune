@@ -1,0 +1,376 @@
+{
+  "defaultResult": {
+    "uploadedThemeCount": 2,
+    "downloadedThemeCount": 1,
+    "checkedLocalThemeCount": 3,
+    "diffBucketCount": 4,
+    "skippedRemoteThemeScan": false,
+    "appliedRemoteSettings": false,
+    "pushedLocalSettings": false
+  },
+  "defaultCalls": [
+    {
+      "name": "setSyncStatus",
+      "status": {
+        "state": "syncing",
+        "lastError": null
+      }
+    },
+    {
+      "name": "fetchRemoteSyncState"
+    },
+    {
+      "name": "pushMissingLocalThemesToRemote",
+      "remoteState": {
+        "schemaVersion": 1,
+        "settingsUpdatedAt": "2024-01-02T00:00:00.000Z",
+        "themesUpdatedAt": "2024-01-03T00:00:00.000Z",
+        "themeCount": 2
+      }
+    },
+    {
+      "name": "setSyncStatus",
+      "status": {
+        "state": "success",
+        "lastSyncAt": "2026-12-15T14:24:25.026Z",
+        "lastError": null
+      }
+    }
+  ],
+  "fullResult": {
+    "uploadedThemeCount": 0,
+    "downloadedThemeCount": 0,
+    "checkedLocalThemeCount": 0,
+    "diffBucketCount": 0,
+    "skippedRemoteThemeScan": true,
+    "appliedRemoteSettings": true,
+    "pushedLocalSettings": true
+  },
+  "fullCalls": [
+    {
+      "name": "setSyncStatus",
+      "status": {
+        "state": "syncing",
+        "lastError": null
+      }
+    },
+    {
+      "name": "fetchRemoteSyncState"
+    },
+    {
+      "name": "fetchRemoteSettingsIfNewer",
+      "localUpdatedAt": null,
+      "remoteState": {
+        "schemaVersion": 1,
+        "settingsUpdatedAt": "2024-01-02T00:00:00.000Z",
+        "themesUpdatedAt": "2024-01-03T00:00:00.000Z",
+        "themeCount": 2
+      }
+    },
+    {
+      "name": "readSyncableSettingsState"
+    },
+    {
+      "name": "applySyncedVisualSettings",
+      "settings": {
+        "visualizerMode": "tune"
+      }
+    },
+    {
+      "name": "readSyncableSettingsState"
+    },
+    {
+      "name": "buildSyncedSettingsRecord",
+      "updatedAt": "2026-12-15T14:24:25.028Z"
+    },
+    {
+      "name": "pushRemoteSettings",
+      "record": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-12-15T14:24:25.028Z",
+        "data": {
+          "visualizerMode": "local"
+        }
+      }
+    },
+    {
+      "name": "setSyncStatus",
+      "status": {
+        "state": "success",
+        "lastSyncAt": "2026-12-15T14:24:25.028Z",
+        "lastError": null
+      }
+    }
+  ],
+  "pullResult": true,
+  "pullCalls": [
+    {
+      "name": "fetchRemoteSettingsIfNewer",
+      "localUpdatedAt": null,
+      "remoteState": {
+        "schemaVersion": 1,
+        "settingsUpdatedAt": "2024-01-02T00:00:00.000Z",
+        "themesUpdatedAt": "2024-01-03T00:00:00.000Z",
+        "themeCount": 2
+      }
+    },
+    {
+      "name": "readSyncableSettingsState"
+    },
+    {
+      "name": "applySyncedVisualSettings",
+      "settings": {
+        "visualizerMode": "tune"
+      }
+    }
+  ],
+  "exported": {
+    "kind": "folia-sync-export",
+    "schemaVersion": 1,
+    "exportedAt": "2026-12-15T14:24:25.028Z",
+    "settings": {
+      "schemaVersion": 1,
+      "updatedAt": "2026-12-15T14:24:25.028Z",
+      "data": {
+        "visualizerMode": "local"
+      }
+    },
+    "themes": [
+      {
+        "fingerprint": "remote",
+        "theme": {},
+        "source": "manual",
+        "updatedAt": "2024-01-01T00:00:00.000Z"
+      },
+      {
+        "fingerprint": "local",
+        "theme": {},
+        "source": "auto",
+        "updatedAt": "2024-01-02T00:00:00.000Z"
+      }
+    ]
+  },
+  "exportCalls": [
+    {
+      "name": "setSyncStatus",
+      "status": {
+        "state": "syncing",
+        "lastError": null
+      }
+    },
+    {
+      "name": "readSyncableSettingsState"
+    },
+    {
+      "name": "buildSyncedSettingsRecord",
+      "updatedAt": "2026-12-15T14:24:25.028Z"
+    },
+    {
+      "name": "listAllRemoteThemeRecords"
+    },
+    {
+      "name": "mergeLocalThemesIntoRecords",
+      "remote": [
+        {
+          "fingerprint": "remote",
+          "theme": {},
+          "source": "manual",
+          "updatedAt": "2024-01-01T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "setSyncStatus",
+      "status": {
+        "state": "success",
+        "lastSyncAt": "2026-12-15T14:24:25.028Z",
+        "lastError": null
+      }
+    }
+  ],
+  "imported": true,
+  "importCalls": [
+    {
+      "name": "setSyncStatus",
+      "status": {
+        "state": "syncing",
+        "lastError": null
+      }
+    },
+    {
+      "name": "saveSyncLibraryBundleToLocalCache",
+      "bundle": {
+        "kind": "folia-sync-export",
+        "schemaVersion": 1,
+        "exportedAt": "2024-01-04T00:00:00.000Z",
+        "settings": {
+          "schemaVersion": 1,
+          "updatedAt": "2026-12-15T14:24:25.028Z",
+          "data": {
+            "visualizerMode": "local"
+          }
+        },
+        "themes": [
+          {
+            "fingerprint": "remote",
+            "theme": {
+              "light": {
+                "name": "AI Light",
+                "backgroundColor": "#ffffff",
+                "primaryColor": "#111827",
+                "accentColor": "#2563eb",
+                "secondaryColor": "#475569",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI"
+              },
+              "dark": {
+                "name": "AI Dark",
+                "backgroundColor": "#0f172a",
+                "primaryColor": "#f8fafc",
+                "accentColor": "#7dd3fc",
+                "secondaryColor": "#cbd5e1",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI"
+              }
+            },
+            "updatedAt": "2024-01-01T00:00:00.000Z",
+            "source": "manual"
+          },
+          {
+            "fingerprint": "local",
+            "theme": {
+              "light": {
+                "name": "AI Light",
+                "backgroundColor": "#ffffff",
+                "primaryColor": "#111827",
+                "accentColor": "#2563eb",
+                "secondaryColor": "#475569",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI"
+              },
+              "dark": {
+                "name": "AI Dark",
+                "backgroundColor": "#0f172a",
+                "primaryColor": "#f8fafc",
+                "accentColor": "#7dd3fc",
+                "secondaryColor": "#cbd5e1",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI"
+              }
+            },
+            "updatedAt": "2024-01-02T00:00:00.000Z",
+            "source": "auto"
+          }
+        ]
+      }
+    },
+    {
+      "name": "readSyncableSettingsState"
+    },
+    {
+      "name": "applySyncedVisualSettings",
+      "settings": {
+        "visualizerMode": "local"
+      }
+    },
+    {
+      "name": "pushSyncLibraryBundleToRemote",
+      "bundle": {
+        "kind": "folia-sync-export",
+        "schemaVersion": 1,
+        "exportedAt": "2024-01-04T00:00:00.000Z",
+        "settings": {
+          "schemaVersion": 1,
+          "updatedAt": "2026-12-15T14:24:25.028Z",
+          "data": {
+            "visualizerMode": "local"
+          }
+        },
+        "themes": [
+          {
+            "fingerprint": "remote",
+            "theme": {
+              "light": {
+                "name": "AI Light",
+                "backgroundColor": "#ffffff",
+                "primaryColor": "#111827",
+                "accentColor": "#2563eb",
+                "secondaryColor": "#475569",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI"
+              },
+              "dark": {
+                "name": "AI Dark",
+                "backgroundColor": "#0f172a",
+                "primaryColor": "#f8fafc",
+                "accentColor": "#7dd3fc",
+                "secondaryColor": "#cbd5e1",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI"
+              }
+            },
+            "updatedAt": "2024-01-01T00:00:00.000Z",
+            "source": "manual"
+          },
+          {
+            "fingerprint": "local",
+            "theme": {
+              "light": {
+                "name": "AI Light",
+                "backgroundColor": "#ffffff",
+                "primaryColor": "#111827",
+                "accentColor": "#2563eb",
+                "secondaryColor": "#475569",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI"
+              },
+              "dark": {
+                "name": "AI Dark",
+                "backgroundColor": "#0f172a",
+                "primaryColor": "#f8fafc",
+                "accentColor": "#7dd3fc",
+                "secondaryColor": "#cbd5e1",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI"
+              }
+            },
+            "updatedAt": "2024-01-02T00:00:00.000Z",
+            "source": "auto"
+          }
+        ]
+      }
+    },
+    {
+      "name": "setSyncStatus",
+      "status": {
+        "state": "success",
+        "lastSyncAt": "2026-12-15T14:24:25.030Z",
+        "lastError": null
+      }
+    }
+  ]
+}

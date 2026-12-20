@@ -1,0 +1,20 @@
+[package]
+name = "folia-i18n"
+description = "Interface text for Folia"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+folia-core.workspace = true
+thiserror.workspace = true
+phf = "=0.13.1"
+
+[build-dependencies]
+zhconv.workspace = true
+toml.workspace = true
+phf_codegen = "=0.13.1"
+
+[lints]
+workspace = true

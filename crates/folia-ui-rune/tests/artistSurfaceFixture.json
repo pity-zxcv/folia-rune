@@ -1,0 +1,2205 @@
+{
+  "capabilityCases": [
+    {
+      "id": "ready-online",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": false,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    },
+    {
+      "id": "loading-online",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "loading",
+          "detail": null,
+          "topSongs": [],
+          "hasMoreSongs": false,
+          "albums": [],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 0,
+        "queueableTopSongCount": 0
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          }
+        },
+        "surfaceActions": [],
+        "surfaceActionsAllDeclared": [],
+        "surfaceActionsFiltered": [],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    },
+    {
+      "id": "unplayable-ready-online",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": false,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 0,
+        "queueableTopSongCount": 0
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          }
+        },
+        "surfaceActions": [
+          "reload"
+        ],
+        "surfaceActionsAllDeclared": [
+          "reload"
+        ],
+        "surfaceActionsFiltered": [],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    },
+    {
+      "id": "null-snapshot-online",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": null,
+        "playableTopSongCount": 0,
+        "queueableTopSongCount": 0
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          }
+        },
+        "surfaceActions": [],
+        "surfaceActionsAllDeclared": [],
+        "surfaceActionsFiltered": [],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    },
+    {
+      "id": "ready-navidrome",
+      "input": {
+        "collection": {
+          "source": "navidrome"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": false,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist"
+        ]
+      }
+    },
+    {
+      "id": "ready-local-entity",
+      "input": {
+        "collection": {
+          "source": "local",
+          "entityId": "artist-entity"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": false,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "edit-entity"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "edit-entity"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs",
+          "edit-entity"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "edit-entity",
+          "open-album",
+          "open-artist"
+        ]
+      }
+    },
+    {
+      "id": "ready-local-no-entity",
+      "input": {
+        "collection": {
+          "source": "local"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": false,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "open-album",
+          "open-artist"
+        ]
+      }
+    },
+    {
+      "id": "error-local-entity",
+      "input": {
+        "collection": {
+          "source": "local",
+          "entityId": "artist-entity"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "error",
+          "detail": null,
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": false,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": "load-failed",
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload",
+          "edit-entity"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload",
+          "edit-entity"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs",
+          "edit-entity"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "edit-entity",
+          "open-album",
+          "open-artist"
+        ]
+      }
+    },
+    {
+      "id": "online-more-songs",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": true,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload",
+          "open-all-songs"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload",
+          "open-all-songs"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    },
+    {
+      "id": "online-more-no-detail",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": null,
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": true,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    },
+    {
+      "id": "online-more-loading",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "loading",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": true,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "loading"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    },
+    {
+      "id": "local-more-songs",
+      "input": {
+        "collection": {
+          "source": "local",
+          "entityId": "artist-entity"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": true,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "none"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "edit-entity"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "edit-entity"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs",
+          "edit-entity"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "edit-entity",
+          "open-album",
+          "open-artist"
+        ]
+      }
+    },
+    {
+      "id": "failed-album-sync",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": false,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "interrupted",
+            "offset": 50,
+            "reason": "failed"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "resume-sync": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload",
+          "retry-albums"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload",
+          "retry-albums"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "resume-sync",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    },
+    {
+      "id": "paused-album-sync",
+      "input": {
+        "collection": {
+          "source": "online"
+        },
+        "snapshot": {
+          "key": "online:p:artist:1",
+          "status": "ready",
+          "detail": {
+            "name": "Artist"
+          },
+          "topSongs": [
+            {
+              "id": 1,
+              "name": "Song 1",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            },
+            {
+              "id": 2,
+              "name": "Song 2",
+              "artists": [],
+              "album": {
+                "id": 1,
+                "name": "A"
+              },
+              "duration": 1000
+            }
+          ],
+          "hasMoreSongs": false,
+          "albums": [
+            {
+              "id": "al-1",
+              "name": "One"
+            }
+          ],
+          "albumSync": {
+            "state": "interrupted",
+            "offset": 50,
+            "reason": "paused"
+          },
+          "error": null,
+          "hint": "urgent"
+        },
+        "playableTopSongCount": 2,
+        "queueableTopSongCount": 2
+      },
+      "output": {
+        "capabilities": {
+          "play": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "play-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "shuffle-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "enqueue-scope": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "filter": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "reload": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "resume-sync": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "edit-entity": {
+            "supported": false,
+            "enabled": false,
+            "pending": false,
+            "reason": "unsupported"
+          },
+          "open-album": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-artist": {
+            "supported": true,
+            "enabled": true,
+            "pending": false
+          },
+          "open-all-songs": {
+            "supported": true,
+            "enabled": false,
+            "pending": false,
+            "reason": "empty"
+          }
+        },
+        "surfaceActions": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload"
+        ],
+        "surfaceActionsAllDeclared": [
+          "play-top-songs",
+          "shuffle-top-songs",
+          "enqueue-top-songs",
+          "reload"
+        ],
+        "surfaceActionsFiltered": [
+          "play-top-songs"
+        ],
+        "offeredAllDeclared": [
+          "play",
+          "enqueue",
+          "play-scope",
+          "shuffle-scope",
+          "enqueue-scope",
+          "filter",
+          "reload",
+          "open-album",
+          "open-artist",
+          "open-all-songs"
+        ]
+      }
+    }
+  ],
+  "filterAlbums": [
+    {
+      "id": "a1",
+      "name": "Alpha Waves"
+    },
+    {
+      "id": "a2",
+      "name": "beta"
+    },
+    {
+      "id": "a3",
+      "name": "Gamma ALPHA"
+    },
+    {
+      "id": "a4",
+      "name": ""
+    },
+    {
+      "id": "a5"
+    }
+  ],
+  "filterCases": [
+    {
+      "query": "",
+      "outputIds": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5"
+      ]
+    },
+    {
+      "query": "   ",
+      "outputIds": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5"
+      ]
+    },
+    {
+      "query": "alp",
+      "outputIds": [
+        "a1",
+        "a3"
+      ]
+    },
+    {
+      "query": "ALPHA",
+      "outputIds": [
+        "a1",
+        "a3"
+      ]
+    },
+    {
+      "query": "beta",
+      "outputIds": [
+        "a2"
+      ]
+    },
+    {
+      "query": "zzz",
+      "outputIds": []
+    }
+  ],
+  "coverCases": [
+    {
+      "input": null,
+      "output": null
+    },
+    {
+      "input": "",
+      "output": null
+    },
+    {
+      "input": "http://example.com/cover.jpg",
+      "output": "https://example.com/cover.jpg"
+    },
+    {
+      "input": "http://server/rest/getCoverArt?id=1",
+      "output": "http://server/rest/getCoverArt?id=1"
+    },
+    {
+      "input": "http://localhost:4533/cover.jpg",
+      "output": "http://localhost:4533/cover.jpg"
+    },
+    {
+      "input": "http://127.0.0.1/cover.jpg",
+      "output": "http://127.0.0.1/cover.jpg"
+    },
+    {
+      "input": "http://192.168.1.2/cover.jpg",
+      "output": "http://192.168.1.2/cover.jpg"
+    },
+    {
+      "input": "http://10.0.0.2/cover.jpg",
+      "output": "http://10.0.0.2/cover.jpg"
+    },
+    {
+      "input": "http://172.16.0.2/cover.jpg",
+      "output": "http://172.16.0.2/cover.jpg"
+    },
+    {
+      "input": "https://example.com/cover.jpg",
+      "output": "https://example.com/cover.jpg"
+    }
+  ],
+  "albumLinkCases": [
+    {
+      "id": "full",
+      "album": {
+        "id": "al-1",
+        "name": "One",
+        "coverUrl": "http://example.com/c.jpg",
+        "extra": 3,
+        "publishedAt": 123,
+        "providerId": "album-provider"
+      },
+      "artist": {
+        "source": "online",
+        "providerId": "artist-provider"
+      },
+      "output": {
+        "id": "al-1",
+        "name": "One",
+        "coverUrl": "https://example.com/c.jpg",
+        "extra": 3,
+        "publishedAt": 123,
+        "providerId": "album-provider",
+        "type": "album",
+        "source": "online"
+      }
+    },
+    {
+      "id": "inherit-provider",
+      "album": {
+        "id": 42,
+        "name": "Two",
+        "coverUrl": "https://example.com/c.jpg"
+      },
+      "artist": {
+        "source": "navidrome",
+        "providerId": "artist-provider"
+      },
+      "output": {
+        "id": 42,
+        "name": "Two",
+        "coverUrl": "https://example.com/c.jpg",
+        "type": "album",
+        "source": "navidrome",
+        "providerId": "artist-provider"
+      }
+    },
+    {
+      "id": "no-cover-no-provider",
+      "album": {
+        "id": "al-3",
+        "name": "Three"
+      },
+      "artist": {
+        "source": "local"
+      },
+      "output": {
+        "id": "al-3",
+        "name": "Three",
+        "type": "album",
+        "source": "local"
+      }
+    }
+  ],
+  "keys": {
+    "sessionResource": "resource-key",
+    "sessionFallback": "online:p:artist:7",
+    "localResource": "local:artist:original",
+    "song3": "song:online:netease:3",
+    "songOnlineRef": "song:online:qq:m1",
+    "songLocalRef": "song:local:local-9",
+    "album42": "album:42",
+    "panes": [
+      "songs",
+      "albums",
+      null,
+      null,
+      null,
+      "songs",
+      "albums"
+    ]
+  },
+  "allSongs": {
+    "online": {
+      "source": "online",
+      "providerId": "p",
+      "id": "a1",
+      "type": "artist_songs",
+      "name": "All songs",
+      "isOwned": false,
+      "artists": [
+        {
+          "id": "a1",
+          "name": "Detail Name"
+        }
+      ],
+      "coverUrl": "detail-cover",
+      "trackCount": 88
+    },
+    "noDetail": {
+      "source": "online",
+      "providerId": "p",
+      "id": "a1",
+      "type": "artist_songs",
+      "name": "All songs",
+      "isOwned": false,
+      "artists": [
+        {
+          "id": "a1",
+          "name": "Artist"
+        }
+      ],
+      "coverUrl": "collection-cover"
+    },
+    "local": null
+  },
+  "surfaceActionSources": {
+    "play-top-songs": "play-scope",
+    "shuffle-top-songs": "shuffle-scope",
+    "enqueue-top-songs": "enqueue-scope",
+    "reload": "reload",
+    "retry-albums": "resume-sync",
+    "edit-entity": "edit-entity",
+    "open-all-songs": "open-all-songs"
+  },
+  "allArtistActionIds": [
+    "play",
+    "enqueue",
+    "play-scope",
+    "shuffle-scope",
+    "enqueue-scope",
+    "filter",
+    "reload",
+    "resume-sync",
+    "edit-entity",
+    "open-album",
+    "open-artist",
+    "open-all-songs"
+  ]
+}

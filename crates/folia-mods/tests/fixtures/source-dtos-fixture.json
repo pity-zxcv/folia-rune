@@ -1,0 +1,310 @@
+[
+  [
+    "is-song",
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ]
+  ],
+  [
+    "host-song",
+    {
+      "id": "public1",
+      "name": "Song",
+      "artists": [
+        {
+          "id": "ar1",
+          "name": "Artist",
+          "catalogRef": {
+            "providerId": "netease",
+            "kind": "artist",
+            "id": "ar1"
+          }
+        },
+        {
+          "id": "ar2",
+          "name": "No Ref"
+        }
+      ],
+      "album": {
+        "id": "al1",
+        "name": "Album",
+        "coverUrl": "cover-album",
+        "catalogRef": {
+          "providerId": "netease",
+          "kind": "album",
+          "id": "al1"
+        }
+      },
+      "durationMs": 123000,
+      "aliases": [
+        "a",
+        "b"
+      ],
+      "translatedNames": [
+        "tr"
+      ],
+      "isPureMusic": true,
+      "isVideo": true,
+      "itemKind": "episode",
+      "replayGain": {
+        "track": -1
+      },
+      "qqMid": "qqid",
+      "kgHash": "kgid",
+      "collectionRowId": "row1",
+      "listenCount": 9,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "media1",
+        "providerData": {
+          "custom": 1,
+          "@lyricIds": {
+            "qq": "qqid",
+            "kugou": "kgid",
+            "other": "x"
+          }
+        }
+      }
+    }
+  ],
+  [
+    "host-song-minimal",
+    {
+      "id": "m",
+      "name": "T",
+      "artists": [],
+      "album": {
+        "id": "",
+        "name": ""
+      },
+      "durationMs": 0,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "m"
+      }
+    }
+  ],
+  [
+    "source-song",
+    {
+      "id": "media1",
+      "publicId": "public1",
+      "title": "Song",
+      "artists": [
+        {
+          "id": "ar1",
+          "name": "Artist"
+        },
+        {
+          "id": "ar2",
+          "name": "No Ref",
+          "ref": false
+        }
+      ],
+      "album": {
+        "id": "al1",
+        "name": "Album",
+        "coverUrl": "cover-album"
+      },
+      "durationMs": 123000,
+      "coverUrl": "cover-album",
+      "aliases": [
+        "a",
+        "b"
+      ],
+      "translatedTitles": [
+        "tr"
+      ],
+      "variant": "v",
+      "pureMusic": true,
+      "video": true,
+      "kind": "episode",
+      "lyricIds": {
+        "qq": "qqlegacy",
+        "kugou": "kglegacy"
+      },
+      "row": {
+        "id": "row1",
+        "listenCount": 9
+      },
+      "replayGain": {
+        "track": -1
+      },
+      "data": {
+        "custom": 1,
+        "extra": "x",
+        "fee": 1,
+        "sourceType": "legacy"
+      }
+    }
+  ],
+  [
+    "source-song-or-id",
+    [
+      "x",
+      "12",
+      "object"
+    ]
+  ],
+  [
+    "users",
+    [
+      {
+        "id": "",
+        "nickname": ""
+      },
+      {
+        "id": "7",
+        "nickname": "User",
+        "backgroundUrl": "bg",
+        "vipType": 2
+      },
+      {
+        "id": "7",
+        "nickname": "User",
+        "avatarUrl": "av",
+        "vipType": 2
+      }
+    ]
+  ],
+  [
+    "host-collection",
+    {
+      "providerId": "netease",
+      "id": "123",
+      "name": "Collection",
+      "type": "playlist",
+      "coverUrl": " cover ",
+      "description": "desc",
+      "trackCount": 10,
+      "albumCount": 2,
+      "publishedAt": 100,
+      "playCount": 200,
+      "updatedAt": 300,
+      "tracksUpdatedAt": 400,
+      "isOwned": true,
+      "creator": {
+        "id": "7",
+        "nickname": "User",
+        "avatarUrl": "av",
+        "backgroundUrl": "bg",
+        "vipType": 2
+      },
+      "artists": [
+        {
+          "id": "ar1",
+          "name": "Artist",
+          "catalogRef": {
+            "providerId": "netease",
+            "kind": "artist",
+            "id": "ar1"
+          }
+        }
+      ],
+      "aliases": [
+        "al"
+      ],
+      "publisher": "pub",
+      "isLiked": true,
+      "listeningRank": "week",
+      "personalFm": {
+        "mode": "DEFAULT",
+        "scene": "drive",
+        "station": "st"
+      },
+      "providerData": {
+        "c": 1
+      }
+    }
+  ],
+  [
+    "source-collection",
+    {
+      "id": "123",
+      "type": "playlist",
+      "name": "Collection",
+      "coverUrl": "cover",
+      "description": "desc",
+      "trackCount": 10,
+      "albumCount": 2,
+      "isOwned": true,
+      "creator": {
+        "id": "7",
+        "nickname": "User",
+        "avatarUrl": "av",
+        "backgroundUrl": "bg",
+        "vipType": 2
+      },
+      "artists": [
+        {
+          "id": "ar1",
+          "name": "Artist",
+          "ref": false
+        }
+      ],
+      "aliases": [
+        "al"
+      ],
+      "publishedAt": 100,
+      "publisher": "pub",
+      "playCount": 200,
+      "updatedAt": 300,
+      "tracksUpdatedAt": 400,
+      "isLiked": true,
+      "listeningRank": "week",
+      "personalFm": {
+        "mode": "DEFAULT",
+        "scene": "drive",
+        "station": "st"
+      },
+      "data": {
+        "c": 1
+      }
+    }
+  ],
+  [
+    "source-collection-or-id",
+    [
+      "c",
+      "3",
+      "object"
+    ]
+  ],
+  [
+    "pages",
+    [
+      {
+        "items": [],
+        "hasMore": false,
+        "nextOffset": 5
+      },
+      {
+        "items": [
+          {
+            "id": "x",
+            "title": "T"
+          }
+        ],
+        "total": 9,
+        "hasMore": true,
+        "nextOffset": 7
+      },
+      {
+        "items": [
+          1,
+          2
+        ],
+        "hasMore": false,
+        "nextOffset": 99
+      }
+    ]
+  ]
+]

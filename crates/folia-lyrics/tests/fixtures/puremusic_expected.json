@@ -1,0 +1,18 @@
+{
+ "plain_notice": true,
+ "prefixed": true,
+ "ben_prefix": true,
+ "traditional": true,
+ "no_fill_prefix": true,
+ "with_credits": true,
+ "with_header": true,
+ "with_colon_meta": true,
+ "with_real_lyric": false,
+ "not_notice_usage": false,
+ "empty": false,
+ "only_credits": false,
+ "notice_mid_text": false,
+ "instrumental_english": false,
+ "filler_companion": true,
+ "music_word_in_lyrics": false
+}

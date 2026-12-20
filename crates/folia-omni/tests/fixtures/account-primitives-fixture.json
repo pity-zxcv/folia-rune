@@ -1,0 +1,32 @@
+{
+  "constants": {
+    "CHECK_INTERVAL_MS": 5000,
+    "ANSWER_LIMIT_MS": 20000
+  },
+  "decisions": {
+    "signedOut": "do nothing",
+    "noCountUnderWay": "do nothing",
+    "noCountRecent": "do nothing",
+    "noCountAtInterval": "ask for the count",
+    "noCountNever": "ask for the count",
+    "countNull": "do nothing",
+    "countSame": "do nothing",
+    "countDifferent": "read whole",
+    "countDifferentSignedOut": "do nothing",
+    "countZeroVsHeld": "read whole"
+  },
+  "answeredWithin": {
+    "immediateSuccess": {
+      "state": "resolved",
+      "value": "ok"
+    },
+    "immediateFailure": {
+      "state": "rejected",
+      "message": "inner failed"
+    },
+    "timedOut": {
+      "state": "rejected",
+      "message": "no answer in 0.001 s"
+    }
+  }
+}

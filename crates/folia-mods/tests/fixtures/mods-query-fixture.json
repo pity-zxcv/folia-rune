@@ -1,0 +1,36 @@
+{
+  "empty": {
+    "filters": [],
+    "category": null,
+    "words": []
+  },
+  "mixed": {
+    "filters": [
+      "enabled",
+      "updates"
+    ],
+    "category": "last",
+    "words": [
+      "foo",
+      "bar"
+    ]
+  },
+  "unknownAt": {
+    "filters": [],
+    "category": null,
+    "words": [
+      "@wat",
+      "@enabledx",
+      "x"
+    ]
+  },
+  "emptyChecks": {
+    "empty": true,
+    "filled": false
+  },
+  "toggleAdd": "@enabled foo bar",
+  "toggleRemove": "foo bar",
+  "toggleCase": "foo bar",
+  "replaceCategory": "@category:new foo bar",
+  "removeCategory": "foo bar"
+}

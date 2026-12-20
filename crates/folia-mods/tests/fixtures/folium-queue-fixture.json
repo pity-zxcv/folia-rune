@@ -1,0 +1,266 @@
+{
+  "rows": [
+    {
+      "label": "queue",
+      "kind": "queue"
+    },
+    {
+      "label": "fm",
+      "kind": "fm"
+    },
+    {
+      "label": "stageContext",
+      "kind": "stage"
+    },
+    {
+      "label": "stageSong",
+      "kind": "stage"
+    },
+    {
+      "label": "currentIndex",
+      "index": 1
+    },
+    {
+      "label": "currentIndexDuplicate",
+      "index": 0
+    },
+    {
+      "label": "currentIndexMissing",
+      "index": -1
+    },
+    {
+      "label": "currentIndexTransition",
+      "index": 3
+    },
+    {
+      "label": "centered",
+      "kind": "snapshot",
+      "snapshot": {
+        "items": [
+          {
+            "index": 0,
+            "id": "1",
+            "ref": "song-1",
+            "title": "n1",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          },
+          {
+            "index": 1,
+            "id": "2",
+            "ref": "song-2",
+            "title": "n2",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          }
+        ],
+        "length": 4,
+        "currentIndex": 1,
+        "kind": "queue"
+      },
+      "versionType": "string"
+    },
+    {
+      "label": "centerClampEnd",
+      "kind": "snapshot",
+      "snapshot": {
+        "items": [
+          {
+            "index": 1,
+            "id": "2",
+            "ref": "song-2",
+            "title": "n2",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          },
+          {
+            "index": 2,
+            "id": "3",
+            "ref": "song-3",
+            "title": "n3",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          },
+          {
+            "index": 3,
+            "id": "4",
+            "ref": "song-4",
+            "title": "n4",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          }
+        ],
+        "length": 4,
+        "currentIndex": 3,
+        "kind": "queue"
+      },
+      "versionType": "string"
+    },
+    {
+      "label": "missingStart",
+      "kind": "snapshot",
+      "snapshot": {
+        "items": [
+          {
+            "index": 0,
+            "id": "1",
+            "ref": "song-1",
+            "title": "n1",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          },
+          {
+            "index": 1,
+            "id": "2",
+            "ref": "song-2",
+            "title": "n2",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          }
+        ],
+        "length": 4,
+        "currentIndex": -1,
+        "kind": "queue"
+      },
+      "versionType": "string"
+    },
+    {
+      "label": "offsetClampNegative",
+      "kind": "snapshot",
+      "snapshot": {
+        "items": [
+          {
+            "index": 0,
+            "id": "1",
+            "ref": "song-1",
+            "title": "n1",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          },
+          {
+            "index": 1,
+            "id": "2",
+            "ref": "song-2",
+            "title": "n2",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          }
+        ],
+        "length": 4,
+        "currentIndex": 1,
+        "kind": "queue"
+      },
+      "versionType": "string"
+    },
+    {
+      "label": "offsetClampLength",
+      "kind": "snapshot",
+      "snapshot": {
+        "items": [],
+        "length": 4,
+        "currentIndex": 1,
+        "kind": "queue"
+      },
+      "versionType": "string"
+    },
+    {
+      "label": "offsetExact",
+      "kind": "snapshot",
+      "snapshot": {
+        "items": [
+          {
+            "index": 1,
+            "id": "2",
+            "ref": "song-2",
+            "title": "n2",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          },
+          {
+            "index": 2,
+            "id": "3",
+            "ref": "song-3",
+            "title": "n3",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          },
+          {
+            "index": 3,
+            "id": "4",
+            "ref": "song-4",
+            "title": "n4",
+            "artist": "a",
+            "album": "al",
+            "source": "qq"
+          }
+        ],
+        "length": 4,
+        "currentIndex": 1,
+        "kind": "queue"
+      },
+      "versionType": "string"
+    },
+    {
+      "label": "playNormal",
+      "kind": "playRequest",
+      "request": {
+        "id": "2",
+        "isFm": false,
+        "queueIsStore": true
+      }
+    },
+    {
+      "label": "playStage",
+      "kind": "playRequest",
+      "request": null
+    },
+    {
+      "label": "playOutOfRange",
+      "kind": "playRequest",
+      "request": null
+    },
+    {
+      "label": "playBadRef",
+      "kind": "playRequest",
+      "request": null
+    },
+    {
+      "label": "playExpected",
+      "kind": "playRequest",
+      "request": {
+        "id": "2",
+        "isFm": false,
+        "queueIsStore": true
+      }
+    },
+    {
+      "label": "playExpectedCopyKey",
+      "kind": "playRequest",
+      "request": {
+        "id": "2",
+        "isFm": false,
+        "queueIsStore": true
+      }
+    },
+    {
+      "label": "playMismatch",
+      "kind": "playRequest",
+      "request": null
+    }
+  ],
+  "refs": {
+    "ref2": "song-2",
+    "refCopy": "song-5"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "steps": {
+    "step1": {
+      "home": {
+        "token": 1,
+        "key": "home:1"
+      },
+      "top": null
+    },
+    "step2": {
+      "home": "home:1",
+      "top": {
+        "token": 2,
+        "key": "col:1"
+      }
+    },
+    "step3": {
+      "topToken": 3,
+      "topKey": "col:2"
+    },
+    "step4": {
+      "top": null
+    },
+    "step5": {
+      "homeToken": 1,
+      "homeKey": "home:2"
+    }
+  },
+  "resolveCases": [
+    {
+      "depth": 0,
+      "hasHome": true,
+      "hasTop": false,
+      "hasPrev": true,
+      "layerKey": "home:1",
+      "owned": true
+    },
+    {
+      "depth": 0,
+      "hasHome": false,
+      "hasTop": false,
+      "hasPrev": true,
+      "layerKey": "prev",
+      "owned": false
+    },
+    {
+      "depth": 1,
+      "hasHome": true,
+      "hasTop": true,
+      "hasPrev": true,
+      "layerKey": "col:1",
+      "owned": true
+    },
+    {
+      "depth": 1,
+      "hasHome": true,
+      "hasTop": false,
+      "hasPrev": true,
+      "layerKey": "prev",
+      "owned": false
+    },
+    {
+      "depth": 2,
+      "hasHome": true,
+      "hasTop": false,
+      "hasPrev": false,
+      "layerKey": null,
+      "owned": false
+    }
+  ],
+  "presentationCases": [
+    {
+      "input": {
+        "hasOpenLayer": false,
+        "stageSuiteId": null,
+        "layerSuiteId": "grid"
+      },
+      "output": {
+        "showBackdrop": false,
+        "hideHome": false
+      }
+    },
+    {
+      "input": {
+        "hasOpenLayer": false,
+        "stageSuiteId": "bravais",
+        "layerSuiteId": "bravais"
+      },
+      "output": {
+        "showBackdrop": false,
+        "hideHome": false
+      }
+    },
+    {
+      "input": {
+        "hasOpenLayer": true,
+        "stageSuiteId": "bravais",
+        "layerSuiteId": "bravais"
+      },
+      "output": {
+        "showBackdrop": false,
+        "hideHome": false
+      }
+    },
+    {
+      "input": {
+        "hasOpenLayer": true,
+        "stageSuiteId": "bravais",
+        "layerSuiteId": "grid"
+      },
+      "output": {
+        "showBackdrop": true,
+        "hideHome": true
+      }
+    },
+    {
+      "input": {
+        "hasOpenLayer": true,
+        "stageSuiteId": null,
+        "layerSuiteId": "grid"
+      },
+      "output": {
+        "showBackdrop": true,
+        "hideHome": true
+      }
+    }
+  ]
+}

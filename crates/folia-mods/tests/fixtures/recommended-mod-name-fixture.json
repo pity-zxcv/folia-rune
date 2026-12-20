@@ -1,0 +1,45 @@
+[
+  [
+    "null-awesome",
+    {
+      "log": [
+        null
+      ],
+      "loads": 0,
+      "listeners": 0
+    }
+  ],
+  [
+    "missing-catalog",
+    {
+      "log": [],
+      "loads": 1,
+      "listeners": 1
+    }
+  ],
+  [
+    "catalog-arrives",
+    {
+      "log": [
+        "Awesome Name"
+      ]
+    }
+  ],
+  [
+    "unknown-awesome",
+    {
+      "log": [
+        null
+      ],
+      "loads": 1
+    }
+  ],
+  [
+    "other-arrives",
+    {
+      "log": [
+        "Other Name"
+      ]
+    }
+  ]
+]

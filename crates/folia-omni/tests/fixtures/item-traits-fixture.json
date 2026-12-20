@@ -1,0 +1,156 @@
+{
+  "cases": {
+    "local": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "missingProvider": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "plainNoKind": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "plainEmptyKind": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "plainMissingKind": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "external": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "external"
+      },
+      "host": false
+    },
+    "surface": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "surface"
+      },
+      "host": false
+    },
+    "audioRoute": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "kindsDefaulted": {
+      "traits": {
+        "kind": "episode",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "kindsOverridden": {
+      "traits": {
+        "kind": "silent",
+        "lyrics": "none",
+        "likable": false,
+        "reported": false,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "kindsOwnLyrics": {
+      "traits": {
+        "kind": "ownLyrics",
+        "lyrics": "own",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "kindsNullish": {
+      "traits": {
+        "kind": "nullish",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    }
+  },
+  "states": {
+    "externalMatching": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "surfaceDisabled": {
+      "traits": {
+        "kind": "song",
+        "lyrics": "match",
+        "likable": true,
+        "reported": true,
+        "route": "audio"
+      },
+      "host": true
+    },
+    "kindsMatching": {
+      "traits": {
+        "kind": "silent",
+        "lyrics": "none",
+        "likable": false,
+        "reported": false,
+        "route": "audio"
+      },
+      "host": true
+    }
+  }
+}

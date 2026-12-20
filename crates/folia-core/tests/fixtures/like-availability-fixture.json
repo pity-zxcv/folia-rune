@@ -1,0 +1,158 @@
+{
+  "rows": [
+    {
+      "label": "null",
+      "songKind": null,
+      "provider": null,
+      "controls": false,
+      "stage": false,
+      "goes": false,
+      "availability": {
+        "disabled": true,
+        "reason": null
+      },
+      "dislike": false
+    },
+    {
+      "label": "local",
+      "songKind": "local",
+      "provider": null,
+      "controls": false,
+      "stage": false,
+      "goes": true,
+      "availability": {
+        "disabled": false,
+        "reason": null
+      },
+      "dislike": false
+    },
+    {
+      "label": "localControls",
+      "songKind": "local",
+      "provider": null,
+      "controls": true,
+      "stage": false,
+      "goes": true,
+      "availability": {
+        "disabled": true,
+        "reason": {
+          "key": "status.stageLikeUnavailable"
+        }
+      },
+      "dislike": false
+    },
+    {
+      "label": "unregistered",
+      "songKind": "online",
+      "provider": "not-registered",
+      "controls": false,
+      "stage": false,
+      "goes": false,
+      "availability": {
+        "disabled": true,
+        "reason": {
+          "key": "status.providerLikeUnavailable",
+          "params": {
+            "provider": "label-not-registered"
+          }
+        }
+      },
+      "dislike": false
+    },
+    {
+      "label": "noLikes",
+      "songKind": "online",
+      "provider": "no-likes",
+      "controls": false,
+      "stage": false,
+      "goes": true,
+      "availability": {
+        "disabled": false,
+        "reason": null
+      },
+      "dislike": false
+    },
+    {
+      "label": "withLikesCan",
+      "songKind": "online",
+      "provider": "with-likes",
+      "controls": false,
+      "stage": false,
+      "goes": false,
+      "availability": {
+        "disabled": false,
+        "reason": null
+      },
+      "dislike": false
+    },
+    {
+      "label": "withLikesControls",
+      "songKind": "online",
+      "provider": "with-likes",
+      "controls": true,
+      "stage": false,
+      "goes": false,
+      "availability": {
+        "disabled": true,
+        "reason": {
+          "key": "status.stageLikeUnavailable"
+        }
+      },
+      "dislike": false
+    },
+    {
+      "label": "withLikesStage",
+      "songKind": "online",
+      "provider": "with-likes",
+      "controls": false,
+      "stage": true,
+      "goes": false,
+      "availability": {
+        "disabled": true,
+        "reason": {
+          "key": "status.stageLikeUnavailable"
+        }
+      },
+      "dislike": false
+    },
+    {
+      "label": "withLikesCannot",
+      "songKind": "online",
+      "provider": "with-likes",
+      "controls": false,
+      "stage": false,
+      "goes": false,
+      "availability": {
+        "disabled": true,
+        "reason": {
+          "key": "status.providerLikeUnavailable",
+          "params": {
+            "provider": "label-with-likes"
+          }
+        }
+      },
+      "dislike": false
+    },
+    {
+      "label": "navidrome",
+      "songKind": "navidrome",
+      "provider": null,
+      "controls": false,
+      "stage": false,
+      "goes": false,
+      "availability": {
+        "disabled": false,
+        "reason": null
+      },
+      "dislike": false
+    },
+    {
+      "label": "dislikeCan",
+      "dislike": true
+    },
+    {
+      "label": "dislikeLocal",
+      "dislike": false
+    }
+  ]
+}

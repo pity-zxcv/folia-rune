@@ -1,0 +1,85 @@
+{
+  "availability": {
+    "state": "playable",
+    "label": "now:Playable"
+  },
+  "availabilityBad": {
+    "state": "unknown",
+    "label": "now:Bad"
+  },
+  "audio": {
+    "url": "https://x",
+    "fetchedAt": 1700000000000,
+    "quality": "high",
+    "expiresAt": 1,
+    "replayGain": {
+      "track": -1
+    },
+    "preview": true,
+    "clipStartMs": 5
+  },
+  "replacement": {
+    "song": {
+      "id": "r",
+      "name": "Replacement",
+      "artists": [],
+      "album": {
+        "id": "",
+        "name": ""
+      },
+      "durationMs": 0,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "host",
+        "mediaId": "r"
+      }
+    },
+    "label": "now:Because"
+  },
+  "audioSparse": {
+    "url": "https://x",
+    "fetchedAt": 1700000000000,
+    "quality": "lossless"
+  },
+  "audioInvalid": null,
+  "routeSingle": "surface",
+  "routes": [
+    "external",
+    "surface",
+    "external"
+  ],
+  "routeNoDef": "external",
+  "routeEmpty": null,
+  "itemKinds": {
+    "episode": {
+      "lyrics": "own",
+      "likable": true,
+      "reported": false
+    },
+    "podcast": {
+      "likable": false
+    },
+    "plain": {}
+  },
+  "itemKindsEmpty": null,
+  "itemKindsNull": null,
+  "dispatch": {
+    "canPlay": true,
+    "isPrepared": false,
+    "events": [
+      "surface.canPlay",
+      "surface.prepareNext",
+      "surface.isPrepared",
+      "external.pause",
+      "surface.play:s",
+      "surface.pause",
+      "surface.resume",
+      "surface.seek:9",
+      "surface.volume:0.5",
+      "surface.repeat:true",
+      "external.adopt:x",
+      "external.pause",
+      "external.play:x"
+    ]
+  }
+}

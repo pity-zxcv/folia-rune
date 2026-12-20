@@ -1,0 +1,84 @@
+{
+  "mode": "mod:m:bg",
+  "noMount": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "backgrounds.register: mount must be a function"
+    }
+  },
+  "panelNoSchema": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "backgrounds.register: settingsPanel needs a settings schema"
+    }
+  },
+  "good": {
+    "value": {
+      "id": "m:bg"
+    },
+    "error": null
+  },
+  "stored": {
+    "def": {
+      "id": "bg",
+      "label": {
+        "zh-CN": "背景",
+        "en": "Bg"
+      },
+      "settings": [
+        {
+          "key": "x",
+          "type": "number",
+          "label": {}
+        }
+      ],
+      "order": 20
+    },
+    "mode": "mod:m:bg",
+    "settings": [
+      {
+        "key": "x",
+        "type": "number",
+        "label": {}
+      }
+    ],
+    "settingsAccess": {
+      "scope": "background:m:bg",
+      "settings": [
+        {
+          "key": "x",
+          "type": "number",
+          "label": {}
+        }
+      ]
+    }
+  },
+  "appended": [
+    {
+      "mode": "mod:m:bg",
+      "order": 20,
+      "labelKey": "ui.modBackground.mod.m.bg",
+      "labelFallback": "背景",
+      "hasSettingsPanel": true,
+      "hasReset": true
+    }
+  ],
+  "defaults": {
+    "value": {
+      "id": "m:plain"
+    },
+    "error": null
+  },
+  "defaultAppended": [
+    {
+      "mode": "mod:m:plain",
+      "order": 500,
+      "labelKey": "ui.modBackground.mod.m.plain",
+      "labelFallback": "Plain",
+      "hasSettingsPanel": false,
+      "hasReset": false
+    }
+  ]
+}

@@ -1,0 +1,1682 @@
+{
+  "fullConfig": {
+    "theme": {
+      "light": {
+        "name": "Theme 日本語\nline",
+        "backgroundColor": "#101010",
+        "primaryColor": "#eeeeee",
+        "accentColor": "#ff8800",
+        "secondaryColor": "#8899aa",
+        "fontStyle": "serif",
+        "fontFamily": "Example Sans",
+        "animationIntensity": "chaotic",
+        "wordColors": [
+          {
+            "word": "光",
+            "color": "#fff"
+          }
+        ],
+        "lyricsIcons": [
+          "star"
+        ],
+        "provider": "tester",
+        "description": "説明"
+      },
+      "dark": {
+        "name": "Dark",
+        "backgroundColor": "#101010",
+        "primaryColor": "#eeeeee",
+        "accentColor": "#ff8800",
+        "secondaryColor": "#8899aa",
+        "fontStyle": "serif",
+        "fontFamily": "Example Sans",
+        "animationIntensity": "chaotic",
+        "wordColors": [
+          {
+            "word": "光",
+            "color": "#fff"
+          }
+        ],
+        "lyricsIcons": [
+          "star"
+        ],
+        "description": "説明"
+      }
+    },
+    "visualizerMode": "tune",
+    "randomVisualizerModePerSong": true,
+    "randomVisualizerModes": [
+      "tune",
+      "bogus",
+      "classic"
+    ],
+    "visualizerBackgroundMode": "url",
+    "backgroundOpacity": 0.42,
+    "useCoverColorBg": false,
+    "disableVisualizerGeometricBackground": true,
+    "disableVisualizerVignette": true,
+    "staticMode": false,
+    "visualizerOpacity": 0.77,
+    "lyricRenderQuality": {
+      "scale": 1.5,
+      "antialias": "off"
+    },
+    "hidePlayerTranslationSubtitle": true,
+    "showSubtitleTranslation": false,
+    "subtitleContentMode": "both",
+    "subtitleOverlayLayout": "stack",
+    "subtitleOverlayBackground": false,
+    "subtitleUpcomingLyricsBlur": true,
+    "subtitleOverlayOpacity": 0.31,
+    "showHarmonySubtitle": true,
+    "harmonySubtitleBackground": true,
+    "lyricsFontStyle": "serif",
+    "lyricsFontScale": 1.25,
+    "lyricsFontWeight": 650,
+    "lyricsFontFallbackFamilies": [
+      "A",
+      "B"
+    ],
+    "lyricsCustomFontFamily": "Custom",
+    "subtitleFontInheritsLyrics": false,
+    "subtitleFontScale": 0.8,
+    "subtitleFontStyle": "sans",
+    "subtitleFontWeight": 500,
+    "subtitleFontFamily": "Sub",
+    "subtitleFontFallbackFamilies": [
+      "C"
+    ],
+    "visualizerTunings": {
+      "tune": {
+        "mood": "night",
+        "nested": {
+          "z": 1,
+          "a": 2
+        }
+      },
+      "nebbia": {
+        "x": true
+      }
+    },
+    "classicTuning": {
+      "enableWordRotation": false,
+      "breathingFloatMultiplier": 1.7,
+      "useLegacyLayout": true,
+      "wordSpacing": 9
+    },
+    "cadenzaTuning": {
+      "fontScale": 1.3,
+      "widthRatio": 0.8,
+      "motionAmount": 0.4,
+      "glowIntensity": 0.2,
+      "beamIntensity": 0.9
+    },
+    "partitaTuning": {
+      "showGuideLines": false,
+      "useSemanticLayout": false,
+      "staggerMin": 3,
+      "staggerMax": 77
+    },
+    "fumeTuning": {
+      "hidePrintSymbols": true,
+      "disableGeometricBackground": false,
+      "backgroundObjectOpacity": 0.2,
+      "textHoldRatio": 0.6,
+      "cameraTrackingMode": "snap",
+      "cameraSpeed": 2,
+      "glowIntensity": 3,
+      "heroScale": 1.4
+    },
+    "claddaghTuning": {
+      "focusScaleRatio": 0.4,
+      "radiusScale": 1.2,
+      "ellipseTiltDeg": 10,
+      "positionX": 0.1,
+      "positionY": -0.2,
+      "showTranslation": true,
+      "translationScale": 1.1,
+      "translationLetterSpacingOffset": 2
+    },
+    "cappellaTuning": {
+      "showEmoMessages": false,
+      "emojiPackSource": "custom",
+      "avatarSource": "color"
+    },
+    "tiltTuning": {
+      "splitProbability": 0.2,
+      "tiltStyleProbability": 0.9,
+      "colorScheme": "accentAll"
+    },
+    "dioramaTuning": {
+      "cameraSpeed": 2,
+      "motionAmount": 0.5,
+      "audioReactivity": 0.7,
+      "geometryVisibility": {
+        "enabled": false,
+        "mode": "corridor",
+        "strands": false,
+        "blobs": true,
+        "ribbons": false,
+        "rings": true
+      },
+      "particleDensity": 100,
+      "particleScale": 1.2,
+      "particleGlowEnabled": false,
+      "particleGlowIntensity": 0.3,
+      "showParticles": false,
+      "backgroundParticleCircumference": 10,
+      "backgroundParticleRadial": 3,
+      "glowEnabled": false,
+      "glowIntensity": 0.5,
+      "soulEnabled": false,
+      "soulIntensity": 0.4,
+      "soulActiveEnabled": true,
+      "gradientEnabled": true,
+      "gradientIntensity": 0.8,
+      "keywordColoringEnabled": false
+    },
+    "monetBackgroundTuning": {
+      "backgroundSource": "uploaded-global",
+      "backgroundLayout": "half-pane-gradient",
+      "backgroundBlurPx": 2,
+      "backgroundOverlayOpacity": 0.2,
+      "backgroundGrayscale": 0.4,
+      "backgroundSaturation": 0.8,
+      "backgroundWash": 0.1,
+      "backgroundHalfPaneOffsetX": 20,
+      "backgroundWashColorMode": "custom",
+      "backgroundWashCustomColor": "#123456",
+      "backgroundDriftEnabled": false,
+      "backgroundDriftStrength": 0.2,
+      "backgroundStreaksEnabled": false
+    },
+    "nomandBackgroundTuning": {
+      "imageSource": "uploaded-global",
+      "effect": "ascii",
+      "ditheringType": "2x2",
+      "size": 8,
+      "colorSteps": 2,
+      "originalColors": true,
+      "inverted": true,
+      "flutedGlassSize": 0.1,
+      "flutedGlassDistortion": 0.2,
+      "flutedGlassBlur": 0.3,
+      "paperTextureContrast": 0.4,
+      "paperTextureRoughness": 0.5,
+      "paperTextureFiber": 0.6,
+      "halftoneDotsSize": 0.7,
+      "halftoneDotsRadius": 0.8,
+      "halftoneDotsContrast": 0.9,
+      "halftoneDotsOriginalColors": true,
+      "halftoneDotsInverted": true,
+      "lensDistortionSpread": 0.11,
+      "lensDistortionBulge": 0.22,
+      "lensDistortionDispersion": 0.33,
+      "asciiScale": 4.5,
+      "asciiMotion": 0.7,
+      "asciiOriginalColors": false,
+      "asciiInverted": true,
+      "overlayEnabled": false,
+      "overlayOpacity": 0.9
+    },
+    "latentBackgroundTuning": {
+      "displayMode": "mesh",
+      "colorSource": "cover-only",
+      "dynamicOnlyInPlayer": false,
+      "enhancedBeatResponse": false,
+      "ditheringSpeed": 2,
+      "ditheringAudioSpeed": 0.2,
+      "ditheringSize": 8,
+      "ditheringOpacity": 0.1,
+      "meshSpeed": 1.1,
+      "meshAudioSpeed": 0.4,
+      "meshDistortion": 1.5,
+      "meshSwirl": 0.9,
+      "overlayEnabled": false,
+      "overlayOpacity": 0.8
+    },
+    "soraBackgroundTuning": {
+      "blank": true
+    },
+    "monetTuning": {
+      "keywordColoringEnabled": false,
+      "showDescription": false,
+      "showAudioVisualization": false,
+      "audioStyle": "line",
+      "fontScale": 2,
+      "portraitSource": "none",
+      "portraitOffsetX": 0.3,
+      "portraitStyle": "rectangular",
+      "showPortraitDragHanger": false,
+      "mirrorLayout": true,
+      "customDescription": "custom",
+      "descriptionVisibility": "always",
+      "portraitHangerVisibility": "hidden"
+    },
+    "pendoloTuning": {
+      "showGearDecor": "full",
+      "showCenterGradient": false,
+      "showCoverOnWatchFace": true,
+      "enableLineGlow": true
+    },
+    "sonnetTuning": {
+      "cameraIntensity": 2,
+      "typographyMotion": 0.3,
+      "mgDensity": 0.4,
+      "showOnlyText": true,
+      "showGuide": false,
+      "showBackgroundMg": false,
+      "showFixedGeo": false,
+      "showGiantDecorativeText": false,
+      "showBackgroundDecor": false,
+      "enableTransitions": false,
+      "outerFrameMode": "frame",
+      "textureResolution": 1,
+      "postProcessEnabled": true,
+      "postProcessGrain": 0.7,
+      "postProcessContrast": 0.8,
+      "postProcessRgbShift": 0.9,
+      "postProcessHalftone": 1,
+      "postProcessVignette": 1.1,
+      "postProcessLensDistortion": 1.2,
+      "postProcessLensDispersion": 0.13
+    },
+    "smartBeat": {
+      "mode": "cached",
+      "effects": {
+        "sonnet.lensTear": {
+          "on": true,
+          "strength": 1.5,
+          "parts": {
+            "tear": 2
+          }
+        },
+        "simple": {
+          "on": false,
+          "strength": 0.2
+        }
+      },
+      "beatIntensity": 3,
+      "downbeatIntensity": 4
+    },
+    "temperaTuning": {
+      "cameraIntensity": 0.2,
+      "glyphMotion": 0.3,
+      "wholeLineLyrics": true,
+      "glyphSettleStretch": 0.9,
+      "depthOfField": 0.4,
+      "depthPan": 0.5,
+      "glyphDepth": 0.6,
+      "colorMode": "gradient",
+      "showBlocks": false,
+      "showDecor": false,
+      "showCornerMarks": false,
+      "textInversion": false,
+      "layerImages": [
+        {
+          "id": "i",
+          "name": "n",
+          "align": "left",
+          "verticalAlign": "top",
+          "scale": 1,
+          "opacity": 0.5
+        }
+      ],
+      "layerImageDepth": "front",
+      "layerImageFrequency": 0.1,
+      "enableTransitions": false,
+      "textureResolution": 1,
+      "postProcessEnabled": false,
+      "postProcessTextureCompression": true,
+      "postProcessGrain": 0.8,
+      "postProcessContrast": 0.9,
+      "postProcessRgbShift": 1,
+      "postProcessVignette": 1.2,
+      "postProcessLensDistortion": 1.3
+    },
+    "lumiereTuning": {
+      "render": {
+        "scale": 2,
+        "antialias": "off"
+      },
+      "lightIntensity": 1.9,
+      "audioResponse": 0.1,
+      "fogDensity": 1.8,
+      "darkField": 0.2,
+      "moteAmount": 1.7,
+      "bloom": 1.6,
+      "textBloom": 1.5,
+      "unlitOpacity": 0.4,
+      "windowNeighbors": 1,
+      "decay": 0.2,
+      "echo": 0.3,
+      "fogOctaves": 3,
+      "lineArt": false,
+      "frontBokeh": false,
+      "trails": false,
+      "hideTrails": true,
+      "seamlessTransitions": false,
+      "overlayFrame": false,
+      "textOnly": true,
+      "keywordColors": false,
+      "themeIcons": false,
+      "themeColorMix": 0.9,
+      "renderQuality": "low"
+    },
+    "foliumParams": {
+      "scope": {
+        "z": 1,
+        "a": "x"
+      }
+    },
+    "urlBackgroundList": [
+      {
+        "id": "u",
+        "url": "https://example.com",
+        "note": "n"
+      }
+    ],
+    "urlBackgroundSelectedId": "u",
+    "songThemeAutoSwitchEnabled": true,
+    "songThemeAutoGenerateEnabled": false,
+    "themeGenerationSource": "cover",
+    "followSystemTheme": true,
+    "stageTrackPillMode": "always",
+    "stageTrackPillTimeoutSec": 3,
+    "stageTrackPillOnHome": true,
+    "stageTrackPillInObs": false,
+    "stageTrackPillPosition": {
+      "x": 0.25,
+      "y": 0.75
+    },
+    "libraryWallStackEdges": false,
+    "libraryWallSeamClear": true,
+    "libraryWallSeamStyle": "line",
+    "libraryWallBackdropLyrics": false,
+    "libraryWallBackdropBlur": 12,
+    "libraryWallSeamDirection": "horizontal",
+    "latticeBadgeCurrentOnly": true,
+    "playerHeaderBlur": false,
+    "scratchpadHandleStyle": "minimal"
+  },
+  "fullCompressed": "folia-theme://eyJ0Ijp7ImwiOnsibiI6IlRoZW1lIOaXpeacrOiqnlxubGluZSIsImJnIjoiIzEwMTAxMCIsInBjIjoiI2VlZWVlZSIsImFjIjoiI2ZmODgwMCIsInNjIjoiIzg4OTlhYSIsInRmcyI6InNlcmlmIiwidGZmIjoiRXhhbXBsZSBTYW5zIiwiYWkiOiJjaGFvdGljIiwid2MiOlt7IndvcmQiOiLlhYkiLCJjb2xvciI6IiNmZmYifV0sImxpIjpbInN0YXIiXSwicHYiOiJ0ZXN0ZXIiLCJ0ZHMiOiLoqqzmmI4ifSwiZCI6eyJuIjoiRGFyayIsImJnIjoiIzEwMTAxMCIsInBjIjoiI2VlZWVlZSIsImFjIjoiI2ZmODgwMCIsInNjIjoiIzg4OTlhYSIsInRmcyI6InNlcmlmIiwidGZmIjoiRXhhbXBsZSBTYW5zIiwiYWkiOiJjaGFvdGljIiwid2MiOlt7IndvcmQiOiLlhYkiLCJjb2xvciI6IiNmZmYifV0sImxpIjpbInN0YXIiXSwidGRzIjoi6Kqs5piOIn19LCJ2bSI6InR1bmUiLCJydm1zIjp0cnVlLCJydm0iOlsiY2xhc3NpYyIsInR1bmUiXSwidmJtIjoidXJsIiwiYm8iOjAuNDIsImNjYiI6ZmFsc2UsImR2Z2IiOnRydWUsImR2diI6dHJ1ZSwic3RtIjpmYWxzZSwidm8iOjAuNzcsImxycSI6eyJzY2FsZSI6MS41LCJhbnRpYWxpYXMiOiJvZmYifSwiaHB0cyI6dHJ1ZSwic3N0IjpmYWxzZSwic2NtIjoiYm90aCIsInNvdmwiOiJzdGFjayIsInNvYiI6ZmFsc2UsInN1bGIiOnRydWUsInNvbyI6MC4zMSwic2hzIjp0cnVlLCJoc2IiOnRydWUsImxmcyI6InNlcmlmIiwibGZuIjoxLjI1LCJsZnciOjY1MCwibGZmIjpbIkEiLCJCIl0sImxjZiI6IkN1c3RvbSIsInNmaSI6ZmFsc2UsInNmc3oiOjAuOCwic2ZzIjoic2FucyIsInNmdyI6NTAwLCJzZmYiOiJTdWIiLCJzZmZmIjpbIkMiXSwidnQiOnsidHVuZSI6eyJtb29kIjoibmlnaHQiLCJuZXN0ZWQiOnsieiI6MSwiYSI6Mn19LCJuZWJiaWEiOnsieCI6dHJ1ZX19LCJjdCI6eyJld3IiOmZhbHNlLCJiZm0iOjEuNywidWxsIjp0cnVlLCJjd3MiOjl9LCJjYXQiOnsiY2ZzIjoxLjMsIndyIjowLjgsIm1hIjowLjQsImdpIjowLjIsImJpIjowLjl9LCJwdCI6eyJzZ2wiOmZhbHNlLCJ1c2wiOmZhbHNlLCJzbWkiOjMsInNtYSI6Nzd9LCJmdCI6eyJocHMiOnRydWUsImRnYiI6ZmFsc2UsImJvbyI6MC4yLCJ0aHIiOjAuNiwiY3RtIjoic25hcCIsImNzcCI6MiwiZ2kiOjMsImhzIjoxLjR9LCJjbHQiOnsiZnNyIjowLjQsInJzIjoxLjIsImV0ZCI6MTAsImNweCI6MC4xLCJjcHkiOi0wLjIsImNzdCI6dHJ1ZSwiY3RzIjoxLjEsImN0bCI6Mn0sImNwdCI6eyJzZW0iOmZhbHNlLCJlcHMiOiJjdXN0b20iLCJhcyI6ImNvbG9yIn0sInR0Ijp7InNwIjowLjIsInRzcCI6MC45LCJ0Y3MiOiJhY2NlbnRBbGwifSwiZG90Ijp7ImNzIjoyLCJtYSI6MC41LCJhciI6MC43LCJndiI6eyJlIjpmYWxzZSwibSI6ImNvcnJpZG9yIiwicyI6ZmFsc2UsImIiOnRydWUsInIiOmZhbHNlLCJvIjp0cnVlfSwicGQiOjEwMCwicHN6IjoxLjIsInBnZSI6ZmFsc2UsInBnaSI6MC4zLCJzcGEiOmZhbHNlLCJicGMiOjEwLCJicHIiOjMsImdlIjpmYWxzZSwiZ2kiOjAuNSwic2UiOmZhbHNlLCJzaSI6MC40LCJzYWUiOnRydWUsImdyZSI6dHJ1ZSwiZ3JpIjowLjgsImtjZSI6ZmFsc2V9LCJtYnQiOnsibWJzIjoidXBsb2FkZWQtZ2xvYmFsIiwibWJsIjoiaGFsZi1wYW5lLWdyYWRpZW50IiwibWJiIjoyLCJtYm8iOjAuMiwibWJnIjowLjQsIm1ic2F0IjowLjgsIm1idyI6MC4xLCJtYmgiOjIwLCJtYndjbSI6ImN1c3RvbSIsIm1id2NjIjoiIzEyMzQ1NiIsIm1iZGUiOmZhbHNlLCJtYmRzIjowLjIsIm1ic2UiOmZhbHNlfSwibmJ0Ijp7ImlzIjoidXBsb2FkZWQtZ2xvYmFsIiwiZSI6ImFzY2lpIiwiZHQiOiIyeDIiLCJzIjo4LCJjcyI6Miwib2MiOnRydWUsImkiOnRydWUsImZncyI6MC4xLCJmZ2QiOjAuMiwiZmdiIjowLjMsInB0YyI6MC40LCJwdHIiOjAuNSwicHRmIjowLjYsImhkcyI6MC43LCJoZHIiOjAuOCwiaGRjIjowLjksImhkb2MiOnRydWUsImhkaSI6dHJ1ZSwibGRzIjowLjExLCJsZGIiOjAuMjIsImxkZCI6MC4zMywiYXMiOjQuNSwiYW0iOjAuNywiYW9jIjpmYWxzZSwiYWkiOnRydWUsIm9lIjpmYWxzZSwib28iOjAuOX0sImxidCI6eyJkbSI6Im1lc2giLCJjcyI6ImNvdmVyLW9ubHkiLCJkb3B2IjpmYWxzZSwiZWJyIjpmYWxzZSwiZHMiOjIsImRhcyI6MC4yLCJkeiI6OCwiZG9wIjowLjEsIm1zIjoxLjEsIm1hcyI6MC40LCJtZCI6MS41LCJtdyI6MC45LCJvZSI6ZmFsc2UsIm9vIjowLjh9LCJzYnQiOnsiYmwiOnRydWV9LCJtdCI6eyJrY2UiOmZhbHNlLCJtc2QiOmZhbHNlLCJtYXYiOmZhbHNlLCJtYXMiOiJsaW5lIiwibWZzIjoyLCJtcHMiOiJub25lIiwicG94IjowLjMsIm1weSI6InJlY3Rhbmd1bGFyIiwibXBkaCI6ZmFsc2UsIm1taXIiOnRydWUsIm1jZCI6ImN1c3RvbSIsIm1kdiI6ImFsd2F5cyIsIm1odiI6ImhpZGRlbiJ9LCJwZHQiOnsic2dkIjoiZnVsbCIsInNjZyI6ZmFsc2UsInNjbyI6dHJ1ZSwiZWxnIjp0cnVlfSwic250Ijp7ImNpIjoyLCJ0bSI6MC4zLCJtZCI6MC40LCJzb3QiOnRydWUsInNnIjpmYWxzZSwic2JtIjpmYWxzZSwic2ZnIjpmYWxzZSwic2dkdCI6ZmFsc2UsInNiZCI6ZmFsc2UsImV0IjpmYWxzZSwib2ZtIjoiZnJhbWUiLCJ0ciI6MSwicHBlIjp0cnVlLCJwcGciOjAuNywicHBjIjowLjgsInBwciI6MC45LCJwcGgiOjEsInBwdiI6MS4xLCJwcGxkIjoxLjIsInBwbHgiOjAuMTN9LCJzbWIiOnsibWQiOiJjYWNoZWQiLCJvbiI6ZmFsc2UsImVmIjp7InNvbm5ldC5sZW5zVGVhciI6WzEsMS41LHsidGVhciI6Mn1dLCJzaW1wbGUiOlswLDAuMl19fSwidG1wIjp7ImNpIjowLjIsImdtIjowLjMsIndsbCI6dHJ1ZSwiZ3NzIjowLjksImRvZiI6MC40LCJkcG4iOjAuNSwiZ2QiOjAuNiwiY20iOiJncmFkaWVudCIsInNiIjpmYWxzZSwic2QiOmZhbHNlLCJzY20iOmZhbHNlLCJ0aSI6ZmFsc2UsImxpIjpbeyJpZCI6ImkiLCJuYW1lIjoibiIsImFsaWduIjoibGVmdCIsInZlcnRpY2FsQWxpZ24iOiJ0b3AiLCJzY2FsZSI6MSwib3BhY2l0eSI6MC41fV0sImxpZCI6ImZyb250IiwibGlmIjowLjEsImV0IjpmYWxzZSwidHIiOjEsInBwZSI6ZmFsc2UsInBwdGMiOnRydWUsInBwZyI6MC44LCJwcGMiOjAuOSwicHByIjoxLCJwcHYiOjEuMiwicHBsZCI6MS4zfSwibG10Ijp7ImxpIjoxLjksImFyIjowLjEsImZkIjoxLjgsImRmIjowLjIsIm1hIjoxLjcsImJsIjoxLjYsInRiIjoxLjUsInVvIjowLjQsInduIjoxLCJkYyI6MC4yLCJlYyI6MC4zLCJmbyI6MywibGEiOmZhbHNlLCJmYiI6ZmFsc2UsInRyIjpmYWxzZSwiaHQiOnRydWUsInN0IjpmYWxzZSwib2YiOmZhbHNlLCJ0eG8iOnRydWUsImtjIjpmYWxzZSwidGhpIjpmYWxzZSwidGNtIjowLjksInJxIjoibG93In0sImZwIjp7InNjb3BlIjp7InoiOjEsImEiOiJ4In19LCJ1YmwiOlt7ImlkIjoidSIsInVybCI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJub3RlIjoibiJ9XSwidWJpZCI6InUiLCJzdGFzIjp0cnVlLCJzdGFnIjpmYWxzZSwidGdzIjoiY292ZXIiLCJmc3QiOnRydWUsInN0cCI6ImFsd2F5cyIsInN0cHQiOjMsInN0cGgiOnRydWUsInN0cG8iOmZhbHNlLCJzdHBwIjp7IngiOjAuMjUsInkiOjAuNzV9LCJsd3NlIjpmYWxzZSwibHdzYyI6dHJ1ZSwibHdzcyI6ImxpbmUiLCJsd2JsIjpmYWxzZSwibHdiYiI6MTIsImx3c2QiOiJob3Jpem9udGFsIiwibGJjbyI6dHJ1ZSwicGhiIjpmYWxzZSwic3BocyI6Im1pbmltYWwifQ==",
+  "fullRoundTrip": {
+    "theme": {
+      "light": {
+        "name": "Theme 日本語\nline",
+        "backgroundColor": "#101010",
+        "primaryColor": "#eeeeee",
+        "accentColor": "#ff8800",
+        "secondaryColor": "#8899aa",
+        "fontStyle": "serif",
+        "fontFamily": "Example Sans",
+        "animationIntensity": "chaotic",
+        "wordColors": [
+          {
+            "word": "光",
+            "color": "#fff"
+          }
+        ],
+        "lyricsIcons": [
+          "star"
+        ],
+        "provider": "tester",
+        "description": "説明"
+      },
+      "dark": {
+        "name": "Dark",
+        "backgroundColor": "#101010",
+        "primaryColor": "#eeeeee",
+        "accentColor": "#ff8800",
+        "secondaryColor": "#8899aa",
+        "fontStyle": "serif",
+        "fontFamily": "Example Sans",
+        "animationIntensity": "chaotic",
+        "wordColors": [
+          {
+            "word": "光",
+            "color": "#fff"
+          }
+        ],
+        "lyricsIcons": [
+          "star"
+        ],
+        "description": "説明"
+      }
+    },
+    "visualizerMode": "tune",
+    "randomVisualizerModePerSong": true,
+    "randomVisualizerModes": [
+      "classic",
+      "tune"
+    ],
+    "visualizerBackgroundMode": "url",
+    "backgroundOpacity": 0.42,
+    "useCoverColorBg": false,
+    "disableVisualizerGeometricBackground": true,
+    "disableVisualizerVignette": true,
+    "staticMode": false,
+    "visualizerOpacity": 0.77,
+    "lyricRenderQuality": {
+      "scale": 1.5,
+      "antialias": "off"
+    },
+    "hidePlayerTranslationSubtitle": true,
+    "showSubtitleTranslation": false,
+    "subtitleContentMode": "both",
+    "subtitleOverlayLayout": "stack",
+    "subtitleOverlayBackground": false,
+    "subtitleUpcomingLyricsBlur": true,
+    "subtitleOverlayOpacity": 0.31,
+    "showHarmonySubtitle": true,
+    "harmonySubtitleBackground": true,
+    "lyricsFontStyle": "serif",
+    "lyricsFontScale": 1.25,
+    "lyricsFontWeight": 650,
+    "lyricsFontFallbackFamilies": [
+      "A",
+      "B"
+    ],
+    "lyricsCustomFontFamily": "Custom",
+    "subtitleFontInheritsLyrics": false,
+    "subtitleFontScale": 0.8,
+    "subtitleFontStyle": "sans",
+    "subtitleFontWeight": 500,
+    "subtitleFontFamily": "Sub",
+    "subtitleFontFallbackFamilies": [
+      "C"
+    ],
+    "classicTuning": {
+      "enableWordRotation": false,
+      "breathingFloatMultiplier": 1.7,
+      "useLegacyLayout": true,
+      "wordSpacing": 9
+    },
+    "visualizerTunings": {
+      "tune": {
+        "mood": "night",
+        "nested": {
+          "z": 1,
+          "a": 2
+        }
+      },
+      "nebbia": {
+        "x": true
+      }
+    },
+    "cadenzaTuning": {
+      "fontScale": 1.3,
+      "widthRatio": 0.8,
+      "motionAmount": 0.4,
+      "glowIntensity": 0.2,
+      "beamIntensity": 0.9
+    },
+    "partitaTuning": {
+      "showGuideLines": false,
+      "useSemanticLayout": false,
+      "staggerMin": 3,
+      "staggerMax": 77
+    },
+    "fumeTuning": {
+      "hidePrintSymbols": true,
+      "disableGeometricBackground": false,
+      "backgroundObjectOpacity": 0.2,
+      "textHoldRatio": 0.6,
+      "cameraTrackingMode": "snap",
+      "cameraSpeed": 2,
+      "glowIntensity": 3,
+      "heroScale": 1.4
+    },
+    "claddaghTuning": {
+      "focusScaleRatio": 0.4,
+      "radiusScale": 1.2,
+      "ellipseTiltDeg": 10,
+      "positionX": 0.1,
+      "positionY": -0.2,
+      "showTranslation": true,
+      "translationScale": 1.1,
+      "translationLetterSpacingOffset": 2
+    },
+    "cappellaTuning": {
+      "showEmoMessages": false,
+      "emojiPackSource": "custom",
+      "avatarSource": "color"
+    },
+    "tiltTuning": {
+      "splitProbability": 0.2,
+      "tiltStyleProbability": 0.9,
+      "colorScheme": "accentAll"
+    },
+    "dioramaTuning": {
+      "cameraSpeed": 2,
+      "motionAmount": 0.5,
+      "audioReactivity": 0.7,
+      "geometryVisibility": {
+        "enabled": false,
+        "mode": "corridor",
+        "strands": false,
+        "blobs": true,
+        "ribbons": false,
+        "rings": true
+      },
+      "particleDensity": 100,
+      "particleScale": 1.2,
+      "particleGlowEnabled": false,
+      "particleGlowIntensity": 0.3,
+      "showParticles": false,
+      "backgroundParticleCircumference": 10,
+      "backgroundParticleRadial": 3,
+      "glowEnabled": false,
+      "glowIntensity": 0.5,
+      "soulEnabled": false,
+      "soulIntensity": 0.4,
+      "soulActiveEnabled": true,
+      "gradientEnabled": true,
+      "gradientIntensity": 0.8,
+      "keywordColoringEnabled": false
+    },
+    "monetBackgroundTuning": {
+      "backgroundSource": "uploaded-global",
+      "backgroundLayout": "half-pane-gradient",
+      "backgroundBlurPx": 2,
+      "backgroundOverlayOpacity": 0.2,
+      "backgroundGrayscale": 0.4,
+      "backgroundSaturation": 0.8,
+      "backgroundWash": 0.1,
+      "backgroundHalfPaneOffsetX": 20,
+      "backgroundWashColorMode": "custom",
+      "backgroundWashCustomColor": "#123456",
+      "backgroundDriftEnabled": false,
+      "backgroundDriftStrength": 0.2,
+      "backgroundStreaksEnabled": false
+    },
+    "nomandBackgroundTuning": {
+      "imageSource": "uploaded-global",
+      "effect": "ascii",
+      "ditheringType": "2x2",
+      "size": 8,
+      "colorSteps": 2,
+      "originalColors": true,
+      "inverted": true,
+      "flutedGlassSize": 0.1,
+      "flutedGlassDistortion": 0.2,
+      "flutedGlassBlur": 0.3,
+      "paperTextureContrast": 0.4,
+      "paperTextureRoughness": 0.5,
+      "paperTextureFiber": 0.6,
+      "halftoneDotsSize": 0.7,
+      "halftoneDotsRadius": 0.8,
+      "halftoneDotsContrast": 0.9,
+      "halftoneDotsOriginalColors": true,
+      "halftoneDotsInverted": true,
+      "lensDistortionSpread": 0.11,
+      "lensDistortionBulge": 0.22,
+      "lensDistortionDispersion": 0.33,
+      "asciiScale": 4.5,
+      "asciiMotion": 0.7,
+      "asciiOriginalColors": false,
+      "asciiInverted": true,
+      "overlayEnabled": false,
+      "overlayOpacity": 0.9
+    },
+    "latentBackgroundTuning": {
+      "displayMode": "mesh",
+      "colorSource": "cover-only",
+      "dynamicOnlyInPlayer": false,
+      "enhancedBeatResponse": false,
+      "ditheringSpeed": 2,
+      "ditheringAudioSpeed": 0.2,
+      "ditheringSize": 8,
+      "ditheringOpacity": 0.1,
+      "meshSpeed": 1.1,
+      "meshAudioSpeed": 0.4,
+      "meshDistortion": 1.5,
+      "meshSwirl": 0.9,
+      "overlayEnabled": false,
+      "overlayOpacity": 0.8
+    },
+    "soraBackgroundTuning": {
+      "blank": true
+    },
+    "monetTuning": {
+      "keywordColoringEnabled": false,
+      "showDescription": false,
+      "showAudioVisualization": false,
+      "audioStyle": "line",
+      "fontScale": 2,
+      "portraitSource": "none",
+      "portraitOffsetX": 0.3,
+      "portraitStyle": "rectangular",
+      "showPortraitDragHanger": false,
+      "mirrorLayout": true,
+      "customDescription": "custom",
+      "descriptionVisibility": "always",
+      "portraitHangerVisibility": "hidden"
+    },
+    "pendoloTuning": {
+      "showGearDecor": "full",
+      "showCenterGradient": false,
+      "showCoverOnWatchFace": true,
+      "enableLineGlow": true
+    },
+    "sonnetTuning": {
+      "cameraIntensity": 2,
+      "typographyMotion": 0.3,
+      "mgDensity": 0.4,
+      "showOnlyText": true,
+      "showGuide": false,
+      "showBackgroundMg": false,
+      "showFixedGeo": false,
+      "showGiantDecorativeText": false,
+      "showBackgroundDecor": false,
+      "enableTransitions": false,
+      "outerFrameMode": "frame",
+      "textureResolution": 1,
+      "postProcessEnabled": true,
+      "postProcessGrain": 0.7,
+      "postProcessContrast": 0.8,
+      "postProcessRgbShift": 0.9,
+      "postProcessHalftone": 1,
+      "postProcessVignette": 1.1,
+      "postProcessLensDistortion": 1.2,
+      "postProcessLensDispersion": 0.13
+    },
+    "smartBeat": {
+      "mode": "cached",
+      "enabled": false,
+      "effects": {
+        "sonnet.lensTear": {
+          "on": true,
+          "strength": 1.5,
+          "parts": {
+            "tear": 2
+          }
+        },
+        "simple": {
+          "on": false,
+          "strength": 0.2
+        }
+      }
+    },
+    "temperaTuning": {
+      "cameraIntensity": 0.2,
+      "glyphMotion": 0.3,
+      "wholeLineLyrics": true,
+      "glyphSettleStretch": 0.9,
+      "depthOfField": 0.4,
+      "depthPan": 0.5,
+      "glyphDepth": 0.6,
+      "colorMode": "gradient",
+      "showBlocks": false,
+      "showDecor": false,
+      "showCornerMarks": false,
+      "textInversion": false,
+      "layerImages": [
+        {
+          "id": "i",
+          "name": "n",
+          "align": "left",
+          "verticalAlign": "top",
+          "scale": 1,
+          "opacity": 0.5
+        }
+      ],
+      "layerImageDepth": "front",
+      "layerImageFrequency": 0.1,
+      "enableTransitions": false,
+      "textureResolution": 1,
+      "postProcessEnabled": false,
+      "postProcessTextureCompression": true,
+      "postProcessGrain": 0.8,
+      "postProcessContrast": 0.9,
+      "postProcessRgbShift": 1,
+      "postProcessVignette": 1.2,
+      "postProcessLensDistortion": 1.3
+    },
+    "lumiereTuning": {
+      "render": {
+        "scale": "global",
+        "antialias": "global"
+      },
+      "lightIntensity": 1.9,
+      "audioResponse": 0.1,
+      "fogDensity": 1.8,
+      "darkField": 0.2,
+      "moteAmount": 1.7,
+      "bloom": 1.6,
+      "textBloom": 1.5,
+      "unlitOpacity": 0.4,
+      "windowNeighbors": 1,
+      "decay": 0.2,
+      "echo": 0.3,
+      "fogOctaves": 3,
+      "lineArt": false,
+      "frontBokeh": false,
+      "trails": false,
+      "hideTrails": true,
+      "seamlessTransitions": false,
+      "overlayFrame": false,
+      "textOnly": true,
+      "keywordColors": false,
+      "themeIcons": false,
+      "themeColorMix": 0.9,
+      "renderQuality": "low"
+    },
+    "foliumParams": {
+      "scope": {
+        "z": 1,
+        "a": "x"
+      }
+    },
+    "urlBackgroundList": [
+      {
+        "id": "u",
+        "url": "https://example.com",
+        "note": "n"
+      }
+    ],
+    "urlBackgroundSelectedId": "u",
+    "songThemeAutoSwitchEnabled": true,
+    "songThemeAutoGenerateEnabled": false,
+    "themeGenerationSource": "cover",
+    "followSystemTheme": true,
+    "stageTrackPillMode": "always",
+    "stageTrackPillTimeoutSec": 3,
+    "stageTrackPillOnHome": true,
+    "stageTrackPillInObs": false,
+    "stageTrackPillPosition": {
+      "x": 0.25,
+      "y": 0.75
+    },
+    "libraryWallStackEdges": false,
+    "libraryWallSeamClear": true,
+    "libraryWallSeamStyle": "line",
+    "libraryWallBackdropLyrics": false,
+    "libraryWallBackdropBlur": 12,
+    "libraryWallSeamDirection": "horizontal",
+    "latticeBadgeCurrentOnly": true,
+    "playerHeaderBlur": false,
+    "scratchpadHandleStyle": "minimal"
+  },
+  "partialCompressed": "folia-theme://eyJ0Ijp7ImwiOnt9LCJkIjp7fX0sImN0Ijp7fSwicGR0Ijp7fSwic21iIjp7Im9uIjp0cnVlLCJlZiI6e319LCJsbXQiOnt9LCJzdHBwIjp7IngiOjEsInkiOjB9fQ==",
+  "partialRoundTrip": {
+    "theme": {
+      "light": {
+        "name": "Imported Theme",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      },
+      "dark": {
+        "name": "Imported Theme",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      }
+    },
+    "classicTuning": {
+      "enableWordRotation": true,
+      "breathingFloatMultiplier": 1
+    },
+    "pendoloTuning": {
+      "showGearDecor": "subtle",
+      "showCenterGradient": true,
+      "showCoverOnWatchFace": false,
+      "enableLineGlow": false
+    },
+    "smartBeat": {
+      "enabled": true,
+      "effects": {}
+    },
+    "lumiereTuning": {
+      "render": {
+        "scale": "global",
+        "antialias": "global"
+      },
+      "lightIntensity": 1,
+      "audioResponse": 1,
+      "fogDensity": 1,
+      "darkField": 0.75,
+      "moteAmount": 1,
+      "bloom": 1,
+      "textBloom": 1,
+      "unlitOpacity": 0.22,
+      "windowNeighbors": 2,
+      "decay": 1,
+      "echo": 1,
+      "fogOctaves": 5,
+      "lineArt": true,
+      "frontBokeh": true,
+      "trails": true,
+      "hideTrails": false,
+      "seamlessTransitions": true,
+      "overlayFrame": true,
+      "textOnly": false,
+      "keywordColors": true,
+      "themeIcons": true,
+      "themeColorMix": 0.3,
+      "renderQuality": "full"
+    },
+    "stageTrackPillPosition": {
+      "x": 1,
+      "y": 0
+    }
+  },
+  "themeCases": [
+    {
+      "input": {
+        "name": "Theme 日本語\nline",
+        "backgroundColor": "#101010",
+        "primaryColor": "#eeeeee",
+        "accentColor": "#ff8800",
+        "secondaryColor": "#8899aa",
+        "fontStyle": "serif",
+        "fontFamily": "Example Sans",
+        "animationIntensity": "chaotic",
+        "wordColors": [
+          {
+            "word": "光",
+            "color": "#fff"
+          }
+        ],
+        "lyricsIcons": [
+          "star"
+        ],
+        "provider": "tester",
+        "description": "説明"
+      },
+      "compressed": {
+        "n": "Theme 日本語\nline",
+        "bg": "#101010",
+        "pc": "#eeeeee",
+        "ac": "#ff8800",
+        "sc": "#8899aa",
+        "tfs": "serif",
+        "tff": "Example Sans",
+        "ai": "chaotic",
+        "wc": [
+          {
+            "word": "光",
+            "color": "#fff"
+          }
+        ],
+        "li": [
+          "star"
+        ],
+        "pv": "tester",
+        "tds": "説明"
+      },
+      "decompressed": {
+        "name": "Theme 日本語\nline",
+        "backgroundColor": "#101010",
+        "primaryColor": "#eeeeee",
+        "accentColor": "#ff8800",
+        "secondaryColor": "#8899aa",
+        "fontStyle": "serif",
+        "fontFamily": "Example Sans",
+        "animationIntensity": "chaotic",
+        "wordColors": [
+          {
+            "word": "光",
+            "color": "#fff"
+          }
+        ],
+        "lyricsIcons": [
+          "star"
+        ],
+        "provider": "tester",
+        "description": "説明"
+      },
+      "directDecompressed": {
+        "name": "Imported Theme",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      }
+    },
+    {
+      "input": {},
+      "compressed": {},
+      "decompressed": {
+        "name": "Imported Theme",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      },
+      "directDecompressed": {
+        "name": "Imported Theme",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      }
+    },
+    {
+      "input": {
+        "n": "",
+        "bg": "",
+        "pc": 0,
+        "ac": false,
+        "sc": null,
+        "tfs": "",
+        "ai": "",
+        "wc": 0,
+        "li": "",
+        "tds": null
+      },
+      "compressed": {},
+      "decompressed": {
+        "name": "Imported Theme",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      },
+      "directDecompressed": {
+        "name": "Imported Theme",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      }
+    }
+  ],
+  "decodeCases": [
+    {
+      "input": "folia-theme://eyJ0Ijp7ImwiOnt9LCJkIjp7fX0sImN0Ijp7fSwicGR0Ijp7fSwic21iIjp7Im9uIjp0cnVlLCJlZiI6e319LCJsbXQiOnt9LCJzdHBwIjp7IngiOjEsInkiOjB9fQ==",
+      "output": {
+        "ok": true,
+        "value": {
+          "theme": {
+            "light": {
+              "name": "Imported Theme",
+              "backgroundColor": "#000000",
+              "primaryColor": "#ffffff",
+              "accentColor": "#ffffff",
+              "secondaryColor": "#888888",
+              "fontStyle": "sans",
+              "animationIntensity": "normal",
+              "wordColors": [],
+              "lyricsIcons": [],
+              "description": ""
+            },
+            "dark": {
+              "name": "Imported Theme",
+              "backgroundColor": "#000000",
+              "primaryColor": "#ffffff",
+              "accentColor": "#ffffff",
+              "secondaryColor": "#888888",
+              "fontStyle": "sans",
+              "animationIntensity": "normal",
+              "wordColors": [],
+              "lyricsIcons": [],
+              "description": ""
+            }
+          },
+          "classicTuning": {
+            "enableWordRotation": true,
+            "breathingFloatMultiplier": 1
+          },
+          "pendoloTuning": {
+            "showGearDecor": "subtle",
+            "showCenterGradient": true,
+            "showCoverOnWatchFace": false,
+            "enableLineGlow": false
+          },
+          "smartBeat": {
+            "enabled": true,
+            "effects": {}
+          },
+          "lumiereTuning": {
+            "render": {
+              "scale": "global",
+              "antialias": "global"
+            },
+            "lightIntensity": 1,
+            "audioResponse": 1,
+            "fogDensity": 1,
+            "darkField": 0.75,
+            "moteAmount": 1,
+            "bloom": 1,
+            "textBloom": 1,
+            "unlitOpacity": 0.22,
+            "windowNeighbors": 2,
+            "decay": 1,
+            "echo": 1,
+            "fogOctaves": 5,
+            "lineArt": true,
+            "frontBokeh": true,
+            "trails": true,
+            "hideTrails": false,
+            "seamlessTransitions": true,
+            "overlayFrame": true,
+            "textOnly": false,
+            "keywordColors": true,
+            "themeIcons": true,
+            "themeColorMix": 0.3,
+            "renderQuality": "full"
+          },
+          "stageTrackPillPosition": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      }
+    },
+    {
+      "input": "{\"ct\":{},\"pdt\":{},\"smb\":{\"on\":1,\"ef\":{\"x\":[0,0.5],\"y\":\"passthrough\"},\"bi\":2,\"dbi\":3},\"stpp\":{\"x\":2,\"y\":-1},\"rvm\":[\"bogus\"]}",
+      "output": {
+        "ok": true,
+        "value": {
+          "randomVisualizerModes": [
+            "cadenza",
+            "cappella",
+            "claddagh",
+            "classic",
+            "diorama",
+            "nebbia",
+            "fume",
+            "hanabi",
+            "lumiere",
+            "machi",
+            "metaphor",
+            "monet",
+            "partita",
+            "pendolo",
+            "sonnet",
+            "still",
+            "tempera",
+            "tilt",
+            "tune"
+          ],
+          "classicTuning": {
+            "enableWordRotation": true,
+            "breathingFloatMultiplier": 1
+          },
+          "pendoloTuning": {
+            "showGearDecor": "subtle",
+            "showCenterGradient": true,
+            "showCoverOnWatchFace": false,
+            "enableLineGlow": false
+          },
+          "smartBeat": {
+            "enabled": 1,
+            "effects": {
+              "x": {
+                "on": false,
+                "strength": 0.5
+              },
+              "y": "passthrough"
+            },
+            "beatIntensity": 2,
+            "downbeatIntensity": 3
+          },
+          "stageTrackPillPosition": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      }
+    },
+    {
+      "input": "{\"theme\":{\"name\":\"Theme 日本語\\nline\",\"backgroundColor\":\"#101010\",\"primaryColor\":\"#eeeeee\",\"accentColor\":\"#ff8800\",\"secondaryColor\":\"#8899aa\",\"fontStyle\":\"serif\",\"fontFamily\":\"Example Sans\",\"animationIntensity\":\"chaotic\",\"wordColors\":[{\"word\":\"光\",\"color\":\"#fff\"}],\"lyricsIcons\":[\"star\"],\"provider\":\"tester\",\"description\":\"説明\"},\"visualizerMode\":\"classic\",\"randomVisualizerModes\":[\"tune\",\"bogus\",\"classic\"],\"stageTrackPillPosition\":{\"x\":2,\"y\":-1},\"unknown\":1}",
+      "output": {
+        "ok": true,
+        "value": {
+          "theme": {
+            "name": "Theme 日本語\nline",
+            "backgroundColor": "#101010",
+            "primaryColor": "#eeeeee",
+            "accentColor": "#ff8800",
+            "secondaryColor": "#8899aa",
+            "fontStyle": "serif",
+            "fontFamily": "Example Sans",
+            "animationIntensity": "chaotic",
+            "wordColors": [
+              {
+                "word": "光",
+                "color": "#fff"
+              }
+            ],
+            "lyricsIcons": [
+              "star"
+            ],
+            "provider": "tester",
+            "description": "説明"
+          },
+          "visualizerMode": "classic",
+          "randomVisualizerModes": [
+            "classic",
+            "tune"
+          ],
+          "stageTrackPillPosition": {
+            "x": 1,
+            "y": 0
+          },
+          "unknown": 1
+        }
+      }
+    },
+    {
+      "input": "{\"unknown\":1}",
+      "output": {
+        "ok": false,
+        "error": "Invalid visual settings configuration"
+      }
+    },
+    {
+      "input": "not-json",
+      "output": {
+        "ok": false,
+        "error": "Unexpected token 'o', \"not-json\" is not valid JSON"
+      }
+    }
+  ],
+  "randomModeCases": [
+    {
+      "output": [
+        "cadenza",
+        "cappella",
+        "claddagh",
+        "classic",
+        "diorama",
+        "nebbia",
+        "fume",
+        "hanabi",
+        "lumiere",
+        "machi",
+        "metaphor",
+        "monet",
+        "partita",
+        "pendolo",
+        "sonnet",
+        "still",
+        "tempera",
+        "tilt",
+        "tune"
+      ]
+    },
+    {
+      "input": null,
+      "output": [
+        "cadenza",
+        "cappella",
+        "claddagh",
+        "classic",
+        "diorama",
+        "nebbia",
+        "fume",
+        "hanabi",
+        "lumiere",
+        "machi",
+        "metaphor",
+        "monet",
+        "partita",
+        "pendolo",
+        "sonnet",
+        "still",
+        "tempera",
+        "tilt",
+        "tune"
+      ]
+    },
+    {
+      "input": [],
+      "output": [
+        "cadenza",
+        "cappella",
+        "claddagh",
+        "classic",
+        "diorama",
+        "nebbia",
+        "fume",
+        "hanabi",
+        "lumiere",
+        "machi",
+        "metaphor",
+        "monet",
+        "partita",
+        "pendolo",
+        "sonnet",
+        "still",
+        "tempera",
+        "tilt",
+        "tune"
+      ]
+    },
+    {
+      "input": [
+        "bogus"
+      ],
+      "output": [
+        "cadenza",
+        "cappella",
+        "claddagh",
+        "classic",
+        "diorama",
+        "nebbia",
+        "fume",
+        "hanabi",
+        "lumiere",
+        "machi",
+        "metaphor",
+        "monet",
+        "partita",
+        "pendolo",
+        "sonnet",
+        "still",
+        "tempera",
+        "tilt",
+        "tune"
+      ]
+    },
+    {
+      "input": [
+        "tune",
+        "bogus",
+        "classic"
+      ],
+      "output": [
+        "classic",
+        "tune"
+      ]
+    },
+    {
+      "input": [
+        "classic",
+        "tune"
+      ],
+      "output": [
+        "classic",
+        "tune"
+      ]
+    }
+  ],
+  "lumiereCases": [
+    {
+      "output": {
+        "render": {
+          "scale": "global",
+          "antialias": "global"
+        },
+        "lightIntensity": 1,
+        "audioResponse": 1,
+        "fogDensity": 1,
+        "darkField": 0.75,
+        "moteAmount": 1,
+        "bloom": 1,
+        "textBloom": 1,
+        "unlitOpacity": 0.22,
+        "windowNeighbors": 2,
+        "decay": 1,
+        "echo": 1,
+        "fogOctaves": 5,
+        "lineArt": true,
+        "frontBokeh": true,
+        "trails": true,
+        "hideTrails": false,
+        "seamlessTransitions": true,
+        "overlayFrame": true,
+        "textOnly": false,
+        "keywordColors": true,
+        "themeIcons": true,
+        "themeColorMix": 0.3,
+        "renderQuality": "full"
+      }
+    },
+    {
+      "input": {},
+      "output": {
+        "render": {
+          "scale": "global",
+          "antialias": "global"
+        },
+        "lightIntensity": 1,
+        "audioResponse": 1,
+        "fogDensity": 1,
+        "darkField": 0.75,
+        "moteAmount": 1,
+        "bloom": 1,
+        "textBloom": 1,
+        "unlitOpacity": 0.22,
+        "windowNeighbors": 2,
+        "decay": 1,
+        "echo": 1,
+        "fogOctaves": 5,
+        "lineArt": true,
+        "frontBokeh": true,
+        "trails": true,
+        "hideTrails": false,
+        "seamlessTransitions": true,
+        "overlayFrame": true,
+        "textOnly": false,
+        "keywordColors": true,
+        "themeIcons": true,
+        "themeColorMix": 0.3,
+        "renderQuality": "full"
+      }
+    },
+    {
+      "input": {
+        "lightIntensity": 999,
+        "audioResponse": -1,
+        "fogOctaves": 2.6,
+        "windowNeighbors": 9,
+        "renderQuality": "bogus",
+        "render": {
+          "scale": 2,
+          "antialias": "off"
+        }
+      },
+      "output": {
+        "render": {
+          "scale": 2,
+          "antialias": "off"
+        },
+        "lightIntensity": 2,
+        "audioResponse": 0,
+        "fogDensity": 1,
+        "darkField": 0.75,
+        "moteAmount": 1,
+        "bloom": 1,
+        "textBloom": 1,
+        "unlitOpacity": 0.22,
+        "windowNeighbors": 2,
+        "decay": 1,
+        "echo": 1,
+        "fogOctaves": 3,
+        "lineArt": true,
+        "frontBokeh": true,
+        "trails": true,
+        "hideTrails": false,
+        "seamlessTransitions": true,
+        "overlayFrame": true,
+        "textOnly": false,
+        "keywordColors": true,
+        "themeIcons": true,
+        "themeColorMix": 0.3,
+        "renderQuality": "full"
+      }
+    }
+  ],
+  "lyricQualityCases": [
+    {
+      "output": {
+        "scale": 1,
+        "antialias": "auto"
+      }
+    },
+    {
+      "input": {},
+      "output": {
+        "scale": 1,
+        "antialias": "auto"
+      }
+    },
+    {
+      "input": {
+        "scale": 1.5,
+        "antialias": "off"
+      },
+      "output": {
+        "scale": 1.5,
+        "antialias": "off"
+      }
+    },
+    {
+      "input": {
+        "scale": 3,
+        "antialias": "bogus"
+      },
+      "output": {
+        "scale": 1,
+        "antialias": "auto"
+      }
+    }
+  ],
+  "lyricOverrideCases": [
+    {
+      "output": {
+        "scale": "global",
+        "antialias": "global"
+      }
+    },
+    {
+      "input": {},
+      "output": {
+        "scale": "global",
+        "antialias": "global"
+      }
+    },
+    {
+      "input": {
+        "scale": 2,
+        "antialias": "on"
+      },
+      "output": {
+        "scale": 2,
+        "antialias": "on"
+      }
+    },
+    {
+      "input": {
+        "scale": 3,
+        "antialias": "auto"
+      },
+      "output": {
+        "scale": "global",
+        "antialias": "global"
+      }
+    }
+  ],
+  "lyricResolveCases": [
+    {
+      "global": {
+        "scale": 1.5,
+        "antialias": "off"
+      },
+      "output": {
+        "scale": 1.5,
+        "antialias": "off"
+      }
+    },
+    {
+      "global": {
+        "scale": 1.5,
+        "antialias": "off"
+      },
+      "override": {
+        "scale": "global",
+        "antialias": "global"
+      },
+      "output": {
+        "scale": 1.5,
+        "antialias": "off"
+      }
+    },
+    {
+      "global": {
+        "scale": 1.5,
+        "antialias": "off"
+      },
+      "override": {
+        "scale": 0.5,
+        "antialias": "on"
+      },
+      "output": {
+        "scale": 0.5,
+        "antialias": "on"
+      }
+    }
+  ],
+  "lyricPixelCases": [
+    {
+      "base": 1,
+      "scale": 1.5,
+      "output": 1.5
+    },
+    {
+      "base": 2,
+      "scale": 2,
+      "output": 3
+    },
+    {
+      "base": 4,
+      "scale": 2,
+      "output": 4
+    },
+    {
+      "base": 2,
+      "scale": 0.5,
+      "output": 1
+    },
+    {
+      "base": 0,
+      "scale": 2,
+      "output": 2
+    },
+    {
+      "base": "NaN",
+      "scale": 2,
+      "output": 2
+    }
+  ],
+  "lyricAntialiasCases": [
+    {
+      "mode": "auto",
+      "def": true,
+      "output": true
+    },
+    {
+      "mode": "auto",
+      "def": false,
+      "output": false
+    },
+    {
+      "mode": "on",
+      "def": false,
+      "output": true
+    },
+    {
+      "mode": "off",
+      "def": true,
+      "output": false
+    }
+  ],
+  "cardNormalizeCases": [
+    {
+      "output": null
+    },
+    {
+      "input": null,
+      "output": null
+    },
+    {
+      "input": {},
+      "output": null
+    },
+    {
+      "input": {
+        "x": 0.25,
+        "y": 0.75
+      },
+      "output": {
+        "x": 0.25,
+        "y": 0.75
+      }
+    },
+    {
+      "input": {
+        "x": -1,
+        "y": 2
+      },
+      "output": {
+        "x": 0,
+        "y": 1
+      }
+    },
+    {
+      "input": {
+        "x": "NaN",
+        "y": 0
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "x": "0",
+        "y": 0
+      },
+      "output": null
+    }
+  ],
+  "cardGeometry": {
+    "viewport": {
+      "width": 1000,
+      "height": 700,
+      "cardWidth": 300,
+      "cardHeight": 100
+    },
+    "bounds": {
+      "left": 24,
+      "top": 24,
+      "right": 676,
+      "bottom": 576
+    },
+    "clamped": {
+      "x": 24,
+      "y": 576
+    },
+    "resolvedNull": {
+      "x": 24,
+      "y": 510
+    },
+    "resolvedPosition": {
+      "x": 187,
+      "y": 438
+    },
+    "relative": {
+      "x": 0.1165644171779141,
+      "y": 0.3188405797101449
+    }
+  }
+}

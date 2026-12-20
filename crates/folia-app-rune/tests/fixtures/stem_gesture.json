@@ -1,0 +1,364 @@
+{
+ "sustain": {
+  "verse-then-outro": {
+   "from": 0,
+   "to": 5,
+   "holdDb": -0.915235
+  },
+  "sings-throughout": {
+   "from": 0,
+   "to": 20,
+   "holdDb": -0.915153
+  },
+  "bleed-only": null,
+  "syllables-then-held-note": {
+   "from": 13,
+   "to": 20,
+   "holdDb": -3.098039
+  },
+  "late-rest": {
+   "from": 16,
+   "to": 20,
+   "holdDb": -1.9382
+  },
+  "note-from-mid": {
+   "from": 10,
+   "to": 20,
+   "holdDb": -2.383728
+  }
+ },
+ "exit": {
+  "verse-then-outro|wide": {
+   "from": 17.5,
+   "to": 18,
+   "kind": "rest",
+   "loudDb": -73.9794,
+   "held": {
+    "from": 0,
+    "to": 5,
+    "holdDb": -0.915235
+   }
+  },
+  "verse-then-outro|tight": {
+   "from": 7.5,
+   "to": 8,
+   "kind": "rest",
+   "loudDb": -73.9794,
+   "held": {
+    "from": 0,
+    "to": 5,
+    "holdDb": -0.915235
+   }
+  },
+  "verse-then-outro|clash": {
+   "from": 17.5,
+   "to": 18,
+   "kind": "rest",
+   "loudDb": -73.9794,
+   "held": {
+    "from": 0,
+    "to": 5,
+    "holdDb": -0.915235
+   }
+  },
+  "sings-throughout|wide": {
+   "from": 4,
+   "to": 18,
+   "kind": "recede",
+   "loudDb": -0.973706,
+   "held": {
+    "from": 0,
+    "to": 20,
+    "holdDb": -0.915153
+   }
+  },
+  "sings-throughout|tight": {
+   "from": 1,
+   "to": 8,
+   "kind": "recede",
+   "loudDb": -0.922134,
+   "held": {
+    "from": 0,
+    "to": 20,
+    "holdDb": -0.915153
+   }
+  },
+  "sings-throughout|clash": {
+   "from": 4,
+   "to": 18,
+   "kind": "recede",
+   "loudDb": -0.973706,
+   "held": {
+    "from": 0,
+    "to": 20,
+    "holdDb": -0.915153
+   }
+  },
+  "bleed-only|wide": {
+   "from": 17.5,
+   "to": 18,
+   "kind": "rest",
+   "loudDb": -53.167569,
+   "held": null
+  },
+  "bleed-only|tight": {
+   "from": 7.5,
+   "to": 8,
+   "kind": "rest",
+   "loudDb": -53.160897,
+   "held": null
+  },
+  "bleed-only|clash": {
+   "from": 17.5,
+   "to": 18,
+   "kind": "rest",
+   "loudDb": -53.167569,
+   "held": null
+  },
+  "syllables-then-held-note|wide": {
+   "from": 11.5,
+   "to": 12,
+   "kind": "rest",
+   "loudDb": -60,
+   "held": {
+    "from": 13,
+    "to": 20,
+    "holdDb": -3.098039
+   }
+  },
+  "syllables-then-held-note|tight": {
+   "from": 6.7,
+   "to": 7.2,
+   "kind": "rest",
+   "loudDb": -60,
+   "held": {
+    "from": 13,
+    "to": 20,
+    "holdDb": -3.098039
+   }
+  },
+  "syllables-then-held-note|clash": {
+   "from": 11.5,
+   "to": 12,
+   "kind": "rest",
+   "loudDb": -60,
+   "held": {
+    "from": 13,
+    "to": 20,
+    "holdDb": -3.098039
+   }
+  },
+  "late-rest|wide": {
+   "from": 15.5,
+   "to": 16,
+   "kind": "rest",
+   "loudDb": -67.9588,
+   "held": {
+    "from": 16,
+    "to": 20,
+    "holdDb": -1.9382
+   }
+  },
+  "late-rest|tight": {
+   "from": 1,
+   "to": 8,
+   "kind": "recede",
+   "loudDb": -1.9382,
+   "held": {
+    "from": 16,
+    "to": 20,
+    "holdDb": -1.9382
+   }
+  },
+  "late-rest|clash": {
+   "from": 15.5,
+   "to": 16,
+   "kind": "rest",
+   "loudDb": -67.9588,
+   "held": {
+    "from": 16,
+    "to": 20,
+    "holdDb": -1.9382
+   }
+  },
+  "note-from-mid|wide": {
+   "from": 9.5,
+   "to": 10,
+   "kind": "rest",
+   "loudDb": -64.436975,
+   "held": {
+    "from": 10,
+    "to": 20,
+    "holdDb": -2.383728
+   }
+  },
+  "note-from-mid|tight": {
+   "from": 7.5,
+   "to": 8,
+   "kind": "rest",
+   "loudDb": -64.436975,
+   "held": {
+    "from": 10,
+    "to": 20,
+    "holdDb": -2.383728
+   }
+  },
+  "note-from-mid|clash": {
+   "from": 9.5,
+   "to": 10,
+   "kind": "rest",
+   "loudDb": -64.436975,
+   "held": {
+    "from": 10,
+    "to": 20,
+    "holdDb": -2.383728
+   }
+  }
+ },
+ "lastVocal": {
+  "verse-then-outro": 5.3,
+  "sings-throughout": 20.3,
+  "bleed-only": null,
+  "syllables-then-held-note": 20.3,
+  "late-rest": 20.3,
+  "note-from-mid": 20.3
+ },
+ "handover": {
+  "standard": {
+   "swap": 8.3,
+   "bassAt": 10.3,
+   "vocalIn": 10.3,
+   "dueAt": 10.3,
+   "exit": {
+    "from": 10.3,
+    "to": 10.8,
+    "kind": "rest",
+    "loudDb": -73.9794,
+    "held": {
+     "from": 0,
+     "to": 5,
+     "holdDb": -0.915235
+    }
+   }
+  },
+  "no-downbeats": {
+   "swap": 8,
+   "bassAt": 10,
+   "vocalIn": 10,
+   "dueAt": 10,
+   "exit": {
+    "from": 10,
+    "to": 10.5,
+    "kind": "rest",
+    "loudDb": -73.9794,
+    "held": {
+     "from": 0,
+     "to": 5,
+     "holdDb": -0.915235
+    }
+   }
+  },
+  "short-window": {
+   "swap": 2.3,
+   "bassAt": 4.3,
+   "vocalIn": 4.3,
+   "dueAt": 4.3,
+   "exit": {
+    "from": 4.25,
+    "to": 4.75,
+    "kind": "rest",
+    "loudDb": -60,
+    "held": {
+     "from": 13,
+     "to": 20,
+     "holdDb": -3.098039
+    }
+   }
+  },
+  "no-sing-incoming": {
+   "swap": 8.3,
+   "bassAt": 10.3,
+   "vocalIn": 14,
+   "dueAt": 14,
+   "exit": {
+    "from": 13.5,
+    "to": 14,
+    "kind": "rest",
+    "loudDb": -73.9794,
+    "held": {
+     "from": 0,
+     "to": 5,
+     "holdDb": -0.915235
+    }
+   }
+  },
+  "keys-clash": {
+   "swap": 8.3,
+   "bassAt": 10.3,
+   "vocalIn": 10.3,
+   "dueAt": 10.3,
+   "exit": {
+    "from": 10.3,
+    "to": 10.8,
+    "kind": "rest",
+    "loudDb": -60,
+    "held": {
+     "from": 13,
+     "to": 20,
+     "holdDb": -3.098039
+    }
+   }
+  },
+  "no-bars": {
+   "swap": 6.3,
+   "bassAt": 9.8,
+   "vocalIn": 9.8,
+   "dueAt": 9.8,
+   "exit": {
+    "from": 6.3,
+    "to": 10.3,
+    "kind": "recede",
+    "loudDb": -1.9382,
+    "held": {
+     "from": 16,
+     "to": 20,
+     "holdDb": -1.9382
+    }
+   }
+  },
+  "fast-tempo": {
+   "swap": 5,
+   "bassAt": 6.6,
+   "vocalIn": 6.6,
+   "dueAt": 6.6,
+   "exit": {
+    "from": 6.55,
+    "to": 7.05,
+    "kind": "rest",
+    "loudDb": -64.436975,
+    "held": {
+     "from": 10,
+     "to": 20,
+     "holdDb": -2.383728
+    }
+   }
+  }
+ },
+ "sings": {
+  "verse-then-outro": true,
+  "sings-throughout": true,
+  "bleed-only": false,
+  "syllables-then-held-note": true,
+  "late-rest": true,
+  "note-from-mid": true
+ },
+ "shapes": {
+  "rise-mid": 0.707107,
+  "rise-before": 0,
+  "rise-after": 1,
+  "rise-degenerate": 0,
+  "fall-mid": 0.444016,
+  "fall-before": 1,
+  "fall-after": 0
+ }
+}

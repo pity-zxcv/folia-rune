@@ -1,0 +1,233 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "text": "he",
+     "startTime": 1.005,
+     "endTime": 1.4049999999999998
+    },
+    {
+     "text": "llo ",
+     "startTime": 1.4049999999999998,
+     "endTime": 1.7049999999999998
+    },
+    {
+     "text": "world",
+     "startTime": 1.805,
+     "endTime": 2.005
+    }
+   ],
+   "startTime": 1.005,
+   "endTime": 2.005,
+   "fullText": "hello world",
+   "translation": "こんにちは世界",
+   "romanization": "konnichiwa sekai",
+   "renderHints": {
+    "rawDuration": 1,
+    "timingClass": "normal",
+    "renderEndTime": 2.245,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  },
+  {
+   "startTime": 2.0549999999999997,
+   "endTime": 5.131,
+   "fullText": "......",
+   "words": [
+    {
+     "text": ".",
+     "startTime": 2.0549999999999997,
+     "endTime": 2.5676666666666663
+    },
+    {
+     "text": ".",
+     "startTime": 2.5676666666666663,
+     "endTime": 3.080333333333333
+    },
+    {
+     "text": ".",
+     "startTime": 3.080333333333333,
+     "endTime": 3.593
+    },
+    {
+     "text": ".",
+     "startTime": 3.593,
+     "endTime": 4.105666666666666
+    },
+    {
+     "text": ".",
+     "startTime": 4.105666666666666,
+     "endTime": 4.618333333333333
+    },
+    {
+     "text": ".",
+     "startTime": 4.618333333333333,
+     "endTime": 5.131
+    }
+   ],
+   "renderHints": {
+    "rawDuration": 3.0760000000000005,
+    "timingClass": "normal",
+    "renderEndTime": 5.511,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  },
+  {
+   "words": [
+    {
+     "text": "second line",
+     "startTime": 5.181,
+     "endTime": 6.181
+    }
+   ],
+   "startTime": 5.181,
+   "endTime": 6.181,
+   "fullText": "second line",
+   "translation": "二行目",
+   "romanization": "nigyoume",
+   "renderHints": {
+    "rawDuration": 1,
+    "timingClass": "normal",
+    "renderEndTime": 6.420999999999999,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  },
+  {
+   "words": [
+    {
+     "text": "starts at 500ms",
+     "startTime": 9.5,
+     "endTime": 9.8
+    }
+   ],
+   "startTime": 9,
+   "endTime": 9.8,
+   "fullText": "starts at 500ms",
+   "translation": "500msで開始",
+   "romanization": "500ms de kaishi",
+   "renderHints": {
+    "rawDuration": 0.8000000000000007,
+    "timingClass": "normal",
+    "renderEndTime": 10.040000000000001,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  },
+  {
+   "words": [
+    {
+     "text": "backward",
+     "startTime": 12,
+     "endTime": 12.5
+    },
+    {
+     "text": "repair",
+     "startTime": 12.5,
+     "endTime": 12.8
+    }
+   ],
+   "startTime": 12,
+   "endTime": 12.8,
+   "fullText": "backwardrepair",
+   "translation": "後退修復",
+   "renderHints": {
+    "rawDuration": 0.8000000000000007,
+    "timingClass": "normal",
+    "renderEndTime": 13.040000000000001,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  },
+  {
+   "words": [
+    {
+     "text": "zero duration fix",
+     "startTime": 15,
+     "endTime": 15.001
+    }
+   ],
+   "startTime": 15,
+   "endTime": 15.001,
+   "fullText": "zero duration fix",
+   "translation": "ゼロ長修正",
+   "renderHints": {
+    "rawDuration": 0.0009999999999994458,
+    "timingClass": "micro",
+    "renderEndTime": 15.067,
+    "lineTransitionMode": "none",
+    "wordRevealMode": "instant"
+   }
+  },
+  {
+   "startTime": 15.051,
+   "endTime": 163.047,
+   "fullText": "......",
+   "words": [
+    {
+     "text": ".",
+     "startTime": 15.051,
+     "endTime": 39.717
+    },
+    {
+     "text": ".",
+     "startTime": 39.717,
+     "endTime": 64.383
+    },
+    {
+     "text": ".",
+     "startTime": 64.383,
+     "endTime": 89.049
+    },
+    {
+     "text": ".",
+     "startTime": 89.049,
+     "endTime": 113.715
+    },
+    {
+     "text": ".",
+     "startTime": 113.715,
+     "endTime": 138.381
+    },
+    {
+     "text": ".",
+     "startTime": 138.381,
+     "endTime": 163.047
+    }
+   ],
+   "renderHints": {
+    "rawDuration": 147.996,
+    "timingClass": "normal",
+    "renderEndTime": 163.427,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  },
+  {
+   "words": [
+    {
+     "text": "credits",
+     "startTime": 163.097,
+     "endTime": 163.597
+    }
+   ],
+   "startTime": 163.097,
+   "endTime": 163.597,
+   "fullText": "credits",
+   "translation": "クレジット",
+   "renderHints": {
+    "rawDuration": 0.5,
+    "timingClass": "normal",
+    "renderEndTime": 163.83700000000002,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  }
+ ],
+ "title": "Song Title",
+ "artist": "Artist Name",
+ "isWordByWord": true
+}

@@ -1,0 +1,105 @@
+{
+  "constants": {
+    "windowRadius": 18,
+    "leapCards": 4
+  },
+  "text": {
+    "folderDisplay": "Astros/…/Cello",
+    "folderSecondary": "Astros/Classics/Cello",
+    "virtualDisplay": "All Songs",
+    "virtualSecondary": "All Songs",
+    "playlistSecondary": "猜你喜欢的歌单",
+    "playlistFallback": "Creator",
+    "emptySecondary": "",
+    "duplicateSummary": "",
+    "albumSummary": "专辑简介",
+    "longCompact": "alpha beta xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..."
+  },
+  "geometryKeys": [
+    "12:1280:218:531",
+    "12:1280:312:484",
+    "42:960:218:480"
+  ],
+  "signatures": [
+    "[\"album-1\",\"album-2\"]",
+    "[\"rock, pop\"]",
+    "[\"rock\",\" pop\"]",
+    "[\"12\",\"x\\\"y\"]"
+  ],
+  "windowRanges": [
+    {
+      "start": 4982,
+      "end": 5019
+    },
+    {
+      "start": 0,
+      "end": 19
+    },
+    {
+      "start": 81,
+      "end": 100
+    },
+    {
+      "start": 0,
+      "end": 5
+    }
+  ],
+  "wheelInputs": [
+    {
+      "delta": 12.25,
+      "isDiscreteMouseWheel": false
+    },
+    {
+      "delta": 100,
+      "isDiscreteMouseWheel": true
+    },
+    {
+      "delta": 96,
+      "isDiscreteMouseWheel": true
+    },
+    {
+      "delta": -18,
+      "isDiscreteMouseWheel": false
+    },
+    {
+      "delta": 600,
+      "isDiscreteMouseWheel": true
+    }
+  ],
+  "targetScrolls": [
+    532,
+    0,
+    1000,
+    0
+  ],
+  "transitionModes": [
+    "none",
+    "none",
+    "none",
+    "direct",
+    "direct",
+    "leap"
+  ],
+  "leapPlans": [
+    {
+      "direction": 1,
+      "stagingIndex": 26
+    },
+    {
+      "direction": -1,
+      "stagingIndex": 14
+    },
+    {
+      "direction": 1,
+      "stagingIndex": 0
+    },
+    {
+      "direction": -1,
+      "stagingIndex": 4
+    },
+    {
+      "direction": 1,
+      "stagingIndex": 24
+    }
+  ]
+}

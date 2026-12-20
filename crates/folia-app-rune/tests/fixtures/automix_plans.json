@@ -1,0 +1,274 @@
+{
+  "same-tempo-major": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 208,
+    "inStart": 1.5,
+    "overlap": 24,
+    "minOverlap": 0.8,
+    "reason": "tailRide 24s 48 beats, wanted 38.83s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 1.5s)"
+  },
+  "tempo-close": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "near",
+    "stretch": 1.0333333333333334,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 208,
+    "inStart": 1.46,
+    "overlap": 24,
+    "minOverlap": 0.8,
+    "reason": "tailRide 24s 48 beats, wanted 35.84s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, outgoing bent 3.3% onto the next tempo, entering the next track at 1.46s)"
+  },
+  "tempo-far": {
+    "kind": "fade",
+    "style": "beatCut",
+    "relation": "compatible",
+    "tempo": "far",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": true,
+    "outStart": 230.5,
+    "inStart": 0,
+    "overlap": 1.5,
+    "minOverlap": 0.15,
+    "reason": "beatCut - the two tempos are 28% apart, so this one is cut, skipped 8s of silence at the end"
+  },
+  "minor-incoming": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 208,
+    "inStart": 1.5,
+    "overlap": 24,
+    "minOverlap": 0.8,
+    "reason": "tailRide 24s 48 beats, wanted 38.83s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 1.5s)"
+  },
+  "no-outgoing-profile": {
+    "kind": "fade",
+    "style": "bassSwap",
+    "relation": "unknown",
+    "tempo": "unknown",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 235,
+    "inStart": 1.4,
+    "overlap": 5,
+    "minOverlap": 0.8,
+    "reason": "bassSwap 5s default - overlapped, with the low end handed over (no lyrics for the outgoing track, outgoing never analysed, nothing says where the singing stops, entering the next track at 1.4s)"
+  },
+  "no-either-profile": {
+    "kind": "fade",
+    "style": "plainBlend",
+    "relation": "unknown",
+    "tempo": "unknown",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 235,
+    "inStart": 0,
+    "overlap": 5,
+    "minOverlap": 0.8,
+    "reason": "plainBlend 5s default - nothing measured about either track (no lyrics for the outgoing track, outgoing never analysed, nothing says where the singing stops)"
+  },
+  "partial-incoming": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 208,
+    "inStart": 1.5,
+    "overlap": 24,
+    "minOverlap": 0.8,
+    "reason": "tailRide 24s 48 beats, wanted 38.83s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 1.5s)"
+  },
+  "hot-pair": {
+    "kind": "fade",
+    "style": "bassSwap",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": true,
+    "outStart": 223,
+    "inStart": 0.5,
+    "overlap": 16,
+    "minOverlap": 0.8,
+    "reason": "bassSwap 16s 32 beats, wanted 16.64s, rounded down to the grid - the next track starts at full level, so the overlap is kept short (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 1s of silence at the end, entering the next track at 0.5s)"
+  },
+  "headless-incoming": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 208,
+    "inStart": 0.5,
+    "overlap": 24,
+    "minOverlap": 0.8,
+    "reason": "tailRide 24s 48 beats, wanted 38.83s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 0.5s)"
+  },
+  "late-look": {
+    "kind": "hardCut",
+    "style": "plainBlend",
+    "relation": "unknown",
+    "tempo": "unknown",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 0,
+    "inStart": 0,
+    "overlap": 0,
+    "minOverlap": 0.8,
+    "reason": "no room to fade - only 0s of the outgoing track left"
+  },
+  "mid-look": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 208,
+    "inStart": 1.5,
+    "overlap": 24,
+    "minOverlap": 0.8,
+    "reason": "tailRide 24s 48 beats, wanted 38.83s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 1.5s)"
+  },
+  "with-lyrics": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 208,
+    "inStart": 1.5,
+    "overlap": 24,
+    "minOverlap": 0.8,
+    "reason": "tailRide 24s 48 beats, wanted 38.83s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (outro 4s, intro 30s, the outgoing track sings over the next one's intro, compatible keys, sung to 228s off the lyric file, skipped 8s of silence at the end, entering the next track at 1.5s)"
+  },
+  "slow-ballad": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 218.29,
+    "inStart": 1.43,
+    "overlap": 13.71,
+    "minOverlap": 0.8,
+    "reason": "tailRide 13.71s 16 beats, wanted 66.56s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 1.43s)"
+  },
+  "key-clash": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 208,
+    "inStart": 1.5,
+    "overlap": 24,
+    "minOverlap": 0.8,
+    "reason": "tailRide 24s 48 beats, wanted 38.83s, capped by what the pair has room for (25s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 1.5s)"
+  },
+  "no-bpm-outgoing": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "unknown",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 222.67,
+    "inStart": 1.4,
+    "overlap": 9.33,
+    "minOverlap": 0.8,
+    "reason": "tailRide 9.33s default - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 1.4s)"
+  },
+  "short-track": {
+    "kind": "fade",
+    "style": "tailRide",
+    "relation": "compatible",
+    "tempo": "locked",
+    "stretch": 1,
+    "tiltDb": [
+      0,
+      0
+    ],
+    "echoThrow": false,
+    "outStart": 18,
+    "inStart": 1.5,
+    "overlap": 4,
+    "minOverlap": 0.8,
+    "reason": "tailRide 4s 8 beats, wanted 38.83s, capped by what the pair has room for (5.5s) - a decaying tail with an intro to come up underneath it (no lyrics for the outgoing track, compatible keys, nothing says where the singing stops, skipped 8s of silence at the end, entering the next track at 1.5s)"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "availability": [
+    "on",
+    "paused",
+    "off"
+  ],
+  "sourcePaused": [
+    false,
+    true
+  ],
+  "calls": [
+    [
+      "reach-wrap",
+      "foreground"
+    ],
+    [
+      "search",
+      "q",
+      3
+    ],
+    [
+      "fetch",
+      {
+        "id": 1
+      },
+      false
+    ],
+    [
+      "chorus",
+      "s"
+    ],
+    [
+      "detail",
+      "s"
+    ],
+    [
+      "reach-wrap",
+      "foreground"
+    ],
+    [
+      "reach-wrap",
+      "foreground"
+    ],
+    [
+      "reach-wrap",
+      "foreground"
+    ],
+    [
+      "reach-wrap",
+      "background"
+    ]
+  ],
+  "failures": [
+    [
+      "switch-off",
+      "LyricFallbackGateError",
+      "off",
+      "netease: the fallback is off"
+    ],
+    [
+      "owed",
+      "LyricFallbackGateError",
+      "off",
+      "netease: the fallback is off"
+    ],
+    [
+      "disabled",
+      "LyricFallbackGateError",
+      "off",
+      "netease: the fallback is off"
+    ],
+    [
+      "unknown-platform",
+      "LyricFallbackGateError",
+      "off",
+      "missing: the fallback is off"
+    ]
+  ],
+  "outcomes": [
+    [
+      "netease",
+      "network"
+    ]
+  ],
+  "switchRows": [
+    [
+      "initial",
+      true
+    ],
+    [
+      "after-off",
+      false,
+      "false"
+    ],
+    [
+      "after-on",
+      true,
+      "true"
+    ],
+    [
+      "after-unsubscribe",
+      2,
+      "false"
+    ]
+  ]
+}

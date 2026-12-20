@@ -1,0 +1,1711 @@
+{
+  "inputs": {
+    "wesingLrc": {
+      "title": "都是夜归人 - 许美静",
+      "duration": 296,
+      "position": 1.75,
+      "progress": 0.0059121624,
+      "count": 2,
+      "lyrics": [
+        {
+          "index": 0,
+          "timestamp": 25.44,
+          "play_time": 25.24,
+          "text": "是冰冻的时分 已过夜深的夜晚",
+          "sub_text": "",
+          "text_detailed": {}
+        },
+        {
+          "index": 1,
+          "timestamp": 31.483,
+          "play_time": 31.282999,
+          "text": "往事就像流星刹那划过心房",
+          "sub_text": "",
+          "text_detailed": {}
+        }
+      ],
+      "lyrics_detailed": []
+    },
+    "cloudmusicYrc": {
+      "title": "Cold - Maroon 5 / Future",
+      "duration": 234.308,
+      "position": 0,
+      "progress": 0,
+      "count": 1,
+      "lyrics": [
+        {
+          "index": 0,
+          "timestamp": 3.6100001,
+          "play_time": 3.1100001,
+          "text": "Cold enough to chill my bones",
+          "sub_text": "冷得足以冻到我的骨头",
+          "text_detailed": {
+            "timestamp": 4.44,
+            "play_time": 3.94,
+            "duration": 3.48,
+            "words": [
+              {
+                "timestamp": 4.44,
+                "play_time": 3.94,
+                "duration": 1.08,
+                "text": "Cold "
+              },
+              {
+                "timestamp": 5.52,
+                "play_time": 5.02,
+                "duration": 0.36,
+                "text": "enough "
+              },
+              {
+                "timestamp": 5.88,
+                "play_time": 5.38,
+                "duration": 0.39,
+                "text": "to "
+              },
+              {
+                "timestamp": 6.27,
+                "play_time": 5.77,
+                "duration": 0.27,
+                "text": "chill "
+              },
+              {
+                "timestamp": 6.54,
+                "play_time": 6.04,
+                "duration": 0.33,
+                "text": "my "
+              },
+              {
+                "timestamp": 6.87,
+                "play_time": 6.37,
+                "duration": 1.05,
+                "text": "bones"
+              }
+            ]
+          }
+        }
+      ],
+      "lyrics_detailed": []
+    },
+    "overlap": {
+      "title": "t",
+      "duration": 100,
+      "position": 0,
+      "progress": 0,
+      "count": 2,
+      "lyrics": [
+        {
+          "index": 0,
+          "timestamp": 41.299,
+          "play_time": 40.799,
+          "text": "our dreams are young and we both know",
+          "sub_text": "",
+          "text_detailed": {
+            "timestamp": 41.96,
+            "play_time": 41.46,
+            "duration": 3.3,
+            "words": [
+              {
+                "timestamp": 41.96,
+                "play_time": 41.46,
+                "duration": 0.5,
+                "text": "our "
+              },
+              {
+                "timestamp": 44.54,
+                "play_time": 44.04,
+                "duration": 0.72,
+                "text": "know"
+              }
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "timestamp": 44.119,
+          "play_time": 43.619,
+          "text": "they'll take us where we want to go",
+          "sub_text": "",
+          "text_detailed": {
+            "timestamp": 45.29,
+            "play_time": 44.79,
+            "duration": 3.39,
+            "words": [
+              {
+                "timestamp": 45.29,
+                "play_time": 44.79,
+                "duration": 0.81,
+                "text": "go"
+              }
+            ]
+          }
+        }
+      ],
+      "lyrics_detailed": []
+    },
+    "instrumental": {
+      "title": "pure",
+      "duration": 10,
+      "position": 0,
+      "progress": 0,
+      "count": 0,
+      "lyrics": [],
+      "lyrics_detailed": []
+    },
+    "sequence": [
+      {
+        "type": "player_switch",
+        "player": "wesing",
+        "data": {
+          "from": "",
+          "to": "wesing"
+        }
+      },
+      {
+        "type": "status_update",
+        "player": "wesing",
+        "data": {
+          "status": "playing",
+          "detail": "都是夜归人 - 许美静"
+        }
+      },
+      {
+        "type": "song_info_update",
+        "player": "wesing",
+        "data": {
+          "name": "都是夜归人",
+          "singer": "许美静",
+          "title": "都是夜归人 - 许美静",
+          "cover": "",
+          "cover_base64": ""
+        }
+      },
+      {
+        "type": "all_lyrics",
+        "player": "wesing",
+        "data": {
+          "title": "都是夜归人 - 许美静",
+          "duration": 296,
+          "position": 1.75,
+          "progress": 0.0059121624,
+          "count": 2,
+          "lyrics": [
+            {
+              "index": 0,
+              "timestamp": 25.44,
+              "play_time": 25.24,
+              "text": "是冰冻的时分 已过夜深的夜晚",
+              "sub_text": "",
+              "text_detailed": {}
+            },
+            {
+              "index": 1,
+              "timestamp": 31.483,
+              "play_time": 31.282999,
+              "text": "往事就像流星刹那划过心房",
+              "sub_text": "",
+              "text_detailed": {}
+            }
+          ],
+          "lyrics_detailed": []
+        }
+      },
+      {
+        "type": "lyric_update",
+        "player": "wesing",
+        "data": {
+          "index": 0,
+          "text": "是冰冻的时分 已过夜深的夜晚",
+          "sub_text": "",
+          "timestamp": 25.44,
+          "play_time": 25.24,
+          "position": 25.25,
+          "progress": 0.08530405,
+          "text_detailed": {}
+        }
+      },
+      {
+        "type": "playback_pause",
+        "player": "wesing",
+        "data": {
+          "position": 32.2,
+          "progress": 0.108108
+        }
+      },
+      {
+        "type": "playback_resume",
+        "player": "wesing",
+        "data": {
+          "position": 32.25,
+          "progress": 0.108277
+        }
+      },
+      {
+        "type": "lyric_idle",
+        "player": "wesing",
+        "data": {}
+      },
+      {
+        "type": "player_clear",
+        "player": "",
+        "data": {}
+      }
+    ]
+  },
+  "cover": [
+    {
+      "input": [
+        "",
+        "https://cover/x.jpg"
+      ],
+      "output": "https://cover/x.jpg"
+    },
+    {
+      "input": [
+        "data:image/png;base64,AAAA",
+        "https://cover/x.jpg"
+      ],
+      "output": "data:image/png;base64,AAAA"
+    },
+    {
+      "input": [
+        "QUJD",
+        ""
+      ],
+      "output": "data:image/jpeg;base64,QUJD"
+    }
+  ],
+  "status": [
+    {
+      "input": "playing",
+      "output": "playing"
+    },
+    {
+      "input": "paused",
+      "output": "paused"
+    },
+    {
+      "input": "standby",
+      "output": "idle"
+    },
+    {
+      "input": "offline",
+      "output": "idle"
+    },
+    {
+      "input": "error",
+      "output": "idle"
+    },
+    {
+      "input": "waiting_process",
+      "output": "idle"
+    },
+    {
+      "input": "other",
+      "output": "idle"
+    }
+  ],
+  "track": [
+    {
+      "input": {
+        "name": "",
+        "singer": "singer",
+        "title": "title",
+        "cover": "url",
+        "cover_base64": ""
+      },
+      "output": {
+        "name": "title",
+        "artist": "singer",
+        "coverUrl": "url",
+        "title": "title"
+      }
+    },
+    {
+      "input": {
+        "name": "name",
+        "singer": "singer",
+        "title": "title",
+        "cover": "url",
+        "cover_base64": "QUJD"
+      },
+      "output": {
+        "name": "name",
+        "artist": "singer",
+        "coverUrl": "data:image/jpeg;base64,QUJD",
+        "title": "title"
+      }
+    }
+  ],
+  "lines": {
+    "wesingPlay": [
+      {
+        "words": [
+          {
+            "text": "是冰冻的时分 已过夜深的夜晚",
+            "startTime": 25.24,
+            "endTime": 31.282999
+          }
+        ],
+        "startTime": 25.24,
+        "endTime": 31.282999,
+        "fullText": "是冰冻的时分 已过夜深的夜晚"
+      },
+      {
+        "words": [
+          {
+            "text": "往事就像流星刹那划过心房",
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004
+          }
+        ],
+        "startTime": 31.282999,
+        "endTime": 36.282999000000004,
+        "fullText": "往事就像流星刹那划过心房"
+      }
+    ],
+    "wesingTimestamp": [
+      {
+        "words": [
+          {
+            "text": "是冰冻的时分 已过夜深的夜晚",
+            "startTime": 25.44,
+            "endTime": 31.483
+          }
+        ],
+        "startTime": 25.44,
+        "endTime": 31.483,
+        "fullText": "是冰冻的时分 已过夜深的夜晚"
+      },
+      {
+        "words": [
+          {
+            "text": "往事就像流星刹那划过心房",
+            "startTime": 31.483,
+            "endTime": 36.483000000000004
+          }
+        ],
+        "startTime": 31.483,
+        "endTime": 36.483000000000004,
+        "fullText": "往事就像流星刹那划过心房"
+      }
+    ],
+    "cloudPlay": [
+      {
+        "words": [
+          {
+            "text": "Cold ",
+            "startTime": 3.94,
+            "endTime": 5.02
+          },
+          {
+            "text": "enough ",
+            "startTime": 5.02,
+            "endTime": 5.38
+          },
+          {
+            "text": "to ",
+            "startTime": 5.38,
+            "endTime": 5.77
+          },
+          {
+            "text": "chill ",
+            "startTime": 5.77,
+            "endTime": 6.039999999999999
+          },
+          {
+            "text": "my ",
+            "startTime": 6.04,
+            "endTime": 6.37
+          },
+          {
+            "text": "bones",
+            "startTime": 6.37,
+            "endTime": 7.42
+          }
+        ],
+        "startTime": 3.1100001,
+        "endTime": 7.42,
+        "fullText": "Cold enough to chill my bones",
+        "translation": "冷得足以冻到我的骨头"
+      }
+    ],
+    "cloudTimestamp": [
+      {
+        "words": [
+          {
+            "text": "Cold ",
+            "startTime": 4.44,
+            "endTime": 5.5200000000000005
+          },
+          {
+            "text": "enough ",
+            "startTime": 5.52,
+            "endTime": 5.88
+          },
+          {
+            "text": "to ",
+            "startTime": 5.88,
+            "endTime": 6.27
+          },
+          {
+            "text": "chill ",
+            "startTime": 6.27,
+            "endTime": 6.539999999999999
+          },
+          {
+            "text": "my ",
+            "startTime": 6.54,
+            "endTime": 6.87
+          },
+          {
+            "text": "bones",
+            "startTime": 6.87,
+            "endTime": 7.92
+          }
+        ],
+        "startTime": 3.6100001,
+        "endTime": 7.92,
+        "fullText": "Cold enough to chill my bones",
+        "translation": "冷得足以冻到我的骨头"
+      }
+    ],
+    "overlapPlay": [
+      {
+        "words": [
+          {
+            "text": "our ",
+            "startTime": 41.46,
+            "endTime": 41.96
+          },
+          {
+            "text": "know",
+            "startTime": 44.04,
+            "endTime": 44.76
+          }
+        ],
+        "startTime": 40.799,
+        "endTime": 44.76,
+        "fullText": "our dreams are young and we both know"
+      },
+      {
+        "words": [
+          {
+            "text": "go",
+            "startTime": 44.79,
+            "endTime": 45.6
+          }
+        ],
+        "startTime": 44.76,
+        "endTime": 45.6,
+        "fullText": "they'll take us where we want to go"
+      }
+    ]
+  },
+  "lyrics": {
+    "wesing": {
+      "lines": [
+        {
+          "startTime": 0.5,
+          "endTime": 24.74,
+          "fullText": "......",
+          "words": [
+            {
+              "text": ".",
+              "startTime": 0.5,
+              "endTime": 4.54
+            },
+            {
+              "text": ".",
+              "startTime": 4.54,
+              "endTime": 8.58
+            },
+            {
+              "text": ".",
+              "startTime": 8.58,
+              "endTime": 12.620000000000001
+            },
+            {
+              "text": ".",
+              "startTime": 12.620000000000001,
+              "endTime": 16.66
+            },
+            {
+              "text": ".",
+              "startTime": 16.66,
+              "endTime": 20.7
+            },
+            {
+              "text": ".",
+              "startTime": 20.7,
+              "endTime": 24.740000000000002
+            }
+          ],
+          "renderHints": {
+            "rawDuration": 24.24,
+            "timingClass": "normal",
+            "renderEndTime": 25.12,
+            "lineTransitionMode": "normal",
+            "wordRevealMode": "normal"
+          }
+        },
+        {
+          "words": [
+            {
+              "text": "是冰冻的时分 已过夜深的夜晚",
+              "startTime": 25.24,
+              "endTime": 31.282999
+            }
+          ],
+          "startTime": 25.24,
+          "endTime": 31.282999,
+          "fullText": "是冰冻的时分 已过夜深的夜晚",
+          "renderHints": {
+            "rawDuration": 6.042999000000002,
+            "timingClass": "normal",
+            "renderEndTime": 31.662999,
+            "lineTransitionMode": "normal",
+            "wordRevealMode": "normal"
+          }
+        },
+        {
+          "words": [
+            {
+              "text": "往事就像流星刹那划过心房",
+              "startTime": 31.282999,
+              "endTime": 36.282999000000004
+            }
+          ],
+          "startTime": 31.282999,
+          "endTime": 36.282999000000004,
+          "fullText": "往事就像流星刹那划过心房",
+          "renderHints": {
+            "rawDuration": 5.0000000000000036,
+            "timingClass": "normal",
+            "renderEndTime": 36.662999000000006,
+            "lineTransitionMode": "normal",
+            "wordRevealMode": "normal"
+          }
+        }
+      ],
+      "title": "都是夜归人 - 许美静",
+      "isWordByWord": false
+    },
+    "cloudTimestamp": {
+      "lines": [
+        {
+          "startTime": 0.5,
+          "endTime": 3.1100001,
+          "fullText": "......",
+          "words": [
+            {
+              "text": ".",
+              "startTime": 0.5,
+              "endTime": 0.9350000166666668
+            },
+            {
+              "text": ".",
+              "startTime": 0.9350000166666668,
+              "endTime": 1.3700000333333335
+            },
+            {
+              "text": ".",
+              "startTime": 1.3700000333333335,
+              "endTime": 1.80500005
+            },
+            {
+              "text": ".",
+              "startTime": 1.80500005,
+              "endTime": 2.240000066666667
+            },
+            {
+              "text": ".",
+              "startTime": 2.240000066666667,
+              "endTime": 2.6750000833333334
+            },
+            {
+              "text": ".",
+              "startTime": 2.6750000833333334,
+              "endTime": 3.1100001
+            }
+          ],
+          "renderHints": {
+            "rawDuration": 2.6100001,
+            "timingClass": "normal",
+            "renderEndTime": 3.4900001,
+            "lineTransitionMode": "normal",
+            "wordRevealMode": "normal"
+          }
+        },
+        {
+          "words": [
+            {
+              "text": "Cold ",
+              "startTime": 4.44,
+              "endTime": 5.5200000000000005
+            },
+            {
+              "text": "enough ",
+              "startTime": 5.52,
+              "endTime": 5.88
+            },
+            {
+              "text": "to ",
+              "startTime": 5.88,
+              "endTime": 6.27
+            },
+            {
+              "text": "chill ",
+              "startTime": 6.27,
+              "endTime": 6.539999999999999
+            },
+            {
+              "text": "my ",
+              "startTime": 6.54,
+              "endTime": 6.87
+            },
+            {
+              "text": "bones",
+              "startTime": 6.87,
+              "endTime": 7.92
+            }
+          ],
+          "startTime": 3.6100001,
+          "endTime": 7.92,
+          "fullText": "Cold enough to chill my bones",
+          "translation": "冷得足以冻到我的骨头",
+          "renderHints": {
+            "rawDuration": 4.309999899999999,
+            "timingClass": "normal",
+            "renderEndTime": 8.299999999999999,
+            "lineTransitionMode": "normal",
+            "wordRevealMode": "normal"
+          }
+        }
+      ],
+      "title": "Cold - Maroon 5 / Future",
+      "isWordByWord": true
+    },
+    "instrumental": null
+  },
+  "initial": {
+    "activePlayer": null,
+    "connectionStatus": "idle",
+    "playerState": "idle",
+    "track": null,
+    "lyrics": null,
+    "clock": {
+      "positionSec": 0,
+      "durationSec": 0,
+      "anchoredAtMs": 0,
+      "playing": false
+    }
+  },
+  "replay": [
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "idle",
+      "track": null,
+      "lyrics": null,
+      "clock": {
+        "positionSec": 0,
+        "durationSec": 0,
+        "anchoredAtMs": 0,
+        "playing": false
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": null,
+      "lyrics": null,
+      "clock": {
+        "positionSec": 0,
+        "durationSec": 0,
+        "anchoredAtMs": 1100,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": null,
+      "clock": {
+        "positionSec": 0,
+        "durationSec": 0,
+        "anchoredAtMs": 1100,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0.5,
+            "endTime": 24.74,
+            "fullText": "......",
+            "words": [
+              {
+                "text": ".",
+                "startTime": 0.5,
+                "endTime": 4.54
+              },
+              {
+                "text": ".",
+                "startTime": 4.54,
+                "endTime": 8.58
+              },
+              {
+                "text": ".",
+                "startTime": 8.58,
+                "endTime": 12.620000000000001
+              },
+              {
+                "text": ".",
+                "startTime": 12.620000000000001,
+                "endTime": 16.66
+              },
+              {
+                "text": ".",
+                "startTime": 16.66,
+                "endTime": 20.7
+              },
+              {
+                "text": ".",
+                "startTime": 20.7,
+                "endTime": 24.740000000000002
+              }
+            ],
+            "renderHints": {
+              "rawDuration": 24.24,
+              "timingClass": "normal",
+              "renderEndTime": 25.12,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "是冰冻的时分 已过夜深的夜晚",
+                "startTime": 25.24,
+                "endTime": 31.282999
+              }
+            ],
+            "startTime": 25.24,
+            "endTime": 31.282999,
+            "fullText": "是冰冻的时分 已过夜深的夜晚",
+            "renderHints": {
+              "rawDuration": 6.042999000000002,
+              "timingClass": "normal",
+              "renderEndTime": 31.662999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "往事就像流星刹那划过心房",
+                "startTime": 31.282999,
+                "endTime": 36.282999000000004
+              }
+            ],
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004,
+            "fullText": "往事就像流星刹那划过心房",
+            "renderHints": {
+              "rawDuration": 5.0000000000000036,
+              "timingClass": "normal",
+              "renderEndTime": 36.662999000000006,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "都是夜归人 - 许美静",
+        "isWordByWord": false
+      },
+      "clock": {
+        "positionSec": 1.75,
+        "durationSec": 296,
+        "anchoredAtMs": 1300,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0.5,
+            "endTime": 24.74,
+            "fullText": "......",
+            "words": [
+              {
+                "text": ".",
+                "startTime": 0.5,
+                "endTime": 4.54
+              },
+              {
+                "text": ".",
+                "startTime": 4.54,
+                "endTime": 8.58
+              },
+              {
+                "text": ".",
+                "startTime": 8.58,
+                "endTime": 12.620000000000001
+              },
+              {
+                "text": ".",
+                "startTime": 12.620000000000001,
+                "endTime": 16.66
+              },
+              {
+                "text": ".",
+                "startTime": 16.66,
+                "endTime": 20.7
+              },
+              {
+                "text": ".",
+                "startTime": 20.7,
+                "endTime": 24.740000000000002
+              }
+            ],
+            "renderHints": {
+              "rawDuration": 24.24,
+              "timingClass": "normal",
+              "renderEndTime": 25.12,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "是冰冻的时分 已过夜深的夜晚",
+                "startTime": 25.24,
+                "endTime": 31.282999
+              }
+            ],
+            "startTime": 25.24,
+            "endTime": 31.282999,
+            "fullText": "是冰冻的时分 已过夜深的夜晚",
+            "renderHints": {
+              "rawDuration": 6.042999000000002,
+              "timingClass": "normal",
+              "renderEndTime": 31.662999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "往事就像流星刹那划过心房",
+                "startTime": 31.282999,
+                "endTime": 36.282999000000004
+              }
+            ],
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004,
+            "fullText": "往事就像流星刹那划过心房",
+            "renderHints": {
+              "rawDuration": 5.0000000000000036,
+              "timingClass": "normal",
+              "renderEndTime": 36.662999000000006,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "都是夜归人 - 许美静",
+        "isWordByWord": false
+      },
+      "clock": {
+        "positionSec": 25.25,
+        "durationSec": 296,
+        "anchoredAtMs": 1400,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "paused",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0.5,
+            "endTime": 24.74,
+            "fullText": "......",
+            "words": [
+              {
+                "text": ".",
+                "startTime": 0.5,
+                "endTime": 4.54
+              },
+              {
+                "text": ".",
+                "startTime": 4.54,
+                "endTime": 8.58
+              },
+              {
+                "text": ".",
+                "startTime": 8.58,
+                "endTime": 12.620000000000001
+              },
+              {
+                "text": ".",
+                "startTime": 12.620000000000001,
+                "endTime": 16.66
+              },
+              {
+                "text": ".",
+                "startTime": 16.66,
+                "endTime": 20.7
+              },
+              {
+                "text": ".",
+                "startTime": 20.7,
+                "endTime": 24.740000000000002
+              }
+            ],
+            "renderHints": {
+              "rawDuration": 24.24,
+              "timingClass": "normal",
+              "renderEndTime": 25.12,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "是冰冻的时分 已过夜深的夜晚",
+                "startTime": 25.24,
+                "endTime": 31.282999
+              }
+            ],
+            "startTime": 25.24,
+            "endTime": 31.282999,
+            "fullText": "是冰冻的时分 已过夜深的夜晚",
+            "renderHints": {
+              "rawDuration": 6.042999000000002,
+              "timingClass": "normal",
+              "renderEndTime": 31.662999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "往事就像流星刹那划过心房",
+                "startTime": 31.282999,
+                "endTime": 36.282999000000004
+              }
+            ],
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004,
+            "fullText": "往事就像流星刹那划过心房",
+            "renderHints": {
+              "rawDuration": 5.0000000000000036,
+              "timingClass": "normal",
+              "renderEndTime": 36.662999000000006,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "都是夜归人 - 许美静",
+        "isWordByWord": false
+      },
+      "clock": {
+        "positionSec": 32.2,
+        "durationSec": 296,
+        "anchoredAtMs": 1500,
+        "playing": false
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0.5,
+            "endTime": 24.74,
+            "fullText": "......",
+            "words": [
+              {
+                "text": ".",
+                "startTime": 0.5,
+                "endTime": 4.54
+              },
+              {
+                "text": ".",
+                "startTime": 4.54,
+                "endTime": 8.58
+              },
+              {
+                "text": ".",
+                "startTime": 8.58,
+                "endTime": 12.620000000000001
+              },
+              {
+                "text": ".",
+                "startTime": 12.620000000000001,
+                "endTime": 16.66
+              },
+              {
+                "text": ".",
+                "startTime": 16.66,
+                "endTime": 20.7
+              },
+              {
+                "text": ".",
+                "startTime": 20.7,
+                "endTime": 24.740000000000002
+              }
+            ],
+            "renderHints": {
+              "rawDuration": 24.24,
+              "timingClass": "normal",
+              "renderEndTime": 25.12,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "是冰冻的时分 已过夜深的夜晚",
+                "startTime": 25.24,
+                "endTime": 31.282999
+              }
+            ],
+            "startTime": 25.24,
+            "endTime": 31.282999,
+            "fullText": "是冰冻的时分 已过夜深的夜晚",
+            "renderHints": {
+              "rawDuration": 6.042999000000002,
+              "timingClass": "normal",
+              "renderEndTime": 31.662999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "往事就像流星刹那划过心房",
+                "startTime": 31.282999,
+                "endTime": 36.282999000000004
+              }
+            ],
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004,
+            "fullText": "往事就像流星刹那划过心房",
+            "renderHints": {
+              "rawDuration": 5.0000000000000036,
+              "timingClass": "normal",
+              "renderEndTime": 36.662999000000006,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "都是夜归人 - 许美静",
+        "isWordByWord": false
+      },
+      "clock": {
+        "positionSec": 32.25,
+        "durationSec": 296,
+        "anchoredAtMs": 1600,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": null,
+      "clock": {
+        "positionSec": 32.25,
+        "durationSec": 296,
+        "anchoredAtMs": 1600,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": null,
+      "connectionStatus": "idle",
+      "playerState": "idle",
+      "track": null,
+      "lyrics": null,
+      "clock": {
+        "positionSec": 0,
+        "durationSec": 296,
+        "anchoredAtMs": 1600,
+        "playing": false
+      }
+    }
+  ],
+  "stickyReplay": [
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "idle",
+      "track": null,
+      "lyrics": null,
+      "clock": {
+        "positionSec": 0,
+        "durationSec": 0,
+        "anchoredAtMs": 0,
+        "playing": false
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": null,
+      "lyrics": null,
+      "clock": {
+        "positionSec": 0,
+        "durationSec": 0,
+        "anchoredAtMs": 1100,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": null,
+      "clock": {
+        "positionSec": 0,
+        "durationSec": 0,
+        "anchoredAtMs": 1100,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0.5,
+            "endTime": 24.74,
+            "fullText": "......",
+            "words": [
+              {
+                "text": ".",
+                "startTime": 0.5,
+                "endTime": 4.54
+              },
+              {
+                "text": ".",
+                "startTime": 4.54,
+                "endTime": 8.58
+              },
+              {
+                "text": ".",
+                "startTime": 8.58,
+                "endTime": 12.620000000000001
+              },
+              {
+                "text": ".",
+                "startTime": 12.620000000000001,
+                "endTime": 16.66
+              },
+              {
+                "text": ".",
+                "startTime": 16.66,
+                "endTime": 20.7
+              },
+              {
+                "text": ".",
+                "startTime": 20.7,
+                "endTime": 24.740000000000002
+              }
+            ],
+            "renderHints": {
+              "rawDuration": 24.24,
+              "timingClass": "normal",
+              "renderEndTime": 25.12,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "是冰冻的时分 已过夜深的夜晚",
+                "startTime": 25.24,
+                "endTime": 31.282999
+              }
+            ],
+            "startTime": 25.24,
+            "endTime": 31.282999,
+            "fullText": "是冰冻的时分 已过夜深的夜晚",
+            "renderHints": {
+              "rawDuration": 6.042999000000002,
+              "timingClass": "normal",
+              "renderEndTime": 31.662999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "往事就像流星刹那划过心房",
+                "startTime": 31.282999,
+                "endTime": 36.282999000000004
+              }
+            ],
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004,
+            "fullText": "往事就像流星刹那划过心房",
+            "renderHints": {
+              "rawDuration": 5.0000000000000036,
+              "timingClass": "normal",
+              "renderEndTime": 36.662999000000006,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "都是夜归人 - 许美静",
+        "isWordByWord": false
+      },
+      "clock": {
+        "positionSec": 1.75,
+        "durationSec": 296,
+        "anchoredAtMs": 1300,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0.5,
+            "endTime": 24.74,
+            "fullText": "......",
+            "words": [
+              {
+                "text": ".",
+                "startTime": 0.5,
+                "endTime": 4.54
+              },
+              {
+                "text": ".",
+                "startTime": 4.54,
+                "endTime": 8.58
+              },
+              {
+                "text": ".",
+                "startTime": 8.58,
+                "endTime": 12.620000000000001
+              },
+              {
+                "text": ".",
+                "startTime": 12.620000000000001,
+                "endTime": 16.66
+              },
+              {
+                "text": ".",
+                "startTime": 16.66,
+                "endTime": 20.7
+              },
+              {
+                "text": ".",
+                "startTime": 20.7,
+                "endTime": 24.740000000000002
+              }
+            ],
+            "renderHints": {
+              "rawDuration": 24.24,
+              "timingClass": "normal",
+              "renderEndTime": 25.12,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "是冰冻的时分 已过夜深的夜晚",
+                "startTime": 25.24,
+                "endTime": 31.282999
+              }
+            ],
+            "startTime": 25.24,
+            "endTime": 31.282999,
+            "fullText": "是冰冻的时分 已过夜深的夜晚",
+            "renderHints": {
+              "rawDuration": 6.042999000000002,
+              "timingClass": "normal",
+              "renderEndTime": 31.662999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "往事就像流星刹那划过心房",
+                "startTime": 31.282999,
+                "endTime": 36.282999000000004
+              }
+            ],
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004,
+            "fullText": "往事就像流星刹那划过心房",
+            "renderHints": {
+              "rawDuration": 5.0000000000000036,
+              "timingClass": "normal",
+              "renderEndTime": 36.662999000000006,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "都是夜归人 - 许美静",
+        "isWordByWord": false
+      },
+      "clock": {
+        "positionSec": 1.75,
+        "durationSec": 296,
+        "anchoredAtMs": 1300,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0.5,
+            "endTime": 24.74,
+            "fullText": "......",
+            "words": [
+              {
+                "text": ".",
+                "startTime": 0.5,
+                "endTime": 4.54
+              },
+              {
+                "text": ".",
+                "startTime": 4.54,
+                "endTime": 8.58
+              },
+              {
+                "text": ".",
+                "startTime": 8.58,
+                "endTime": 12.620000000000001
+              },
+              {
+                "text": ".",
+                "startTime": 12.620000000000001,
+                "endTime": 16.66
+              },
+              {
+                "text": ".",
+                "startTime": 16.66,
+                "endTime": 20.7
+              },
+              {
+                "text": ".",
+                "startTime": 20.7,
+                "endTime": 24.740000000000002
+              }
+            ],
+            "renderHints": {
+              "rawDuration": 24.24,
+              "timingClass": "normal",
+              "renderEndTime": 25.12,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "是冰冻的时分 已过夜深的夜晚",
+                "startTime": 25.24,
+                "endTime": 31.282999
+              }
+            ],
+            "startTime": 25.24,
+            "endTime": 31.282999,
+            "fullText": "是冰冻的时分 已过夜深的夜晚",
+            "renderHints": {
+              "rawDuration": 6.042999000000002,
+              "timingClass": "normal",
+              "renderEndTime": 31.662999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "往事就像流星刹那划过心房",
+                "startTime": 31.282999,
+                "endTime": 36.282999000000004
+              }
+            ],
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004,
+            "fullText": "往事就像流星刹那划过心房",
+            "renderHints": {
+              "rawDuration": 5.0000000000000036,
+              "timingClass": "normal",
+              "renderEndTime": 36.662999000000006,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "都是夜归人 - 许美静",
+        "isWordByWord": false
+      },
+      "clock": {
+        "positionSec": 1.75,
+        "durationSec": 296,
+        "anchoredAtMs": 1300,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "wesing",
+      "connectionStatus": "idle",
+      "playerState": "playing",
+      "track": {
+        "name": "都是夜归人",
+        "artist": "许美静",
+        "coverUrl": "",
+        "title": "都是夜归人 - 许美静"
+      },
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0.5,
+            "endTime": 24.74,
+            "fullText": "......",
+            "words": [
+              {
+                "text": ".",
+                "startTime": 0.5,
+                "endTime": 4.54
+              },
+              {
+                "text": ".",
+                "startTime": 4.54,
+                "endTime": 8.58
+              },
+              {
+                "text": ".",
+                "startTime": 8.58,
+                "endTime": 12.620000000000001
+              },
+              {
+                "text": ".",
+                "startTime": 12.620000000000001,
+                "endTime": 16.66
+              },
+              {
+                "text": ".",
+                "startTime": 16.66,
+                "endTime": 20.7
+              },
+              {
+                "text": ".",
+                "startTime": 20.7,
+                "endTime": 24.740000000000002
+              }
+            ],
+            "renderHints": {
+              "rawDuration": 24.24,
+              "timingClass": "normal",
+              "renderEndTime": 25.12,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "是冰冻的时分 已过夜深的夜晚",
+                "startTime": 25.24,
+                "endTime": 31.282999
+              }
+            ],
+            "startTime": 25.24,
+            "endTime": 31.282999,
+            "fullText": "是冰冻的时分 已过夜深的夜晚",
+            "renderHints": {
+              "rawDuration": 6.042999000000002,
+              "timingClass": "normal",
+              "renderEndTime": 31.662999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "往事就像流星刹那划过心房",
+                "startTime": 31.282999,
+                "endTime": 36.282999000000004
+              }
+            ],
+            "startTime": 31.282999,
+            "endTime": 36.282999000000004,
+            "fullText": "往事就像流星刹那划过心房",
+            "renderHints": {
+              "rawDuration": 5.0000000000000036,
+              "timingClass": "normal",
+              "renderEndTime": 36.662999000000006,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "都是夜归人 - 许美静",
+        "isWordByWord": false
+      },
+      "clock": {
+        "positionSec": 1.75,
+        "durationSec": 296,
+        "anchoredAtMs": 1300,
+        "playing": true
+      }
+    },
+    {
+      "activePlayer": "cloudmusicv3",
+      "connectionStatus": "idle",
+      "playerState": "idle",
+      "track": null,
+      "lyrics": null,
+      "clock": {
+        "positionSec": 0,
+        "durationSec": 296,
+        "anchoredAtMs": 1300,
+        "playing": false
+      }
+    }
+  ],
+  "positions": [
+    {
+      "clock": {
+        "positionSec": 10,
+        "durationSec": 200,
+        "anchoredAtMs": 1000,
+        "playing": true
+      },
+      "nowMs": 3000,
+      "output": 12
+    },
+    {
+      "clock": {
+        "positionSec": 10,
+        "durationSec": 200,
+        "anchoredAtMs": 1000,
+        "playing": false
+      },
+      "nowMs": 3000,
+      "output": 10
+    },
+    {
+      "clock": {
+        "positionSec": 199,
+        "durationSec": 200,
+        "anchoredAtMs": 1000,
+        "playing": true
+      },
+      "nowMs": 5000,
+      "output": 200
+    }
+  ]
+}

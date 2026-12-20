@@ -1,0 +1,167 @@
+[
+  [
+    "valid",
+    {
+      "ok": true,
+      "id": "outside-mod",
+      "sourceIds": [
+        "outside"
+      ]
+    }
+  ],
+  [
+    "shape",
+    [
+      {
+        "error": "not a module"
+      },
+      {
+        "error": "not a module"
+      },
+      {
+        "error": "not a module"
+      },
+      {
+        "error": "not a module"
+      }
+    ]
+  ],
+  [
+    "version",
+    [
+      {
+        "error": "foliaWebSource must be 1 (got undefined)"
+      },
+      {
+        "error": "foliaWebSource must be 1 (got 0)"
+      },
+      {
+        "error": "foliaWebSource must be 1 (got 2)"
+      },
+      {
+        "error": "foliaWebSource must be 1 (got 1)"
+      }
+    ]
+  ],
+  [
+    "manifest-shape",
+    [
+      {
+        "error": "manifest is not an object"
+      },
+      {
+        "error": "manifest is not an object"
+      },
+      {
+        "error": "manifest is not an object"
+      }
+    ]
+  ],
+  [
+    "manifest-fields",
+    [
+      {
+        "error": "manifest.id must match /^[a-z0-9][a-z0-9-]*$/"
+      },
+      {
+        "error": "manifest.id must match /^[a-z0-9][a-z0-9-]*$/"
+      },
+      {
+        "error": "manifest.name must be a non-empty string"
+      },
+      {
+        "error": "manifest.version must be a non-empty string"
+      },
+      {
+        "error": "manifest.sources must list at least one source"
+      }
+    ]
+  ],
+  [
+    "source-fields",
+    [
+      {
+        "error": "manifest.sources[0] is not an object"
+      },
+      {
+        "error": "manifest.sources[0].id must match /^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/"
+      },
+      {
+        "error": "manifest.sources[0].name must be a string or an object by language"
+      },
+      {
+        "error": "manifest.sources[0].requires must be a list of strings"
+      },
+      {
+        "error": "manifest.sources[0].requires must be a list of strings"
+      },
+      {
+        "error": "manifest.sources[0].keepForMatching must be a boolean"
+      },
+      {
+        "error": "manifest.sources lists a source id twice"
+      }
+    ]
+  ],
+  [
+    "valid-source-options",
+    [
+      {
+        "ok": true,
+        "id": "outside-mod",
+        "sourceIds": [
+          "outside"
+        ]
+      },
+      {
+        "ok": true,
+        "id": "outside-mod",
+        "sourceIds": [
+          "A-Z_09"
+        ]
+      }
+    ]
+  ],
+  [
+    "locales",
+    [
+      {
+        "error": "locales must be an object of objects by language"
+      },
+      {
+        "error": "locales must be an object of objects by language"
+      },
+      {
+        "error": "locales must be an object of objects by language"
+      }
+    ]
+  ],
+  [
+    "create",
+    [
+      {
+        "error": "createSource is not a function"
+      },
+      {
+        "error": "createSource is not a function"
+      },
+      {
+        "error": "createSource is not a function"
+      }
+    ]
+  ],
+  [
+    "clashes",
+    [
+      {
+        "error": "the id \"outside-mod\" is one of a source this page has already"
+      },
+      {
+        "error": "the id \"outside\" is one of a source this page has already"
+      },
+      {
+        "error": "the id \"netease\" is one of a source this page has already"
+      }
+    ]
+  ]
+]

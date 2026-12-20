@@ -1,0 +1,4773 @@
+[
+ {
+  "name": "simple-verse",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "paragraphGapThreshold": 1.25,
+   "paragraphs": [
+    {
+     "kind": "outro",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 8.38,
+     "lineCount": 3,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "grid-cells",
+       "startTime": 1,
+       "endTime": 3.5,
+       "lyricEndTime": 3,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.005111722,
+        "y": 0.039312379,
+        "zoom": 1.07317875,
+        "rotation": -0.000635643
+       },
+       "cameraEnd": {
+        "x": 0.005015011,
+        "y": -0.030687555,
+        "zoom": 1.14317875,
+        "rotation": 0.000635643
+       },
+       "flowAngle": -1.572177921,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.241478124,
+        "crossCount": 2,
+        "scribbleSeed": 1852914874,
+        "fragments": [
+         {
+          "char": "e",
+          "x": 0.117426061,
+          "y": 0.295124267,
+          "rotation": 0.064967802,
+          "scale": 0.291559931
+         },
+         {
+          "char": "o",
+          "x": 0.861896973,
+          "y": 0.428729282,
+          "rotation": -0.13259298,
+          "scale": 0.412535619
+         },
+         {
+          "char": "n",
+          "x": 0.895756793,
+          "y": 0.209942751,
+          "rotation": 0.224021392,
+          "scale": 0.355181367
+         },
+         {
+          "char": "s",
+          "x": 0.875079826,
+          "y": 0.343547767,
+          "rotation": 0.134810917,
+          "scale": 0.319497177
+         },
+         {
+          "char": "e",
+          "x": 0.134528276,
+          "y": 0.265196062,
+          "rotation": -0.036438765,
+          "scale": 0.439851684
+         }
+        ],
+        "watermark": {
+         "text": "second",
+         "x": 0.320811688,
+         "y": 0.519438848,
+         "rotation": 0.139242246,
+         "scale": 4.468111429
+        }
+       }
+      },
+      {
+       "id": "p0-s1",
+       "kind": "heart-burst",
+       "startTime": 3.5,
+       "endTime": 6,
+       "lyricEndTime": 5.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.006327959,
+        "y": 0.054582353,
+        "zoom": 1.085502488,
+        "rotation": -0.004320249
+       },
+       "cameraEnd": {
+        "x": 0.004172673,
+        "y": -0.044864803,
+        "zoom": 1.165502488,
+        "rotation": 0.004320249
+       },
+       "flowAngle": -1.465596064,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.599951917,
+        "crossCount": 1,
+        "scribbleSeed": 1969840329,
+        "fragments": [
+         {
+          "char": "h",
+          "x": 0.926326975,
+          "y": 0.805600736,
+          "rotation": -0.157488257,
+          "scale": 0.391431886
+         },
+         {
+          "char": "w",
+          "x": 0.844272335,
+          "y": 0.495799947,
+          "rotation": -0.246698732,
+          "scale": 0.355747696
+         },
+         {
+          "char": "o",
+          "x": 0.939509828,
+          "y": 0.720419221,
+          "rotation": 0.109915639,
+          "scale": 0.298393445
+         },
+         {
+          "char": "o",
+          "x": 0.857455189,
+          "y": 0.457430041,
+          "rotation": -0.115509195,
+          "scale": 0.419369132
+         },
+         {
+          "char": "e",
+          "x": 0.047307318,
+          "y": 0.682049314,
+          "rotation": 0.241105176,
+          "scale": 0.362014881
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s2",
+       "kind": "gnomon",
+       "startTime": 6,
+       "endTime": 7.571428571,
+       "lyricEndTime": 7.428571429,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.004164544,
+        "y": 0.02634956,
+        "zoom": 1.04832718,
+        "rotation": -0.003792757
+       },
+       "cameraEnd": {
+        "x": 0.012559825,
+        "y": -0.041623195,
+        "zoom": 1.11832718,
+        "rotation": 0.003792757
+       },
+       "flowAngle": -1.329543286,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.727652582,
+        "crossCount": 2,
+        "scribbleSeed": 2551395416,
+        "fragments": [
+         {
+          "char": "e",
+          "x": 0.138567658,
+          "y": 0.384919904,
+          "rotation": -0.089786335,
+          "scale": 0.418512656
+         },
+         {
+          "char": "r",
+          "x": 0.840755375,
+          "y": 0.51852492,
+          "rotation": 0.212652883,
+          "scale": 0.339488343
+         },
+         {
+          "char": "s",
+          "x": 0.125384805,
+          "y": 0.346549997,
+          "rotation": 0.041403202,
+          "scale": 0.282134091
+         },
+         {
+          "char": "o",
+          "x": 0.853938229,
+          "y": 0.480155013,
+          "rotation": -0.047807273,
+          "scale": 0.446449901
+         },
+         {
+          "char": "a",
+          "x": 0.887798049,
+          "y": 0.261368482,
+          "rotation": -0.191192901,
+          "scale": 0.38909565
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s3",
+       "kind": "reed-run",
+       "startTime": 7.571428571,
+       "endTime": 8.38,
+       "lyricEndTime": 8,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.009738961,
+        "y": 0.050758141,
+        "zoom": 1.02389224,
+        "rotation": 0.001947208
+       },
+       "cameraEnd": {
+        "x": -0.004961663,
+        "y": -0.049127681,
+        "zoom": 1.09389224,
+        "rotation": -0.001947208
+       },
+       "flowAngle": -1.523005158,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.475238867,
+        "crossCount": 2,
+        "scribbleSeed": 475040535,
+        "fragments": [
+         {
+          "char": "n",
+          "x": 0.870146398,
+          "y": 0.281802086,
+          "rotation": -0.06757383,
+          "scale": 0.438543279
+         },
+         {
+          "char": "e",
+          "x": 0.096397549,
+          "y": 0.765189688,
+          "rotation": 0.207001335,
+          "scale": 0.337227724
+         },
+         {
+          "char": "c",
+          "x": 0.868839944,
+          "y": 0.149808961,
+          "rotation": 0.063615707,
+          "scale": 0.279873472
+         },
+         {
+          "char": "h",
+          "x": 0.083214696,
+          "y": 0.680008172,
+          "rotation": -0.025594768,
+          "scale": 0.444189282
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "simple-verse:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "paragraphGapThreshold": 1.25,
+   "paragraphs": [
+    {
+     "kind": "outro",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 8.38,
+     "lineCount": 3,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "louvre-slats",
+       "startTime": 1,
+       "endTime": 3.5,
+       "lyricEndTime": 3,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.000544381,
+        "y": -0.060782201,
+        "zoom": 1.050118247,
+        "rotation": -0.00187052
+       },
+       "cameraEnd": {
+        "x": -0.019054269,
+        "y": 0.047457777,
+        "zoom": 1.130118247,
+        "rotation": 0.00187052
+       },
+       "flowAngle": 1.749922247,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.062641459,
+        "crossCount": 3,
+        "scribbleSeed": 1384499443,
+        "fragments": [
+         {
+          "char": "o",
+          "x": 0.85670445,
+          "y": 0.321846137,
+          "rotation": 0.207038391,
+          "scale": 0.337242546
+         },
+         {
+          "char": "e",
+          "x": 0.890564271,
+          "y": 0.149871215,
+          "rotation": 0.03578871,
+          "scale": 0.279888295
+         },
+         {
+          "char": "e",
+          "x": 0.130112696,
+          "y": 0.283476231,
+          "rotation": -0.053421765,
+          "scale": 0.444204105
+         },
+         {
+          "char": "l",
+          "x": 0.903747124,
+          "y": 0.904689699,
+          "rotation": -0.196807393,
+          "scale": 0.386849853
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s1",
+       "kind": "strobe-slats",
+       "startTime": 3.5,
+       "endTime": 6,
+       "lyricEndTime": 5.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.003840067,
+        "y": -0.043921419,
+        "zoom": 1.090149262,
+        "rotation": 0.004950579
+       },
+       "cameraEnd": {
+        "x": -0.006300331,
+        "y": 0.055563114,
+        "zoom": 1.170149262,
+        "rotation": -0.004950579
+       },
+       "flowAngle": 1.672374904,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.146459755,
+        "crossCount": 3,
+        "scribbleSeed": 4167207876,
+        "fragments": [
+         {
+          "char": "o",
+          "x": 0.057071276,
+          "y": 0.651516286,
+          "rotation": 0.098318993,
+          "scale": 0.304900408
+         },
+         {
+          "char": "r",
+          "x": 0.077748243,
+          "y": 0.785121301,
+          "rotation": 0.009108518,
+          "scale": 0.269216218
+         },
+         {
+          "char": "n",
+          "x": 0.05837773,
+          "y": 0.519523161,
+          "rotation": -0.162141163,
+          "scale": 0.389570724
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s2",
+       "kind": "halo-burst",
+       "startTime": 6,
+       "endTime": 8.38,
+       "lyricEndTime": 8,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.005574506,
+        "y": -0.046486771,
+        "zoom": 1.133507863,
+        "rotation": -0.00244661
+       },
+       "cameraEnd": {
+        "x": -0.008168311,
+        "y": 0.033471169,
+        "zoom": 1.033507863,
+        "rotation": 0.00244661
+       },
+       "flowAngle": 1.603224571,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.153274874,
+        "crossCount": 2,
+        "scribbleSeed": 665113797,
+        "fragments": [
+         {
+          "char": "e",
+          "x": 0.135606736,
+          "y": 0.50622262,
+          "rotation": 0.190621583,
+          "scale": 0.341821444
+         },
+         {
+          "char": "l",
+          "x": 0.087661376,
+          "y": 0.196421831,
+          "rotation": -0.006939198,
+          "scale": 0.262797131
+         },
+         {
+          "char": "i",
+          "x": 0.122423883,
+          "y": 0.421041105,
+          "rotation": -0.150324827,
+          "scale": 0.40544288
+         },
+         {
+          "char": "d",
+          "x": 0.08896783,
+          "y": 0.904428707,
+          "rotation": 0.232600646,
+          "scale": 0.347467448
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "chorus-break-outro",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "kind": "breath",
+     "boundary": "song-start",
+     "startTime": 0.5,
+     "endTime": 2.33,
+     "lineCount": 1,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "inset-box",
+       "startTime": 0.5,
+       "endTime": 2.33,
+       "lyricEndTime": 2,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": 0.005104815,
+        "y": 0.034312383,
+        "zoom": 1.11317875,
+        "rotation": -0.000635643
+       },
+       "cameraEnd": {
+        "x": 0.005021919,
+        "y": -0.025687559,
+        "zoom": 1.03317875,
+        "rotation": 0.000635643
+       },
+       "flowAngle": -1.572177921,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.241478124,
+        "crossCount": 2,
+        "scribbleSeed": 1852914874,
+        "fragments": [
+         {
+          "char": "t",
+          "x": 0.117426061,
+          "y": 0.295124267,
+          "rotation": 0.064967802,
+          "scale": 0.291559931
+         },
+         {
+          "char": "t",
+          "x": 0.861896973,
+          "y": 0.428729282,
+          "rotation": -0.13259298,
+          "scale": 0.412535619
+         },
+         {
+          "char": "s",
+          "x": 0.895756793,
+          "y": 0.209942751,
+          "rotation": 0.224021392,
+          "scale": 0.355181367
+         },
+         {
+          "char": "h",
+          "x": 0.875079826,
+          "y": 0.343547767,
+          "rotation": 0.134810917,
+          "scale": 0.319497177
+         },
+         {
+          "char": "h",
+          "x": 0.134528276,
+          "y": 0.265196062,
+          "rotation": -0.036438765,
+          "scale": 0.439851684
+         }
+        ],
+        "watermark": {
+         "text": "shout",
+         "x": 0.320811688,
+         "y": 0.519438848,
+         "rotation": 0.139242246,
+         "scale": 4.468111429
+        }
+       }
+      },
+      {
+       "id": "p0-b0",
+       "kind": "starfield-dots",
+       "startTime": 2.33,
+       "endTime": 4,
+       "lyricEndTime": 4,
+       "isBridge": true,
+       "slices": [],
+       "camera": {
+        "x": -0.005896478,
+        "y": 0.024590913,
+        "zoom": 1.028409683,
+        "rotation": -0.000918584
+       },
+       "cameraEnd": {
+        "x": 0.001705331,
+        "y": -0.0146801,
+        "zoom": 1.088409683,
+        "rotation": 0.000918584
+       },
+       "flowAngle": -1.379588118,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": -0.180257917,
+        "crossCount": 2,
+        "scribbleSeed": 4074794877,
+        "fragments": [
+         {
+          "char": "r",
+          "x": 0.862614245,
+          "y": 0.236848164,
+          "rotation": 0.087560704,
+          "scale": 0.300597092
+         },
+         {
+          "char": "a",
+          "x": 0.089440395,
+          "y": 0.767047376,
+          "rotation": -0.001649771,
+          "scale": 0.264912902
+         },
+         {
+          "char": "b",
+          "x": 0.875797099,
+          "y": 0.151666649,
+          "rotation": -0.1450354,
+          "scale": 0.407558651
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "camera-pan",
+      "startTime": 3,
+      "endTime": 4
+     }
+    },
+    {
+     "kind": "chorus",
+     "boundary": "metadata",
+     "startTime": 4,
+     "endTime": 9.38,
+     "lineCount": 2,
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "dial-scale",
+       "startTime": 3,
+       "endTime": 5.607142857,
+       "lyricEndTime": 5.428571429,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.010624243,
+        "y": 0.023136993,
+        "zoom": 1.106798506,
+        "rotation": -0.004366898
+       },
+       "cameraEnd": {
+        "x": 0.003855214,
+        "y": -0.024720559,
+        "zoom": 1.026798506,
+        "rotation": 0.004366898
+       },
+       "flowAngle": -1.27699878,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.208158275,
+        "crossCount": 2,
+        "scribbleSeed": 3041106445,
+        "fragments": [],
+        "watermark": {
+         "text": "shout",
+         "x": 0.330145001,
+         "y": 0.529620644,
+         "rotation": -0.012677177,
+         "scale": 3.711338254
+        }
+       }
+      },
+      {
+       "id": "p1-s1",
+       "kind": "notch-stack",
+       "startTime": 5.607142857,
+       "endTime": 6.8,
+       "lyricEndTime": 6.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.023010655,
+        "y": 0.046832605,
+        "zoom": 1.051190049,
+        "rotation": -0.004384008
+       },
+       "cameraEnd": {
+        "x": 0.007268095,
+        "y": -0.048473205,
+        "zoom": 1.131190049,
+        "rotation": 0.004384008
+       },
+       "flowAngle": -1.263180233,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.250245012,
+        "crossCount": 2,
+        "scribbleSeed": 2266692270,
+        "fragments": [],
+        "watermark": {
+         "text": "now!",
+         "x": 0.360468117,
+         "y": 0.485433603,
+         "rotation": 0.133237121,
+         "scale": 3.580521089
+        }
+       }
+      },
+      {
+       "id": "p1-s2",
+       "kind": "dial-scale",
+       "startTime": 6.8,
+       "endTime": 8.45,
+       "lyricEndTime": 8.3125,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.006815209,
+        "y": 0.026200827,
+        "zoom": 1.104669876,
+        "rotation": 0.002989211
+       },
+       "cameraEnd": {
+        "x": 0.000046175,
+        "y": -0.023326149,
+        "zoom": 1.024669876,
+        "rotation": -0.002989211
+       },
+       "flowAngle": -1.433134245,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": 0.339212181,
+        "crossCount": 1,
+        "scribbleSeed": 103108059,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p1-s3",
+       "kind": "bunker-slit",
+       "startTime": 8.45,
+       "endTime": 9.38,
+       "lyricEndTime": 9,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.004132223,
+        "y": 0.037076427,
+        "zoom": 1.075948569,
+        "rotation": -0.005640499
+       },
+       "cameraEnd": {
+        "x": -0.002423895,
+        "y": -0.042905331,
+        "zoom": 1.145948569,
+        "rotation": 0.005640499
+       },
+       "flowAngle": -1.549440605,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.724475304,
+        "crossCount": 2,
+        "scribbleSeed": 2586762444,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p1-b0",
+       "kind": "dash-channel",
+       "startTime": 9.38,
+       "endTime": 12,
+       "lyricEndTime": 12,
+       "isBridge": true,
+       "slices": [],
+       "camera": {
+        "x": -0.008589108,
+        "y": 0.066723338,
+        "zoom": 1.051306347,
+        "rotation": -0.002834601
+       },
+       "cameraEnd": {
+        "x": -0.00644701,
+        "y": -0.083261366,
+        "zoom": 1.141306347,
+        "rotation": 0.002834601
+       },
+       "flowAngle": -1.556515191,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": 0.657040273,
+        "crossCount": 3,
+        "scribbleSeed": 1464173594,
+        "fragments": [],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "shape-carry",
+      "startTime": 11,
+      "endTime": 12
+     }
+    },
+    {
+     "kind": "outro",
+     "boundary": "metadata",
+     "startTime": 12,
+     "endTime": 14.38,
+     "lineCount": 1,
+     "shots": [
+      {
+       "id": "p2-s0",
+       "kind": "cross-vent",
+       "startTime": 11,
+       "endTime": 14.38,
+       "lyricEndTime": 14,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.003698704,
+        "y": 0.044496216,
+        "zoom": 1.100889436,
+        "rotation": 0.003812278
+       },
+       "cameraEnd": {
+        "x": 0.003421441,
+        "y": -0.025503235,
+        "zoom": 1.020889436,
+        "rotation": -0.003812278
+       },
+       "flowAngle": -1.574757243,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.612894269,
+        "crossCount": 2,
+        "scribbleSeed": 2865174608,
+        "fragments": [
+         {
+          "char": "t",
+          "x": 0.133575814,
+          "y": 0.44628813,
+          "rotation": -0.053257629,
+          "scale": 0.433124138
+         },
+         {
+          "char": "e",
+          "x": 0.845747219,
+          "y": 0.579893145,
+          "rotation": 0.249181589,
+          "scale": 0.354099825
+         },
+         {
+          "char": "t",
+          "x": 0.120392961,
+          "y": 0.407918223,
+          "rotation": 0.077931908,
+          "scale": 0.296745574
+         },
+         {
+          "char": "b",
+          "x": 0.858930073,
+          "y": 0.541523238,
+          "rotation": -0.011278567,
+          "scale": 0.261061384
+         },
+         {
+          "char": "h",
+          "x": 0.892789893,
+          "y": 0.322736707,
+          "rotation": -0.154664195,
+          "scale": 0.403707132
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "chorus-break-outro:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "kind": "breath",
+     "boundary": "song-start",
+     "startTime": 0.5,
+     "endTime": 2.33,
+     "lineCount": 1,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "lintel",
+       "startTime": 0.5,
+       "endTime": 2.33,
+       "lyricEndTime": 2,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.000346467,
+        "y": -0.055862202,
+        "zoom": 1.020118247,
+        "rotation": -0.00187052
+       },
+       "cameraEnd": {
+        "x": -0.018163421,
+        "y": 0.042537778,
+        "zoom": 1.080118247,
+        "rotation": 0.00187052
+       },
+       "flowAngle": 1.749922247,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.062641459,
+        "crossCount": 3,
+        "scribbleSeed": 1384499443,
+        "fragments": [
+         {
+          "char": "t",
+          "x": 0.85670445,
+          "y": 0.321846137,
+          "rotation": 0.207038391,
+          "scale": 0.337242546
+         },
+         {
+          "char": "o",
+          "x": 0.890564271,
+          "y": 0.149871215,
+          "rotation": 0.03578871,
+          "scale": 0.279888295
+         },
+         {
+          "char": "o",
+          "x": 0.130112696,
+          "y": 0.283476231,
+          "rotation": -0.053421765,
+          "scale": 0.444204105
+         },
+         {
+          "char": "u",
+          "x": 0.903747124,
+          "y": 0.904689699,
+          "rotation": -0.196807393,
+          "scale": 0.386849853
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-b0",
+       "kind": "bubble-drift",
+       "startTime": 2.33,
+       "endTime": 4,
+       "lyricEndTime": 4,
+       "isBridge": true,
+       "slices": [],
+       "camera": {
+        "x": 0.002637845,
+        "y": -0.042716398,
+        "zoom": 1.061171123,
+        "rotation": 0.002766123
+       },
+       "cameraEnd": {
+        "x": -0.003463131,
+        "y": 0.047076575,
+        "zoom": 1.131171123,
+        "rotation": -0.002766123
+       },
+       "flowAngle": 1.638636982,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.387558799,
+        "crossCount": 1,
+        "scribbleSeed": 374985172,
+        "fragments": [],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "camera-pan",
+      "startTime": 3,
+      "endTime": 4
+     }
+    },
+    {
+     "kind": "chorus",
+     "boundary": "metadata",
+     "startTime": 4,
+     "endTime": 9.38,
+     "lineCount": 2,
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "cinema-portrait",
+       "startTime": 3,
+       "endTime": 6.8,
+       "lyricEndTime": 6.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.011126757,
+        "y": -0.02891619,
+        "zoom": 1.095071057,
+        "rotation": -0.004055493
+       },
+       "cameraEnd": {
+        "x": -0.003520753,
+        "y": 0.030599764,
+        "zoom": 1.175071057,
+        "rotation": 0.004055493
+       },
+       "flowAngle": 1.443687599,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.207996993,
+        "crossCount": 1,
+        "scribbleSeed": 3194902520,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p1-s1",
+       "kind": "pillar-gap",
+       "startTime": 6.8,
+       "endTime": 9.38,
+       "lyricEndTime": 9,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.01302942,
+        "y": -0.031488919,
+        "zoom": 1.117377435,
+        "rotation": -0.002279694
+       },
+       "cameraEnd": {
+        "x": 0.002072115,
+        "y": 0.036862698,
+        "zoom": 1.037377435,
+        "rotation": 0.002279694
+       },
+       "flowAngle": 1.353350594,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": 0.533683907,
+        "crossCount": 2,
+        "scribbleSeed": 3015008695,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p1-b0",
+       "kind": "punch-row",
+       "startTime": 9.38,
+       "endTime": 12,
+       "lyricEndTime": 12,
+       "isBridge": true,
+       "slices": [],
+       "camera": {
+        "x": -0.024635174,
+        "y": -0.066173685,
+        "zoom": 1.034018538,
+        "rotation": -0.000667118
+       },
+       "cameraEnd": {
+        "x": 0.010136627,
+        "y": 0.059089725,
+        "zoom": 1.104018538,
+        "rotation": 0.000667118
+       },
+       "flowAngle": 1.300024322,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.497438096,
+        "crossCount": 3,
+        "scribbleSeed": 1153053479,
+        "fragments": [],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "shape-carry",
+      "startTime": 11,
+      "endTime": 12
+     }
+    },
+    {
+     "kind": "outro",
+     "boundary": "metadata",
+     "startTime": 12,
+     "endTime": 14.38,
+     "lineCount": 1,
+     "shots": [
+      {
+       "id": "p2-s0",
+       "kind": "film-gate",
+       "startTime": 11,
+       "endTime": 14.38,
+       "lyricEndTime": 14,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.002101935,
+        "y": -0.035041614,
+        "zoom": 1.102193538,
+        "rotation": 0.004397463
+       },
+       "cameraEnd": {
+        "x": 0.002256199,
+        "y": 0.044839589,
+        "zoom": 1.042193538,
+        "rotation": -0.004397463
+       },
+       "flowAngle": 1.516292671,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": 0.661274681,
+        "crossCount": 3,
+        "scribbleSeed": 2080797429,
+        "fragments": [
+         {
+          "char": "q",
+          "x": 0.062542165,
+          "y": 0.686866649,
+          "rotation": -0.144571151,
+          "scale": 0.40774435
+         },
+         {
+          "char": "r",
+          "x": 0.855403195,
+          "y": 0.37706586,
+          "rotation": -0.233781626,
+          "scale": 0.37206016
+         },
+         {
+          "char": "n",
+          "x": 0.049359312,
+          "y": 0.601685133,
+          "rotation": 0.122832746,
+          "scale": 0.314705909
+         },
+         {
+          "char": "t",
+          "x": 0.854096741,
+          "y": 0.245072735,
+          "rotation": -0.102592089,
+          "scale": 0.413390354
+         },
+         {
+          "char": "a",
+          "x": 0.050665766,
+          "y": 0.469692008,
+          "rotation": -0.245977717,
+          "scale": 0.356036103
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "oversized-split",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "paragraphGapThreshold": 1.25,
+   "paragraphs": [
+    {
+     "kind": "lift",
+     "boundary": "song-start",
+     "startTime": 0,
+     "endTime": 3.83,
+     "lineCount": 2,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "stacked-slabs",
+       "startTime": 0,
+       "endTime": 1.239130435,
+       "lyricEndTime": 1.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": 0.005132446,
+        "y": 0.054312364,
+        "zoom": 1.08317875,
+        "rotation": -0.000635643
+       },
+       "cameraEnd": {
+        "x": 0.004994287,
+        "y": -0.04568754,
+        "zoom": 1.16317875,
+        "rotation": 0.000635643
+       },
+       "flowAngle": -1.572177921,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.241478124,
+        "crossCount": 2,
+        "scribbleSeed": 1852914874,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s1",
+       "kind": "monogatari-stack",
+       "startTime": 1.239130435,
+       "endTime": 2,
+       "lyricEndTime": 1.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": -0.00317777,
+        "y": 0.024748206,
+        "zoom": 1.055502488,
+        "rotation": -0.004320249
+       },
+       "cameraEnd": {
+        "x": 0.001022484,
+        "y": -0.015030656,
+        "zoom": 1.125502488,
+        "rotation": 0.004320249
+       },
+       "flowAngle": -1.465596064,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.599951917,
+        "crossCount": 1,
+        "scribbleSeed": 1969840329,
+        "fragments": [
+         {
+          "char": "i",
+          "x": 0.926326975,
+          "y": 0.805600736,
+          "rotation": -0.157488257,
+          "scale": 0.391431886
+         },
+         {
+          "char": "b",
+          "x": 0.844272335,
+          "y": 0.495799947,
+          "rotation": -0.246698732,
+          "scale": 0.355747696
+         },
+         {
+          "char": "e",
+          "x": 0.939509828,
+          "y": 0.720419221,
+          "rotation": 0.109915639,
+          "scale": 0.298393445
+         },
+         {
+          "char": "u",
+          "x": 0.857455189,
+          "y": 0.457430041,
+          "rotation": -0.115509195,
+          "scale": 0.419369132
+         },
+         {
+          "char": "h",
+          "x": 0.047307318,
+          "y": 0.682049314,
+          "rotation": 0.241105176,
+          "scale": 0.362014881
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s2",
+       "kind": "cinema-square",
+       "startTime": 2,
+       "endTime": 2.782608696,
+       "lyricEndTime": 2.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.001775349,
+        "y": 0.016639167,
+        "zoom": 1.13832718,
+        "rotation": -0.003792757
+       },
+       "cameraEnd": {
+        "x": 0.01017063,
+        "y": -0.031912801,
+        "zoom": 1.04832718,
+        "rotation": 0.003792757
+       },
+       "flowAngle": -1.329543286,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.727652582,
+        "crossCount": 2,
+        "scribbleSeed": 2551395416,
+        "fragments": [
+         {
+          "char": "s",
+          "x": 0.138567658,
+          "y": 0.384919904,
+          "rotation": -0.089786335,
+          "scale": 0.418512656
+         },
+         {
+          "char": "m",
+          "x": 0.840755375,
+          "y": 0.51852492,
+          "rotation": 0.212652883,
+          "scale": 0.339488343
+         },
+         {
+          "char": "e",
+          "x": 0.125384805,
+          "y": 0.346549997,
+          "rotation": 0.041403202,
+          "scale": 0.282134091
+         },
+         {
+          "char": "u",
+          "x": 0.853938229,
+          "y": 0.480155013,
+          "rotation": -0.047807273,
+          "scale": 0.446449901
+         },
+         {
+          "char": "0",
+          "x": 0.887798049,
+          "y": 0.261368482,
+          "rotation": -0.191192901,
+          "scale": 0.38909565
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s3",
+       "kind": "radial-comb",
+       "startTime": 2.782608696,
+       "endTime": 3.83,
+       "lyricEndTime": 3.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 4,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": -0.009977826,
+        "y": 0.055752432,
+        "zoom": 1.05389224,
+        "rotation": 0.001947208
+       },
+       "cameraEnd": {
+        "x": -0.004722798,
+        "y": -0.054121972,
+        "zoom": 1.13389224,
+        "rotation": -0.001947208
+       },
+       "flowAngle": -1.523005158,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.475238867,
+        "crossCount": 2,
+        "scribbleSeed": 475040535,
+        "fragments": [],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "camera-pan",
+      "startTime": 3.53,
+      "endTime": 4
+     }
+    },
+    {
+     "kind": "lift",
+     "boundary": "duration-cap",
+     "startTime": 4,
+     "endTime": 7.83,
+     "lineCount": 2,
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "diamond-stack",
+       "startTime": 3.83,
+       "endTime": 4.913043478,
+       "lyricEndTime": 4.847826087,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.01203361,
+        "y": 0.043369208,
+        "zoom": 1.076798506,
+        "rotation": -0.004366898
+       },
+       "cameraEnd": {
+        "x": 0.005264581,
+        "y": -0.044952774,
+        "zoom": 1.156798506,
+        "rotation": 0.004366898
+       },
+       "flowAngle": -1.377390708,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.208158275,
+        "crossCount": 2,
+        "scribbleSeed": 3041106445,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p1-s1",
+       "kind": "cinema-academy",
+       "startTime": 4.913043478,
+       "endTime": 6,
+       "lyricEndTime": 5.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 6,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": -0.014924872,
+        "y": 0.028338692,
+        "zoom": 1.101190049,
+        "rotation": -0.004384008
+       },
+       "cameraEnd": {
+        "x": -0.000817689,
+        "y": -0.029979293,
+        "zoom": 1.021190049,
+        "rotation": 0.004384008
+       },
+       "flowAngle": -1.333454583,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.250245012,
+        "crossCount": 2,
+        "scribbleSeed": 2266692270,
+        "fragments": [
+         {
+          "char": "n",
+          "x": 0.1295465,
+          "y": 0.420252564,
+          "rotation": 0.11313783,
+          "scale": 0.299682322
+         },
+         {
+          "char": "u",
+          "x": 0.849776533,
+          "y": 0.553857579,
+          "rotation": 0.023927355,
+          "scale": 0.263998132
+         },
+         {
+          "char": "2",
+          "x": 0.883636353,
+          "y": 0.335071048,
+          "rotation": -0.119458273,
+          "scale": 0.40664388
+         },
+         {
+          "char": "n",
+          "x": 0.862959386,
+          "y": 0.468676064,
+          "rotation": 0.182980945,
+          "scale": 0.327619568
+         },
+         {
+          "char": "r",
+          "x": 0.896819207,
+          "y": 0.296701141,
+          "rotation": 0.011731264,
+          "scale": 0.270265316
+         }
+        ],
+        "watermark": {
+         "text": "goes",
+         "x": 0.360468117,
+         "y": 0.485433603,
+         "rotation": 0.133237121,
+         "scale": 3.580521089
+        }
+       }
+      },
+      {
+       "id": "p1-s2",
+       "kind": "bubble-drift",
+       "startTime": 6,
+       "endTime": 6.913043478,
+       "lyricEndTime": 6.847826087,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.007360477,
+        "y": 0.046261347,
+        "zoom": 1.054669876,
+        "rotation": 0.002989211
+       },
+       "cameraEnd": {
+        "x": 0.000591443,
+        "y": -0.04338667,
+        "zoom": 1.124669876,
+        "rotation": -0.002989211
+       },
+       "flowAngle": -1.48232629,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": 0.339212181,
+        "crossCount": 1,
+        "scribbleSeed": 103108059,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p1-s3",
+       "kind": "dot-sieve",
+       "startTime": 6.913043478,
+       "endTime": 7.83,
+       "lyricEndTime": 7.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3,
+         "segmentStart": 6,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": -0.002885709,
+        "y": 0.027082983,
+        "zoom": 1.045948569,
+        "rotation": -0.005640499
+       },
+       "cameraEnd": {
+        "x": -0.003670409,
+        "y": -0.032911886,
+        "zoom": 1.105948569,
+        "rotation": 0.005640499
+       },
+       "flowAngle": -1.583875037,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.724475304,
+        "crossCount": 2,
+        "scribbleSeed": 2586762444,
+        "fragments": [
+         {
+          "char": "n",
+          "x": 0.153723687,
+          "y": 0.342416339,
+          "rotation": -0.085669071,
+          "scale": 0.431305182
+         },
+         {
+          "char": "o",
+          "x": 0.955599347,
+          "y": 0.476021354,
+          "rotation": -0.174879546,
+          "scale": 0.395620992
+         },
+         {
+          "char": "e",
+          "x": 0.126051526,
+          "y": 0.39766965,
+          "rotation": 0.153870773,
+          "scale": 0.315975499
+         },
+         {
+          "char": "n",
+          "x": 0.853271508,
+          "y": 0.531274665,
+          "rotation": -0.043690009,
+          "scale": 0.436951186
+         },
+         {
+          "char": "r",
+          "x": 0.887131328,
+          "y": 0.312488134,
+          "rotation": -0.187075637,
+          "scale": 0.379596935
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "shape-carry",
+      "startTime": 7.53,
+      "endTime": 8
+     }
+    },
+    {
+     "kind": "outro",
+     "boundary": "duration-cap",
+     "startTime": 8,
+     "endTime": 17.83,
+     "lineCount": 5,
+     "shots": [
+      {
+       "id": "p2-s0",
+       "kind": "tally-column",
+       "startTime": 7.83,
+       "endTime": 8.782608696,
+       "lyricEndTime": 8.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": 0.004137841,
+        "y": 0.034489813,
+        "zoom": 1.020889436,
+        "rotation": 0.003812278
+       },
+       "cameraEnd": {
+        "x": 0.002982304,
+        "y": -0.015496832,
+        "zoom": 1.080889436,
+        "rotation": -0.003812278
+       },
+       "flowAngle": -1.593909136,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.612894269,
+        "crossCount": 2,
+        "scribbleSeed": 2865174608,
+        "fragments": [
+         {
+          "char": "e",
+          "x": 0.133575814,
+          "y": 0.44628813,
+          "rotation": -0.053257629,
+          "scale": 0.433124138
+         },
+         {
+          "char": "e",
+          "x": 0.845747219,
+          "y": 0.579893145,
+          "rotation": 0.249181589,
+          "scale": 0.354099825
+         },
+         {
+          "char": "r",
+          "x": 0.120392961,
+          "y": 0.407918223,
+          "rotation": 0.077931908,
+          "scale": 0.296745574
+         },
+         {
+          "char": "n",
+          "x": 0.858930073,
+          "y": 0.541523238,
+          "rotation": -0.011278567,
+          "scale": 0.261061384
+         },
+         {
+          "char": "i",
+          "x": 0.892789893,
+          "y": 0.322736707,
+          "rotation": -0.154664195,
+          "scale": 0.403707132
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s1",
+       "kind": "sparkle-field",
+       "startTime": 8.782608696,
+       "endTime": 9.239130435,
+       "lyricEndTime": 9.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4,
+         "segmentStart": 4,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": 0.002574542,
+        "y": 0.028486955,
+        "zoom": 1.033481913,
+        "rotation": -0.005449748
+       },
+       "cameraEnd": {
+        "x": 0.00252656,
+        "y": -0.011513017,
+        "zoom": 1.093481913,
+        "rotation": 0.005449748
+       },
+       "flowAngle": -1.571995886,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.265040182,
+        "crossCount": 1,
+        "scribbleSeed": 3729908719,
+        "fragments": [
+         {
+          "char": "g",
+          "x": 0.126946746,
+          "y": 0.356642544,
+          "rotation": -0.188657303,
+          "scale": 0.390109889
+         },
+         {
+          "char": "e",
+          "x": 0.863445151,
+          "y": 0.27829084,
+          "rotation": 0.140093016,
+          "scale": 0.310464396
+         },
+         {
+          "char": "m",
+          "x": 0.842768185,
+          "y": 0.411895855,
+          "rotation": 0.050882541,
+          "scale": 0.274780206
+         },
+         {
+          "char": "n",
+          "x": 0.876628005,
+          "y": 0.193109324,
+          "rotation": -0.092503087,
+          "scale": 0.417425954
+         },
+         {
+          "char": "e",
+          "x": 0.855951038,
+          "y": 0.32671434,
+          "rotation": 0.209936131,
+          "scale": 0.338401642
+         }
+        ],
+        "watermark": {
+         "text": "line",
+         "x": 0.400709682,
+         "y": 0.379975042,
+         "rotation": -0.060207705,
+         "scale": 3.816085016
+        }
+       }
+      },
+      {
+       "id": "p2-s2",
+       "kind": "margin-rule",
+       "startTime": 9.239130435,
+       "endTime": 10,
+       "lyricEndTime": 9.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.007816706,
+        "y": 0.03384549,
+        "zoom": 1.027704437,
+        "rotation": -0.004563518
+       },
+       "cameraEnd": {
+        "x": 0.006925871,
+        "y": -0.016146574,
+        "zoom": 1.077704437,
+        "rotation": 0.004563518
+       },
+       "flowAngle": -1.588613984,
+       "decor": {
+        "motif": "poster-diamond",
+        "hatchAngle": 0.061480422,
+        "crossCount": 1,
+        "scribbleSeed": 4130724754,
+        "fragments": [
+         {
+          "char": "n",
+          "x": 0.041881465,
+          "y": 0.740613177,
+          "rotation": 0.107227349,
+          "scale": 0.30846375
+         },
+         {
+          "char": "r",
+          "x": 0.923356028,
+          "y": 0.12523245,
+          "rotation": -0.03615828,
+          "scale": 0.451109499
+         },
+         {
+          "char": "g",
+          "x": 0.841301388,
+          "y": 0.655431661,
+          "rotation": -0.233719061,
+          "scale": 0.372085186
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s3",
+       "kind": "pillar-gap",
+       "startTime": 10,
+       "endTime": 11.239130435,
+       "lyricEndTime": 11.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 5,
+         "segmentStart": 0,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": 0.008590434,
+        "y": 0.027584447,
+        "zoom": 1.109588247,
+        "rotation": -0.003659289
+       },
+       "cameraEnd": {
+        "x": 0.009166239,
+        "y": -0.042413185,
+        "zoom": 1.029588247,
+        "rotation": 0.003659289
+       },
+       "flowAngle": -1.562570446,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.769288317,
+        "crossCount": 3,
+        "scribbleSeed": 3798897505,
+        "fragments": [
+         {
+          "char": "n",
+          "x": 0.100460051,
+          "y": 0.232309349,
+          "rotation": -0.167470401,
+          "scale": 0.387439029
+         },
+         {
+          "char": "r",
+          "x": 0.93339977,
+          "y": 0.853522818,
+          "rotation": 0.189143971,
+          "scale": 0.330084778
+         },
+         {
+          "char": "e",
+          "x": 0.087277197,
+          "y": 0.147127833,
+          "rotation": -0.008416811,
+          "scale": 0.451060465
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s4",
+       "kind": "tower-crop",
+       "startTime": 11.239130435,
+       "endTime": 12,
+       "lyricEndTime": 11.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 5,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": -0.001792844,
+        "y": 0.026743647,
+        "zoom": 1.024679691,
+        "rotation": -0.000349764
+       },
+       "cameraEnd": {
+        "x": -0.009418733,
+        "y": -0.032769761,
+        "zoom": 1.094679691,
+        "rotation": 0.000349764
+       },
+       "flowAngle": -1.698239186,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.652515803,
+        "crossCount": 2,
+        "scribbleSeed": 2030168852,
+        "fragments": [
+         {
+          "char": "e",
+          "x": 0.891698126,
+          "y": 0.329791199,
+          "rotation": -0.150465093,
+          "scale": 0.405386773
+         },
+         {
+          "char": "m",
+          "x": 0.87102116,
+          "y": 0.463396215,
+          "rotation": 0.151974125,
+          "scale": 0.326362461
+         },
+         {
+          "char": "e",
+          "x": 0.890391672,
+          "y": 0.197798075,
+          "rotation": -0.019275556,
+          "scale": 0.446716967
+         },
+         {
+          "char": "i",
+          "x": 0.869714706,
+          "y": 0.33140309,
+          "rotation": -0.108486031,
+          "scale": 0.411032777
+         },
+         {
+          "char": "e",
+          "x": 0.903574526,
+          "y": 0.112616559,
+          "rotation": 0.248128341,
+          "scale": 0.353678526
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s5",
+       "kind": "grid-cells",
+       "startTime": 12,
+       "endTime": 12.913043478,
+       "lyricEndTime": 12.847826087,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 6,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.005981704,
+        "y": 0.031461923,
+        "zoom": 1.069830421,
+        "rotation": -0.005233523
+       },
+       "cameraEnd": {
+        "x": 0.013214893,
+        "y": -0.038163366,
+        "zoom": 1.139830421,
+        "rotation": 0.005233523
+       },
+       "flowAngle": -1.46728028,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.364866126,
+        "crossCount": 1,
+        "scribbleSeed": 1596015235,
+        "fragments": [
+         {
+          "char": "s",
+          "x": 0.850302294,
+          "y": 0.550460354,
+          "rotation": 0.23166207,
+          "scale": 0.347092018
+         },
+         {
+          "char": "h",
+          "x": 0.115837886,
+          "y": 0.378485431,
+          "rotation": 0.060412389,
+          "scale": 0.289737766
+         },
+         {
+          "char": "4",
+          "x": 0.863485148,
+          "y": 0.512090447,
+          "rotation": -0.028798086,
+          "scale": 0.454053576
+         },
+         {
+          "char": "b",
+          "x": 0.897344968,
+          "y": 0.293303916,
+          "rotation": -0.172183714,
+          "scale": 0.396699325
+         },
+         {
+          "char": "i",
+          "x": 0.876668001,
+          "y": 0.426908931,
+          "rotation": 0.130255504,
+          "scale": 0.317675012
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s6",
+       "kind": "margin-rule",
+       "startTime": 12.913043478,
+       "endTime": 14,
+       "lyricEndTime": 13.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 6,
+         "segmentStart": 6,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.006938583,
+        "y": 0.027521818,
+        "zoom": 1.031426444,
+        "rotation": -0.002145487
+       },
+       "cameraEnd": {
+        "x": -0.001844663,
+        "y": -0.021700683,
+        "zoom": 1.081426444,
+        "rotation": 0.002145487
+       },
+       "flowAngle": -1.747377487,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": -0.058363605,
+        "crossCount": 2,
+        "scribbleSeed": 438794646,
+        "fragments": [
+         {
+          "char": "n",
+          "x": 0.060537953,
+          "y": 0.720727961,
+          "rotation": 0.06907981,
+          "scale": 0.282059113
+         },
+         {
+          "char": "r",
+          "x": 0.904699541,
+          "y": 0.105347234,
+          "rotation": -0.074305818,
+          "scale": 0.424704862
+         },
+         {
+          "char": "s",
+          "x": 0.952644901,
+          "y": 0.635546445,
+          "rotation": -0.163516293,
+          "scale": 0.389020672
+         },
+         {
+          "char": "e",
+          "x": 0.917882394,
+          "y": 0.860165719,
+          "rotation": 0.193098078,
+          "scale": 0.331666421
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s7",
+       "kind": "bracket-target",
+       "startTime": 14,
+       "endTime": 14.782608696,
+       "lyricEndTime": 14.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.003516774,
+        "y": 0.028274317,
+        "zoom": 1.040232866,
+        "rotation": -0.004843456
+       },
+       "cameraEnd": {
+        "x": -0.009299032,
+        "y": -0.031446412,
+        "zoom": 1.100232866,
+        "rotation": 0.004843456
+       },
+       "flowAngle": -1.667317105,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.433638226,
+        "crossCount": 3,
+        "scribbleSeed": 474298837,
+        "fragments": [
+         {
+          "char": "h",
+          "x": 0.115745612,
+          "y": 0.190642768,
+          "rotation": -0.162854932,
+          "scale": 0.400430838
+         },
+         {
+          "char": "o",
+          "x": 0.918114208,
+          "y": 0.811856237,
+          "rotation": 0.19375944,
+          "scale": 0.343076587
+         },
+         {
+          "char": "b",
+          "x": 0.102562759,
+          "y": 0.105461253,
+          "rotation": 0.104548965,
+          "scale": 0.307392397
+         },
+         {
+          "char": "e",
+          "x": 0.083192246,
+          "y": 0.679863112,
+          "rotation": -0.066700716,
+          "scale": 0.427746903
+         }
+        ],
+        "watermark": {
+         "text": "line",
+         "x": 0.655675952,
+         "y": 0.4582443,
+         "rotation": -0.034405334,
+         "scale": 3.017075728
+        }
+       }
+      },
+      {
+       "id": "p2-s8",
+       "kind": "cinema-square",
+       "startTime": 14.782608696,
+       "endTime": 15.239130435,
+       "lyricEndTime": 15.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7,
+         "segmentStart": 4,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": 0.001952656,
+        "y": 0.034425658,
+        "zoom": 1.120812567,
+        "rotation": 0.001100432
+       },
+       "cameraEnd": {
+        "x": 0.000586249,
+        "y": -0.015555668,
+        "zoom": 1.030812567,
+        "rotation": -0.001100432
+       },
+       "flowAngle": -1.598127869,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": -0.01250048,
+        "crossCount": 1,
+        "scribbleSeed": 2592004856,
+        "fragments": [
+         {
+          "char": "r",
+          "x": 0.874288716,
+          "y": 0.301847949,
+          "rotation": 0.083678496,
+          "scale": 0.287898588
+         },
+         {
+          "char": "u",
+          "x": 0.030473791,
+          "y": 0.526467222,
+          "rotation": -0.059707132,
+          "scale": 0.430544337
+         },
+         {
+          "char": "e",
+          "x": 0.887471569,
+          "y": 0.263478042,
+          "rotation": -0.17678166,
+          "scale": 0.394860147
+         },
+         {
+          "char": "i",
+          "x": 0.147290937,
+          "y": 0.488097316,
+          "rotation": 0.179832712,
+          "scale": 0.337505895
+         },
+         {
+          "char": "n",
+          "x": 0.099345577,
+          "y": 0.178296527,
+          "rotation": -0.01772807,
+          "scale": 0.458481583
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s9",
+       "kind": "corner-brackets",
+       "startTime": 15.239130435,
+       "endTime": 16,
+       "lyricEndTime": 15.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.001770998,
+        "y": 0.011234918,
+        "zoom": 1.063118945,
+        "rotation": 0.00287623
+       },
+       "cameraEnd": {
+        "x": 0.004458112,
+        "y": -0.028674723,
+        "zoom": 1.013118945,
+        "rotation": -0.00287623
+       },
+       "flowAngle": -1.503567839,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": 0.313186434,
+        "crossCount": 2,
+        "scribbleSeed": 2412111031,
+        "fragments": [
+         {
+          "char": "e",
+          "x": 0.95560072,
+          "y": 0.569635699,
+          "rotation": -0.173331875,
+          "scale": 0.396240061
+         },
+         {
+          "char": "n",
+          "x": 0.155028768,
+          "y": 0.304037559,
+          "rotation": 0.155418444,
+          "scale": 0.316594567
+         },
+         {
+          "char": "s",
+          "x": 0.954294266,
+          "y": 0.437642574,
+          "rotation": 0.066207969,
+          "scale": 0.280910377
+         },
+         {
+          "char": "o",
+          "x": 0.858154086,
+          "y": 0.218856043,
+          "rotation": -0.077177659,
+          "scale": 0.423556126
+         },
+         {
+          "char": "u",
+          "x": 0.967477119,
+          "y": 0.352461059,
+          "rotation": 0.225261559,
+          "scale": 0.344531813
+         }
+        ],
+        "watermark": {
+         "text": "7",
+         "x": 0.414196059,
+         "y": 0.448186435,
+         "rotation": -0.153232584,
+         "scale": 4.074286006
+        }
+       }
+      },
+      {
+       "id": "p2-s10",
+       "kind": "cinema-academy",
+       "startTime": 16,
+       "endTime": 17.239130435,
+       "lyricEndTime": 17.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 8,
+         "segmentStart": 0,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": -0.004813458,
+        "y": 0.037239645,
+        "zoom": 1.109492059,
+        "rotation": -0.002405255
+       },
+       "cameraEnd": {
+        "x": 0.009041486,
+        "y": -0.02113878,
+        "zoom": 1.029492059,
+        "rotation": 0.002405255
+       },
+       "flowAngle": -1.33777758,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.289358839,
+        "crossCount": 3,
+        "scribbleSeed": 106480841,
+        "fragments": [
+         {
+          "char": "r",
+          "x": 0.147272891,
+          "y": 0.441169098,
+          "rotation": 0.125588148,
+          "scale": 0.304662449
+         },
+         {
+          "char": "u",
+          "x": 0.09932753,
+          "y": 0.131368309,
+          "rotation": 0.036377673,
+          "scale": 0.268978259
+         },
+         {
+          "char": "i",
+          "x": 0.134090037,
+          "y": 0.355987582,
+          "rotation": -0.107007955,
+          "scale": 0.411624007
+         },
+         {
+          "char": "i",
+          "x": 0.086144677,
+          "y": 0.092998402,
+          "rotation": 0.16756721,
+          "scale": 0.332599695
+         }
+        ],
+        "watermark": {
+         "text": "goes",
+         "x": 0.371424396,
+         "y": 0.654901184,
+         "rotation": -0.245962254,
+         "scale": 3.901392628
+        }
+       }
+      },
+      {
+       "id": "p2-s11",
+       "kind": "dot-sieve",
+       "startTime": 17.239130435,
+       "endTime": 17.83,
+       "lyricEndTime": 17.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 8,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.008177109,
+        "y": 0.037503968,
+        "zoom": 1.047168321,
+        "rotation": 0.001279351
+       },
+       "cameraEnd": {
+        "x": 0.008332939,
+        "y": -0.02249583,
+        "zoom": 1.107168321,
+        "rotation": -0.001279351
+       },
+       "flowAngle": -1.568199155,
+       "decor": {
+        "motif": "poster-diamond",
+        "hatchAngle": 0.647832632,
+        "crossCount": 3,
+        "scribbleSeed": 4284522682,
+        "fragments": [
+         {
+          "char": "s",
+          "x": 0.938974074,
+          "y": 0.770692628,
+          "rotation": -0.151955793,
+          "scale": 0.404790493
+         },
+         {
+          "char": "m",
+          "x": 0.081702893,
+          "y": 0.904297644,
+          "rotation": 0.150483425,
+          "scale": 0.325766181
+         },
+         {
+          "char": "n",
+          "x": 0.047843072,
+          "y": 0.685511112,
+          "rotation": 0.007097797,
+          "scale": 0.268411929
+         }
+        ],
+        "watermark": {
+         "text": "line",
+         "x": 0.569918925,
+         "y": 0.311192197,
+         "rotation": -0.077681349,
+         "scale": 3.64380177
+        }
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "oversized-split:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "paragraphGapThreshold": 1.25,
+   "paragraphs": [
+    {
+     "kind": "lift",
+     "boundary": "song-start",
+     "startTime": 0,
+     "endTime": 3.83,
+     "lineCount": 2,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "double-frame",
+       "startTime": 0,
+       "endTime": 1.239130435,
+       "lyricEndTime": 1.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": -0.003909857,
+        "y": -0.036182206,
+        "zoom": 1.120118247,
+        "rotation": -0.00187052
+       },
+       "cameraEnd": {
+        "x": -0.01460003,
+        "y": 0.022857782,
+        "zoom": 1.020118247,
+        "rotation": 0.00187052
+       },
+       "flowAngle": 1.749922247,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.062641459,
+        "crossCount": 3,
+        "scribbleSeed": 1384499443,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s1",
+       "kind": "arch-window",
+       "startTime": 1.239130435,
+       "endTime": 2,
+       "lyricEndTime": 1.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.001811987,
+        "y": -0.024024512,
+        "zoom": 1.150149262,
+        "rotation": 0.004950579
+       },
+       "cameraEnd": {
+        "x": -0.004272252,
+        "y": 0.035666208,
+        "zoom": 1.040149262,
+        "rotation": -0.004950579
+       },
+       "flowAngle": 1.672374904,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.146459755,
+        "crossCount": 3,
+        "scribbleSeed": 4167207876,
+        "fragments": [
+         {
+          "char": "r",
+          "x": 0.057071276,
+          "y": 0.651516286,
+          "rotation": 0.098318993,
+          "scale": 0.304900408
+         },
+         {
+          "char": "b",
+          "x": 0.077748243,
+          "y": 0.785121301,
+          "rotation": 0.009108518,
+          "scale": 0.269216218
+         },
+         {
+          "char": "e",
+          "x": 0.05837773,
+          "y": 0.519523161,
+          "rotation": -0.162141163,
+          "scale": 0.389570724
+         }
+        ],
+        "watermark": {
+         "text": "0",
+         "x": 0.45708589,
+         "y": 0.390959047,
+         "rotation": 0.118418283,
+         "scale": 4.421267806
+        }
+       }
+      },
+      {
+       "id": "p0-s2",
+       "kind": "gradient-wall",
+       "startTime": 2,
+       "endTime": 2.913043478,
+       "lyricEndTime": 2.847826087,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.004439717,
+        "y": -0.08146837,
+        "zoom": 1.053507863,
+        "rotation": -0.00244661
+       },
+       "cameraEnd": {
+        "x": -0.009303101,
+        "y": 0.068452768,
+        "zoom": 1.143507863,
+        "rotation": 0.00244661
+       },
+       "flowAngle": 1.603224571,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.153274874,
+        "crossCount": 2,
+        "scribbleSeed": 665113797,
+        "fragments": [],
+        "watermark": {
+         "text": "number",
+         "x": 0.333305549,
+         "y": 0.586567497,
+         "rotation": 0.156545721,
+         "scale": 4.154420902
+        }
+       }
+      },
+      {
+       "id": "p0-s3",
+       "kind": "chain-ports",
+       "startTime": 2.913043478,
+       "endTime": 3.83,
+       "lyricEndTime": 3.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 6,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": -0.007449302,
+        "y": -0.056918378,
+        "zoom": 1.054811811,
+        "rotation": -0.005045562
+       },
+       "cameraEnd": {
+        "x": -0.006040192,
+        "y": 0.053072596,
+        "zoom": 1.124811811,
+        "rotation": 0.005045562
+       },
+       "flowAngle": 1.557985886,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.211175523,
+        "crossCount": 3,
+        "scribbleSeed": 2133186566,
+        "fragments": [
+         {
+          "char": "b",
+          "x": 0.11182378,
+          "y": 0.864866869,
+          "rotation": -0.233667009,
+          "scale": 0.360960386
+         },
+         {
+          "char": "r",
+          "x": 0.853413714,
+          "y": 0.249486142,
+          "rotation": 0.122947362,
+          "scale": 0.303606134
+         },
+         {
+          "char": "n",
+          "x": 0.098640926,
+          "y": 0.779685353,
+          "rotation": 0.033736888,
+          "scale": 0.267921944
+         },
+         {
+          "char": "s",
+          "x": 0.866596567,
+          "y": 0.164304626,
+          "rotation": -0.109648741,
+          "scale": 0.410567693
+         },
+         {
+          "char": "n",
+          "x": 0.085458073,
+          "y": 0.741315446,
+          "rotation": 0.164926425,
+          "scale": 0.33154338
+         }
+        ],
+        "watermark": {
+         "text": "line",
+         "x": 0.593361324,
+         "y": 0.417014197,
+         "rotation": -0.213567719,
+         "scale": 3.950895897
+        }
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "camera-pan",
+      "startTime": 3.53,
+      "endTime": 4
+     }
+    },
+    {
+     "kind": "lift",
+     "boundary": "duration-cap",
+     "startTime": 4,
+     "endTime": 7.83,
+     "lineCount": 2,
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "cinema-square",
+       "startTime": 3.83,
+       "endTime": 4.913043478,
+       "lyricEndTime": 4.847826087,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.011887139,
+        "y": -0.023738195,
+        "zoom": 1.135071057,
+        "rotation": -0.004055493
+       },
+       "cameraEnd": {
+        "x": -0.002760372,
+        "y": 0.025421769,
+        "zoom": 1.045071057,
+        "rotation": 0.004055493
+       },
+       "flowAngle": 1.387231832,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.207996993,
+        "crossCount": 1,
+        "scribbleSeed": 3194902520,
+        "fragments": [
+         {
+          "char": "s",
+          "x": 0.856040219,
+          "y": 0.419761312,
+          "rotation": 0.153865022,
+          "scale": 0.315973198
+         },
+         {
+          "char": "s",
+          "x": 0.048722288,
+          "y": 0.644380585,
+          "rotation": 0.010479393,
+          "scale": 0.458618947
+         },
+         {
+          "char": "e",
+          "x": 0.869223073,
+          "y": 0.381391405,
+          "rotation": -0.106595134,
+          "scale": 0.422934757
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p1-s1",
+       "kind": "dot-drift",
+       "startTime": 4.913043478,
+       "endTime": 6,
+       "lyricEndTime": 5.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 2,
+         "segmentStart": 6,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": -0.011832307,
+        "y": -0.021492256,
+        "zoom": 1.047377435,
+        "rotation": -0.002279694
+       },
+       "cameraEnd": {
+        "x": 0.000875001,
+        "y": 0.026866035,
+        "zoom": 1.107377435,
+        "rotation": 0.002279694
+       },
+       "flowAngle": 1.313831557,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": 0.533683907,
+        "crossCount": 2,
+        "scribbleSeed": 3015008695,
+        "fragments": [
+         {
+          "char": "u",
+          "x": 0.937352223,
+          "y": 0.687549062,
+          "rotation": -0.103145349,
+          "scale": 0.424314671
+         },
+         {
+          "char": "o",
+          "x": 0.043277264,
+          "y": 0.421950922,
+          "rotation": 0.225604969,
+          "scale": 0.344669177
+         },
+         {
+          "char": "n",
+          "x": 0.936045769,
+          "y": 0.555555937,
+          "rotation": 0.136394494,
+          "scale": 0.308984987
+         },
+         {
+          "char": "r",
+          "x": 0.030094411,
+          "y": 0.336769406,
+          "rotation": -0.006991134,
+          "scale": 0.451630736
+         },
+         {
+          "char": "i",
+          "x": 0.949228623,
+          "y": 0.470374422,
+          "rotation": -0.204551916,
+          "scale": 0.372606423
+         }
+        ],
+        "watermark": {
+         "text": "goes",
+         "x": 0.475960202,
+         "y": 0.515565499,
+         "rotation": -0.083046059,
+         "scale": 4.340994803
+        }
+       }
+      },
+      {
+       "id": "p1-s2",
+       "kind": "bunker-slit",
+       "startTime": 6,
+       "endTime": 6.913043478,
+       "lyricEndTime": 6.847826087,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.01681614,
+        "y": -0.047170387,
+        "zoom": 1.071309314,
+        "rotation": -0.002833176
+       },
+       "cameraEnd": {
+        "x": 0.001784769,
+        "y": 0.030637107,
+        "zoom": 1.141309314,
+        "rotation": 0.002833176
+       },
+       "flowAngle": 1.33613731,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": -0.192566863,
+        "crossCount": 2,
+        "scribbleSeed": 71847898,
+        "fragments": [],
+        "watermark": {
+         "text": "goes",
+         "x": 0.578349421,
+         "y": 0.320389102,
+         "rotation": 0.154811184,
+         "scale": 3.03900456
+        }
+       }
+      },
+      {
+       "id": "p1-s3",
+       "kind": "ring-eye",
+       "startTime": 6.913043478,
+       "endTime": 7.83,
+       "lyricEndTime": 7.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 3,
+         "segmentStart": 6,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.005305059,
+        "y": -0.01527028,
+        "zoom": 1.140384609,
+        "rotation": 0.003922965
+       },
+       "cameraEnd": {
+        "x": 0.002184043,
+        "y": 0.034632218,
+        "zoom": 1.030384609,
+        "rotation": -0.003922965
+       },
+       "flowAngle": 1.63325724,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.551040656,
+        "crossCount": 1,
+        "scribbleSeed": 188773353,
+        "fragments": [
+         {
+          "char": "i",
+          "x": 0.864321821,
+          "y": 0.366249424,
+          "rotation": -0.087744166,
+          "scale": 0.419329523
+         },
+         {
+          "char": "b",
+          "x": 0.898181641,
+          "y": 0.147462892,
+          "rotation": -0.231129794,
+          "scale": 0.361975272
+         },
+         {
+          "char": "r",
+          "x": 0.877504674,
+          "y": 0.281067908,
+          "rotation": 0.071309424,
+          "scale": 0.282950959
+         },
+         {
+          "char": "m",
+          "x": 0.911364495,
+          "y": 0.109092986,
+          "rotation": -0.099940257,
+          "scale": 0.425596708
+         }
+        ],
+        "watermark": {
+         "text": "goes",
+         "x": 0.284506622,
+         "y": 0.560081795,
+         "rotation": -0.013469722,
+         "scale": 2.884864252
+        }
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "shape-carry",
+      "startTime": 7.53,
+      "endTime": 8
+     }
+    },
+    {
+     "kind": "outro",
+     "boundary": "duration-cap",
+     "startTime": 8,
+     "endTime": 17.83,
+     "lineCount": 5,
+     "shots": [
+      {
+       "id": "p2-s0",
+       "kind": "flow-channel",
+       "startTime": 7.83,
+       "endTime": 9.239130435,
+       "lyricEndTime": 9.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4,
+         "segmentStart": 0,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": 0.011634708,
+        "y": -0.05906524,
+        "zoom": 1.062193538,
+        "rotation": 0.004397463
+       },
+       "cameraEnd": {
+        "x": -0.011480445,
+        "y": 0.068863215,
+        "zoom": 1.142193538,
+        "rotation": -0.004397463
+       },
+       "flowAngle": 1.749555713,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": 0.661274681,
+        "crossCount": 3,
+        "scribbleSeed": 2080797429,
+        "fragments": [
+         {
+          "char": "h",
+          "x": 0.062542165,
+          "y": 0.686866649,
+          "rotation": -0.144571151,
+          "scale": 0.40774435
+         },
+         {
+          "char": "5",
+          "x": 0.855403195,
+          "y": 0.37706586,
+          "rotation": -0.233781626,
+          "scale": 0.37206016
+         },
+         {
+          "char": "8",
+          "x": 0.049359312,
+          "y": 0.601685133,
+          "rotation": 0.122832746,
+          "scale": 0.314705909
+         },
+         {
+          "char": "b",
+          "x": 0.854096741,
+          "y": 0.245072735,
+          "rotation": -0.102592089,
+          "scale": 0.413390354
+         },
+         {
+          "char": "b",
+          "x": 0.050665766,
+          "y": 0.469692008,
+          "rotation": -0.245977717,
+          "scale": 0.356036103
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s1",
+       "kind": "monogatari-rule",
+       "startTime": 9.239130435,
+       "endTime": 10,
+       "lyricEndTime": 9.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 4,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.00870025,
+        "y": -0.016649921,
+        "zoom": 1.054264705,
+        "rotation": 0.002716674
+       },
+       "cameraEnd": {
+        "x": -0.00523212,
+        "y": 0.020845266,
+        "zoom": 1.114264705,
+        "rotation": -0.002716674
+       },
+       "flowAngle": 1.926563133,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.403905194,
+        "crossCount": 1,
+        "scribbleSeed": 478074806,
+        "fragments": [
+         {
+          "char": "s",
+          "x": 0.910102036,
+          "y": 0.910438801,
+          "rotation": -0.095084647,
+          "scale": 0.41639333
+         },
+         {
+          "char": "b",
+          "x": 0.11057493,
+          "y": 0.204043817,
+          "rotation": -0.184295122,
+          "scale": 0.380709141
+         },
+         {
+          "char": "n",
+          "x": 0.92328489,
+          "y": 0.825257286,
+          "rotation": 0.172319249,
+          "scale": 0.323354889
+         },
+         {
+          "char": "e",
+          "x": 0.097392077,
+          "y": 0.118862301,
+          "rotation": -0.025241532,
+          "scale": 0.444330576
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s2",
+       "kind": "round-plate",
+       "startTime": 10,
+       "endTime": 10.782608696,
+       "lyricEndTime": 10.717391304,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 5,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.003824897,
+        "y": -0.023353402,
+        "zoom": 1.104864721,
+        "rotation": 0.003082737
+       },
+       "cameraEnd": {
+        "x": -0.007090632,
+        "y": 0.026539833,
+        "zoom": 1.024864721,
+        "rotation": -0.003082737
+       },
+       "flowAngle": 1.636157562,
+       "decor": {
+        "motif": "poster-diamond",
+        "hatchAngle": 0.397930684,
+        "crossCount": 1,
+        "scribbleSeed": 2670503459,
+        "fragments": [
+         {
+          "char": "b",
+          "x": 0.919608622,
+          "y": 0.102634848,
+          "rotation": 0.188011693,
+          "scale": 0.329631867
+         },
+         {
+          "char": "e",
+          "x": 0.967553982,
+          "y": 0.679645668,
+          "rotation": 0.070937165,
+          "scale": 0.293947677
+         },
+         {
+          "char": "e",
+          "x": 0.932791476,
+          "y": 0.904264942,
+          "rotation": -0.072448463,
+          "scale": 0.436593425
+         },
+         {
+          "char": "e",
+          "x": 0.850736836,
+          "y": 0.594464153,
+          "rotation": 0.229990755,
+          "scale": 0.357569113
+         },
+         {
+          "char": "e",
+          "x": 0.945974329,
+          "y": 0.819083426,
+          "rotation": 0.086605127,
+          "scale": 0.300214861
+         }
+        ],
+        "watermark": {
+         "text": "goes",
+         "x": 0.634096932,
+         "y": 0.557312511,
+         "rotation": 0.208110983,
+         "scale": 3.759158365
+        }
+       }
+      },
+      {
+       "id": "p2-s3",
+       "kind": "taper-channel",
+       "startTime": 10.782608696,
+       "endTime": 12,
+       "lyricEndTime": 11.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 5,
+         "segmentStart": 4,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.00108973,
+        "y": -0.0569327,
+        "zoom": 1.073421775,
+        "rotation": -0.00205336
+       },
+       "cameraEnd": {
+        "x": -0.000146967,
+        "y": 0.063060927,
+        "zoom": 1.163421775,
+        "rotation": 0.00205336
+       },
+       "flowAngle": 1.581102318,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": 0.293168106,
+        "crossCount": 1,
+        "scribbleSeed": 3427782580,
+        "fragments": [
+         {
+          "char": "4",
+          "x": 0.863480717,
+          "y": 0.512119077,
+          "rotation": 0.180975829,
+          "scale": 0.337963142
+         },
+         {
+          "char": "u",
+          "x": 0.04128179,
+          "y": 0.73673835,
+          "rotation": 0.037590201,
+          "scale": 0.280608891
+         },
+         {
+          "char": "m",
+          "x": 0.862174263,
+          "y": 0.380125952,
+          "rotation": -0.079484327,
+          "scale": 0.422633458
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s4",
+       "kind": "checker-quad",
+       "startTime": 12,
+       "endTime": 13.239130435,
+       "lyricEndTime": 13.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 6,
+         "segmentStart": 0,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": 0.004894765,
+        "y": -0.058523637,
+        "zoom": 1.119249482,
+        "rotation": 0.002278308
+       },
+       "cameraEnd": {
+        "x": 0.010486891,
+        "y": 0.041319881,
+        "zoom": 1.039249482,
+        "rotation": -0.002278308
+       },
+       "flowAngle": 1.514845887,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.083354199,
+        "crossCount": 2,
+        "scribbleSeed": 473932417,
+        "fragments": [
+         {
+          "char": "e",
+          "x": 0.129820062,
+          "y": 0.422020189,
+          "rotation": 0.168365142,
+          "scale": 0.321773246
+         },
+         {
+          "char": "r",
+          "x": 0.081874701,
+          "y": 0.1122194,
+          "rotation": -0.02919564,
+          "scale": 0.442748933
+         },
+         {
+          "char": "r",
+          "x": 0.883362792,
+          "y": 0.336838673,
+          "rotation": -0.172581268,
+          "scale": 0.385394682
+         },
+         {
+          "char": "m",
+          "x": 0.068691848,
+          "y": 0.913849493,
+          "rotation": 0.210344204,
+          "scale": 0.349710492
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s5",
+       "kind": "cinema-academy",
+       "startTime": 13.239130435,
+       "endTime": 14,
+       "lyricEndTime": 13.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 6,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": -0.007679744,
+        "y": -0.036430506,
+        "zoom": 1.124749003,
+        "rotation": 0.004918078
+       },
+       "cameraEnd": {
+        "x": -0.008139367,
+        "y": 0.023567734,
+        "zoom": 1.044749003,
+        "rotation": -0.004918078
+       },
+       "flowAngle": 1.578456797,
+       "decor": {
+        "motif": "poster-diamond",
+        "hatchAngle": 0.409140996,
+        "crossCount": 2,
+        "scribbleSeed": 3631877426,
+        "fragments": [
+         {
+          "char": "e",
+          "x": 0.156782363,
+          "y": 0.643049744,
+          "rotation": -0.2279337,
+          "scale": 0.37439933
+         },
+         {
+          "char": "i",
+          "x": 0.047459329,
+          "y": 0.776654759,
+          "rotation": 0.074505518,
+          "scale": 0.295375018
+         },
+         {
+          "char": "e",
+          "x": 0.143599509,
+          "y": 0.557868228,
+          "rotation": -0.06888011,
+          "scale": 0.438020766
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s6",
+       "kind": "round-plate",
+       "startTime": 14,
+       "endTime": 15.239130435,
+       "lyricEndTime": 15.173913043,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7,
+         "segmentStart": 0,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": 0.013559181,
+        "y": -0.029621812,
+        "zoom": 1.1077239,
+        "rotation": 0.005086609
+       },
+       "cameraEnd": {
+        "x": 0.004496106,
+        "y": 0.019549935,
+        "zoom": 1.0277239,
+        "rotation": -0.005086609
+       },
+       "flowAngle": 1.753065371,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.612907296,
+        "crossCount": 1,
+        "scribbleSeed": 2300904079,
+        "fragments": [
+         {
+          "char": "6",
+          "x": 0.069608117,
+          "y": 0.826146788,
+          "rotation": -0.077927761,
+          "scale": 0.434401706
+         },
+         {
+          "char": "o",
+          "x": 0.07921622,
+          "y": 0.747795083,
+          "rotation": -0.249177443,
+          "scale": 0.354756212
+         },
+         {
+          "char": "e",
+          "x": 0.886021274,
+          "y": 0.132414357,
+          "rotation": 0.107436929,
+          "scale": 0.297401961
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s7",
+       "kind": "ring-eye",
+       "startTime": 15.239130435,
+       "endTime": 16,
+       "lyricEndTime": 15.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 7,
+         "segmentStart": 8,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.01644609,
+        "y": -0.028943038,
+        "zoom": 1.16151811,
+        "rotation": 0.001714042
+       },
+       "cameraEnd": {
+        "x": 0.001512927,
+        "y": 0.01877489,
+        "zoom": 1.05151811,
+        "rotation": -0.001714042
+       },
+       "flowAngle": 1.874087998,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.240651522,
+        "crossCount": 3,
+        "scribbleSeed": 1968180336,
+        "fragments": [
+         {
+          "char": "r",
+          "x": 0.092340066,
+          "y": 0.179841759,
+          "rotation": 0.011055764,
+          "scale": 0.458849495
+         },
+         {
+          "char": "n",
+          "x": 0.127102573,
+          "y": 0.404461032,
+          "rotation": -0.132329864,
+          "scale": 0.401495244
+         },
+         {
+          "char": "u",
+          "x": 0.079157213,
+          "y": 0.141471852,
+          "rotation": -0.249404392,
+          "scale": 0.365811054
+         },
+         {
+          "char": "r",
+          "x": 0.113919719,
+          "y": 0.366091125,
+          "rotation": 0.107209979,
+          "scale": 0.308456802
+         },
+         {
+          "char": "s",
+          "x": 0.065974359,
+          "y": 0.896290336,
+          "rotation": -0.090350802,
+          "scale": 0.42943249
+         }
+        ],
+        "watermark": {
+         "text": "6",
+         "x": 0.674538647,
+         "y": 0.70544704,
+         "rotation": 0.139505361,
+         "scale": 3.67793637
+        }
+       }
+      },
+      {
+       "id": "p2-s8",
+       "kind": "dot-sieve",
+       "startTime": 16,
+       "endTime": 16.913043478,
+       "lyricEndTime": 16.847826087,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 8,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.001821167,
+        "y": -0.029049119,
+        "zoom": 1.031495884,
+        "rotation": -0.004237207
+       },
+       "cameraEnd": {
+        "x": -0.017074392,
+        "y": 0.027897855,
+        "zoom": 1.091495884,
+        "rotation": 0.004237207
+       },
+       "flowAngle": 1.891175002,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.703715435,
+        "crossCount": 3,
+        "scribbleSeed": 3127563581,
+        "fragments": [
+         {
+          "char": "i",
+          "x": 0.905370566,
+          "y": 0.80057655,
+          "rotation": -0.022711532,
+          "scale": 0.456488198
+         },
+         {
+          "char": "r",
+          "x": 0.953315926,
+          "y": 0.490775761,
+          "rotation": -0.220272314,
+          "scale": 0.377463885
+         },
+         {
+          "char": "o",
+          "x": 0.91855342,
+          "y": 0.715395034,
+          "rotation": 0.136342057,
+          "scale": 0.320109634
+         },
+         {
+          "char": "e",
+          "x": 0.850988088,
+          "y": 0.546029072,
+          "rotation": 0.01926753,
+          "scale": 0.262134201
+         },
+         {
+          "char": "e",
+          "x": 0.053774419,
+          "y": 0.770648345,
+          "rotation": -0.124118099,
+          "scale": 0.40477995
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p2-s9",
+       "kind": "edge-rails",
+       "startTime": 16.913043478,
+       "endTime": 17.83,
+       "lyricEndTime": 17.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 8,
+         "segmentStart": 6,
+         "segmentEnd": 9
+        }
+       ],
+       "camera": {
+        "x": 0.014038463,
+        "y": -0.035569872,
+        "zoom": 1.027556702,
+        "rotation": -0.005303168
+       },
+       "cameraEnd": {
+        "x": -0.001761386,
+        "y": 0.053032412,
+        "zoom": 1.097556702,
+        "rotation": 0.005303168
+       },
+       "flowAngle": 1.747264681,
+       "decor": {
+        "motif": "poster-diamond",
+        "hatchAngle": 0.378930384,
+        "crossCount": 2,
+        "scribbleSeed": 2591872158,
+        "fragments": [
+         {
+          "char": "l",
+          "x": 0.05326073,
+          "y": 0.58008269,
+          "rotation": -0.126093825,
+          "scale": 0.403989659
+         },
+         {
+          "char": "e",
+          "x": 0.926062303,
+          "y": 0.713687705,
+          "rotation": 0.176345393,
+          "scale": 0.324965347
+         },
+         {
+          "char": "7",
+          "x": 0.040077877,
+          "y": 0.494901174,
+          "rotation": 0.032959765,
+          "scale": 0.267611095
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "cjk-text",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "kind": "chorus",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 7.88,
+     "lineCount": 2,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "braid-channel",
+       "startTime": 1,
+       "endTime": 2.333333333,
+       "lyricEndTime": 2.333333333,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 4
+        }
+       ],
+       "camera": {
+        "x": 0.00515317,
+        "y": 0.06931235,
+        "zoom": 1.07317875,
+        "rotation": -0.000635643
+       },
+       "cameraEnd": {
+        "x": 0.004973563,
+        "y": -0.060687526,
+        "zoom": 1.16317875,
+        "rotation": 0.000635643
+       },
+       "flowAngle": -1.572177921,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.241478124,
+        "crossCount": 2,
+        "scribbleSeed": 1852914874,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s1",
+       "kind": "window-run",
+       "startTime": 2.333333333,
+       "endTime": 5,
+       "lyricEndTime": 3,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.008428086,
+        "y": 0.074471784,
+        "zoom": 1.045502488,
+        "rotation": -0.004320249
+       },
+       "cameraEnd": {
+        "x": 0.0062728,
+        "y": -0.064754234,
+        "zoom": 1.125502488,
+        "rotation": 0.004320249
+       },
+       "flowAngle": -1.465596064,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.599951917,
+        "crossCount": 1,
+        "scribbleSeed": 1969840329,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s2",
+       "kind": "wedge-gap",
+       "startTime": 5,
+       "endTime": 5.384615385,
+       "lyricEndTime": 5.384615385,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 2
+        }
+       ],
+       "camera": {
+        "x": -0.010137534,
+        "y": 0.050625544,
+        "zoom": 1.07832718,
+        "rotation": -0.003792757
+       },
+       "cameraEnd": {
+        "x": 0.018532814,
+        "y": -0.065899179,
+        "zoom": 1.15832718,
+        "rotation": 0.003792757
+       },
+       "flowAngle": -1.329543286,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.727652582,
+        "crossCount": 2,
+        "scribbleSeed": 2551395416,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s3",
+       "kind": "band-strip",
+       "startTime": 5.384615385,
+       "endTime": 7.115384615,
+       "lyricEndTime": 7.115384615,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 2,
+         "segmentEnd": 6
+        }
+       ],
+       "camera": {
+        "x": -0.010216691,
+        "y": 0.060746723,
+        "zoom": 1.03389224,
+        "rotation": 0.001947208
+       },
+       "cameraEnd": {
+        "x": -0.004483934,
+        "y": -0.059116263,
+        "zoom": 1.10389224,
+        "rotation": -0.001947208
+       },
+       "flowAngle": -1.523005158,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.475238867,
+        "crossCount": 2,
+        "scribbleSeed": 475040535,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s4",
+       "kind": "taper-channel",
+       "startTime": 7.115384615,
+       "endTime": 7.88,
+       "lyricEndTime": 7.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 6,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": 0.010353428,
+        "y": 0.068351778,
+        "zoom": 1.057287095,
+        "rotation": -0.005432579
+       },
+       "cameraEnd": {
+        "x": 0.001492277,
+        "y": -0.051320609,
+        "zoom": 1.147287095,
+        "rotation": 0.005432579
+       },
+       "flowAngle": -1.644706523,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.624316775,
+        "crossCount": 3,
+        "scribbleSeed": 2332100574,
+        "fragments": [],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "cjk-text:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "kind": "chorus",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 7.88,
+     "lineCount": 2,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "tilt-band",
+       "startTime": 1,
+       "endTime": 2.333333333,
+       "lyricEndTime": 2.333333333,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 4
+        }
+       ],
+       "camera": {
+        "x": 0.002326077,
+        "y": -0.070622199,
+        "zoom": 1.050118247,
+        "rotation": -0.00187052
+       },
+       "cameraEnd": {
+        "x": -0.020835965,
+        "y": 0.057297775,
+        "zoom": 1.130118247,
+        "rotation": 0.00187052
+       },
+       "flowAngle": 1.749922247,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.062641459,
+        "crossCount": 3,
+        "scribbleSeed": 1384499443,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s1",
+       "kind": "chevron-run",
+       "startTime": 2.333333333,
+       "endTime": 5,
+       "lyricEndTime": 3,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.005868146,
+        "y": -0.063818325,
+        "zoom": 1.050149262,
+        "rotation": 0.004950579
+       },
+       "cameraEnd": {
+        "x": -0.008328411,
+        "y": 0.075460021,
+        "zoom": 1.130149262,
+        "rotation": -0.004950579
+       },
+       "flowAngle": 1.672374904,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.146459755,
+        "crossCount": 3,
+        "scribbleSeed": 4167207876,
+        "fragments": [],
+        "watermark": {
+         "text": "を",
+         "x": 0.45708589,
+         "y": 0.390959047,
+         "rotation": 0.118418283,
+         "scale": 4.421267806
+        }
+       }
+      },
+      {
+       "id": "p0-s2",
+       "kind": "grid-cells",
+       "startTime": 5,
+       "endTime": 5.576923077,
+       "lyricEndTime": 5.576923077,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.005736619,
+        "y": -0.0414894,
+        "zoom": 1.073507863,
+        "rotation": -0.00244661
+       },
+       "cameraEnd": {
+        "x": -0.008006198,
+        "y": 0.028473798,
+        "zoom": 1.143507863,
+        "rotation": 0.00244661
+       },
+       "flowAngle": 1.603224571,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.153274874,
+        "crossCount": 2,
+        "scribbleSeed": 665113797,
+        "fragments": [],
+        "watermark": {
+         "text": "街",
+         "x": 0.333305549,
+         "y": 0.586567497,
+         "rotation": 0.156545721,
+         "scale": 4.154420902
+        }
+       }
+      },
+      {
+       "id": "p0-s3",
+       "kind": "offset-plate",
+       "startTime": 5.576923077,
+       "endTime": 6.538461538,
+       "lyricEndTime": 6.538461538,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 3,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.007321201,
+        "y": -0.046919198,
+        "zoom": 1.094811811,
+        "rotation": -0.005045562
+       },
+       "cameraEnd": {
+        "x": -0.006168293,
+        "y": 0.043073417,
+        "zoom": 1.174811811,
+        "rotation": 0.005045562
+       },
+       "flowAngle": 1.557985886,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.211175523,
+        "crossCount": 3,
+        "scribbleSeed": 2133186566,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-s4",
+       "kind": "cross-vent",
+       "startTime": 6.538461538,
+       "endTime": 7.88,
+       "lyricEndTime": 7.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 5,
+         "segmentEnd": 7
+        }
+       ],
+       "camera": {
+        "x": -0.011225246,
+        "y": -0.037877676,
+        "zoom": 1.115280391,
+        "rotation": -0.005961224
+       },
+       "cameraEnd": {
+        "x": 0.001370919,
+        "y": 0.030979688,
+        "zoom": 1.035280391,
+        "rotation": 0.005961224
+       },
+       "flowAngle": 1.389865566,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.213723348,
+        "crossCount": 3,
+        "scribbleSeed": 998081631,
+        "fragments": [],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "long-gap-transition",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "kind": "breath",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 2.83,
+     "lineCount": 1,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "port-ladder",
+       "startTime": 1,
+       "endTime": 2.83,
+       "lyricEndTime": 2.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.005125538,
+        "y": 0.049312369,
+        "zoom": 1.03317875,
+        "rotation": -0.000635643
+       },
+       "cameraEnd": {
+        "x": 0.005001195,
+        "y": -0.040687545,
+        "zoom": 1.10317875,
+        "rotation": 0.000635643
+       },
+       "flowAngle": -1.572177921,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": -0.241478124,
+        "crossCount": 2,
+        "scribbleSeed": 1852914874,
+        "fragments": [
+         {
+          "char": "o",
+          "x": 0.117426061,
+          "y": 0.295124267,
+          "rotation": 0.064967802,
+          "scale": 0.291559931
+         },
+         {
+          "char": "t",
+          "x": 0.861896973,
+          "y": 0.428729282,
+          "rotation": -0.13259298,
+          "scale": 0.412535619
+         },
+         {
+          "char": "l",
+          "x": 0.895756793,
+          "y": 0.209942751,
+          "rotation": 0.224021392,
+          "scale": 0.355181367
+         },
+         {
+          "char": "a",
+          "x": 0.875079826,
+          "y": 0.343547767,
+          "rotation": 0.134810917,
+          "scale": 0.319497177
+         },
+         {
+          "char": "a",
+          "x": 0.134528276,
+          "y": 0.265196062,
+          "rotation": -0.036438765,
+          "scale": 0.439851684
+         }
+        ],
+        "watermark": {
+         "text": "after",
+         "x": 0.320811688,
+         "y": 0.519438848,
+         "rotation": 0.139242246,
+         "scale": 4.468111429
+        }
+       }
+      },
+      {
+       "id": "p0-b0",
+       "kind": "starfield-dots",
+       "startTime": 2.83,
+       "endTime": 5.915,
+       "lyricEndTime": 5.915,
+       "isBridge": true,
+       "slices": [],
+       "camera": {
+        "x": -0.005896478,
+        "y": 0.024590913,
+        "zoom": 1.028409683,
+        "rotation": -0.000918584
+       },
+       "cameraEnd": {
+        "x": 0.001705331,
+        "y": -0.0146801,
+        "zoom": 1.088409683,
+        "rotation": 0.000918584
+       },
+       "flowAngle": -1.379588118,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": -0.180257917,
+        "crossCount": 2,
+        "scribbleSeed": 4074794877,
+        "fragments": [
+         {
+          "char": "r",
+          "x": 0.862614245,
+          "y": 0.236848164,
+          "rotation": 0.087560704,
+          "scale": 0.300597092
+         },
+         {
+          "char": "d",
+          "x": 0.089440395,
+          "y": 0.767047376,
+          "rotation": -0.001649771,
+          "scale": 0.264912902
+         },
+         {
+          "char": "a",
+          "x": 0.875797099,
+          "y": 0.151666649,
+          "rotation": -0.1450354,
+          "scale": 0.407558651
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-b1",
+       "kind": "ripple-lines",
+       "startTime": 5.915,
+       "endTime": 9,
+       "lyricEndTime": 9,
+       "isBridge": true,
+       "slices": [],
+       "camera": {
+        "x": 0.00586413,
+        "y": 0.021290209,
+        "zoom": 1.040941081,
+        "rotation": -0.003678665
+       },
+       "cameraEnd": {
+        "x": 0.011827954,
+        "y": -0.038412662,
+        "zoom": 1.110941081,
+        "rotation": 0.003678665
+       },
+       "flowAngle": -1.471234859,
+       "decor": {
+        "motif": "diamonds",
+        "hatchAngle": -0.482076699,
+        "crossCount": 1,
+        "scribbleSeed": 3601899230,
+        "fragments": [
+         {
+          "char": "r",
+          "x": 0.902082247,
+          "y": 0.86863576,
+          "rotation": -0.008511198,
+          "scale": 0.45102271
+         },
+         {
+          "char": "e",
+          "x": 0.11859472,
+          "y": 0.162240776,
+          "rotation": -0.097721673,
+          "scale": 0.41533852
+         },
+         {
+          "char": "i",
+          "x": 0.915265101,
+          "y": 0.783454244,
+          "rotation": -0.241107302,
+          "scale": 0.357984269
+         },
+         {
+          "char": "o",
+          "x": 0.105411866,
+          "y": 0.91705926,
+          "rotation": 0.061331917,
+          "scale": 0.278959956
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "camera-pan",
+      "startTime": 8,
+      "endTime": 9
+     }
+    },
+    {
+     "kind": "outro",
+     "boundary": "time-gap",
+     "startTime": 9,
+     "endTime": 11.38,
+     "lineCount": 1,
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "circle-window",
+       "startTime": 8,
+       "endTime": 10.222222222,
+       "lyricEndTime": 10.111111111,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.009075307,
+        "y": 0.0235519,
+        "zoom": 1.166798506,
+        "rotation": -0.004366898
+       },
+       "cameraEnd": {
+        "x": 0.002306278,
+        "y": -0.025135466,
+        "zoom": 1.046798506,
+        "rotation": 0.004366898
+       },
+       "flowAngle": -1.341151499,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.208158275,
+        "crossCount": 2,
+        "scribbleSeed": 3041106445,
+        "fragments": [
+         {
+          "char": "l",
+          "x": 0.89390191,
+          "y": 0.221928152,
+          "rotation": -0.032776468,
+          "scale": 0.452462223
+         },
+         {
+          "char": "e",
+          "x": 0.05815273,
+          "y": 0.752127363,
+          "rotation": -0.121986943,
+          "scale": 0.416778033
+         },
+         {
+          "char": "i",
+          "x": 0.907084763,
+          "y": 0.136746636,
+          "rotation": 0.234627429,
+          "scale": 0.359423782
+         },
+         {
+          "char": "i",
+          "x": 0.897476661,
+          "y": 0.898394932,
+          "rotation": 0.063377748,
+          "scale": 0.279778288
+         }
+        ],
+        "watermark": {
+         "text": "silence",
+         "x": 0.330145001,
+         "y": 0.529620644,
+         "rotation": -0.012677177,
+         "scale": 3.711338254
+        }
+       }
+      },
+      {
+       "id": "p1-s1",
+       "kind": "ladder-frame",
+       "startTime": 10.222222222,
+       "endTime": 11.38,
+       "lyricEndTime": 11,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.016960701,
+        "y": 0.032978848,
+        "zoom": 1.101190049,
+        "rotation": -0.004384008
+       },
+       "cameraEnd": {
+        "x": 0.001218141,
+        "y": -0.034619449,
+        "zoom": 1.021190049,
+        "rotation": 0.004384008
+       },
+       "flowAngle": -1.308087136,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.250245012,
+        "crossCount": 2,
+        "scribbleSeed": 2266692270,
+        "fragments": [
+         {
+          "char": "r",
+          "x": 0.1295465,
+          "y": 0.420252564,
+          "rotation": 0.11313783,
+          "scale": 0.299682322
+         },
+         {
+          "char": "f",
+          "x": 0.849776533,
+          "y": 0.553857579,
+          "rotation": 0.023927355,
+          "scale": 0.263998132
+         },
+         {
+          "char": "e",
+          "x": 0.883636353,
+          "y": 0.335071048,
+          "rotation": -0.119458273,
+          "scale": 0.40664388
+         },
+         {
+          "char": "a",
+          "x": 0.862959386,
+          "y": 0.468676064,
+          "rotation": 0.182980945,
+          "scale": 0.327619568
+         },
+         {
+          "char": "t",
+          "x": 0.896819207,
+          "y": 0.296701141,
+          "rotation": 0.011731264,
+          "scale": 0.270265316
+         }
+        ],
+        "watermark": {
+         "text": "long",
+         "x": 0.360468117,
+         "y": 0.485433603,
+         "rotation": 0.133237121,
+         "scale": 3.580521089
+        }
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "long-gap-transition:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "kind": "breath",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 2.83,
+     "lineCount": 1,
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "arc-sweep",
+       "startTime": 1,
+       "endTime": 2.83,
+       "lyricEndTime": 2.5,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 0,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.003909857,
+        "y": -0.036182206,
+        "zoom": 1.040118247,
+        "rotation": -0.00187052
+       },
+       "cameraEnd": {
+        "x": -0.01460003,
+        "y": 0.022857782,
+        "zoom": 1.100118247,
+        "rotation": 0.00187052
+       },
+       "flowAngle": 1.749922247,
+       "decor": {
+        "motif": "doodle",
+        "hatchAngle": -0.062641459,
+        "crossCount": 3,
+        "scribbleSeed": 1384499443,
+        "fragments": [
+         {
+          "char": "f",
+          "x": 0.85670445,
+          "y": 0.321846137,
+          "rotation": 0.207038391,
+          "scale": 0.337242546
+         },
+         {
+          "char": "l",
+          "x": 0.890564271,
+          "y": 0.149871215,
+          "rotation": 0.03578871,
+          "scale": 0.279888295
+         },
+         {
+          "char": "f",
+          "x": 0.130112696,
+          "y": 0.283476231,
+          "rotation": -0.053421765,
+          "scale": 0.444204105
+         },
+         {
+          "char": "r",
+          "x": 0.903747124,
+          "y": 0.904689699,
+          "rotation": -0.196807393,
+          "scale": 0.386849853
+         }
+        ],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-b0",
+       "kind": "bubble-drift",
+       "startTime": 2.83,
+       "endTime": 5.915,
+       "lyricEndTime": 5.915,
+       "isBridge": true,
+       "slices": [],
+       "camera": {
+        "x": 0.002637845,
+        "y": -0.042716398,
+        "zoom": 1.061171123,
+        "rotation": 0.002766123
+       },
+       "cameraEnd": {
+        "x": -0.003463131,
+        "y": 0.047076575,
+        "zoom": 1.131171123,
+        "rotation": -0.002766123
+       },
+       "flowAngle": 1.638636982,
+       "decor": {
+        "motif": "band-cross",
+        "hatchAngle": 0.387558799,
+        "crossCount": 1,
+        "scribbleSeed": 374985172,
+        "fragments": [],
+        "watermark": null
+       }
+      },
+      {
+       "id": "p0-b1",
+       "kind": "cinema-twin",
+       "startTime": 5.915,
+       "endTime": 9,
+       "lyricEndTime": 9,
+       "isBridge": true,
+       "slices": [],
+       "camera": {
+        "x": -0.008371994,
+        "y": -0.03810523,
+        "zoom": 1.07623731,
+        "rotation": -0.002158217
+       },
+       "cameraEnd": {
+        "x": -0.002180387,
+        "y": 0.04165481,
+        "zoom": 1.14623731,
+        "rotation": 0.002158217
+       },
+       "flowAngle": 1.493323761,
+       "decor": {
+        "motif": "poster-diamond",
+        "hatchAngle": 0.322125113,
+        "crossCount": 1,
+        "scribbleSeed": 548428099,
+        "fragments": [],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "camera-pan",
+      "startTime": 8,
+      "endTime": 9
+     }
+    },
+    {
+     "kind": "outro",
+     "boundary": "time-gap",
+     "startTime": 9,
+     "endTime": 11.38,
+     "lineCount": 1,
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "monogatari-stack",
+       "startTime": 8,
+       "endTime": 11.38,
+       "lyricEndTime": 11,
+       "isBridge": false,
+       "slices": [
+        {
+         "lineIndex": 1,
+         "segmentStart": 0,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.011860479,
+        "y": -0.018636871,
+        "zoom": 1.065071057,
+        "rotation": -0.004055493
+       },
+       "cameraEnd": {
+        "x": -0.002787031,
+        "y": 0.020320445,
+        "zoom": 1.135071057,
+        "rotation": 0.004055493
+       },
+       "flowAngle": 1.341968344,
+       "decor": {
+        "motif": "hatch-twin",
+        "hatchAngle": 0.207996993,
+        "crossCount": 1,
+        "scribbleSeed": 3194902520,
+        "fragments": [
+         {
+          "char": "i",
+          "x": 0.856040219,
+          "y": 0.419761312,
+          "rotation": 0.153865022,
+          "scale": 0.315973198
+         },
+         {
+          "char": "o",
+          "x": 0.048722288,
+          "y": 0.644380585,
+          "rotation": 0.010479393,
+          "scale": 0.458618947
+         },
+         {
+          "char": "i",
+          "x": 0.869223073,
+          "y": 0.381391405,
+          "rotation": -0.106595134,
+          "scale": 0.422934757
+         }
+        ],
+        "watermark": null
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "instrumental",
+  "seed": "fixture-song-seed-001",
+  "program": {
+   "paragraphGapThreshold": 1.25,
+   "paragraphs": []
+  }
+ },
+ {
+  "name": "instrumental:alt",
+  "seed": "alt-seed-two",
+  "program": {
+   "paragraphGapThreshold": 1.25,
+   "paragraphs": []
+  }
+ }
+]

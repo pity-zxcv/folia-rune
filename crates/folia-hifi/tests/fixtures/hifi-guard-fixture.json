@@ -1,0 +1,104 @@
+{
+  "rows": [
+    {
+      "label": "leaveFromHifi",
+      "kind": "leave",
+      "input": {
+        "route": "hifi",
+        "current": "mine"
+      },
+      "returned": true,
+      "effects": {
+        "stop": 1,
+        "clear": 1,
+        "current": null,
+        "route": "web"
+      }
+    },
+    {
+      "label": "leaveNoop",
+      "kind": "leave",
+      "input": {
+        "route": "web",
+        "current": null
+      },
+      "returned": false,
+      "effects": {
+        "stop": 0,
+        "clear": 0,
+        "current": null,
+        "route": "web"
+      }
+    },
+    {
+      "label": "leaveCurrentWebRoute",
+      "kind": "leave",
+      "input": {
+        "route": "web",
+        "current": "mine"
+      },
+      "returned": true,
+      "effects": {
+        "stop": 1,
+        "clear": 1,
+        "current": null,
+        "route": "web"
+      }
+    },
+    {
+      "label": "orphanStops",
+      "kind": "noteRelease",
+      "input": {
+        "current": null,
+        "engineKey": "orphan"
+      },
+      "returned": true,
+      "effects": {
+        "stop": 1,
+        "current": null
+      }
+    },
+    {
+      "label": "orphanClaimedByCurrent",
+      "kind": "noteRelease",
+      "input": {
+        "current": "mine",
+        "engineKey": "orphan"
+      },
+      "returned": false,
+      "effects": {
+        "stop": 0,
+        "current": "mine"
+      }
+    },
+    {
+      "label": "orphanEngineMismatch",
+      "kind": "noteRelease",
+      "input": {
+        "current": null,
+        "engineKey": "other"
+      },
+      "returned": false,
+      "effects": {
+        "stop": 0,
+        "current": null
+      }
+    },
+    {
+      "label": "forgetMismatch",
+      "kind": "release",
+      "returned": false,
+      "effects": {
+        "stop": 0
+      }
+    },
+    {
+      "label": "claimClears",
+      "kind": "release",
+      "returned": false,
+      "effects": {
+        "stop": 0
+      }
+    }
+  ]
+}

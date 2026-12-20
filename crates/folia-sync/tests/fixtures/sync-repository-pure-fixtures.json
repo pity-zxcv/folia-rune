@@ -1,0 +1,226 @@
+{
+  "remoteNewer": [
+    {
+      "remote": null,
+      "local": null,
+      "output": false
+    },
+    {
+      "remote": "2024-01-02T00:00:00.000Z",
+      "local": null,
+      "output": true
+    },
+    {
+      "remote": "2024-01-02T00:00:00.000Z",
+      "local": "2024-01-01T00:00:00.000Z",
+      "output": true
+    },
+    {
+      "remote": "2024-01-01T00:00:00.000Z",
+      "local": "2024-01-02T00:00:00.000Z",
+      "output": false
+    },
+    {
+      "remote": "bad",
+      "local": "2024-01-01T00:00:00.000Z",
+      "output": false
+    }
+  ],
+  "registrySignature": "3:2024-01-03T00:00:00.000Z:1924124011",
+  "bucketEquality": [
+    {
+      "left": {
+        "bucketId": 0,
+        "count": 0,
+        "hash": "0",
+        "updatedAt": null
+      },
+      "right": {
+        "bucketId": 0,
+        "count": 0,
+        "hash": "0",
+        "updatedAt": null
+      },
+      "output": true
+    },
+    {
+      "left": {
+        "bucketId": 0,
+        "count": 0,
+        "hash": "0",
+        "updatedAt": null
+      },
+      "right": {
+        "bucketId": 0,
+        "count": 1,
+        "hash": "0",
+        "updatedAt": null
+      },
+      "output": false
+    },
+    {
+      "left": {
+        "bucketId": 0,
+        "count": 0,
+        "hash": "0",
+        "updatedAt": null
+      },
+      "right": {
+        "bucketId": 0,
+        "count": 0,
+        "hash": "0",
+        "updatedAt": null
+      },
+      "output": true
+    }
+  ],
+  "themeEquality": [
+    {
+      "left": {
+        "dark": {
+          "backgroundColor": "#111",
+          "primaryColor": "#fff",
+          "accentColor": "#222",
+          "secondaryColor": "#333",
+          "fontStyle": "sans",
+          "animationIntensity": "normal",
+          "wordColors": [],
+          "lyricsIcons": [],
+          "name": "",
+          "description": ""
+        },
+        "light": {
+          "backgroundColor": "#eee",
+          "primaryColor": "#fff",
+          "accentColor": "#222",
+          "secondaryColor": "#333",
+          "fontStyle": "sans",
+          "animationIntensity": "normal",
+          "wordColors": [],
+          "lyricsIcons": [],
+          "name": "",
+          "description": ""
+        }
+      },
+      "right": {
+        "dark": {
+          "backgroundColor": "#111",
+          "primaryColor": "#fff",
+          "accentColor": "#222",
+          "secondaryColor": "#333",
+          "fontStyle": "sans",
+          "animationIntensity": "normal",
+          "wordColors": [],
+          "lyricsIcons": [],
+          "name": "",
+          "description": ""
+        },
+        "light": {
+          "backgroundColor": "#eee",
+          "primaryColor": "#fff",
+          "accentColor": "#222",
+          "secondaryColor": "#333",
+          "fontStyle": "sans",
+          "animationIntensity": "normal",
+          "wordColors": [],
+          "lyricsIcons": [],
+          "name": "",
+          "description": ""
+        }
+      },
+      "output": true
+    },
+    {
+      "left": {
+        "dark": {
+          "backgroundColor": "#111",
+          "primaryColor": "#fff",
+          "accentColor": "#222",
+          "secondaryColor": "#333",
+          "fontStyle": "sans",
+          "animationIntensity": "normal",
+          "wordColors": [],
+          "lyricsIcons": [],
+          "name": "",
+          "description": ""
+        },
+        "light": {
+          "backgroundColor": "#eee",
+          "primaryColor": "#fff",
+          "accentColor": "#222",
+          "secondaryColor": "#333",
+          "fontStyle": "sans",
+          "animationIntensity": "normal",
+          "wordColors": [],
+          "lyricsIcons": [],
+          "name": "",
+          "description": ""
+        }
+      },
+      "right": {
+        "dark": {
+          "backgroundColor": "#111",
+          "primaryColor": "#fff",
+          "accentColor": "#223",
+          "secondaryColor": "#333",
+          "fontStyle": "sans",
+          "animationIntensity": "normal",
+          "wordColors": [],
+          "lyricsIcons": [],
+          "name": "",
+          "description": ""
+        },
+        "light": {
+          "backgroundColor": "#eee",
+          "primaryColor": "#fff",
+          "accentColor": "#222",
+          "secondaryColor": "#333",
+          "fontStyle": "sans",
+          "animationIntensity": "normal",
+          "wordColors": [],
+          "lyricsIcons": [],
+          "name": "",
+          "description": ""
+        }
+      },
+      "output": false
+    }
+  ],
+  "watermarkFresh": [
+    {
+      "watermark": {
+        "remoteThemesUpdatedAt": "r",
+        "remoteThemeCount": 2,
+        "localRegistrySignature": "s"
+      },
+      "state": {
+        "themesUpdatedAt": "r",
+        "themeCount": 2
+      },
+      "sig": "s",
+      "output": true
+    },
+    {
+      "watermark": {
+        "remoteThemesUpdatedAt": "r",
+        "remoteThemeCount": 2,
+        "localRegistrySignature": "s"
+      },
+      "state": {
+        "themesUpdatedAt": "x",
+        "themeCount": 2
+      },
+      "sig": "s",
+      "output": false
+    },
+    {
+      "watermark": null,
+      "state": {
+        "themesUpdatedAt": "r",
+        "themeCount": 2
+      },
+      "sig": "s",
+      "output": false
+    }
+  ]
+}

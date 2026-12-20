@@ -1,0 +1,205 @@
+{
+  "cases": [
+    {
+      "label": "null",
+      "runtime": null,
+      "line": {
+        "text": "hifi.settings.runtimeChecking|{}"
+      }
+    },
+    {
+      "label": "found",
+      "runtime": {
+        "available": true,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": null,
+          "updateAvailable": false
+        },
+        "source": "manual",
+        "version": "0.39"
+      },
+      "line": {
+        "tone": "ok",
+        "text": "hifi.settings.runtimeFound|{\"source\":\"hifi.settings.sourceManual|{}\",\"version\":\"0.39\"}"
+      }
+    },
+    {
+      "label": "tooOld",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": null,
+          "updateAvailable": false
+        },
+        "errorCode": "MPV_TOO_OLD",
+        "version": "0.20"
+      },
+      "line": {
+        "tone": "warn",
+        "text": "hifi.settings.runtimeTooOld|{\"version\":\"0.20\"}"
+      }
+    },
+    {
+      "label": "missing",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": null,
+          "updateAvailable": false
+        }
+      },
+      "line": {
+        "tone": "warn",
+        "text": "hifi.settings.runtimeNotFound|{}"
+      }
+    }
+  ],
+  "matrix": [
+    {
+      "label": "null",
+      "runtime": null,
+      "progress": null,
+      "platform": "win32",
+      "installing": false,
+      "offer": false
+    },
+    {
+      "label": "installing",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": true,
+          "supported": true,
+          "installedVersion": null,
+          "updateAvailable": false
+        }
+      },
+      "progress": null,
+      "platform": "win32",
+      "installing": true,
+      "offer": false
+    },
+    {
+      "label": "progress",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": null,
+          "updateAvailable": false
+        }
+      },
+      "progress": {
+        "phase": "downloading"
+      },
+      "platform": "win32",
+      "installing": true,
+      "offer": false
+    },
+    {
+      "label": "linux",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": null,
+          "updateAvailable": false
+        }
+      },
+      "progress": null,
+      "platform": "linux",
+      "installing": false,
+      "offer": false
+    },
+    {
+      "label": "unsupported",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": false,
+          "installedVersion": null,
+          "updateAvailable": false
+        }
+      },
+      "progress": null,
+      "platform": "win32",
+      "installing": false,
+      "offer": false
+    },
+    {
+      "label": "none",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": null,
+          "updateAvailable": false
+        }
+      },
+      "progress": null,
+      "platform": "win32",
+      "installing": false,
+      "offer": true
+    },
+    {
+      "label": "installed",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": "0.39",
+          "updateAvailable": false
+        }
+      },
+      "progress": null,
+      "platform": "win32",
+      "installing": false,
+      "offer": false
+    },
+    {
+      "label": "update",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": "0.39",
+          "updateAvailable": true
+        }
+      },
+      "progress": null,
+      "platform": "win32",
+      "installing": false,
+      "offer": true
+    },
+    {
+      "label": "donePhase",
+      "runtime": {
+        "available": false,
+        "download": {
+          "installing": false,
+          "supported": true,
+          "installedVersion": null,
+          "updateAvailable": false
+        }
+      },
+      "progress": {
+        "phase": "done"
+      },
+      "platform": "win32",
+      "installing": false,
+      "offer": true
+    }
+  ]
+}

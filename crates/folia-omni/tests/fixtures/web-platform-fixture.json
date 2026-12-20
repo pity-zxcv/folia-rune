@@ -1,0 +1,34 @@
+{
+  "kugou": {
+    "hosts": [
+      "kimg"
+    ],
+    "config": {
+      "apiBase": "",
+      "md5": "900150983cd24fb0d6963f7d28e17f72",
+      "hasRelay": true
+    },
+    "out": [
+      "kugou"
+    ],
+    "outEmpty": [
+      "kugou"
+    ]
+  },
+  "qq": {
+    "hosts": [
+      "qimg"
+    ],
+    "config": {
+      "apiBase": "",
+      "hasRelay": true,
+      "hasMd5": false
+    },
+    "out": [
+      "qq"
+    ],
+    "outEmpty": [
+      "qq"
+    ]
+  }
+}

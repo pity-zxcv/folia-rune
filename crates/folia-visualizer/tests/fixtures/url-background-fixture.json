@@ -1,0 +1,144 @@
+{
+  "normalized": [
+    {
+      "input": "example.com",
+      "output": "https://example.com/"
+    },
+    {
+      "input": "http://example.com/a b",
+      "output": "http://example.com/a%20b"
+    },
+    {
+      "input": "https://example.com",
+      "output": "https://example.com/"
+    },
+    {
+      "input": "HTTP://EXAMPLE.COM/%7euser",
+      "output": "http://example.com/%7euser"
+    },
+    {
+      "input": "ftp://example.com",
+      "output": null
+    },
+    {
+      "input": "file:///C:/x.png",
+      "output": null
+    },
+    {
+      "input": "javascript:alert(1)",
+      "output": null
+    },
+    {
+      "input": "http://exa mple.com",
+      "output": null
+    },
+    {
+      "input": "//example.com/x",
+      "output": "https://example.com/x"
+    },
+    {
+      "input": " example.com/path?a=1&b=2 ",
+      "output": "https://example.com/path?a=1&b=2"
+    }
+  ],
+  "nonString": null,
+  "items": [
+    {
+      "input": {
+        "id": " one ",
+        "url": "example.com/a",
+        "note": "  Note one  "
+      },
+      "output": {
+        "id": "one",
+        "url": "https://example.com/a",
+        "note": "Note one"
+      }
+    },
+    {
+      "input": {
+        "id": "two",
+        "url": "https://two.example",
+        "note": "   "
+      },
+      "output": {
+        "id": "two",
+        "url": "https://two.example/",
+        "note": "https://two.example/"
+      }
+    },
+    {
+      "input": {
+        "id": "",
+        "url": "example.com"
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "id": "bad",
+        "url": "file:///C:/x.png"
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "id": "extra",
+        "url": "example.com/x",
+        "note": 4,
+        "extra": true
+      },
+      "output": {
+        "id": "extra",
+        "url": "https://example.com/x",
+        "note": "https://example.com/x"
+      }
+    }
+  ],
+  "list": [
+    {
+      "id": "one",
+      "url": "https://example.com/a",
+      "note": "Note one"
+    },
+    {
+      "id": "two",
+      "url": "https://two.example/",
+      "note": "https://two.example/"
+    },
+    {
+      "id": "extra",
+      "url": "https://example.com/x",
+      "note": "https://example.com/x"
+    }
+  ],
+  "merge": [
+    {
+      "id": "keep",
+      "url": "https://keep.example/",
+      "note": "Keep"
+    },
+    {
+      "id": "replace",
+      "url": "https://new.example/path",
+      "note": "New"
+    },
+    {
+      "id": "new",
+      "url": "https://example.com/new",
+      "note": "https://example.com/new"
+    }
+  ],
+  "mergeNonArray": [
+    {
+      "id": "keep",
+      "url": "https://keep.example/",
+      "note": "Keep"
+    },
+    {
+      "id": "replace",
+      "url": "https://old.example/",
+      "note": "Old"
+    }
+  ]
+}

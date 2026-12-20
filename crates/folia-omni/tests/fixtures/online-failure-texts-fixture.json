@@ -1,0 +1,279 @@
+{
+  "caseRows": {
+    "unreachable": {
+      "playbackProvider": {
+        "title": "Playback failed",
+        "note": "Check your network"
+      },
+      "playbackBare": {
+        "title": "Playback failed",
+        "note": "Check your network"
+      },
+      "collectionProvider": {
+        "title": "Cannot connect to netease",
+        "note": "Check your network"
+      }
+    },
+    "local-service-stopped": {
+      "playbackProvider": {
+        "title": "Playback failed",
+        "note": "Restart Folia"
+      },
+      "playbackBare": {
+        "title": "Playback failed",
+        "note": "Restart Folia"
+      },
+      "collectionProvider": {
+        "title": "The local netease service is not running",
+        "note": "Restart Folia"
+      }
+    },
+    "retry-later": {
+      "playbackProvider": {
+        "title": "Playback failed",
+        "note": "Try again later"
+      },
+      "playbackBare": {
+        "title": "Playback failed",
+        "note": "Try again later"
+      },
+      "collectionProvider": {
+        "title": "netease: try again later"
+      }
+    },
+    "sign-in-needed": {
+      "playbackProvider": {
+        "title": "Login expired. Please sign in again",
+        "note": "Sign in again"
+      },
+      "playbackBare": {
+        "title": "Login expired. Please sign in again",
+        "note": "Sign in again"
+      },
+      "collectionProvider": {
+        "title": "netease sign-in expired",
+        "note": "Sign in again"
+      }
+    },
+    "account-refused": {
+      "playbackProvider": {
+        "title": "Playback failed",
+        "note": "Audio unavailable due to official restrictions"
+      },
+      "playbackBare": {
+        "title": "Playback failed",
+        "note": "Audio unavailable due to official restrictions"
+      },
+      "collectionProvider": {
+        "title": "This netease account cannot play here",
+        "note": "Audio unavailable due to official restrictions"
+      }
+    },
+    "subscription-required": {
+      "playbackProvider": {
+        "title": "Login expired. Please sign in again"
+      },
+      "playbackBare": {
+        "title": "Login expired. Please sign in again"
+      },
+      "collectionProvider": {
+        "title": "Paid netease account required"
+      }
+    },
+    "purchase-required": {
+      "playbackProvider": {
+        "title": "This song must be purchased before it can be played."
+      },
+      "playbackBare": {
+        "title": "This song must be purchased before it can be played."
+      },
+      "collectionProvider": {
+        "title": "This song must be purchased before it can be played."
+      }
+    },
+    "entitlement-required": {
+      "playbackProvider": {
+        "title": "Your account can't play this song (a membership or purchase may be required)."
+      },
+      "playbackBare": {
+        "title": "Your account can't play this song (a membership or purchase may be required)."
+      },
+      "collectionProvider": {
+        "title": "Your account can't play this song (a membership or purchase may be required)."
+      }
+    },
+    "preview-only": {
+      "playbackProvider": {
+        "title": "This account can only play a preview"
+      },
+      "playbackBare": {
+        "title": "This account can only play a preview"
+      },
+      "collectionProvider": {
+        "title": "This account can only play a preview"
+      }
+    },
+    "region-restricted": {
+      "playbackProvider": {
+        "title": "Plays on mainland China networks only"
+      },
+      "playbackBare": {
+        "title": "Plays on mainland China networks only"
+      },
+      "collectionProvider": {
+        "title": "Plays on mainland China networks only"
+      }
+    },
+    "not-configured": {
+      "playbackProvider": {
+        "title": "This music source isn't available here (not set up, or the desktop app is required)."
+      },
+      "playbackBare": {
+        "title": "This music source isn't available here (not set up, or the desktop app is required)."
+      },
+      "collectionProvider": {
+        "title": "This music source isn't available here (not set up, or the desktop app is required)."
+      }
+    },
+    "taken-down": {
+      "playbackProvider": {
+        "title": "Song has been taken down"
+      },
+      "playbackBare": {
+        "title": "Song has been taken down"
+      },
+      "collectionProvider": {
+        "title": "Song has been taken down"
+      }
+    },
+    "no-audio": {
+      "playbackProvider": {
+        "title": "Playback failed"
+      },
+      "playbackBare": {
+        "title": "Playback failed"
+      },
+      "collectionProvider": {
+        "title": "netease returned no audio"
+      }
+    },
+    "audio-unplayable": {
+      "playbackProvider": {
+        "title": "The audio cannot be played"
+      },
+      "playbackBare": {
+        "title": "The audio cannot be played"
+      },
+      "collectionProvider": {
+        "title": "The audio cannot be played"
+      }
+    },
+    "not-public": {
+      "playbackProvider": {
+        "title": "This playlist is not public"
+      },
+      "playbackBare": {
+        "title": "This playlist is not public"
+      },
+      "collectionProvider": {
+        "title": "This playlist is not public"
+      }
+    },
+    "refused": {
+      "playbackProvider": {
+        "title": "Playback failed",
+        "note": "Try again later"
+      },
+      "playbackBare": {
+        "title": "Playback failed",
+        "note": "Try again later"
+      },
+      "collectionProvider": {
+        "title": "Request refused by netease",
+        "note": "Try again later"
+      }
+    },
+    "unknown": {
+      "playbackProvider": {
+        "title": "Playback failed",
+        "note": "Unknown error"
+      },
+      "playbackBare": {
+        "title": "Playback failed",
+        "note": "Unknown error"
+      },
+      "collectionProvider": {
+        "title": "Failed to load",
+        "note": "Unknown error"
+      }
+    }
+  },
+  "special": {
+    "signInSignedOut": {
+      "title": "Sign in to play this song."
+    },
+    "signInExpired": {
+      "title": "Login expired. Please sign in again",
+      "note": "Sign in again"
+    },
+    "signInSignedOutProvider": {
+      "title": "failure.signInRequired"
+    },
+    "retryKnownWaitProvider": {
+      "title": "failure.retryLaterIn"
+    },
+    "retryKnownWait": {
+      "title": "Too many requests. Try again in 3s."
+    },
+    "retryTinyWait": {
+      "title": "Too many requests. Try again in 1s."
+    },
+    "retryZeroWait": {
+      "title": "Playback failed",
+      "note": "Try again later"
+    },
+    "retryBareWait": {
+      "title": "Too many requests. Try again in 3s."
+    },
+    "likelySignIn": {
+      "title": "Playback failed",
+      "note": "Signing in may make it playable"
+    },
+    "likelySubscription": {
+      "title": "Playback failed",
+      "note": "May need a membership to play"
+    },
+    "likelyRegion": {
+      "title": "Playback failed",
+      "note": "May be restricted in your region"
+    },
+    "bareRetryNoWait": {
+      "title": "Playback failed",
+      "note": "Try again later"
+    },
+    "unknownNoProvider": {
+      "title": "Playback failed",
+      "note": "Unknown error"
+    }
+  },
+  "quotes": {
+    "messageWithCode": {
+      "text": "No",
+      "code": "E_NO"
+    },
+    "codeOnly": {
+      "text": "E_ONLY"
+    },
+    "httpOnly": {
+      "text": "HTTP 418"
+    },
+    "mediaKnown": {
+      "text": "MEDIA_ERR_DECODE",
+      "code": "3"
+    },
+    "mediaUnknown": {
+      "text": "9",
+      "code": "9"
+    }
+  }
+}

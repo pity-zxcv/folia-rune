@@ -1,0 +1,84 @@
+{
+  "effectiveCustom": {
+    "light": {
+      "name": "custom-l"
+    },
+    "dark": {
+      "name": "custom-d"
+    }
+  },
+  "staticCustomUrl": "/?obs=1&obsSource=now-playing&obsTheme=static&lang=xx&transparent=0#cfg=folia-theme%3A%2F%2FeyJ0Ijp7ImwiOnsibiI6ImN1c3RvbS1sIn0sImQiOnsibiI6ImN1c3RvbS1kIn19LCJ2bSI6Im1vbmV0In0%3D",
+  "staticCustomCfg": {
+    "theme": {
+      "light": {
+        "name": "custom-l",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      },
+      "dark": {
+        "name": "custom-d",
+        "backgroundColor": "#000000",
+        "primaryColor": "#ffffff",
+        "accentColor": "#ffffff",
+        "secondaryColor": "#888888",
+        "fontStyle": "sans",
+        "animationIntensity": "normal",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      }
+    },
+    "visualizerMode": "monet"
+  },
+  "effectiveAi": {
+    "light": {
+      "name": "ai-l"
+    },
+    "dark": {
+      "name": "ai-d"
+    }
+  },
+  "effectiveDefault": null,
+  "staticFallbackUrl": "/?obs=1&obsSource=playercap&host=OBS+Host&obsTheme=manual-override&daylight=1&lang=xx&transparent=1&nxpcPlayer=album&nxpcBasis=cover#cfg=folia-theme%3A%2F%2FeyJ0Ijp7ImwiOnsibiI6IkRheWxpZ2h0IERlZmF1bHQiLCJiZyI6IiNmNWY1ZjQiLCJwYyI6IiMxYzE5MTciLCJhYyI6IiNlYTU4MGMiLCJzYyI6IiM0NDQwM2MiLCJ0ZnMiOiJzYW5zIiwiYWkiOiJjYWxtIn0sImQiOnsibiI6Ik1pZG5pZ2h0IERlZmF1bHQiLCJiZyI6IiMwOTA5MGIiLCJwYyI6IiNmNGY0ZjUiLCJhYyI6IiNmNGY0ZjUiLCJzYyI6IiM3MTcxN2EiLCJ0ZnMiOiJzYW5zIiwiYWkiOiJjYWxtIn19LCJ2bSI6Im1vbmV0In0%3D",
+  "staticFallbackCfg": {
+    "theme": {
+      "light": {
+        "name": "Daylight Default",
+        "backgroundColor": "#f5f5f4",
+        "primaryColor": "#1c1917",
+        "accentColor": "#ea580c",
+        "secondaryColor": "#44403c",
+        "fontStyle": "sans",
+        "animationIntensity": "calm",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      },
+      "dark": {
+        "name": "Midnight Default",
+        "backgroundColor": "#09090b",
+        "primaryColor": "#f4f4f5",
+        "accentColor": "#f4f4f5",
+        "secondaryColor": "#71717a",
+        "fontStyle": "sans",
+        "animationIntensity": "calm",
+        "wordColors": [],
+        "lyricsIcons": [],
+        "description": ""
+      }
+    },
+    "visualizerMode": "monet"
+  },
+  "dynamicAiUrl": "/?obs=1&obsSource=now-playing&obsTheme=ai&lang=xx&transparent=0#cfg=folia-theme%3A%2F%2FeyJ2bSI6Im1vbmV0In0%3D",
+  "dynamicAiCfg": {
+    "visualizerMode": "monet"
+  },
+  "dynamicBuiltinUrl": "/?obs=1&obsSource=now-playing&obsTheme=builtin&lang=xx&transparent=0#cfg=folia-theme%3A%2F%2FeyJ2bSI6Im1vbmV0In0%3D"
+}

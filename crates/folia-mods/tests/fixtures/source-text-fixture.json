@@ -1,0 +1,71 @@
+{
+  "namespace": "folium-source/src",
+  "modNs": "folium-mod/demo",
+  "predicates": [
+    [
+      "x",
+      true
+    ],
+    [
+      "null",
+      false
+    ],
+    [
+      "",
+      true
+    ],
+    [
+      "{}",
+      false
+    ],
+    [
+      "{\"zh-CN\":\"标签\",\"en\":\"Label\"}",
+      true
+    ],
+    [
+      "{\"i18nKey\":\"hello\",\"params\":{\"name\":\"世界\"}}",
+      true
+    ],
+    [
+      "[]",
+      false
+    ],
+    [
+      "2",
+      false
+    ]
+  ],
+  "keys": {
+    "none": [
+      null,
+      null,
+      null
+    ],
+    "string": "folium-source/src:t1pyahsb",
+    "repeat": "folium-source/src:t1pyahsb",
+    "other": "folium-source/src:t1rn5xzp",
+    "label": "folium-source/src:tyys357",
+    "labelRepeat": "folium-source/src:tyys357",
+    "keyed": "folium-source/src:t1gh9msv",
+    "keyedRepeat": "folium-source/src:t1gh9msv",
+    "plainKey": "folium-mod/demo:plain",
+    "nowString": "hello",
+    "nowLabel": "Label",
+    "nowKeyed": "Hello 世界",
+    "nowNone": ""
+  },
+  "errors": [
+    {
+      "error": "fieldX must be a string, a { language: text } label or folium.i18n.key(…)"
+    },
+    {
+      "error": "fieldX must be a string, a { language: text } label or folium.i18n.key(…)"
+    }
+  ],
+  "resources": {
+    "t1pyahsb": "hello",
+    "t1rn5xzp": "other",
+    "tyys357": "Label",
+    "t1gh9msv": "$t(folium-mod/demo:hello, {\"name\":\"世界\"})"
+  }
+}

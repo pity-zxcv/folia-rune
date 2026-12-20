@@ -1,0 +1,228 @@
+[
+  [
+    "no-track",
+    null,
+    []
+  ],
+  [
+    "track-a-no-lyrics",
+    null,
+    []
+  ],
+  [
+    "lyrics-a-pending",
+    null,
+    []
+  ],
+  [
+    "lyrics-a-requested",
+    null,
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "theme-a-complete",
+    {
+      "light": {
+        "name": "theme-a"
+      },
+      "dark": {
+        "name": "theme-a"
+      }
+    },
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "completed-tweak-ignored",
+    {
+      "light": {
+        "name": "theme-a"
+      },
+      "dark": {
+        "name": "theme-a"
+      }
+    },
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "completed-tweak-expired",
+    {
+      "light": {
+        "name": "theme-a"
+      },
+      "dark": {
+        "name": "theme-a"
+      }
+    },
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "track-b-stale-lyrics",
+    null,
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "stale-expired-no-request",
+    null,
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "lyrics-b-one",
+    null,
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "lyrics-b-two-redebounced",
+    null,
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "before-second-deadline",
+    null,
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "second-requested",
+    null,
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ],
+      [
+        "lb two",
+        {
+          "songTitle": "B"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ],
+  [
+    "theme-b-complete",
+    {
+      "light": {
+        "name": "stale-cancelled"
+      },
+      "dark": {
+        "name": "stale-cancelled"
+      }
+    },
+    [
+      [
+        "la",
+        {
+          "songTitle": "A"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ],
+      [
+        "lb two",
+        {
+          "songTitle": "B"
+        },
+        {
+          "endpoint": "ai"
+        }
+      ]
+    ]
+  ]
+]

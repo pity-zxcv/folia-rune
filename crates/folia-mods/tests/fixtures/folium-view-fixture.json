@@ -1,0 +1,59 @@
+{
+  "shape": {
+    "keys": [
+      "lyricTime",
+      "onChange",
+      "onLyricTime",
+      "onPlaybackTime",
+      "other",
+      "plain",
+      "playbackTime",
+      "settings"
+    ],
+    "hasSubscribe": false,
+    "hasOnChange": "function",
+    "lyricKeys": [
+      "get"
+    ],
+    "hasOnLyricTime": "function",
+    "playbackKeys": [
+      "get"
+    ],
+    "hasOnPlaybackTime": "function",
+    "settingsKeys": [
+      "onChange",
+      "value"
+    ],
+    "frozen": true,
+    "clockFrozen": true,
+    "settingsFrozen": true,
+    "otherSame": true,
+    "plain": 7,
+    "lyricGet": 1.25,
+    "playbackGet": 2.5
+  },
+  "afterSubscribe": [
+    "context:attach",
+    "context:attach",
+    "lyric:attach",
+    "playback:attach",
+    "settings:attach"
+  ],
+  "afterManual": [
+    "context:attach",
+    "context:attach",
+    "lyric:attach",
+    "playback:attach",
+    "settings:attach",
+    "context:off",
+    "context:off",
+    "lyric:off",
+    "playback:off",
+    "settings:off"
+  ],
+  "afterRelease": [
+    "context:off",
+    "lyric:off",
+    "settings:off"
+  ]
+}

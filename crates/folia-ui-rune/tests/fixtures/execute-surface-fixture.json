@@ -1,0 +1,154 @@
+{
+  "rows": [
+    {
+      "label": "query:",
+      "query": "",
+      "result": null,
+      "calls": []
+    },
+    {
+      "label": "submit:",
+      "query": "",
+      "result": false,
+      "calls": []
+    },
+    {
+      "label": "escape:",
+      "query": "",
+      "result": false,
+      "setTo": null
+    },
+    {
+      "label": "props:",
+      "query": "",
+      "props": {
+        "isDaylight": true,
+        "theme": {
+          "name": "t"
+        },
+        "buffer": "",
+        "isInvalid": false,
+        "candidates": [
+          {
+            "id": "alpha",
+            "executeShortcut": "a"
+          },
+          {
+            "id": "play",
+            "executeShortcut": "pl"
+          },
+          {
+            "id": "pause",
+            "executeShortcut": "pa"
+          }
+        ]
+      }
+    },
+    {
+      "label": "query:p",
+      "query": "p",
+      "result": null,
+      "calls": []
+    },
+    {
+      "label": "submit:p",
+      "query": "p",
+      "result": false,
+      "calls": []
+    },
+    {
+      "label": "escape:p",
+      "query": "p",
+      "result": true,
+      "setTo": ""
+    },
+    {
+      "label": "props:p",
+      "query": "p",
+      "props": {
+        "isDaylight": true,
+        "theme": {
+          "name": "t"
+        },
+        "buffer": "p",
+        "isInvalid": false,
+        "candidates": [
+          {
+            "id": "play",
+            "executeShortcut": "pl"
+          },
+          {
+            "id": "pause",
+            "executeShortcut": "pa"
+          }
+        ]
+      }
+    },
+    {
+      "label": "query:pl",
+      "query": "pl",
+      "result": "ran:play",
+      "calls": [
+        "play"
+      ]
+    },
+    {
+      "label": "submit:pl",
+      "query": "pl",
+      "result": "ran:play",
+      "calls": [
+        "play"
+      ]
+    },
+    {
+      "label": "escape:pl",
+      "query": "pl",
+      "result": true,
+      "setTo": ""
+    },
+    {
+      "label": "props:pl",
+      "query": "pl",
+      "props": {
+        "isDaylight": true,
+        "theme": {
+          "name": "t"
+        },
+        "buffer": "pl",
+        "isInvalid": false,
+        "candidates": []
+      }
+    },
+    {
+      "label": "query:x",
+      "query": "x",
+      "result": null,
+      "calls": []
+    },
+    {
+      "label": "submit:x",
+      "query": "x",
+      "result": false,
+      "calls": []
+    },
+    {
+      "label": "escape:x",
+      "query": "x",
+      "result": true,
+      "setTo": ""
+    },
+    {
+      "label": "props:x",
+      "query": "x",
+      "props": {
+        "isDaylight": true,
+        "theme": {
+          "name": "t"
+        },
+        "buffer": "x",
+        "isInvalid": true,
+        "candidates": []
+      }
+    }
+  ]
+}

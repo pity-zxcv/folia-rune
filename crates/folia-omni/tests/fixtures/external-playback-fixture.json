@@ -1,0 +1,36 @@
+{
+  "enabled": {
+    "canPlaySong": true,
+    "canPlayExternally": true,
+    "prepared": false,
+    "statusFor": {
+      "thrown": "(0 , __vite_ssr_import_7__.getOnlineMusicProviderForSong)(...)?.externalPlayback?.isStatusForSong is not a function"
+    }
+  },
+  "matching": {
+    "canPlaySong": false,
+    "canPlayExternally": false
+  },
+  "providerRefuses": {
+    "canPlaySong": false,
+    "canPlayExternally": true
+  },
+  "flags": {
+    "canPlaySong": true,
+    "prepared": true,
+    "statusFor": true
+  },
+  "noImplementation": {
+    "canPlaySong": false,
+    "canPlayExternally": false
+  },
+  "pauseMissing": {
+    "value": null,
+    "error": {
+      "name": "OnlineProviderError",
+      "message": "externalPlayback is not supported by ep-p",
+      "code": "unsupported",
+      "providerId": "ep-p"
+    }
+  }
+}

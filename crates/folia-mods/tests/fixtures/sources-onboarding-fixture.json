@@ -1,0 +1,16 @@
+{
+  "mixed": {
+    "kugou": "enabled",
+    "qq": "matching",
+    "bodian": "disabled"
+  },
+  "allUnticked": {
+    "kugou": "disabled",
+    "qq": "matching"
+  },
+  "allTicked": {
+    "kugou": "enabled",
+    "qq": "enabled"
+  },
+  "empty": {}
+}

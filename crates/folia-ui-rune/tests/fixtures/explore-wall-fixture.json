@@ -1,0 +1,416 @@
+{
+  "kindKeys": {
+    "album": "home.exploreAlbum",
+    "playlist": "home.explorePlaylist",
+    "mix": "home.exploreMix",
+    "artist": "home.exploreArtist",
+    "song": "home.exploreSong"
+  },
+  "enough": 96,
+  "max": 4,
+  "face": [
+    {
+      "kind": "song",
+      "title": "Song",
+      "subtitle": "Own sub",
+      "pictureUrl": "wide1",
+      "coverUrl": "cover-s1",
+      "shape": "wide",
+      "durationMs": 1000
+    },
+    {
+      "kind": "album",
+      "title": "album a1",
+      "subtitle": "Artist X",
+      "pictureUrl": "widea",
+      "coverUrl": "cover-a1",
+      "shape": "wide",
+      "durationMs": 0
+    },
+    {
+      "kind": "artist",
+      "title": "artist ar1",
+      "subtitle": "<home.exploreArtist>",
+      "pictureUrl": "cover-ar1",
+      "coverUrl": "cover-ar1",
+      "shape": "round",
+      "durationMs": 0
+    },
+    {
+      "kind": "playlist",
+      "title": "playlist p1",
+      "subtitle": "Artist X",
+      "pictureUrl": "cover-p1",
+      "coverUrl": "cover-p1",
+      "shape": "square",
+      "durationMs": 0
+    },
+    {
+      "kind": "song",
+      "title": "Song",
+      "subtitle": " A , B",
+      "pictureUrl": "cover-s1",
+      "coverUrl": "cover-s1",
+      "shape": "square",
+      "durationMs": 1000
+    }
+  ],
+  "hasEntries": [
+    false,
+    false,
+    true
+  ],
+  "tiles": [
+    {
+      "id": "own:online:netease:s1",
+      "queueIndex": 0,
+      "title": "Song",
+      "artist": "Own sub",
+      "coverUrl": "cover-s1",
+      "section": "upcoming",
+      "label": "<home.exploreSong>",
+      "heading": "Own",
+      "sectionKey": "own",
+      "entryKind": "song",
+      "kind": "song",
+      "song": {
+        "source": {
+          "kind": "online",
+          "providerId": "p"
+        },
+        "mediaId": "s1",
+        "id": "s1",
+        "name": "Song",
+        "durationMs": 1000,
+        "artists": [
+          {
+            "name": " A "
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": "B"
+          }
+        ],
+        "album": {
+          "coverUrl": "cover-s1"
+        }
+      },
+      "queue": [
+        {
+          "source": {
+            "kind": "online",
+            "providerId": "p"
+          },
+          "mediaId": "s1",
+          "id": "s1",
+          "name": "Song",
+          "durationMs": 1000,
+          "artists": [
+            {
+              "name": " A "
+            },
+            {
+              "name": ""
+            },
+            {
+              "name": "B"
+            }
+          ],
+          "album": {
+            "coverUrl": "cover-s1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "online:netease:s1",
+      "queueIndex": 1,
+      "title": "Song",
+      "artist": "Own sub",
+      "coverUrl": "cover-s1",
+      "section": "upcoming",
+      "label": "<home.exploreSong>",
+      "heading": "Feed",
+      "sectionKey": "feed",
+      "entryKind": "song",
+      "kind": "song",
+      "song": {
+        "source": {
+          "kind": "online",
+          "providerId": "p"
+        },
+        "mediaId": "s1",
+        "id": "s1",
+        "name": "Song",
+        "durationMs": 1000,
+        "artists": [
+          {
+            "name": " A "
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": "B"
+          }
+        ],
+        "album": {
+          "coverUrl": "cover-s1"
+        }
+      },
+      "queue": [
+        {
+          "source": {
+            "kind": "online",
+            "providerId": "p"
+          },
+          "mediaId": "s1",
+          "id": "s1",
+          "name": "Song",
+          "durationMs": 1000,
+          "artists": [
+            {
+              "name": " A "
+            },
+            {
+              "name": ""
+            },
+            {
+              "name": "B"
+            }
+          ],
+          "album": {
+            "coverUrl": "cover-s1"
+          }
+        },
+        {
+          "source": {
+            "kind": "online",
+            "providerId": "p"
+          },
+          "mediaId": "s1",
+          "id": "s1",
+          "name": "Song",
+          "durationMs": 1000,
+          "artists": [
+            {
+              "name": " A "
+            },
+            {
+              "name": ""
+            },
+            {
+              "name": "B"
+            }
+          ],
+          "album": {
+            "coverUrl": "cover-s1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "collection:album:a1",
+      "queueIndex": 2,
+      "title": "album a1",
+      "artist": "Artist X",
+      "coverUrl": "cover-a1",
+      "section": "upcoming",
+      "label": "<home.exploreAlbum>",
+      "heading": "Feed",
+      "sectionKey": "feed",
+      "entryKind": "album",
+      "kind": "collection",
+      "collection": {
+        "type": "album",
+        "id": "a1",
+        "name": "album a1",
+        "coverUrl": "cover-a1",
+        "artists": [
+          {
+            "name": "  Artist X  "
+          }
+        ],
+        "creator": {
+          "nickname": "Creator"
+        }
+      }
+    },
+    {
+      "id": "collection:artist:ar1",
+      "queueIndex": 3,
+      "title": "artist ar1",
+      "artist": "<home.exploreArtist>",
+      "coverUrl": "cover-ar1",
+      "section": "upcoming",
+      "label": "<home.exploreArtist>",
+      "heading": "Feed",
+      "sectionKey": "feed",
+      "entryKind": "artist",
+      "kind": "collection",
+      "collection": {
+        "type": "artist",
+        "id": "ar1",
+        "name": "artist ar1",
+        "coverUrl": "cover-ar1",
+        "artists": [
+          {
+            "name": "  Artist X  "
+          }
+        ],
+        "creator": {
+          "nickname": "Creator"
+        }
+      }
+    },
+    {
+      "id": "collection:playlist:p1",
+      "queueIndex": 4,
+      "title": "playlist p1",
+      "artist": "Artist X",
+      "coverUrl": "cover-p1",
+      "section": "upcoming",
+      "label": "<home.exploreMix>",
+      "heading": "Feed",
+      "sectionKey": "feed",
+      "entryKind": "mix",
+      "kind": "collection",
+      "collection": {
+        "type": "playlist",
+        "id": "p1",
+        "name": "playlist p1",
+        "coverUrl": "cover-p1",
+        "artists": [
+          {
+            "name": "  Artist X  "
+          }
+        ],
+        "creator": {
+          "nickname": "Creator"
+        }
+      }
+    }
+  ],
+  "sections": [
+    {
+      "key": "own",
+      "heading": "Own",
+      "entries": [
+        {
+          "index": 0,
+          "kind": "song"
+        }
+      ]
+    },
+    {
+      "key": "feed",
+      "heading": "Feed",
+      "entries": [
+        {
+          "index": 1,
+          "kind": "song"
+        },
+        {
+          "index": 2,
+          "kind": "album"
+        },
+        {
+          "index": 3,
+          "kind": "artist"
+        },
+        {
+          "index": 4,
+          "kind": "mix"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "1 · <home.exploreSong>",
+    "4 · <home.exploreAlbum> · <home.exploreMix> · <home.exploreArtist> · <home.exploreSong>"
+  ],
+  "marked": [
+    {
+      "id": "own:online:netease:s1",
+      "section": "upcoming"
+    },
+    {
+      "id": "online:netease:s1",
+      "section": "now"
+    },
+    {
+      "id": "collection:album:a1",
+      "section": "upcoming"
+    },
+    {
+      "id": "collection:artist:ar1",
+      "section": "upcoming"
+    },
+    {
+      "id": "collection:playlist:p1",
+      "section": "upcoming"
+    }
+  ],
+  "reads": {
+    "asked": [
+      0,
+      2,
+      0
+    ],
+    "one": [
+      {
+        "read": 2,
+        "count": 1
+      },
+      {
+        "read": 2,
+        "count": 4
+      },
+      {
+        "read": 2,
+        "count": 1
+      }
+    ],
+    "count": 4,
+    "states": [
+      "over",
+      "over",
+      "wait",
+      "wait",
+      "ask",
+      "over",
+      "over",
+      "over",
+      "over"
+    ]
+  },
+  "handed": [
+    {
+      "read": 1,
+      "length": 1,
+      "sameBeforeEntries": true
+    },
+    {
+      "read": 1,
+      "length": 1,
+      "sameBeforeEntries": true
+    },
+    {
+      "read": 1,
+      "length": 5,
+      "sameBeforeEntries": false
+    },
+    {
+      "read": 2,
+      "length": 5,
+      "sameBeforeEntries": false
+    },
+    {
+      "read": 1,
+      "length": 1,
+      "sameBeforeEntries": true
+    }
+  ]
+}

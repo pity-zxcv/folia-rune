@@ -1,0 +1,186 @@
+{
+  "migrationCurrent": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "current"
+        }
+      ],
+      "migrated": true
+    },
+    "events": [
+      "db:get:lyric_online:netease:42",
+      "db:save:lyric_online:netease:42"
+    ]
+  },
+  "migrationUnchanged": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "same"
+        }
+      ]
+    },
+    "events": [
+      "db:get:lyric_online:netease:42"
+    ]
+  },
+  "migrationLegacy": {
+    "value": {
+      "lines": [
+        {
+          "fullText": "legacy"
+        }
+      ]
+    },
+    "events": [
+      "db:get:lyric_online:netease:42",
+      "db:get:lyric_cloud_42",
+      "db:get:lyric_42",
+      "db:save:lyric_online:netease:42"
+    ]
+  },
+  "migrationMissing": {
+    "value": null,
+    "events": [
+      "db:get:lyric_online:netease:42",
+      "db:get:lyric_cloud_42",
+      "db:get:lyric_42"
+    ]
+  },
+  "saveAudioLevel": [
+    "db:save:audioLevel_online:netease:42",
+    "db:remove:audioLevel_online:netease:42"
+  ],
+  "audioOtherLevel": {
+    "blob": null,
+    "has": false,
+    "events": [
+      "db:get:audioLevel_online:netease:42",
+      "audio:has:audio_online:netease:42",
+      "db:get:audioLevel_online:netease:42",
+      "audio:has:audio_online:netease:42"
+    ]
+  },
+  "audioSameLevel": {
+    "blob": {
+      "size": 5,
+      "type": "audio/mpeg",
+      "text": "audio"
+    },
+    "has": true,
+    "events": [
+      "db:get:audioLevel_online:netease:42",
+      "audio:get:audio_online:netease:42",
+      "db:get:audioLevel_online:netease:42",
+      "audio:has:audio_online:netease:42"
+    ]
+  },
+  "audioUnknownLevel": {
+    "blob": {
+      "size": 5,
+      "type": "audio/mpeg",
+      "text": "audio"
+    },
+    "events": [
+      "db:get:audioLevel_online:netease:42",
+      "audio:get:audio_online:netease:42"
+    ]
+  },
+  "audioLegacy": {
+    "blob": {
+      "size": 6,
+      "type": "audio/mpeg",
+      "text": "legacy"
+    },
+    "events": [
+      "audio:get:audio_online:netease:42",
+      "audio:get:audio_cloud_42",
+      "audio:get:audio_42",
+      "audio:save:audio_online:netease:42:6"
+    ]
+  },
+  "audioHasLegacy": {
+    "value": true,
+    "events": [
+      "audio:has:audio_online:netease:42",
+      "audio:has:audio_cloud_42",
+      "audio:has:audio_42"
+    ]
+  },
+  "audioDelete": {
+    "value": true,
+    "events": [
+      "audio:remove:audio_online:netease:42:5:true",
+      "audio:remove:audio_cloud_42:5:false",
+      "audio:remove:audio_42:5:true",
+      "db:remove:audioLevel_online:netease:42"
+    ]
+  },
+  "audioDeleteMissing": {
+    "value": false,
+    "events": [
+      "audio:remove:audio_online:netease:42:5:false",
+      "audio:remove:audio_cloud_42:5:false",
+      "audio:remove:audio_42:5:false"
+    ]
+  },
+  "coverCurrent": {
+    "value": "cover-current",
+    "events": [
+      "cover:get:cover_online:netease:42"
+    ]
+  },
+  "coverLegacy": {
+    "value": "cover-legacy-cloud",
+    "events": [
+      "cover:get:cover_online:netease:42",
+      "cover:get:cover_cloud_42",
+      "fetch:cover-legacy-cloud",
+      "cover:save:cover_online:netease:42:5"
+    ]
+  },
+  "coverLegacyFetchFailure": {
+    "value": "cover-legacy-plain",
+    "events": [
+      "cover:get:cover_online:netease:42",
+      "cover:get:cover_cloud_42",
+      "cover:get:cover_42",
+      "fetch:cover-legacy-plain"
+    ]
+  },
+  "coverMissing": {
+    "value": null,
+    "events": [
+      "cover:get:cover_online:netease:42",
+      "cover:get:cover_cloud_42",
+      "cover:get:cover_42"
+    ]
+  },
+  "coverHasLegacy": {
+    "value": true,
+    "events": [
+      "cover:has:cover_online:netease:42",
+      "cover:has:cover_cloud_42",
+      "cover:has:cover_42"
+    ]
+  },
+  "replayGainHit": {
+    "value": {
+      "trackGain": -1.5,
+      "trackPeak": 0.9
+    },
+    "events": [
+      "db:get:replayGain_online:netease:42"
+    ]
+  },
+  "replayGainMissing": {
+    "value": null,
+    "events": [
+      "db:get:replayGain_online:netease:42"
+    ]
+  },
+  "replayGainSave": [
+    "db:save:replayGain_online:netease:42"
+  ]
+}

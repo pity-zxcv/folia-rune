@@ -1,0 +1,122 @@
+{
+  "keys": [
+    "local:album:1",
+    "local:artist:2",
+    "online:netease:playlist:7",
+    "",
+    ""
+  ],
+  "push": {
+    "noopTop": {
+      "kind": "noop"
+    },
+    "noopEmpty": {
+      "kind": "noop"
+    },
+    "pushNew": {
+      "kind": "push",
+      "snapshot": {
+        "origin": "home",
+        "stack": [
+          "local:album:1",
+          "local:artist:2"
+        ]
+      }
+    },
+    "backAdjacent": {
+      "kind": "back",
+      "to": {
+        "origin": "home",
+        "stack": [
+          "local:album:1"
+        ]
+      }
+    },
+    "pushNonAdjacent": {
+      "kind": "push",
+      "snapshot": {
+        "origin": "home",
+        "stack": [
+          "local:album:1",
+          "local:artist:2",
+          "local:album:3",
+          "local:album:1"
+        ]
+      }
+    },
+    "pushOnlineDistinctProvider": {
+      "kind": "push",
+      "snapshot": {
+        "origin": "home",
+        "stack": [
+          "online:netease:playlist:7",
+          "online:qq:playlist:7"
+        ]
+      }
+    }
+  },
+  "popTo": {
+    "zero": null,
+    "middle": {
+      "origin": "home",
+      "stack": [
+        "local:album:1",
+        "local:artist:2"
+      ]
+    },
+    "equalDepth": {
+      "undefined": true
+    },
+    "negative": {
+      "undefined": true
+    },
+    "noSnapshot": {
+      "undefined": true
+    },
+    "fractional": {
+      "undefined": true
+    }
+  },
+  "trail": {
+    "empty": [],
+    "full": [
+      {
+        "key": "local:album:1",
+        "name": "Album One",
+        "type": "album"
+      },
+      {
+        "key": "local:artist:2",
+        "name": "Artist Two",
+        "type": "artist"
+      },
+      {
+        "key": "local:album:1",
+        "name": "Album One",
+        "type": "album"
+      }
+    ]
+  },
+  "samePath": {
+    "bothEmpty": true,
+    "same": true,
+    "diffOrigin": false,
+    "diffDepth": false,
+    "oneEmpty": false,
+    "emptyStackBoth": true
+  },
+  "sameVisit": {
+    "rootDeeper": true,
+    "diffOrigin": false,
+    "diffRoot": false,
+    "empty": false
+  },
+  "popDetect": {
+    "popOne": true,
+    "popAll": true,
+    "notForward": false,
+    "notFromNull": false,
+    "diffOrigin": false,
+    "diffLayer": false
+  }
+}

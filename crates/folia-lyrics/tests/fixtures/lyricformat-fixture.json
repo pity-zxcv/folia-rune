@@ -1,0 +1,167 @@
+{
+  "formats": [
+    {
+      "timed": "lrc",
+      "nonTtml": "lrc"
+    },
+    {
+      "input": "",
+      "timed": "lrc",
+      "nonTtml": "lrc"
+    },
+    {
+      "input": "plain text",
+      "timed": "lrc",
+      "nonTtml": "lrc"
+    },
+    {
+      "input": "[00:01.00]hello",
+      "timed": "lrc",
+      "nonTtml": "lrc"
+    },
+    {
+      "input": "[00:01.00]<00:01.50>hello",
+      "timed": "enhanced-lrc",
+      "nonTtml": "enhanced-lrc"
+    },
+    {
+      "input": "[00:01.00]hello[00:02.00]next",
+      "timed": "enhanced-lrc",
+      "nonTtml": "enhanced-lrc"
+    },
+    {
+      "input": "WEBVTT\n\n00:01.000 --> 00:02.000\nhello",
+      "timed": "vtt",
+      "nonTtml": "vtt"
+    },
+    {
+      "input": "x\n00:01.000 --> 00:02.000\nhello",
+      "timed": "vtt",
+      "nonTtml": "vtt"
+    },
+    {
+      "input": "go --> there",
+      "timed": "lrc",
+      "nonTtml": "lrc"
+    },
+    {
+      "input": "<tt xmlns=\"http://www.w3.org/ns/ttml\"><body/></tt>",
+      "timed": "ttml",
+      "nonTtml": "lrc"
+    },
+    {
+      "input": "<tt itunes:timing=\"word\"></tt>",
+      "timed": "ttml",
+      "nonTtml": "lrc"
+    },
+    {
+      "input": "﻿  WEBVTT\n00:01.000 --> 00:02.000",
+      "timed": "vtt",
+      "nonTtml": "vtt"
+    }
+  ],
+  "files": [
+    {
+      "out": null
+    },
+    {
+      "input": "x.lrc",
+      "out": null
+    },
+    {
+      "input": "x.vtt",
+      "out": "vtt"
+    },
+    {
+      "input": "x.ttml",
+      "out": "ttml"
+    },
+    {
+      "input": "x.qrc",
+      "out": "qrc"
+    },
+    {
+      "input": "x.yrc",
+      "out": "yrc"
+    },
+    {
+      "input": "x.krc",
+      "out": "krc"
+    },
+    {
+      "input": "X.QRC",
+      "out": "qrc"
+    },
+    {
+      "input": "x",
+      "out": null
+    }
+  ],
+  "nowPlaying": [
+    {
+      "input": {
+        "source": "netease",
+        "hasKaraokeLyric": true,
+        "karaokeLyric": " kara ",
+        "translatedLyric": " trans ",
+        "hasLyric": true,
+        "lrc": " lrc "
+      },
+      "out": {
+        "type": "local",
+        "lrcContent": "kara",
+        "tLrcContent": "trans",
+        "formatHint": "yrc"
+      }
+    },
+    {
+      "input": {
+        "source": "qq",
+        "hasKaraokeLyric": true,
+        "karaokeLyric": "kara",
+        "translatedLyric": "trans",
+        "hasLyric": true,
+        "lrc": "lrc"
+      },
+      "out": {
+        "type": "qrc",
+        "qrcContent": "kara",
+        "translationContent": "trans"
+      }
+    },
+    {
+      "input": {
+        "source": "qq",
+        "hasKaraokeLyric": false,
+        "karaokeLyric": "kara",
+        "translatedLyric": "trans",
+        "hasLyric": true,
+        "lrc": "[00:01.00]<00:01.50>x"
+      },
+      "out": {
+        "type": "local",
+        "lrcContent": "[00:01.00]<00:01.50>x",
+        "tLrcContent": "trans",
+        "formatHint": "enhanced-lrc"
+      }
+    },
+    {
+      "input": {
+        "source": "qq",
+        "hasKaraokeLyric": false,
+        "hasLyric": false,
+        "lrc": "lrc"
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "source": "qq",
+        "hasKaraokeLyric": false,
+        "hasLyric": true,
+        "lrc": "   "
+      },
+      "out": null
+    }
+  ]
+}

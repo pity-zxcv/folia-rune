@@ -1,0 +1,6299 @@
+{
+ "frames": [
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 640,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": null,
+    "anchorY": 640,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "y",
+     "x": 640,
+     "y": 1266.4,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 0,
+     "pivotY": 0
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -378.16,
+     "y": 780
+    },
+    "right": {
+     "x": 138.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 510.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 524.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -392.16,
+     "y": 780
+    },
+    "right": {
+     "x": 152.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 538.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 538.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -378.16,
+     "y": 780
+    },
+    "right": {
+     "x": 138.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 510.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 524.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -392.16,
+     "y": 780
+    },
+    "right": {
+     "x": 152.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 538.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 538.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -378.16,
+     "y": 780
+    },
+    "right": {
+     "x": 138.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 510.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 524.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -392.16,
+     "y": 780
+    },
+    "right": {
+     "x": 152.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 538.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 538.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -155.04,
+     "y": 780
+    },
+    "right": {
+     "x": -84.96000000000001,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 64,
+     "visible": true
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 301.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -273.03999999999996,
+     "y": 780
+    },
+    "right": {
+     "x": 33.03999999999999,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 300,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 419.12,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -378.16,
+     "y": 780
+    },
+    "right": {
+     "x": 138.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 510.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 524.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -392.16,
+     "y": 780
+    },
+    "right": {
+     "x": 152.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 538.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": 538.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -378.16,
+     "y": 780
+    },
+    "right": {
+     "x": 138.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 510.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 524.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -392.16,
+     "y": 780
+    },
+    "right": {
+     "x": 152.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 538.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 538.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -378.16,
+     "y": 780
+    },
+    "right": {
+     "x": 138.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 510.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 524.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -392.16,
+     "y": 780
+    },
+    "right": {
+     "x": 152.16000000000003,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 538.24,
+     "visible": true
+    },
+    "contentOpacity": 1,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": 538.24,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": false,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 64,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 300,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": 0,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": 0,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -4,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": false
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": -2048,
+    "anchorY": null,
+    "openWidth": 600,
+    "tiltDeg": -10,
+    "poster": true
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 780
+    },
+    "right": {
+     "x": -120,
+     "y": 780
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": -1676.48,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -10,
+     "pivotX": -1676.48,
+     "pivotY": 400
+    }
+   }
+  },
+  {
+   "input": {
+    "anchorX": 512,
+    "anchorY": null,
+    "openWidth": 0,
+    "tiltDeg": -4,
+    "poster": false,
+    "hidden": true,
+    "liftY": 25
+   },
+   "frame": {
+    "left": {
+     "x": -120,
+     "y": 805
+    },
+    "right": {
+     "x": -120,
+     "y": 805
+    },
+    "scale": 0.76,
+    "seam": {
+     "axis": "x",
+     "x": 269.12,
+     "y": 400,
+     "width": 0,
+     "visible": false
+    },
+    "contentOpacity": 0,
+    "tab": {
+     "visible": true,
+     "side": "left"
+    },
+    "tilt": {
+     "deg": -4,
+     "pivotX": 269.12,
+     "pivotY": 400
+    }
+   }
+  }
+ ],
+ "hintSpans": [
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  },
+  {
+   "x": {
+    "left": 0,
+    "width": 1280
+   },
+   "y": {
+    "top": 0,
+    "height": 800
+   }
+  }
+ ],
+ "posterSafeArea": [
+  {
+   "width": 520,
+   "height": 800,
+   "deg": 0,
+   "result": {
+    "scale": 1,
+    "offsetY": 0
+   }
+  },
+  {
+   "width": 680,
+   "height": 800,
+   "deg": 0,
+   "result": {
+    "scale": 1,
+    "offsetY": 0
+   }
+  },
+  {
+   "width": 520,
+   "height": 800,
+   "deg": -4,
+   "result": {
+    "scale": 0.92360919713974,
+    "offsetY": 14.470990695943073
+   }
+  },
+  {
+   "width": 680,
+   "height": 800,
+   "deg": -4,
+   "result": {
+    "scale": 0.9130846858024597,
+    "offsetY": 13.05743526079128
+   }
+  },
+  {
+   "width": 520,
+   "height": 800,
+   "deg": -10,
+   "result": {
+    "scale": 0.8607399165630341,
+    "offsetY": 24.441470192806023
+   }
+  },
+  {
+   "width": 680,
+   "height": 800,
+   "deg": -10,
+   "result": {
+    "scale": 0.8521658182144165,
+    "offsetY": 8.045336080043862
+   }
+  },
+  {
+   "width": 520,
+   "height": 800,
+   "deg": 7,
+   "result": {
+    "scale": 0.8905605375766754,
+    "offsetY": 67.96169134606404
+   }
+  },
+  {
+   "width": 680,
+   "height": 800,
+   "deg": 7,
+   "result": {
+    "scale": 0.8803659379482269,
+    "offsetY": 84.60604205778034
+   }
+  },
+  {
+   "width": 520,
+   "height": 800,
+   "deg": -30,
+   "result": {
+    "scale": 0.7285335063934326,
+    "offsetY": 44.16571436409162
+   }
+  },
+  {
+   "width": 680,
+   "height": 800,
+   "deg": -30,
+   "result": {
+    "scale": 0.7474678456783295,
+    "offsetY": -45.714386829094174
+   }
+  }
+ ],
+ "rotateAround": [
+  {
+   "x": 100,
+   "y": 200,
+   "px": 50,
+   "py": 50,
+   "deg": 90,
+   "result": {
+    "x": -100,
+    "y": 100.00000000000001
+   }
+  },
+  {
+   "x": 100,
+   "y": 200,
+   "px": 50,
+   "py": 50,
+   "deg": -4,
+   "result": {
+    "x": 110.34167357461,
+    "y": 196.14678385176737
+   }
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "px": 300,
+   "py": 400,
+   "deg": -10,
+   "result": {
+    "x": -64.90159697043451,
+    "y": 58.171352095195914
+   }
+  },
+  {
+   "x": 640,
+   "y": 400,
+   "px": 640,
+   "py": 400,
+   "deg": 45,
+   "result": {
+    "x": 640,
+    "y": 400
+   }
+  }
+ ],
+ "reanchorLift": [
+  {
+   "tiltDeg": 0,
+   "next": 1024,
+   "result": 0,
+   "toNull": 0
+  },
+  {
+   "tiltDeg": -4,
+   "next": 1024,
+   "result": -27.143639063314037,
+   "toNull": 0
+  },
+  {
+   "tiltDeg": -10,
+   "next": 1024,
+   "result": -67.56997889375593,
+   "toNull": 0
+  }
+ ],
+ "tiltEdgeRoom": [
+  {
+   "deg": 0,
+   "result": 0
+  },
+  {
+   "deg": -4,
+   "result": 27.90258949765012
+  },
+  {
+   "deg": -10,
+   "result": 69.45927106677213
+  },
+  {
+   "deg": 15,
+   "result": 103.5276180410083
+  }
+ ],
+ "seamPlanEdge": [
+  {
+   "tiltDeg": 0,
+   "openWidth": 300,
+   "result": 14
+  },
+  {
+   "tiltDeg": 0,
+   "openWidth": 1000,
+   "result": 14
+  },
+  {
+   "tiltDeg": -4,
+   "openWidth": 300,
+   "result": 41.90258949765012
+  },
+  {
+   "tiltDeg": -4,
+   "openWidth": 1000,
+   "result": 41.90258949765012
+  },
+  {
+   "tiltDeg": -10,
+   "openWidth": 300,
+   "result": 83.45927106677213
+  },
+  {
+   "tiltDeg": -10,
+   "openWidth": 1000,
+   "result": 83.45927106677213
+  }
+ ],
+ "seamTiltInsets": [
+  {
+   "width": 300,
+   "deg": 0,
+   "result": {
+    "top": 0,
+    "bottom": 0
+   }
+  },
+  {
+   "width": 64,
+   "deg": 0,
+   "result": {
+    "top": 0,
+    "bottom": 0
+   }
+  },
+  {
+   "width": 300,
+   "deg": -4,
+   "result": {
+    "top": 0,
+    "bottom": 20.001284350584285
+   }
+  },
+  {
+   "width": 64,
+   "deg": -4,
+   "result": {
+    "top": 0,
+    "bottom": 3.498556731915812
+   }
+  },
+  {
+   "width": 300,
+   "deg": -10,
+   "result": {
+    "top": 0,
+    "bottom": 46.727449458241495
+   }
+  },
+  {
+   "width": 64,
+   "deg": -10,
+   "result": {
+    "top": 0,
+    "bottom": 5.114282011043713
+   }
+  },
+  {
+   "width": 300,
+   "deg": 8,
+   "result": {
+    "top": 38.23122140327024,
+    "bottom": 0
+   }
+  },
+  {
+   "width": 64,
+   "deg": 8,
+   "result": {
+    "top": 5.0635844135058505,
+    "bottom": 0
+   }
+  }
+ ],
+ "tiltReach": [
+  {
+   "deg": 0,
+   "result": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   }
+  },
+  {
+   "deg": -4,
+   "result": {
+    "left": 26.343581663937634,
+    "right": 26.343581663937584,
+    "top": 43.66976330016985,
+    "bottom": 43.66976330016985
+   }
+  },
+  {
+   "deg": -10,
+   "result": {
+    "left": 59.73623299458522,
+    "right": 59.73623299458518,
+    "top": 105.05793491171863,
+    "bottom": 105.05793491171858
+   }
+  }
+ ],
+ "posterOpening": [
+  {
+   "width": 520,
+   "result": {
+    "anchorX": -4,
+    "center": {
+     "x": 496,
+     "y": -500
+    }
+   }
+  },
+  {
+   "width": 680,
+   "preferX": 4096,
+   "result": {
+    "anchorX": 4096,
+    "center": {
+     "x": 4490.736842105263,
+     "y": -500
+    }
+   }
+  }
+ ],
+ "seamTransitions": [
+  {
+   "state": {
+    "level": "full",
+    "restoreLevel": "full"
+   },
+   "next": "full",
+   "applied": {
+    "level": "full",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "full",
+    "restoreLevel": "full"
+   },
+   "next": "spine",
+   "applied": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "full",
+    "restoreLevel": "full"
+   },
+   "next": "hidden",
+   "applied": {
+    "level": "hidden",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "full",
+    "restoreLevel": "spine"
+   },
+   "next": "full",
+   "applied": {
+    "level": "full",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "state": {
+    "level": "full",
+    "restoreLevel": "spine"
+   },
+   "next": "spine",
+   "applied": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "state": {
+    "level": "full",
+    "restoreLevel": "spine"
+   },
+   "next": "hidden",
+   "applied": {
+    "level": "hidden",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "state": {
+    "level": "spine",
+    "restoreLevel": "full"
+   },
+   "next": "full",
+   "applied": {
+    "level": "full",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "spine",
+    "restoreLevel": "full"
+   },
+   "next": "spine",
+   "applied": {
+    "level": "spine",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "spine",
+    "restoreLevel": "full"
+   },
+   "next": "hidden",
+   "applied": {
+    "level": "hidden",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   },
+   "next": "full",
+   "applied": {
+    "level": "full",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "state": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   },
+   "next": "spine",
+   "applied": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "state": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   },
+   "next": "hidden",
+   "applied": {
+    "level": "hidden",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "state": {
+    "level": "hidden",
+    "restoreLevel": "full"
+   },
+   "next": "full",
+   "applied": {
+    "level": "full",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "hidden",
+    "restoreLevel": "full"
+   },
+   "next": "spine",
+   "applied": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "hidden",
+    "restoreLevel": "full"
+   },
+   "next": "hidden",
+   "applied": {
+    "level": "hidden",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "full",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "state": {
+    "level": "hidden",
+    "restoreLevel": "spine"
+   },
+   "next": "full",
+   "applied": {
+    "level": "full",
+    "restoreLevel": "full"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "state": {
+    "level": "hidden",
+    "restoreLevel": "spine"
+   },
+   "next": "spine",
+   "applied": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "state": {
+    "level": "hidden",
+    "restoreLevel": "spine"
+   },
+   "next": "hidden",
+   "applied": {
+    "level": "hidden",
+    "restoreLevel": "spine"
+   },
+   "restored": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   }
+  }
+ ],
+ "seamResize": [
+  {
+   "level": "full",
+   "restoreLevel": "full",
+   "prev": 1280,
+   "next": 800,
+   "result": {
+    "level": "spine",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "level": "spine",
+   "restoreLevel": "spine",
+   "prev": 800,
+   "next": 1280,
+   "result": {
+    "level": "full",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "level": "hidden",
+   "restoreLevel": "full",
+   "prev": 1280,
+   "next": 800,
+   "result": {
+    "level": "hidden",
+    "restoreLevel": "spine"
+   }
+  },
+  {
+   "level": "hidden",
+   "restoreLevel": "spine",
+   "prev": 800,
+   "next": 1280,
+   "result": {
+    "level": "hidden",
+    "restoreLevel": "full"
+   }
+  },
+  {
+   "level": "full",
+   "restoreLevel": "full",
+   "prev": 1280,
+   "next": 1100,
+   "result": {
+    "level": "full",
+    "restoreLevel": "full"
+   }
+  }
+ ],
+ "defaultLevel": [
+  {
+   "w": 500,
+   "result": "spine"
+  },
+  {
+   "w": 899,
+   "result": "spine"
+  },
+  {
+   "w": 900,
+   "result": "full"
+  },
+  {
+   "w": 1280,
+   "result": "full"
+  }
+ ],
+ "seamWidths": [
+  {
+   "surface": "home",
+   "level": "full",
+   "axis": "x",
+   "width": 120,
+   "variant": "home"
+  },
+  {
+   "surface": "home",
+   "level": "full",
+   "axis": "y",
+   "width": 72,
+   "variant": "home"
+  },
+  {
+   "surface": "home",
+   "level": "spine",
+   "axis": "x",
+   "width": 64,
+   "variant": "home-spine"
+  },
+  {
+   "surface": "home",
+   "level": "spine",
+   "axis": "y",
+   "width": 52,
+   "variant": "home-spine"
+  },
+  {
+   "surface": "home",
+   "level": "hidden",
+   "axis": "x",
+   "width": 0,
+   "variant": "none"
+  },
+  {
+   "surface": "home",
+   "level": "hidden",
+   "axis": "y",
+   "width": 0,
+   "variant": "none"
+  },
+  {
+   "surface": "collection",
+   "level": "full",
+   "axis": "x",
+   "width": 300,
+   "variant": "full"
+  },
+  {
+   "surface": "collection",
+   "level": "full",
+   "axis": "y",
+   "width": 212,
+   "variant": "full"
+  },
+  {
+   "surface": "collection",
+   "level": "spine",
+   "axis": "x",
+   "width": 64,
+   "variant": "spine"
+  },
+  {
+   "surface": "collection",
+   "level": "spine",
+   "axis": "y",
+   "width": 52,
+   "variant": "spine"
+  },
+  {
+   "surface": "collection",
+   "level": "hidden",
+   "axis": "x",
+   "width": 0,
+   "variant": "none"
+  },
+  {
+   "surface": "collection",
+   "level": "hidden",
+   "axis": "y",
+   "width": 0,
+   "variant": "none"
+  }
+ ],
+ "variantWidths": [
+  {
+   "variant": "home",
+   "axis": "x",
+   "width": 120
+  },
+  {
+   "variant": "home",
+   "axis": "y",
+   "width": 72
+  },
+  {
+   "variant": "home-spine",
+   "axis": "x",
+   "width": 64
+  },
+  {
+   "variant": "home-spine",
+   "axis": "y",
+   "width": 52
+  },
+  {
+   "variant": "full",
+   "axis": "x",
+   "width": 300
+  },
+  {
+   "variant": "full",
+   "axis": "y",
+   "width": 212
+  },
+  {
+   "variant": "spine",
+   "axis": "x",
+   "width": 64
+  },
+  {
+   "variant": "spine",
+   "axis": "y",
+   "width": 52
+  },
+  {
+   "variant": "none",
+   "axis": "x",
+   "width": 0
+  },
+  {
+   "variant": "none",
+   "axis": "y",
+   "width": 0
+  }
+ ]
+}

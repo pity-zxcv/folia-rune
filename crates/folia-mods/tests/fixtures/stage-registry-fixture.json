@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "id": "mod:stage",
+    "modId": "mod",
+    "name": "stage"
+  },
+  "firstOnChangeType": "function",
+  "layoutBefore": null,
+  "afterSubscribeEvents": [
+    "mount",
+    "base-subscribe"
+  ],
+  "afterNotifyEvents": [
+    "mount",
+    "base-subscribe",
+    "a",
+    "b"
+  ],
+  "afterUnsubEvents": [
+    "mount",
+    "base-subscribe",
+    "a",
+    "b",
+    "base-unsubscribe"
+  ],
+  "afterUnregister": {
+    "layout": null,
+    "events": [
+      "mount",
+      "base-subscribe",
+      "a",
+      "b",
+      "base-unsubscribe",
+      "base-subscribe",
+      "base-unsubscribe"
+    ],
+    "get": null
+  },
+  "finalEvents": [
+    "mount",
+    "base-subscribe",
+    "a",
+    "b",
+    "base-unsubscribe",
+    "base-subscribe",
+    "base-unsubscribe",
+    "inner-dispose"
+  ]
+}

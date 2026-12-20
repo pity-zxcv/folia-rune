@@ -1,0 +1,141 @@
+{
+  "matchingAllowed": {
+    "value": {
+      "ok": true,
+      "states": {
+        "sw": "matching"
+      },
+      "sourcesOnboarding": false
+    },
+    "error": null,
+    "states": {
+      "sw": "matching"
+    },
+    "stops": [
+      [
+        "sw"
+      ]
+    ],
+    "calls": [
+      [
+        "sw",
+        "matching"
+      ]
+    ]
+  },
+  "matchingRejected": {
+    "value": {
+      "ok": false,
+      "error": "source-cannot-match-only"
+    },
+    "error": null,
+    "states": {
+      "sw": "matching"
+    },
+    "stops": [],
+    "calls": []
+  },
+  "disabledBeforeAnswer": {
+    "states": {
+      "sw": "disabled"
+    },
+    "stops": [
+      [
+        "sw"
+      ]
+    ],
+    "calls": [
+      [
+        "sw",
+        "disabled"
+      ]
+    ]
+  },
+  "disabledSuccess": {
+    "value": {
+      "ok": true,
+      "states": {
+        "sw": "disabled"
+      },
+      "sourcesOnboarding": false
+    },
+    "error": null,
+    "states": {
+      "sw": "disabled"
+    },
+    "stops": [
+      [
+        "sw"
+      ]
+    ],
+    "calls": [
+      [
+        "sw",
+        "disabled"
+      ]
+    ]
+  },
+  "disabledRefused": {
+    "value": {
+      "ok": false,
+      "error": "no"
+    },
+    "error": null,
+    "states": {
+      "other": "matching",
+      "sw": "enabled"
+    },
+    "stops": [
+      [
+        "sw"
+      ]
+    ],
+    "calls": [
+      [
+        "sw",
+        "disabled"
+      ]
+    ]
+  },
+  "disabledThrow": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "ipc bad"
+    },
+    "states": {
+      "sw": "enabled"
+    },
+    "stops": [
+      [
+        "sw"
+      ]
+    ],
+    "calls": [
+      [
+        "sw",
+        "disabled"
+      ]
+    ]
+  },
+  "enabled": {
+    "value": {
+      "ok": true,
+      "states": {
+        "sw": "enabled"
+      },
+      "sourcesOnboarding": false
+    },
+    "error": null,
+    "states": {
+      "sw": "enabled"
+    },
+    "stops": [],
+    "calls": [
+      [
+        "sw",
+        "enabled"
+      ]
+    ]
+  }
+}

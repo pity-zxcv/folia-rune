@@ -1,0 +1,358 @@
+{
+  "parse": [
+    {
+      "input": "",
+      "result": null
+    },
+    {
+      "input": " ",
+      "result": null
+    },
+    {
+      "input": "#",
+      "result": null
+    },
+    {
+      "input": "#f",
+      "result": null
+    },
+    {
+      "input": "#12",
+      "result": null
+    },
+    {
+      "input": "#abc",
+      "result": "#aabbcc"
+    },
+    {
+      "input": "ABC",
+      "result": "#aabbcc"
+    },
+    {
+      "input": " #F0a ",
+      "result": "#ff00aa"
+    },
+    {
+      "input": "#1234",
+      "result": null
+    },
+    {
+      "input": "#12345",
+      "result": null
+    },
+    {
+      "input": "#123456",
+      "result": "#123456"
+    },
+    {
+      "input": "deadbe",
+      "result": "#deadbe"
+    },
+    {
+      "input": "#DEADBE",
+      "result": "#deadbe"
+    },
+    {
+      "input": "#1234567",
+      "result": null
+    },
+    {
+      "input": "#ggg",
+      "result": null
+    },
+    {
+      "input": "xyz",
+      "result": null
+    },
+    {
+      "input": "  #000  ",
+      "result": "#000000"
+    },
+    {
+      "input": "#fff",
+      "result": "#ffffff"
+    }
+  ],
+  "start": [
+    {
+      "input": "",
+      "result": true
+    },
+    {
+      "input": " ",
+      "result": true
+    },
+    {
+      "input": "#",
+      "result": true
+    },
+    {
+      "input": "#a",
+      "result": true
+    },
+    {
+      "input": "#abc",
+      "result": true
+    },
+    {
+      "input": "#123456",
+      "result": true
+    },
+    {
+      "input": "#1234567",
+      "result": false
+    },
+    {
+      "input": "deadbe",
+      "result": true
+    },
+    {
+      "input": "  #0F9  ",
+      "result": true
+    },
+    {
+      "input": "##123",
+      "result": false
+    },
+    {
+      "input": "#12g",
+      "result": false
+    },
+    {
+      "input": "xyz",
+      "result": false
+    }
+  ],
+  "hexToHsv": [
+    {
+      "input": "#000000",
+      "result": {
+        "h": 0,
+        "s": 0,
+        "v": 0
+      }
+    },
+    {
+      "input": "#ffffff",
+      "result": {
+        "h": 0,
+        "s": 0,
+        "v": 1
+      }
+    },
+    {
+      "input": "#ff0000",
+      "result": {
+        "h": 0,
+        "s": 1,
+        "v": 1
+      }
+    },
+    {
+      "input": "#00ff00",
+      "result": {
+        "h": 120,
+        "s": 1,
+        "v": 1
+      }
+    },
+    {
+      "input": "#0000ff",
+      "result": {
+        "h": 240,
+        "s": 1,
+        "v": 1
+      }
+    },
+    {
+      "input": "#ffff00",
+      "result": {
+        "h": 60,
+        "s": 1,
+        "v": 1
+      }
+    },
+    {
+      "input": "#00ffff",
+      "result": {
+        "h": 180,
+        "s": 1,
+        "v": 1
+      }
+    },
+    {
+      "input": "#ff00ff",
+      "result": {
+        "h": 300,
+        "s": 1,
+        "v": 1
+      }
+    },
+    {
+      "input": "#808080",
+      "result": {
+        "h": 0,
+        "s": 0,
+        "v": 0.5019607843137255
+      }
+    },
+    {
+      "input": "#f0781e",
+      "result": {
+        "h": 25.714285714285722,
+        "s": 0.875,
+        "v": 0.9411764705882353
+      }
+    },
+    {
+      "input": "#0e1524",
+      "result": {
+        "h": 220.90909090909088,
+        "s": 0.6111111111111112,
+        "v": 0.1411764705882353
+      }
+    },
+    {
+      "input": "#f4f1ea",
+      "result": {
+        "h": 41.99999999999994,
+        "s": 0.040983606557377136,
+        "v": 0.9568627450980393
+      }
+    },
+    {
+      "input": "#123456",
+      "result": {
+        "h": 210,
+        "s": 0.7906976744186047,
+        "v": 0.33725490196078434
+      }
+    },
+    {
+      "input": "#abcdef",
+      "result": {
+        "h": 210,
+        "s": 0.2845188284518829,
+        "v": 0.9372549019607843
+      }
+    },
+    {
+      "input": "#abc",
+      "result": {
+        "h": 210,
+        "s": 0.16666666666666677,
+        "v": 0.8
+      }
+    },
+    {
+      "input": "invalid",
+      "result": null
+    }
+  ],
+  "hsvToHex": [
+    {
+      "input": {
+        "h": 0,
+        "s": 0,
+        "v": 0
+      },
+      "result": "#000000"
+    },
+    {
+      "input": {
+        "h": 0,
+        "s": 0,
+        "v": 1
+      },
+      "result": "#ffffff"
+    },
+    {
+      "input": {
+        "h": 0,
+        "s": 1,
+        "v": 1
+      },
+      "result": "#ff0000"
+    },
+    {
+      "input": {
+        "h": 60,
+        "s": 1,
+        "v": 1
+      },
+      "result": "#ffff00"
+    },
+    {
+      "input": {
+        "h": 120,
+        "s": 1,
+        "v": 1
+      },
+      "result": "#00ff00"
+    },
+    {
+      "input": {
+        "h": 180,
+        "s": 1,
+        "v": 1
+      },
+      "result": "#00ffff"
+    },
+    {
+      "input": {
+        "h": 240,
+        "s": 1,
+        "v": 1
+      },
+      "result": "#0000ff"
+    },
+    {
+      "input": {
+        "h": 300,
+        "s": 1,
+        "v": 1
+      },
+      "result": "#ff00ff"
+    },
+    {
+      "input": {
+        "h": 360,
+        "s": 1,
+        "v": 1
+      },
+      "result": "#ff0000"
+    },
+    {
+      "input": {
+        "h": -30,
+        "s": 0.75,
+        "v": 0.8
+      },
+      "result": "#cc3380"
+    },
+    {
+      "input": {
+        "h": 750,
+        "s": 1.5,
+        "v": -0.2
+      },
+      "result": "#000000"
+    },
+    {
+      "input": {
+        "h": 25.7,
+        "s": 0.875,
+        "v": 0.9411764705882353
+      },
+      "result": "#f0781e"
+    },
+    {
+      "input": {
+        "h": 220.9,
+        "s": 0.611,
+        "v": 0.141
+      },
+      "result": "#0e1524"
+    }
+  ]
+}

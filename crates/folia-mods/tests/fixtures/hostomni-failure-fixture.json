@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "label": "authAnonymous",
+      "out": "not-signed-in"
+    },
+    {
+      "label": "vip",
+      "out": "vip-required"
+    },
+    {
+      "label": "unsupported",
+      "out": "unsupported"
+    },
+    {
+      "label": "unavailable",
+      "out": "unavailable"
+    },
+    {
+      "label": "region",
+      "out": "region-restricted"
+    },
+    {
+      "label": "http429",
+      "out": "rate-limited"
+    },
+    {
+      "label": "retryAfter",
+      "out": "rate-limited"
+    },
+    {
+      "label": "ordinary:network",
+      "out": "network"
+    },
+    {
+      "label": "ordinary:invalid-response",
+      "out": "network"
+    },
+    {
+      "label": "ordinary:not-public",
+      "out": "network"
+    },
+    {
+      "label": "ordinary:not-playable",
+      "out": "network"
+    },
+    {
+      "label": "ordinary:preview-only",
+      "out": "network"
+    },
+    {
+      "label": "ordinaryError",
+      "out": "network"
+    },
+    {
+      "label": "abortNamed",
+      "out": "network"
+    },
+    {
+      "label": "authSignedIn",
+      "out": "session-expired"
+    }
+  ]
+}

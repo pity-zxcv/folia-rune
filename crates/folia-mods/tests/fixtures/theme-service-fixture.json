@@ -1,0 +1,490 @@
+{
+  "valid": {
+    "value": {
+      "light": {
+        "backgroundColor": "#fff",
+        "primaryColor": "#112233",
+        "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "wordColors": [
+          {
+            "word": "w0",
+            "color": "#abc"
+          },
+          {
+            "word": "w1",
+            "color": "#abc"
+          },
+          {
+            "word": "w2",
+            "color": "#abc"
+          },
+          {
+            "word": "w3",
+            "color": "#abc"
+          },
+          {
+            "word": "w4",
+            "color": "#abc"
+          },
+          {
+            "word": "w5",
+            "color": "#abc"
+          },
+          {
+            "word": "w6",
+            "color": "#abc"
+          },
+          {
+            "word": "w7",
+            "color": "#abc"
+          },
+          {
+            "word": "w8",
+            "color": "#abc"
+          },
+          {
+            "word": "w9",
+            "color": "#abc"
+          },
+          {
+            "word": "w10",
+            "color": "#abc"
+          },
+          {
+            "word": "w11",
+            "color": "#abc"
+          },
+          {
+            "word": "w12",
+            "color": "#abc"
+          },
+          {
+            "word": "w13",
+            "color": "#abc"
+          },
+          {
+            "word": "w14",
+            "color": "#abc"
+          },
+          {
+            "word": "w15",
+            "color": "#abc"
+          },
+          {
+            "word": "w16",
+            "color": "#abc"
+          },
+          {
+            "word": "w17",
+            "color": "#abc"
+          },
+          {
+            "word": "w18",
+            "color": "#abc"
+          },
+          {
+            "word": "w19",
+            "color": "#abc"
+          },
+          {
+            "word": "w20",
+            "color": "#abc"
+          },
+          {
+            "word": "w21",
+            "color": "#abc"
+          },
+          {
+            "word": "w22",
+            "color": "#abc"
+          },
+          {
+            "word": "w23",
+            "color": "#abc"
+          },
+          {
+            "word": "w24",
+            "color": "#abc"
+          },
+          {
+            "word": "w25",
+            "color": "#abc"
+          },
+          {
+            "word": "w26",
+            "color": "#abc"
+          },
+          {
+            "word": "w27",
+            "color": "#abc"
+          },
+          {
+            "word": "w28",
+            "color": "#abc"
+          },
+          {
+            "word": "w29",
+            "color": "#abc"
+          },
+          {
+            "word": "w30",
+            "color": "#abc"
+          },
+          {
+            "word": "w31",
+            "color": "#abc"
+          },
+          {
+            "word": "w32",
+            "color": "#abc"
+          },
+          {
+            "word": "w33",
+            "color": "#abc"
+          },
+          {
+            "word": "w34",
+            "color": "#abc"
+          },
+          {
+            "word": "w35",
+            "color": "#abc"
+          },
+          {
+            "word": "w36",
+            "color": "#abc"
+          },
+          {
+            "word": "w37",
+            "color": "#abc"
+          },
+          {
+            "word": "w38",
+            "color": "#abc"
+          },
+          {
+            "word": "w39",
+            "color": "#abc"
+          },
+          {
+            "word": "w40",
+            "color": "#abc"
+          },
+          {
+            "word": "w41",
+            "color": "#abc"
+          },
+          {
+            "word": "w42",
+            "color": "#abc"
+          },
+          {
+            "word": "w43",
+            "color": "#abc"
+          },
+          {
+            "word": "w44",
+            "color": "#abc"
+          },
+          {
+            "word": "w45",
+            "color": "#abc"
+          },
+          {
+            "word": "w46",
+            "color": "#abc"
+          },
+          {
+            "word": "w47",
+            "color": "#abc"
+          },
+          {
+            "word": "w48",
+            "color": "#abc"
+          },
+          {
+            "word": "w49",
+            "color": "#abc"
+          },
+          {
+            "word": "w50",
+            "color": "#abc"
+          },
+          {
+            "word": "w51",
+            "color": "#abc"
+          },
+          {
+            "word": "w52",
+            "color": "#abc"
+          },
+          {
+            "word": "w53",
+            "color": "#abc"
+          },
+          {
+            "word": "w54",
+            "color": "#abc"
+          },
+          {
+            "word": "w55",
+            "color": "#abc"
+          },
+          {
+            "word": "w56",
+            "color": "#abc"
+          },
+          {
+            "word": "w57",
+            "color": "#abc"
+          },
+          {
+            "word": "w58",
+            "color": "#abc"
+          },
+          {
+            "word": "w59",
+            "color": "#abc"
+          },
+          {
+            "word": "w60",
+            "color": "#abc"
+          },
+          {
+            "word": "w61",
+            "color": "#abc"
+          },
+          {
+            "word": "w62",
+            "color": "#abc"
+          },
+          {
+            "word": "w63",
+            "color": "#abc"
+          }
+        ],
+        "lyricsIcons": [
+          "i0",
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8",
+          "i9",
+          "i10",
+          "i11"
+        ]
+      },
+      "dark": {
+        "accentColor": "#ABCDEF",
+        "description": "d"
+      }
+    },
+    "error": null
+  },
+  "badRoot": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: theme must be { light, dark }"
+    }
+  },
+  "badColor": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: theme.light.backgroundColor must be a hex color (#rgb or #rrggbb)"
+    }
+  },
+  "badWord": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: theme.light.wordColors[0] must be { word: string, color: hex color }"
+    }
+  },
+  "badIcons": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: theme.light.lyricsIcons must be an array"
+    }
+  },
+  "first": {
+    "ok": true,
+    "override": {
+      "writable": true
+    }
+  },
+  "appliedAfterFirst": 1,
+  "secondImmediate": {
+    "ok": false,
+    "reason": "rate-limited"
+  },
+  "secondLater": {
+    "ok": true,
+    "override": {
+      "writable": true
+    }
+  },
+  "rateResults": [
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": true,
+      "override": {
+        "writable": true
+      }
+    },
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    {
+      "ok": false,
+      "reason": "rate-limited"
+    }
+  ],
+  "applied": 20,
+  "noChange": {
+    "ok": true,
+    "override": {
+      "writable": true
+    }
+  },
+  "customPreferred": {
+    "ok": false,
+    "reason": "custom-preferred"
+  },
+  "noPermission": {
+    "name": "Error",
+    "message": "permission-denied:theme.write"
+  },
+  "exportContext": {
+    "name": "Error",
+    "message": "theme-unavailable-in-export-context"
+  }
+}

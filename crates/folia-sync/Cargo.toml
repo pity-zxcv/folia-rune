@@ -1,0 +1,24 @@
+[package]
+name = "folia-sync"
+description = "User-hosted sync protocol client, schema and archive support"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+folia-appearance = { path = "../folia-appearance" }
+reqwest.workspace = true
+rustls.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+tokio.workspace = true
+zip = "=2.6.1"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt-multi-thread"] }
+
+[lints]
+workspace = true

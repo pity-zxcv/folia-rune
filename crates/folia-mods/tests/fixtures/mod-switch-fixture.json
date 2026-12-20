@@ -1,0 +1,80 @@
+{
+  "plain": {
+    "answer": {
+      "ok": true
+    },
+    "events": [
+      "toggle:m:true"
+    ],
+    "sourceCalls": []
+  },
+  "enableNeedsMod": {
+    "answer": {
+      "ok": true
+    },
+    "events": [
+      "toggle:m:true",
+      "source:s1:enabled",
+      "source:s2:enabled",
+      "refresh"
+    ],
+    "sourceCalls": [
+      {
+        "id": "s1",
+        "state": "enabled"
+      },
+      {
+        "id": "s2",
+        "state": "enabled"
+      }
+    ]
+  },
+  "enableAlreadyOn": {
+    "answer": {
+      "ok": true
+    },
+    "events": [],
+    "sourceCalls": []
+  },
+  "enableModFails": {
+    "answer": {
+      "ok": false,
+      "error": "no"
+    },
+    "events": [
+      "toggle:m:true"
+    ],
+    "sourceCalls": []
+  },
+  "disableMixed": {
+    "answer": {
+      "ok": true
+    },
+    "events": [
+      "source:s1:disabled",
+      "source:s3:disabled",
+      "refresh"
+    ],
+    "sourceCalls": [
+      {
+        "id": "s1",
+        "state": "disabled"
+      },
+      {
+        "id": "s3",
+        "state": "disabled"
+      }
+    ]
+  },
+  "disableFailure": {
+    "answer": {
+      "ok": false,
+      "error": "bad"
+    },
+    "events": [
+      "source:s1:disabled",
+      "source:s2:disabled",
+      "refresh"
+    ]
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "detected": [
+    {
+      "name": "no-repeat",
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "one"
+          },
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "two"
+          }
+        ]
+      },
+      "mainLrc": "[00:00.00]one\n[00:01.00]two",
+      "randoms": [
+        0.2
+      ],
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "one"
+          },
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "two"
+          }
+        ]
+      }
+    },
+    {
+      "name": "repeat",
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": " beta "
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "gamma"
+          },
+          {
+            "words": [],
+            "startTime": 4,
+            "endTime": 5,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 5,
+            "endTime": 6,
+            "fullText": "......"
+          }
+        ],
+        "title": "T"
+      },
+      "mainLrc": "[00:00.00]alpha\n[00:01.00]beta\n[00:02.00]alpha\n[00:03.00]beta\n[00:04.00]gamma",
+      "randoms": [
+        0.2,
+        0.7,
+        0.99,
+        1
+      ],
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "text"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": " beta ",
+            "isChorus": true,
+            "chorusEffect": "beams",
+            "chorusOrigin": "text"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "text"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "gamma"
+          },
+          {
+            "words": [],
+            "startTime": 4,
+            "endTime": 5,
+            "fullText": "beta",
+            "isChorus": true,
+            "chorusEffect": "beams",
+            "chorusOrigin": "text"
+          },
+          {
+            "words": [],
+            "startTime": 5,
+            "endTime": 6,
+            "fullText": "......"
+          }
+        ],
+        "title": "T"
+      }
+    },
+    {
+      "name": "no-chorus-in-lines",
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "zzz"
+          }
+        ]
+      },
+      "mainLrc": "[00:00.00]alpha\n[00:01.00]alpha",
+      "randoms": [
+        0.2
+      ],
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "zzz"
+          }
+        ]
+      }
+    }
+  ],
+  "ranges": [
+    {
+      "name": "empty",
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": " beta "
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "gamma"
+          },
+          {
+            "words": [],
+            "startTime": 4,
+            "endTime": 5,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 5,
+            "endTime": 6,
+            "fullText": "......"
+          }
+        ],
+        "title": "T"
+      },
+      "ranges": [],
+      "randoms": [
+        0.2
+      ],
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": " beta "
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "gamma"
+          },
+          {
+            "words": [],
+            "startTime": 4,
+            "endTime": 5,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 5,
+            "endTime": 6,
+            "fullText": "......"
+          }
+        ],
+        "title": "T"
+      }
+    },
+    {
+      "name": "overlap",
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "a"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "b"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "c"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "d"
+          },
+          {
+            "words": [],
+            "startTime": null,
+            "endTime": null,
+            "fullText": "e"
+          }
+        ]
+      },
+      "ranges": [
+        {
+          "startTime": 1,
+          "endTime": 3
+        },
+        {
+          "startTime": 3.5,
+          "endTime": 10
+        }
+      ],
+      "randoms": [
+        0.2,
+        0.7
+      ],
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "a"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "b",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "source"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "c",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "source"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "d",
+            "isChorus": true,
+            "chorusEffect": "beams",
+            "chorusOrigin": "source"
+          },
+          {
+            "words": [],
+            "startTime": null,
+            "endTime": null,
+            "fullText": "e"
+          }
+        ],
+        "sourceChorusRanges": [
+          {
+            "startTime": 1,
+            "endTime": 3
+          },
+          {
+            "startTime": 3.5,
+            "endTime": 10
+          }
+        ]
+      }
+    },
+    {
+      "name": "touching-not-overlap",
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "a"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "b"
+          }
+        ]
+      },
+      "ranges": [
+        {
+          "startTime": 1,
+          "endTime": 1
+        }
+      ],
+      "randoms": [
+        0.2
+      ],
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "a"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "b"
+          }
+        ]
+      }
+    },
+    {
+      "name": "origin-text",
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 2,
+            "fullText": "a"
+          }
+        ]
+      },
+      "ranges": [
+        {
+          "startTime": 0,
+          "endTime": 2
+        }
+      ],
+      "randoms": [
+        0.9
+      ],
+      "origin": "text",
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 2,
+            "fullText": "a",
+            "isChorus": true,
+            "chorusEffect": "beams",
+            "chorusOrigin": "text"
+          }
+        ]
+      }
+    }
+  ],
+  "lineText": [
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": " beta "
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "gamma"
+          },
+          {
+            "words": [],
+            "startTime": 4,
+            "endTime": 5,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 5,
+            "endTime": 6,
+            "fullText": "......"
+          }
+        ],
+        "title": "T"
+      },
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "text"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": " beta ",
+            "isChorus": true,
+            "chorusEffect": "beams",
+            "chorusOrigin": "text"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "text"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "gamma"
+          },
+          {
+            "words": [],
+            "startTime": 4,
+            "endTime": 5,
+            "fullText": "beta",
+            "isChorus": true,
+            "chorusEffect": "beams",
+            "chorusOrigin": "text"
+          },
+          {
+            "words": [],
+            "startTime": 5,
+            "endTime": 6,
+            "fullText": "......"
+          }
+        ],
+        "title": "T"
+      }
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "x"
+          },
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "y"
+          }
+        ]
+      },
+      "out": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "x"
+          },
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "y"
+          }
+        ]
+      }
+    }
+  ],
+  "sourceStart": [
+    {
+      "input": null,
+      "out": null
+    },
+    {
+      "input": {
+        "lines": []
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "a",
+            "isChorus": true,
+            "chorusOrigin": "text"
+          }
+        ]
+      },
+      "out": null
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "a",
+            "isChorus": true,
+            "chorusOrigin": "source"
+          }
+        ]
+      },
+      "out": 0
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "a",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "source"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "b",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "source"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 4,
+            "fullText": "c",
+            "isChorus": true,
+            "chorusEffect": "bars",
+            "chorusOrigin": "source"
+          }
+        ],
+        "sourceChorusRanges": [
+          {
+            "startTime": 0.5,
+            "endTime": 3
+          }
+        ]
+      },
+      "out": 0.5
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": null,
+            "endTime": null,
+            "fullText": "a",
+            "isChorus": true,
+            "chorusOrigin": "source"
+          }
+        ]
+      },
+      "out": null
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+[
+  [
+    "settle",
+    [
+      {
+        "ok": {
+          "status": 200,
+          "text": "ok"
+        }
+      },
+      {
+        "ok": {
+          "status": 204,
+          "text": ""
+        }
+      },
+      {
+        "error": {
+          "name": "LyricFallbackRequestError",
+          "kind": "rate-limited",
+          "message": "music.example.test: answered 429",
+          "httpStatus": 429
+        }
+      },
+      {
+        "error": {
+          "name": "LyricFallbackRequestError",
+          "kind": "rate-limited",
+          "message": "music.example.test: answered 403",
+          "httpStatus": 403
+        }
+      },
+      {
+        "error": {
+          "name": "LyricFallbackRequestError",
+          "kind": "network",
+          "message": "music.example.test: answered 500",
+          "httpStatus": 500
+        }
+      },
+      {
+        "error": {
+          "name": "LyricFallbackRequestError",
+          "kind": "network",
+          "message": "music.example.test: answered 302",
+          "httpStatus": 302
+        }
+      },
+      {
+        "error": {
+          "name": "LyricFallbackRequestError",
+          "kind": "http",
+          "message": "music.example.test: answered 404",
+          "httpStatus": 404
+        }
+      },
+      {
+        "error": {
+          "name": "LyricFallbackRequestError",
+          "kind": "http",
+          "message": "music.example.test: answered 199",
+          "httpStatus": 199
+        }
+      },
+      {
+        "error": {
+          "name": "LyricFallbackRequestError",
+          "kind": "refused",
+          "message": "music.example.test: the relay refused the request (reason line)",
+          "httpStatus": null
+        }
+      },
+      {
+        "error": {
+          "name": "LyricFallbackRequestError",
+          "kind": "network",
+          "message": "music.example.test: not reached (502, cannot reach)",
+          "httpStatus": null
+        }
+      }
+    ]
+  ],
+  [
+    "web",
+    {
+      "answer": {
+        "status": 200,
+        "text": "web answer"
+      },
+      "calls": [
+        {
+          "url": "/api/lyric-proxy?url=https%3A%2F%2Fmusic.example.test%2Fx&use=fallback",
+          "init": {
+            "method": "POST",
+            "headers": {
+              "h": "v"
+            },
+            "body": "body",
+            "credentials": "same-origin",
+            "signal": "object"
+          }
+        }
+      ]
+    }
+  ],
+  [
+    "fetch-failure",
+    {
+      "kind": "network",
+      "message": "an unreadable address: the relay was not reached"
+    }
+  ]
+]

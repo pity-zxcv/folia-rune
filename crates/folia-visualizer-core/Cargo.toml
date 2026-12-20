@@ -1,0 +1,25 @@
+[package]
+name = "folia-visualizer-core"
+description = "iced-free wgpu offscreen renderer for the Folia visualizer: canvas recording (lyon), the scene rasterizer, and style shader primitives"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+bytes.workspace = true
+bytemuck = { workspace = true, features = ["derive"] }
+cosmic-text.workspace = true
+folia-render-text = { path = "../folia-render-text" }
+glam.workspace = true
+half = "2.7"
+lyon.workspace = true
+lyon_path.workspace = true
+lyon_tessellation.workspace = true
+parking_lot.workspace = true
+rustc-hash = "1.1"
+tracing.workspace = true
+wgpu = "30.0.1"
+
+[features]
+dev = []

@@ -1,0 +1,71 @@
+{
+  "playlists": {
+    "items": [
+      {
+        "providerId": "host",
+        "id": "c",
+        "name": "Collection",
+        "type": "playlist"
+      }
+    ],
+    "total": 1,
+    "hasMore": false,
+    "nextOffset": 1
+  },
+  "likedIds": {
+    "ids": [
+      "a",
+      "2"
+    ],
+    "whole": true
+  },
+  "likedCount": 7,
+  "areLiked": {
+    "a": true,
+    "b": false
+  },
+  "albums": {
+    "items": [
+      {
+        "providerId": "host",
+        "id": "c",
+        "name": "Collection",
+        "type": "playlist"
+      }
+    ],
+    "total": 1,
+    "hasMore": false,
+    "nextOffset": 1
+  },
+  "cloud": {
+    "providerId": "host",
+    "id": "c",
+    "name": "Collection",
+    "type": "playlist"
+  },
+  "rankCollections": [
+    {
+      "providerId": "host",
+      "id": "c",
+      "name": "Collection",
+      "type": "playlist"
+    }
+  ],
+  "sparseLikedIds": {
+    "ids": [],
+    "whole": false
+  },
+  "sparseCount": null,
+  "sparseAreLiked": {},
+  "createInvalid": {
+    "code": "invalid-response",
+    "message": "createPlaylist answered no playlist",
+    "providerId": "host"
+  },
+  "createValid": {
+    "providerId": "host",
+    "id": "c",
+    "name": "Collection",
+    "type": "playlist"
+  }
+}

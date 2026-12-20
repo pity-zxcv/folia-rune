@@ -1,0 +1,31 @@
+# Native GPU music analysis and verified model execution.
+[package]
+name = "folia-analysis"
+description = "Native GPU music analysis for beat-driven visualizers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+folia-core.workspace = true
+# default-features off: only the GPU backend helpers are used here; developer
+# instrumentation stays out of the production shell's feature unification.
+folia-render = { workspace = true, default-features = false }
+folia-player.workspace = true
+bytemuck.workspace = true
+realfft.workspace = true
+ring.workspace = true
+rubato.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+# Pinned with the rest of the wgpu 30 GPU stack used by folia-visualizer-core::device.
+wgpu = "30.0.1"
+tokio.workspace = true
+toml.workspace = true
+
+[lints]
+workspace = true

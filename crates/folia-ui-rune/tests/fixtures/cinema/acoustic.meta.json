@@ -1,0 +1,28 @@
+{
+ "materials": [
+  "carpet",
+  "ceiling-absorber",
+  "wall-absorber",
+  "velvet-heavy",
+  "perforated-screen",
+  "wood",
+  "seat-upholstered"
+ ],
+ "speakers": {
+  "L": [
+   -6.3,
+   6.1466666666666665,
+   0.3
+  ],
+  "R": [
+   6.3,
+   6.1466666666666665,
+   0.3
+  ]
+ },
+ "counts": {
+  "positions": 6864,
+  "indices": 3432,
+  "triangles": 1144
+ }
+}

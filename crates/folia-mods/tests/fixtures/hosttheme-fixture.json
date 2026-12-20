@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "label": "emptyProjection",
+      "out": {
+        "modId": null,
+        "writable": true
+      },
+      "frozen": true
+    },
+    {
+      "label": "repeatSameObject",
+      "out": true
+    },
+    {
+      "label": "preferredProjection",
+      "out": {
+        "modId": null,
+        "writable": false
+      },
+      "repeatSameObject": true,
+      "differsFromBefore": true
+    },
+    {
+      "label": "modsSameTask",
+      "count": 1,
+      "event": {
+        "override": {
+          "modId": "b",
+          "writable": true
+        },
+        "origin": {
+          "kind": "mod",
+          "modId": "b"
+        }
+      }
+    },
+    {
+      "label": "userThenMod",
+      "count": 1,
+      "event": {
+        "override": {
+          "modId": "a",
+          "writable": true
+        },
+        "origin": {
+          "kind": "mod",
+          "modId": "a"
+        }
+      }
+    },
+    {
+      "label": "hostOnly",
+      "count": 1,
+      "event": {
+        "override": {
+          "modId": null,
+          "writable": true
+        },
+        "origin": {
+          "kind": "host",
+          "modId": null
+        }
+      }
+    },
+    {
+      "label": "noVisibleChangeAgain",
+      "count": 0
+    }
+  ]
+}

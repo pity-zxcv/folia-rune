@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "label": "bound",
+      "ref": true,
+      "startedA": false,
+      "startedB": false
+    },
+    {
+      "label": "spendA",
+      "ref": false,
+      "startedA": true,
+      "startedB": false
+    },
+    {
+      "label": "spendAAgain",
+      "ref": false,
+      "startedA": true,
+      "startedB": false
+    },
+    {
+      "label": "spendB",
+      "ref": false,
+      "startedA": false,
+      "startedB": true
+    },
+    {
+      "label": "adoptB",
+      "ref": false,
+      "startedA": false,
+      "startedB": true
+    },
+    {
+      "label": "unbound",
+      "ref": true,
+      "startedA": false,
+      "startedB": false
+    }
+  ]
+}

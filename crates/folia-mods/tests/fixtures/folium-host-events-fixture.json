@@ -1,0 +1,167 @@
+{
+  "rows": [
+    {
+      "label": "songFirst",
+      "events": [
+        {
+          "type": "playback.songChanged",
+          "event": {
+            "song": {
+              "id": "a",
+              "title": "na",
+              "artist": "",
+              "album": null,
+              "source": "qq",
+              "ref": "song-1"
+            }
+          }
+        },
+        {
+          "type": "playback.queueChanged",
+          "event": {
+            "length": 0,
+            "currentIndex": -1,
+            "version": "s1z3xb.1",
+            "byThisMod": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "songSame",
+      "events": []
+    },
+    {
+      "label": "songCopySameKey",
+      "events": [
+        {
+          "type": "playback.songChanged",
+          "event": {
+            "song": {
+              "id": "a",
+              "title": "na",
+              "artist": "",
+              "album": null,
+              "source": "qq",
+              "ref": "song-2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "songOther",
+      "events": [
+        {
+          "type": "playback.songChanged",
+          "event": {
+            "song": {
+              "id": "b",
+              "title": "nb",
+              "artist": "",
+              "album": null,
+              "source": "qq",
+              "ref": "song-3"
+            }
+          }
+        },
+        {
+          "type": "playback.queueChanged",
+          "event": {
+            "length": 0,
+            "currentIndex": -1,
+            "version": "s1z3xb.1",
+            "byThisMod": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "statePlaying",
+      "events": [
+        {
+          "type": "playback.stateChanged",
+          "event": {
+            "state": "playing"
+          }
+        }
+      ]
+    },
+    {
+      "label": "lyrics",
+      "events": [
+        {
+          "type": "lyrics.loaded",
+          "event": {
+            "song": {
+              "id": "b",
+              "title": "nb",
+              "artist": "",
+              "album": null,
+              "source": "qq",
+              "ref": "song-3"
+            },
+            "lines": [
+              {
+                "words": [
+                  {
+                    "text": "x",
+                    "startTime": 0,
+                    "endTime": 1
+                  }
+                ],
+                "startTime": 0,
+                "endTime": 1,
+                "fullText": "x",
+                "renderHints": {
+                  "rawDuration": 1,
+                  "timingClass": "normal",
+                  "renderEndTime": 1.24,
+                  "lineTransitionMode": "normal",
+                  "wordRevealMode": "normal"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "queue",
+      "events": [
+        {
+          "type": "playback.queueChanged",
+          "event": {
+            "length": 2,
+            "currentIndex": 1,
+            "version": "s1z3xb.2",
+            "byThisMod": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "volume",
+      "events": [
+        {
+          "type": "playback.volumeChanged",
+          "event": {
+            "volume": 0.4,
+            "muted": true
+          }
+        }
+      ]
+    },
+    {
+      "label": "loop",
+      "events": [
+        {
+          "type": "playback.loopModeChanged",
+          "event": {
+            "mode": "one"
+          }
+        }
+      ]
+    }
+  ]
+}

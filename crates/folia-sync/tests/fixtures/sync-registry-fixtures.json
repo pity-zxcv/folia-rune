@@ -1,0 +1,69 @@
+{
+  "legacyRecords": [
+    {
+      "cacheKey": "dual_theme_123",
+      "timestamp": 1704067200000,
+      "output": {
+        "fingerprint": "netease:id:123",
+        "cacheKey": "dual_theme_123",
+        "updatedAt": "2024-01-01T00:00:00.000Z",
+        "source": "manual"
+      }
+    },
+    {
+      "cacheKey": "dual_theme_abc",
+      "timestamp": 1704067200000,
+      "output": null
+    },
+    {
+      "cacheKey": "dual_theme_",
+      "timestamp": 1704067200000,
+      "output": null
+    },
+    {
+      "cacheKey": "x_dual_theme_123",
+      "timestamp": 1704067200000,
+      "output": null
+    }
+  ],
+  "neteaseKeys": [
+    {
+      "input": "netease:id:123",
+      "output": "dual_theme_123"
+    },
+    {
+      "input": "netease:id:abc",
+      "output": null
+    },
+    {
+      "input": "xnetease:id:123",
+      "output": null
+    },
+    {
+      "input": "netease:id:",
+      "output": null
+    },
+    {
+      "input": "other",
+      "output": null
+    }
+  ],
+  "cacheKeys": [
+    {
+      "input": "netease:id:123",
+      "output": "dual_theme_123"
+    },
+    {
+      "input": "local|title|artist|60",
+      "output": "dual_theme_sync_local%7Ctitle%7Cartist%7C60"
+    },
+    {
+      "input": "emoji 🚀/x?y=z&",
+      "output": "dual_theme_sync_emoji%20%F0%9F%9A%80%2Fx%3Fy%3Dz%26"
+    },
+    {
+      "input": "netease:id:abc",
+      "output": "dual_theme_sync_netease%3Aid%3Aabc"
+    }
+  ]
+}

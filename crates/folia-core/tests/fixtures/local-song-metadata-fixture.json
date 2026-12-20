@@ -1,0 +1,161 @@
+{
+  "versions": [
+    {
+      "version": null,
+      "read": false
+    },
+    {
+      "version": 6,
+      "read": false
+    },
+    {
+      "version": 7,
+      "read": true
+    },
+    {
+      "version": 8,
+      "read": true
+    },
+    {
+      "version": 9,
+      "read": true
+    }
+  ],
+  "stripped": [
+    {
+      "input": "x.mp3",
+      "output": "x"
+    },
+    {
+      "input": "x.FLAC",
+      "output": "x"
+    },
+    {
+      "input": "x.ogg ",
+      "output": "x.ogg"
+    },
+    {
+      "input": "x.exe",
+      "output": "x.exe"
+    },
+    {
+      "input": ".aac",
+      "output": ""
+    },
+    {
+      "input": "x.mp3.mp3",
+      "output": "x.mp3"
+    }
+  ],
+  "snapshots": [
+    {
+      "input": {
+        "fileName": "01 Song.FLAC",
+        "embeddedTitle": " Embedded　Title ",
+        "fallbackTitle": "Fallback",
+        "embeddedArtist": "A;B",
+        "embeddedArtists": [
+          "C/D"
+        ],
+        "fallbackArtist": "FB",
+        "embeddedAlbum": " Embedded Album ",
+        "fallbackAlbum": "Fallback Album"
+      },
+      "output": {
+        "title": "Embedded Title",
+        "titleSource": "embedded",
+        "artistNames": [
+          "C",
+          "D"
+        ],
+        "artistSource": "embedded",
+        "albumName": "Embedded Album"
+      }
+    },
+    {
+      "input": {
+        "fileName": "02 Song.mp3",
+        "fallbackTitle": " Fallback　Title ",
+        "fallbackArtist": "X;Y／X",
+        "fallbackAlbum": " Fallback　Album "
+      },
+      "output": {
+        "title": "Fallback Title",
+        "titleSource": "filename",
+        "artistNames": [
+          "X",
+          "Y"
+        ],
+        "artistSource": "filename",
+        "albumName": "Fallback Album"
+      }
+    },
+    {
+      "input": {
+        "fileName": ".flac",
+        "embeddedArtists": [],
+        "embeddedArtist": "",
+        "fallbackArtist": ""
+      },
+      "output": {
+        "title": ".flac",
+        "titleSource": "filename",
+        "artistNames": [],
+        "artistSource": "none"
+      }
+    },
+    {
+      "input": {
+        "fileName": "noextension",
+        "embeddedTitle": "",
+        "fallbackTitle": "",
+        "embeddedArtist": "Solo",
+        "embeddedArtists": [
+          ""
+        ]
+      },
+      "output": {
+        "title": "noextension",
+        "titleSource": "filename",
+        "artistNames": [
+          "Solo"
+        ],
+        "artistSource": "embedded"
+      }
+    },
+    {
+      "input": {
+        "fileName": "04.aac",
+        "embeddedArtists": [
+          "A;B",
+          "C／A"
+        ],
+        "embeddedArtist": "Ignored"
+      },
+      "output": {
+        "title": "04",
+        "titleSource": "filename",
+        "artistNames": [
+          "A",
+          "B",
+          "C",
+          "A"
+        ],
+        "artistSource": "embedded"
+      }
+    }
+  ],
+  "song": {
+    "importedArtists": [
+      "A",
+      "B"
+    ],
+    "importedAlbum": "Album",
+    "cover": "https://cover",
+    "onlineArtists": [
+      "A",
+      "B"
+    ],
+    "missingOnlineArtists": []
+  }
+}

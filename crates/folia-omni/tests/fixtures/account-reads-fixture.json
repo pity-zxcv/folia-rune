@@ -1,0 +1,94 @@
+[
+  [
+    "initial",
+    {
+      "reads": [
+        [
+          "netease",
+          "start"
+        ]
+      ],
+      "moments": [
+        "home-entered"
+      ],
+      "statuses": [
+        {
+          "type": "error",
+          "text": "login.signInRanOut",
+          "providerId": "netease"
+        }
+      ],
+      "played": [
+        [
+          "cur",
+          "q1"
+        ]
+      ]
+    }
+  ],
+  [
+    "provider-added",
+    {
+      "reads": [
+        [
+          "netease",
+          "start"
+        ],
+        [
+          "kugou",
+          "start"
+        ]
+      ]
+    }
+  ],
+  [
+    "focus-visible",
+    {
+      "moments": [
+        "home-entered",
+        "window-returned"
+      ]
+    }
+  ],
+  [
+    "focus-hidden",
+    {
+      "moments": [
+        "home-entered",
+        "window-returned"
+      ]
+    }
+  ],
+  [
+    "visible-again",
+    {
+      "moments": [
+        "home-entered",
+        "window-returned",
+        "window-returned"
+      ]
+    }
+  ],
+  [
+    "playback",
+    {
+      "sameShapeCalls": 1,
+      "played": [
+        [
+          "cur",
+          "q1"
+        ],
+        [
+          "cur2",
+          "q2"
+        ]
+      ]
+    }
+  ],
+  [
+    "home-blocked-by-collection",
+    {
+      "momentsAdded": 0
+    }
+  ]
+]

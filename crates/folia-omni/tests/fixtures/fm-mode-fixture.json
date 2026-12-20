@@ -1,0 +1,822 @@
+{
+  "catalog": {
+    "modes": [
+      {
+        "id": "DEFAULT",
+        "labelKey": "personalFmMode.mode.DEFAULT",
+        "labelFallback": "Default",
+        "keywords": [
+          "moren",
+          "mr"
+        ]
+      },
+      {
+        "id": "FAMILIAR",
+        "labelKey": "personalFmMode.mode.FAMILIAR",
+        "labelFallback": "Familiar",
+        "keywords": [
+          "shuxi",
+          "sx"
+        ]
+      },
+      {
+        "id": "EXPLORE",
+        "labelKey": "personalFmMode.mode.EXPLORE",
+        "labelFallback": "Explore",
+        "keywords": [
+          "tansuo",
+          "ts"
+        ]
+      },
+      {
+        "id": "PUZZLE_MODE_RCMD",
+        "labelKey": "personalFmMode.mode.PUZZLE_MODE_RCMD",
+        "labelFallback": "Puzzle",
+        "keywords": [
+          "pintu",
+          "pt"
+        ]
+      },
+      {
+        "id": "SCENE_RCMD",
+        "labelKey": "personalFmMode.mode.SCENE_RCMD",
+        "labelFallback": "Scene",
+        "keywords": [
+          "changjing",
+          "cj"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "NIGHT_EMO",
+        "category": "mood",
+        "labelKey": "personalFmMode.scene.NIGHT_EMO",
+        "labelFallback": "Melancholy",
+        "keywords": [
+          "shanggan",
+          "sg"
+        ]
+      },
+      {
+        "id": "CURE",
+        "category": "mood",
+        "labelKey": "personalFmMode.scene.CURE",
+        "labelFallback": "Healing",
+        "keywords": [
+          "zhiyu",
+          "zy"
+        ]
+      },
+      {
+        "id": "CHEERFUL",
+        "category": "mood",
+        "labelKey": "personalFmMode.scene.CHEERFUL",
+        "labelFallback": "Cheerful",
+        "keywords": [
+          "huankuai",
+          "hk"
+        ]
+      },
+      {
+        "id": "LYRICAL",
+        "category": "mood",
+        "labelKey": "personalFmMode.scene.LYRICAL",
+        "labelFallback": "Lyrical",
+        "keywords": [
+          "shuqing",
+          "sq"
+        ]
+      },
+      {
+        "id": "INSPIRATIONAL",
+        "category": "mood",
+        "labelKey": "personalFmMode.scene.INSPIRATIONAL",
+        "labelFallback": "Inspirational",
+        "keywords": [
+          "lizhi",
+          "lz"
+        ]
+      },
+      {
+        "id": "RELAX",
+        "category": "mood",
+        "labelKey": "personalFmMode.scene.RELAX",
+        "labelFallback": "Relax",
+        "keywords": [
+          "fangsong",
+          "fs"
+        ]
+      },
+      {
+        "id": "SWEET",
+        "category": "mood",
+        "labelKey": "personalFmMode.scene.SWEET",
+        "labelFallback": "Love Songs",
+        "keywords": [
+          "qingge",
+          "qg"
+        ]
+      },
+      {
+        "id": "EXERCISE",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.EXERCISE",
+        "labelFallback": "Workout",
+        "keywords": [
+          "yundong",
+          "yd"
+        ]
+      },
+      {
+        "id": "FOCUS",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.FOCUS",
+        "labelFallback": "Focus",
+        "keywords": [
+          "zhuanzhu",
+          "zz"
+        ]
+      },
+      {
+        "id": "SLEEP_HELP",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.SLEEP_HELP",
+        "labelFallback": "Sleep",
+        "keywords": [
+          "zhumian",
+          "zm"
+        ]
+      },
+      {
+        "id": "TAKE_SHOWER",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.TAKE_SHOWER",
+        "labelFallback": "Shower",
+        "keywords": [
+          "xizao",
+          "xz"
+        ]
+      },
+      {
+        "id": "COMMUTE",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.COMMUTE",
+        "labelFallback": "Commute",
+        "keywords": [
+          "chuxing",
+          "cx"
+        ]
+      },
+      {
+        "id": "COFFEE_SHOP",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.COFFEE_SHOP",
+        "labelFallback": "Coffee Shop",
+        "keywords": [
+          "kafeiguan",
+          "kfg"
+        ]
+      },
+      {
+        "id": "GAMES",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.GAMES",
+        "labelFallback": "Gaming",
+        "keywords": [
+          "youxi",
+          "yx"
+        ]
+      },
+      {
+        "id": "DANCE",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.DANCE",
+        "labelFallback": "Dance",
+        "keywords": [
+          "wudao",
+          "wd"
+        ]
+      },
+      {
+        "id": "RAINY",
+        "category": "activity",
+        "labelKey": "personalFmMode.scene.RAINY",
+        "labelFallback": "Rainy Day",
+        "keywords": [
+          "yutian",
+          "yt"
+        ]
+      },
+      {
+        "id": "RHYTHM_BLUES",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.RHYTHM_BLUES",
+        "labelFallback": "R&B",
+        "keywords": [
+          "rb",
+          "randb"
+        ]
+      },
+      {
+        "id": "RAP",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.RAP",
+        "labelFallback": "Rap",
+        "keywords": [
+          "shuochang",
+          "sc"
+        ]
+      },
+      {
+        "id": "K_POP",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.K_POP",
+        "labelFallback": "K-Pop",
+        "keywords": [
+          "kpop"
+        ]
+      },
+      {
+        "id": "ELECTRONIC",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.ELECTRONIC",
+        "labelFallback": "Electronic",
+        "keywords": [
+          "dianyin",
+          "dy"
+        ]
+      },
+      {
+        "id": "ROCK",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.ROCK",
+        "labelFallback": "Rock",
+        "keywords": [
+          "yaogun",
+          "yg"
+        ]
+      },
+      {
+        "id": "FOLK",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.FOLK",
+        "labelFallback": "Folk",
+        "keywords": [
+          "minyao",
+          "my"
+        ]
+      },
+      {
+        "id": "GUDIAN",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.GUDIAN",
+        "labelFallback": "Classical",
+        "keywords": [
+          "gudian",
+          "gd"
+        ]
+      },
+      {
+        "id": "JAZZ",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.JAZZ",
+        "labelFallback": "Jazz",
+        "keywords": [
+          "jueshi",
+          "js"
+        ]
+      },
+      {
+        "id": "BLUE",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.BLUE",
+        "labelFallback": "Blues",
+        "keywords": [
+          "landiao",
+          "ld"
+        ]
+      },
+      {
+        "id": "PUNK",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.PUNK",
+        "labelFallback": "Funk",
+        "keywords": [
+          "fangke",
+          "fk"
+        ]
+      },
+      {
+        "id": "COUNTRY",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.COUNTRY",
+        "labelFallback": "Country",
+        "keywords": [
+          "xiangcunyue",
+          "xcy"
+        ]
+      },
+      {
+        "id": "LIGHT",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.LIGHT",
+        "labelFallback": "Light Music",
+        "keywords": [
+          "qingyinyue",
+          "qyy"
+        ]
+      },
+      {
+        "id": "GUOFENG",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.GUOFENG",
+        "labelFallback": "Guofeng",
+        "keywords": [
+          "guofeng",
+          "gf"
+        ]
+      },
+      {
+        "id": "MANYAO",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.MANYAO",
+        "labelFallback": "Slow DJ",
+        "keywords": [
+          "manyao",
+          "manyaodj",
+          "my"
+        ]
+      },
+      {
+        "id": "MUSICAL",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.MUSICAL",
+        "labelFallback": "Musical",
+        "keywords": [
+          "yinyueju",
+          "yyj"
+        ]
+      },
+      {
+        "id": "ACG",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.ACG",
+        "labelFallback": "ACG",
+        "keywords": [
+          "erciyuan",
+          "ecy"
+        ]
+      },
+      {
+        "id": "JINGDIAN",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.JINGDIAN",
+        "labelFallback": "Classics",
+        "keywords": [
+          "jingdian",
+          "jd"
+        ]
+      },
+      {
+        "id": "ORIGINAL_MUSICIAL",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.ORIGINAL_MUSICIAL",
+        "labelFallback": "Indie Original",
+        "keywords": [
+          "baozangyuanchuang",
+          "bzyc"
+        ]
+      },
+      {
+        "id": "YINGSHI",
+        "category": "genre",
+        "labelKey": "personalFmMode.scene.YINGSHI",
+        "labelFallback": "Soundtrack",
+        "keywords": [
+          "yingshi",
+          "ys"
+        ]
+      },
+      {
+        "id": "CHINESE",
+        "category": "language",
+        "labelKey": "personalFmMode.scene.CHINESE",
+        "labelFallback": "Mandarin",
+        "keywords": [
+          "huayu",
+          "hy"
+        ]
+      },
+      {
+        "id": "ENGLISH",
+        "category": "language",
+        "labelKey": "personalFmMode.scene.ENGLISH",
+        "labelFallback": "Western",
+        "keywords": [
+          "oumei",
+          "om"
+        ]
+      },
+      {
+        "id": "YUEYU",
+        "category": "language",
+        "labelKey": "personalFmMode.scene.YUEYU",
+        "labelFallback": "Cantonese",
+        "keywords": [
+          "yueyu",
+          "yy"
+        ]
+      },
+      {
+        "id": "JAPANESE",
+        "category": "language",
+        "labelKey": "personalFmMode.scene.JAPANESE",
+        "labelFallback": "Japanese",
+        "keywords": [
+          "riyu",
+          "ry"
+        ]
+      },
+      {
+        "id": "FRANCH",
+        "category": "language",
+        "labelKey": "personalFmMode.scene.FRANCH",
+        "labelFallback": "French",
+        "keywords": [
+          "fayu",
+          "fy"
+        ]
+      },
+      {
+        "id": "LATIN",
+        "category": "language",
+        "labelKey": "personalFmMode.scene.LATIN",
+        "labelFallback": "Latin",
+        "keywords": [
+          "lading",
+          "ld"
+        ]
+      },
+      {
+        "id": "GLOBAL",
+        "category": "language",
+        "labelKey": "personalFmMode.scene.GLOBAL",
+        "labelFallback": "Global",
+        "keywords": [
+          "quanqiu",
+          "qq"
+        ]
+      }
+    ],
+    "categories": [
+      {
+        "id": "mood",
+        "labelKey": "personalFmMode.category.mood",
+        "labelFallback": "Mood"
+      },
+      {
+        "id": "activity",
+        "labelKey": "personalFmMode.category.activity",
+        "labelFallback": "Moment"
+      },
+      {
+        "id": "genre",
+        "labelKey": "personalFmMode.category.genre",
+        "labelFallback": "Genre"
+      },
+      {
+        "id": "language",
+        "labelKey": "personalFmMode.category.language",
+        "labelFallback": "Language"
+      }
+    ]
+  },
+  "queries": {
+    "": [
+      {
+        "id": "fm-mode-pick-DEFAULT",
+        "title": "DEFAULT",
+        "score": 1000,
+        "input": ""
+      },
+      {
+        "id": "fm-mode-pick-FAMILIAR",
+        "title": "FAMILIAR",
+        "score": 999,
+        "input": ""
+      },
+      {
+        "id": "fm-mode-pick-EXPLORE",
+        "title": "EXPLORE",
+        "score": 998,
+        "input": ""
+      },
+      {
+        "id": "fm-mode-pick-PUZZLE_MODE_RCMD",
+        "title": "PUZZLE_MODE_RCMD",
+        "score": 997,
+        "input": ""
+      },
+      {
+        "id": "fm-mode-pick-SCENE_RCMD",
+        "title": "SCENE_RCMD",
+        "score": 996,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-NIGHT_EMO",
+        "title": "NIGHT_EMO",
+        "score": 995,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-CURE",
+        "title": "CURE",
+        "score": 994,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-CHEERFUL",
+        "title": "CHEERFUL",
+        "score": 993,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-LYRICAL",
+        "title": "LYRICAL",
+        "score": 992,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-INSPIRATIONAL",
+        "title": "INSPIRATIONAL",
+        "score": 991,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-RELAX",
+        "title": "RELAX",
+        "score": 990,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-SWEET",
+        "title": "SWEET",
+        "score": 989,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-EXERCISE",
+        "title": "EXERCISE",
+        "score": 988,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-FOCUS",
+        "title": "FOCUS",
+        "score": 987,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-SLEEP_HELP",
+        "title": "SLEEP_HELP",
+        "score": 986,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-TAKE_SHOWER",
+        "title": "TAKE_SHOWER",
+        "score": 985,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-COMMUTE",
+        "title": "COMMUTE",
+        "score": 984,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-COFFEE_SHOP",
+        "title": "COFFEE_SHOP",
+        "score": 983,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-GAMES",
+        "title": "GAMES",
+        "score": 982,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-DANCE",
+        "title": "DANCE",
+        "score": 981,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-RAINY",
+        "title": "RAINY",
+        "score": 980,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-RHYTHM_BLUES",
+        "title": "RHYTHM_BLUES",
+        "score": 979,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-RAP",
+        "title": "RAP",
+        "score": 978,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-K_POP",
+        "title": "K_POP",
+        "score": 977,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-ELECTRONIC",
+        "title": "ELECTRONIC",
+        "score": 976,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-ROCK",
+        "title": "ROCK",
+        "score": 975,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-FOLK",
+        "title": "FOLK",
+        "score": 974,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-GUDIAN",
+        "title": "GUDIAN",
+        "score": 973,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-JAZZ",
+        "title": "JAZZ",
+        "score": 972,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-BLUE",
+        "title": "BLUE",
+        "score": 971,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-PUNK",
+        "title": "PUNK",
+        "score": 970,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-COUNTRY",
+        "title": "COUNTRY",
+        "score": 969,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-LIGHT",
+        "title": "LIGHT",
+        "score": 968,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-GUOFENG",
+        "title": "GUOFENG",
+        "score": 967,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-MANYAO",
+        "title": "MANYAO",
+        "score": 966,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-MUSICAL",
+        "title": "MUSICAL",
+        "score": 965,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-ACG",
+        "title": "ACG",
+        "score": 964,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-JINGDIAN",
+        "title": "JINGDIAN",
+        "score": 963,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-ORIGINAL_MUSICIAL",
+        "title": "ORIGINAL_MUSICIAL",
+        "score": 962,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-YINGSHI",
+        "title": "YINGSHI",
+        "score": 961,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-CHINESE",
+        "title": "CHINESE",
+        "score": 960,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-ENGLISH",
+        "title": "ENGLISH",
+        "score": 959,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-YUEYU",
+        "title": "YUEYU",
+        "score": 958,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-JAPANESE",
+        "title": "JAPANESE",
+        "score": 957,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-FRANCH",
+        "title": "FRANCH",
+        "score": 956,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-LATIN",
+        "title": "LATIN",
+        "score": 955,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-GLOBAL",
+        "title": "GLOBAL",
+        "score": 954,
+        "input": ""
+      }
+    ],
+    "ro": [
+      {
+        "id": "fm-scene-pick-ELECTRONIC",
+        "title": "ELECTRONIC",
+        "score": 995,
+        "input": ""
+      },
+      {
+        "id": "fm-scene-pick-ROCK",
+        "title": "ROCK",
+        "score": 1000,
+        "input": ""
+      }
+    ],
+    "私人": [],
+    "siren": [],
+    "SCENE_RCMD": [
+      {
+        "id": "fm-mode-pick-SCENE_RCMD",
+        "title": "SCENE_RCMD",
+        "score": 1000,
+        "input": ""
+      }
+    ],
+    "zzzz": [],
+    " 私 人 ": []
+  },
+  "read": [
+    {
+      "kind": "mode",
+      "id": "PRIVATE_RO"
+    },
+    {
+      "kind": "scene",
+      "id": "x"
+    },
+    null,
+    {
+      "kind": "mode",
+      "id": ""
+    }
+  ]
+}

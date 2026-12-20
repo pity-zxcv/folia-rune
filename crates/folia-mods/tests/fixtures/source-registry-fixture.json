@@ -1,0 +1,47 @@
+{
+  "hostIds": [
+    "folium.mod.local",
+    "resolved",
+    null
+  ],
+  "registeredStopped": "folium.mod.local",
+  "definitionErrors": [
+    "sources.register requires a source definition",
+    "sources.register: id must be the id of a source in mod.json",
+    "sources.register: id must be the id of a source in mod.json",
+    "sources.register: displayName must be a FoliumText",
+    "sources.register: shortName must be a FoliumText",
+    "sources.register: capabilities must be an object"
+  ],
+  "undeclaredError": "sources.register: \"local\" is not a source of this mod's mod.json",
+  "disabled": "disabled-id",
+  "activeId": "notice-host",
+  "listed": [
+    "local"
+  ],
+  "registryEntry": {
+    "id": "notice-host",
+    "modId": "notice-mod",
+    "name": "local"
+  },
+  "notices": [
+    {
+      "type": "error",
+      "textKey": "folium-source/notice-host:t1qhasr",
+      "nonce": 1,
+      "durationMs": 50
+    },
+    {
+      "type": "info",
+      "textKey": "folium-source/notice-host:txbqap2"
+    },
+    {
+      "type": "info",
+      "textKey": "folium-source/notice-host:t7n4ntd"
+    }
+  ],
+  "afterUnregister": {
+    "get": null,
+    "ids": []
+  }
+}

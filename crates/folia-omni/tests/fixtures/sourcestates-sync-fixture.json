@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "label": "noBridge",
+      "answer": false,
+      "owed": false,
+      "qq": "enabled"
+    },
+    {
+      "label": "readSuccess",
+      "answer": true,
+      "owed": false,
+      "qq": "disabled"
+    },
+    {
+      "label": "readRefused",
+      "answer": false,
+      "owed": true,
+      "qq": "enabled"
+    },
+    {
+      "label": "readThrows",
+      "answer": false,
+      "owed": true,
+      "qq": "enabled"
+    }
+  ]
+}

@@ -1,0 +1,5734 @@
+[
+ {
+  "name": "simple-verse",
+  "seed": "song-abc",
+  "program": {
+   "version": 1,
+   "seed": "song-abc",
+   "paragraphGapThreshold": 1.25,
+   "paragraphs": [
+    {
+     "id": "sonnet-p0",
+     "kind": "outro",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 8.38,
+     "lines": [
+      {
+       "sourceIndex": 0,
+       "line": {
+        "text": "hello world again",
+        "fullText": "hello world again",
+        "startTime": 1,
+        "endTime": 3,
+        "words": [
+         {
+          "text": "hello",
+          "startTime": 1,
+          "endTime": 1.5882352941176472
+         },
+         {
+          "text": "world",
+          "startTime": 1.7058823529411764,
+          "endTime": 2.2941176470588234
+         },
+         {
+          "text": "again",
+          "startTime": 2.411764705882353,
+          "endTime": 3
+         }
+        ]
+       },
+       "renderEndTime": 3.38,
+       "segments": [
+        {
+         "text": "hello",
+         "startOffset": 0,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 1,
+           "endTime": 1.1176470588235294,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 1.1176470588235294,
+           "endTime": 1.2352941176470589,
+           "wordIndex": 0
+          },
+          {
+           "char": "l",
+           "startTime": 1.2352941176470589,
+           "endTime": 1.3529411764705883,
+           "wordIndex": 0
+          },
+          {
+           "char": "l",
+           "startTime": 1.3529411764705883,
+           "endTime": 1.4705882352941178,
+           "wordIndex": 0
+          },
+          {
+           "char": "o",
+           "startTime": 1.4705882352941178,
+           "endTime": 1.5882352941176472,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 1,
+         "endTime": 1.5882352941176472,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 5,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 1.7058823529411764,
+           "endTime": 1.7058823529411764
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 1.7058823529411764,
+         "endTime": 1.7058823529411764,
+         "isWordLike": false
+        },
+        {
+         "text": "world",
+         "startOffset": 6,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "w",
+           "startTime": 1.7058823529411764,
+           "endTime": 1.8235294117647058,
+           "wordIndex": 1
+          },
+          {
+           "char": "o",
+           "startTime": 1.8235294117647058,
+           "endTime": 1.9411764705882353,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 1.9411764705882353,
+           "endTime": 2.0588235294117645,
+           "wordIndex": 1
+          },
+          {
+           "char": "l",
+           "startTime": 2.0588235294117645,
+           "endTime": 2.176470588235294,
+           "wordIndex": 1
+          },
+          {
+           "char": "d",
+           "startTime": 2.176470588235294,
+           "endTime": 2.2941176470588234,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 1.7058823529411764,
+         "endTime": 2.2941176470588234,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 2.411764705882353,
+           "endTime": 2.411764705882353
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 2.411764705882353,
+         "endTime": 2.411764705882353,
+         "isWordLike": false
+        },
+        {
+         "text": "again",
+         "startOffset": 12,
+         "endOffset": 17,
+         "graphemes": [
+          {
+           "char": "a",
+           "startTime": 2.411764705882353,
+           "endTime": 2.5294117647058822,
+           "wordIndex": 2
+          },
+          {
+           "char": "g",
+           "startTime": 2.5294117647058822,
+           "endTime": 2.6470588235294117,
+           "wordIndex": 2
+          },
+          {
+           "char": "a",
+           "startTime": 2.6470588235294117,
+           "endTime": 2.764705882352941,
+           "wordIndex": 2
+          },
+          {
+           "char": "i",
+           "startTime": 2.764705882352941,
+           "endTime": 2.8823529411764706,
+           "wordIndex": 2
+          },
+          {
+           "char": "n",
+           "startTime": 2.8823529411764706,
+           "endTime": 3,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 2.411764705882353,
+         "endTime": 3,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 1,
+       "line": {
+        "text": "second line here",
+        "fullText": "second line here",
+        "startTime": 3.5,
+        "endTime": 5.5,
+        "words": [
+         {
+          "text": "second",
+          "startTime": 3.5,
+          "endTime": 4.25
+         },
+         {
+          "text": "line",
+          "startTime": 4.375,
+          "endTime": 4.875
+         },
+         {
+          "text": "here",
+          "startTime": 5,
+          "endTime": 5.5
+         }
+        ]
+       },
+       "renderEndTime": 5.88,
+       "segments": [
+        {
+         "text": "second",
+         "startOffset": 0,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": "s",
+           "startTime": 3.5,
+           "endTime": 3.625,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 3.625,
+           "endTime": 3.75,
+           "wordIndex": 0
+          },
+          {
+           "char": "c",
+           "startTime": 3.75,
+           "endTime": 3.875,
+           "wordIndex": 0
+          },
+          {
+           "char": "o",
+           "startTime": 3.875,
+           "endTime": 4,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 4,
+           "endTime": 4.125,
+           "wordIndex": 0
+          },
+          {
+           "char": "d",
+           "startTime": 4.125,
+           "endTime": 4.25,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 3.5,
+         "endTime": 4.25,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 6,
+         "endOffset": 7,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 4.375,
+           "endTime": 4.375
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 4.375,
+         "endTime": 4.375,
+         "isWordLike": false
+        },
+        {
+         "text": "line",
+         "startOffset": 7,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 4.375,
+           "endTime": 4.5,
+           "wordIndex": 1
+          },
+          {
+           "char": "i",
+           "startTime": 4.5,
+           "endTime": 4.625,
+           "wordIndex": 1
+          },
+          {
+           "char": "n",
+           "startTime": 4.625,
+           "endTime": 4.75,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 4.75,
+           "endTime": 4.875,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 4.375,
+         "endTime": 4.875,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 5,
+           "endTime": 5
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 5,
+         "endTime": 5,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 12,
+         "endOffset": 16,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 5,
+           "endTime": 5.125,
+           "wordIndex": 2
+          },
+          {
+           "char": "e",
+           "startTime": 5.125,
+           "endTime": 5.25,
+           "wordIndex": 2
+          },
+          {
+           "char": "r",
+           "startTime": 5.25,
+           "endTime": 5.375,
+           "wordIndex": 2
+          },
+          {
+           "char": "e",
+           "startTime": 5.375,
+           "endTime": 5.5,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 5,
+         "endTime": 5.5,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 2,
+       "line": {
+        "text": "third time now",
+        "fullText": "third time now",
+        "startTime": 6,
+        "endTime": 8,
+        "words": [
+         {
+          "text": "third",
+          "startTime": 6,
+          "endTime": 6.714285714285714
+         },
+         {
+          "text": "time",
+          "startTime": 6.857142857142857,
+          "endTime": 7.428571428571429
+         },
+         {
+          "text": "now",
+          "startTime": 7.571428571428571,
+          "endTime": 8
+         }
+        ]
+       },
+       "renderEndTime": 8.38,
+       "segments": [
+        {
+         "text": "third",
+         "startOffset": 0,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": "t",
+           "startTime": 6,
+           "endTime": 6.142857142857143,
+           "wordIndex": 0
+          },
+          {
+           "char": "h",
+           "startTime": 6.142857142857143,
+           "endTime": 6.285714285714286,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 6.285714285714286,
+           "endTime": 6.428571428571429,
+           "wordIndex": 0
+          },
+          {
+           "char": "r",
+           "startTime": 6.428571428571429,
+           "endTime": 6.571428571428571,
+           "wordIndex": 0
+          },
+          {
+           "char": "d",
+           "startTime": 6.571428571428571,
+           "endTime": 6.714285714285714,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 6,
+         "endTime": 6.714285714285714,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 5,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 6.857142857142857,
+           "endTime": 6.857142857142857
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 6.857142857142857,
+         "endTime": 6.857142857142857,
+         "isWordLike": false
+        },
+        {
+         "text": "time",
+         "startOffset": 6,
+         "endOffset": 10,
+         "graphemes": [
+          {
+           "char": "t",
+           "startTime": 6.857142857142857,
+           "endTime": 7,
+           "wordIndex": 1
+          },
+          {
+           "char": "i",
+           "startTime": 7,
+           "endTime": 7.142857142857142,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 7.142857142857142,
+           "endTime": 7.285714285714286,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 7.285714285714286,
+           "endTime": 7.428571428571429,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 6.857142857142857,
+         "endTime": 7.428571428571429,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 10,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 7.571428571428571,
+           "endTime": 7.571428571428571
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 7.571428571428571,
+         "endTime": 7.571428571428571,
+         "isWordLike": false
+        },
+        {
+         "text": "now",
+         "startOffset": 11,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 7.571428571428571,
+           "endTime": 7.714285714285714,
+           "wordIndex": 2
+          },
+          {
+           "char": "o",
+           "startTime": 7.714285714285714,
+           "endTime": 7.857142857142857,
+           "wordIndex": 2
+          },
+          {
+           "char": "w",
+           "startTime": 7.857142857142857,
+           "endTime": 8,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 7.571428571428571,
+         "endTime": 8,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "poster-blocks",
+       "startTime": 1,
+       "endTime": 5.88,
+       "lineIndices": [
+        0,
+        1
+       ],
+       "cues": [
+        {
+         "at": 1,
+         "duration": 0.5882352941176472,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 1.7058823529411764,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 1.7058823529411764,
+         "duration": 0.588235294117647,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 2.411764705882353,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 2.411764705882353,
+         "duration": 0.5882352941176472,
+         "kind": "enter",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        },
+        {
+         "at": 3.5,
+         "duration": 0.75,
+         "kind": "enter",
+         "segmentStart": 5,
+         "segmentEnd": 6
+        },
+        {
+         "at": 4.375,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 6,
+         "segmentEnd": 7
+        },
+        {
+         "at": 4.375,
+         "duration": 0.5,
+         "kind": "enter",
+         "segmentStart": 7,
+         "segmentEnd": 8
+        },
+        {
+         "at": 5,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 8,
+         "segmentEnd": 9
+        },
+        {
+         "at": 5,
+         "duration": 0.5,
+         "kind": "accent",
+         "segmentStart": 9,
+         "segmentEnd": 10
+        }
+       ],
+       "camera": {
+        "x": -0.029294117647058818,
+        "y": -0.06121568627450981,
+        "zoom": 1.1141176470588237,
+        "rotation": -0.02023529411764706
+       }
+      },
+      {
+       "id": "p0-s1",
+       "kind": "tracking-ribbon",
+       "startTime": 6,
+       "endTime": 8.38,
+       "lineIndices": [
+        2
+       ],
+       "cues": [
+        {
+         "at": 6,
+         "duration": 0.7142857142857144,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 6.857142857142857,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 6.857142857142857,
+         "duration": 0.5714285714285721,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 7.571428571428571,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 7.571428571428571,
+         "duration": 0.4285714285714288,
+         "kind": "accent",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.01729411764705882,
+        "y": 0.007411764705882358,
+        "zoom": 1.3647843137254903,
+        "rotation": 0.012078431372549022
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "chorus-break-outro",
+  "seed": "song-xyz",
+  "program": {
+   "version": 1,
+   "seed": "song-xyz",
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "id": "sonnet-p0",
+     "kind": "breath",
+     "boundary": "song-start",
+     "startTime": 0.5,
+     "endTime": 2.33,
+     "lines": [
+      {
+       "sourceIndex": 0,
+       "line": {
+        "text": "quiet breath",
+        "fullText": "quiet breath",
+        "startTime": 0.5,
+        "endTime": 2,
+        "words": [
+         {
+          "text": "quiet",
+          "startTime": 0.5,
+          "endTime": 1.125
+         },
+         {
+          "text": "breath",
+          "startTime": 1.25,
+          "endTime": 2
+         }
+        ],
+        "songPart": "verse"
+       },
+       "renderEndTime": 2.33,
+       "segments": [
+        {
+         "text": "quiet",
+         "startOffset": 0,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": "q",
+           "startTime": 0.5,
+           "endTime": 0.625,
+           "wordIndex": 0
+          },
+          {
+           "char": "u",
+           "startTime": 0.625,
+           "endTime": 0.75,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 0.75,
+           "endTime": 0.875,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 0.875,
+           "endTime": 1,
+           "wordIndex": 0
+          },
+          {
+           "char": "t",
+           "startTime": 1,
+           "endTime": 1.125,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 0.5,
+         "endTime": 1.125,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 5,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 1.25,
+           "endTime": 1.25
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 1.25,
+         "endTime": 1.25,
+         "isWordLike": false
+        },
+        {
+         "text": "breath",
+         "startOffset": 6,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": "b",
+           "startTime": 1.25,
+           "endTime": 1.375,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 1.375,
+           "endTime": 1.5,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 1.5,
+           "endTime": 1.625,
+           "wordIndex": 1
+          },
+          {
+           "char": "a",
+           "startTime": 1.625,
+           "endTime": 1.75,
+           "wordIndex": 1
+          },
+          {
+           "char": "t",
+           "startTime": 1.75,
+           "endTime": 1.875,
+           "wordIndex": 1
+          },
+          {
+           "char": "h",
+           "startTime": 1.875,
+           "endTime": 2,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 1.25,
+         "endTime": 2,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "quiet-tableau",
+       "startTime": 0.5,
+       "endTime": 2.33,
+       "lineIndices": [
+        0
+       ],
+       "cues": [
+        {
+         "at": 0.5,
+         "duration": 0.625,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 1.25,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 1.25,
+         "duration": 0.75,
+         "kind": "accent",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        }
+       ],
+       "camera": {
+        "x": -0.07094117647058823,
+        "y": 0.06670588235294118,
+        "zoom": 1.1458823529411766,
+        "rotation": -0.021490196078431372
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "fast-blur",
+      "startTime": 3.7,
+      "endTime": 4
+     }
+    },
+    {
+     "id": "sonnet-p1",
+     "kind": "chorus",
+     "boundary": "metadata",
+     "startTime": 4,
+     "endTime": 9.38,
+     "lines": [
+      {
+       "sourceIndex": 1,
+       "line": {
+        "text": "shout it loud!",
+        "fullText": "shout it loud!",
+        "startTime": 4,
+        "endTime": 6.5,
+        "words": [
+         {
+          "text": "shout",
+          "startTime": 4,
+          "endTime": 4.892857142857143
+         },
+         {
+          "text": "it",
+          "startTime": 5.071428571428571,
+          "endTime": 5.428571428571429
+         },
+         {
+          "text": "loud!",
+          "startTime": 5.607142857142858,
+          "endTime": 6.5
+         }
+        ],
+        "songPart": "chorus",
+        "isChorus": true
+       },
+       "renderEndTime": 6.8,
+       "segments": [
+        {
+         "text": "shout",
+         "startOffset": 0,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": "s",
+           "startTime": 4,
+           "endTime": 4.178571428571429,
+           "wordIndex": 0
+          },
+          {
+           "char": "h",
+           "startTime": 4.178571428571429,
+           "endTime": 4.357142857142858,
+           "wordIndex": 0
+          },
+          {
+           "char": "o",
+           "startTime": 4.357142857142858,
+           "endTime": 4.5357142857142865,
+           "wordIndex": 0
+          },
+          {
+           "char": "u",
+           "startTime": 4.5357142857142865,
+           "endTime": 4.714285714285714,
+           "wordIndex": 0
+          },
+          {
+           "char": "t",
+           "startTime": 4.714285714285714,
+           "endTime": 4.892857142857143,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 4,
+         "endTime": 4.892857142857143,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 5,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 5.071428571428571,
+           "endTime": 5.071428571428571
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 5.071428571428571,
+         "endTime": 5.071428571428571,
+         "isWordLike": false
+        },
+        {
+         "text": "it",
+         "startOffset": 6,
+         "endOffset": 8,
+         "graphemes": [
+          {
+           "char": "i",
+           "startTime": 5.071428571428571,
+           "endTime": 5.25,
+           "wordIndex": 1
+          },
+          {
+           "char": "t",
+           "startTime": 5.25,
+           "endTime": 5.428571428571429,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 5.071428571428571,
+         "endTime": 5.428571428571429,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 8,
+         "endOffset": 9,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 5.607142857142858,
+           "endTime": 5.607142857142858
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 5.607142857142858,
+         "endTime": 5.607142857142858,
+         "isWordLike": false
+        },
+        {
+         "text": "loud!",
+         "startOffset": 9,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 5.607142857142858,
+           "endTime": 5.7857142857142865,
+           "wordIndex": 2
+          },
+          {
+           "char": "o",
+           "startTime": 5.7857142857142865,
+           "endTime": 5.964285714285714,
+           "wordIndex": 2
+          },
+          {
+           "char": "u",
+           "startTime": 5.964285714285714,
+           "endTime": 6.142857142857143,
+           "wordIndex": 2
+          },
+          {
+           "char": "d",
+           "startTime": 6.142857142857143,
+           "endTime": 6.321428571428571,
+           "wordIndex": 2
+          },
+          {
+           "char": "!",
+           "startTime": 6.321428571428571,
+           "endTime": 6.5,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 5.607142857142858,
+         "endTime": 6.5,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 2,
+       "line": {
+        "text": "shout again now!",
+        "fullText": "shout again now!",
+        "startTime": 6.8,
+        "endTime": 9,
+        "words": [
+         {
+          "text": "shout",
+          "startTime": 6.8,
+          "endTime": 7.4875
+         },
+         {
+          "text": "again",
+          "startTime": 7.625,
+          "endTime": 8.3125
+         },
+         {
+          "text": "now!",
+          "startTime": 8.45,
+          "endTime": 9
+         }
+        ],
+        "songPart": "chorus",
+        "isChorus": true
+       },
+       "renderEndTime": 9.38,
+       "segments": [
+        {
+         "text": "shout",
+         "startOffset": 0,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": "s",
+           "startTime": 6.8,
+           "endTime": 6.9375,
+           "wordIndex": 0
+          },
+          {
+           "char": "h",
+           "startTime": 6.9375,
+           "endTime": 7.075,
+           "wordIndex": 0
+          },
+          {
+           "char": "o",
+           "startTime": 7.075,
+           "endTime": 7.2124999999999995,
+           "wordIndex": 0
+          },
+          {
+           "char": "u",
+           "startTime": 7.2124999999999995,
+           "endTime": 7.35,
+           "wordIndex": 0
+          },
+          {
+           "char": "t",
+           "startTime": 7.35,
+           "endTime": 7.4875,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 6.8,
+         "endTime": 7.4875,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 5,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 7.625,
+           "endTime": 7.625
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 7.625,
+         "endTime": 7.625,
+         "isWordLike": false
+        },
+        {
+         "text": "again",
+         "startOffset": 6,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "a",
+           "startTime": 7.625,
+           "endTime": 7.7625,
+           "wordIndex": 1
+          },
+          {
+           "char": "g",
+           "startTime": 7.7625,
+           "endTime": 7.9,
+           "wordIndex": 1
+          },
+          {
+           "char": "a",
+           "startTime": 7.9,
+           "endTime": 8.0375,
+           "wordIndex": 1
+          },
+          {
+           "char": "i",
+           "startTime": 8.0375,
+           "endTime": 8.175,
+           "wordIndex": 1
+          },
+          {
+           "char": "n",
+           "startTime": 8.175,
+           "endTime": 8.3125,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 7.625,
+         "endTime": 8.3125,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 8.45,
+           "endTime": 8.45
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 8.45,
+         "endTime": 8.45,
+         "isWordLike": false
+        },
+        {
+         "text": "now!",
+         "startOffset": 12,
+         "endOffset": 16,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 8.45,
+           "endTime": 8.587499999999999,
+           "wordIndex": 2
+          },
+          {
+           "char": "o",
+           "startTime": 8.587499999999999,
+           "endTime": 8.725,
+           "wordIndex": 2
+          },
+          {
+           "char": "w",
+           "startTime": 8.725,
+           "endTime": 8.8625,
+           "wordIndex": 2
+          },
+          {
+           "char": "!",
+           "startTime": 8.8625,
+           "endTime": 9,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 8.45,
+         "endTime": 9,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "mask-reveal",
+       "startTime": 4,
+       "endTime": 9.38,
+       "lineIndices": [
+        1,
+        2
+       ],
+       "cues": [
+        {
+         "at": 4,
+         "duration": 0.8928571428571432,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 5.071428571428571,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 5.071428571428571,
+         "duration": 0.35714285714285765,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 5.607142857142858,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 5.607142857142858,
+         "duration": 0.8928571428571423,
+         "kind": "enter",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        },
+        {
+         "at": 6.8,
+         "duration": 0.6875,
+         "kind": "enter",
+         "segmentStart": 5,
+         "segmentEnd": 6
+        },
+        {
+         "at": 7.625,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 6,
+         "segmentEnd": 7
+        },
+        {
+         "at": 7.625,
+         "duration": 0.6875,
+         "kind": "enter",
+         "segmentStart": 7,
+         "segmentEnd": 8
+        },
+        {
+         "at": 8.45,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 8,
+         "segmentEnd": 9
+        },
+        {
+         "at": 8.45,
+         "duration": 0.5500000000000007,
+         "kind": "accent",
+         "segmentStart": 9,
+         "segmentEnd": 10
+        }
+       ],
+       "camera": {
+        "x": 0.07235294117647059,
+        "y": -0.03980392156862746,
+        "zoom": 1.4392156862745098,
+        "rotation": 0.01898039215686275
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "camera-pull",
+      "startTime": 11.7,
+      "endTime": 12
+     }
+    },
+    {
+     "id": "sonnet-p2",
+     "kind": "outro",
+     "boundary": "metadata",
+     "startTime": 12,
+     "endTime": 14.38,
+     "lines": [
+      {
+       "sourceIndex": 3,
+       "line": {
+        "text": "softly the end",
+        "fullText": "softly the end",
+        "startTime": 12,
+        "endTime": 14,
+        "words": [
+         {
+          "text": "softly",
+          "startTime": 12,
+          "endTime": 12.857142857142858
+         },
+         {
+          "text": "the",
+          "startTime": 13,
+          "endTime": 13.428571428571429
+         },
+         {
+          "text": "end",
+          "startTime": 13.571428571428571,
+          "endTime": 14
+         }
+        ],
+        "songPart": "outro"
+       },
+       "renderEndTime": 14.38,
+       "segments": [
+        {
+         "text": "softly",
+         "startOffset": 0,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": "s",
+           "startTime": 12,
+           "endTime": 12.142857142857142,
+           "wordIndex": 0
+          },
+          {
+           "char": "o",
+           "startTime": 12.142857142857142,
+           "endTime": 12.285714285714286,
+           "wordIndex": 0
+          },
+          {
+           "char": "f",
+           "startTime": 12.285714285714286,
+           "endTime": 12.428571428571429,
+           "wordIndex": 0
+          },
+          {
+           "char": "t",
+           "startTime": 12.428571428571429,
+           "endTime": 12.571428571428571,
+           "wordIndex": 0
+          },
+          {
+           "char": "l",
+           "startTime": 12.571428571428571,
+           "endTime": 12.714285714285715,
+           "wordIndex": 0
+          },
+          {
+           "char": "y",
+           "startTime": 12.714285714285715,
+           "endTime": 12.857142857142858,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 12,
+         "endTime": 12.857142857142858,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 6,
+         "endOffset": 7,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 13,
+           "endTime": 13
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 13,
+         "endTime": 13,
+         "isWordLike": false
+        },
+        {
+         "text": "the",
+         "startOffset": 7,
+         "endOffset": 10,
+         "graphemes": [
+          {
+           "char": "t",
+           "startTime": 13,
+           "endTime": 13.142857142857142,
+           "wordIndex": 1
+          },
+          {
+           "char": "h",
+           "startTime": 13.142857142857142,
+           "endTime": 13.285714285714286,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 13.285714285714286,
+           "endTime": 13.428571428571429,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 13,
+         "endTime": 13.428571428571429,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 10,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 13.571428571428571,
+           "endTime": 13.571428571428571
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 13.571428571428571,
+         "endTime": 13.571428571428571,
+         "isWordLike": false
+        },
+        {
+         "text": "end",
+         "startOffset": 11,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": "e",
+           "startTime": 13.571428571428571,
+           "endTime": 13.714285714285714,
+           "wordIndex": 2
+          },
+          {
+           "char": "n",
+           "startTime": 13.714285714285714,
+           "endTime": 13.857142857142858,
+           "wordIndex": 2
+          },
+          {
+           "char": "d",
+           "startTime": 13.857142857142858,
+           "endTime": 14,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 13.571428571428571,
+         "endTime": 14,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p2-s0",
+       "kind": "tracking-ribbon",
+       "startTime": 12,
+       "endTime": 14.38,
+       "lineIndices": [
+        3
+       ],
+       "cues": [
+        {
+         "at": 12,
+         "duration": 0.8571428571428577,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 13,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 13,
+         "duration": 0.4285714285714288,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 13.571428571428571,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 13.571428571428571,
+         "duration": 0.4285714285714288,
+         "kind": "accent",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.04694117647058823,
+        "y": -0.0019215686274509816,
+        "zoom": 1.4453333333333334,
+        "rotation": -0.02023529411764706
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "oversized-split",
+  "seed": "song-split",
+  "program": {
+   "version": 1,
+   "seed": "song-split",
+   "paragraphGapThreshold": 1.25,
+   "paragraphs": [
+    {
+     "id": "sonnet-p0",
+     "kind": "lift",
+     "boundary": "song-start",
+     "startTime": 0,
+     "endTime": 3.83,
+     "lines": [
+      {
+       "sourceIndex": 0,
+       "line": {
+        "text": "line number 0 goes here",
+        "fullText": "line number 0 goes here",
+        "startTime": 0,
+        "endTime": 1.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 0,
+          "endTime": 0.2608695652173913
+         },
+         {
+          "text": "number",
+          "startTime": 0.32608695652173914,
+          "endTime": 0.717391304347826
+         },
+         {
+          "text": "0",
+          "startTime": 0.7826086956521738,
+          "endTime": 0.8478260869565217
+         },
+         {
+          "text": "goes",
+          "startTime": 0.9130434782608695,
+          "endTime": 1.1739130434782608
+         },
+         {
+          "text": "here",
+          "startTime": 1.2391304347826086,
+          "endTime": 1.5
+         }
+        ]
+       },
+       "renderEndTime": 1.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 0,
+           "endTime": 0.06521739130434782,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 0.06521739130434782,
+           "endTime": 0.13043478260869565,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 0.13043478260869565,
+           "endTime": 0.19565217391304346,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 0.19565217391304346,
+           "endTime": 0.2608695652173913,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 0,
+         "endTime": 0.2608695652173913,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 0.32608695652173914,
+           "endTime": 0.32608695652173914
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 0.32608695652173914,
+         "endTime": 0.32608695652173914,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 0.32608695652173914,
+           "endTime": 0.391304347826087,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 0.391304347826087,
+           "endTime": 0.4565217391304348,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 0.4565217391304348,
+           "endTime": 0.5217391304347826,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 0.5217391304347826,
+           "endTime": 0.5869565217391304,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 0.5869565217391304,
+           "endTime": 0.6521739130434783,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 0.6521739130434783,
+           "endTime": 0.717391304347826,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 0.32608695652173914,
+         "endTime": 0.717391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 0.7826086956521738,
+           "endTime": 0.7826086956521738
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 0.7826086956521738,
+         "endTime": 0.7826086956521738,
+         "isWordLike": false
+        },
+        {
+         "text": "0",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "0",
+           "startTime": 0.7826086956521738,
+           "endTime": 0.8478260869565217,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 0.7826086956521738,
+         "endTime": 0.8478260869565217,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 0.9130434782608695,
+           "endTime": 0.9130434782608695
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 0.9130434782608695,
+         "endTime": 0.9130434782608695,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 0.9130434782608695,
+           "endTime": 0.9782608695652173,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 0.9782608695652173,
+           "endTime": 1.0434782608695652,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 1.0434782608695652,
+           "endTime": 1.1086956521739129,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 1.1086956521739129,
+           "endTime": 1.1739130434782608,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 0.9130434782608695,
+         "endTime": 1.1739130434782608,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 1.2391304347826086,
+           "endTime": 1.2391304347826086
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 1.2391304347826086,
+         "endTime": 1.2391304347826086,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 1.2391304347826086,
+           "endTime": 1.3043478260869565,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 1.3043478260869565,
+           "endTime": 1.3695652173913042,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 1.3695652173913042,
+           "endTime": 1.434782608695652,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 1.434782608695652,
+           "endTime": 1.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 1.2391304347826086,
+         "endTime": 1.5,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 1,
+       "line": {
+        "text": "line number 1 goes here",
+        "fullText": "line number 1 goes here",
+        "startTime": 2,
+        "endTime": 3.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 2,
+          "endTime": 2.260869565217391
+         },
+         {
+          "text": "number",
+          "startTime": 2.3260869565217392,
+          "endTime": 2.717391304347826
+         },
+         {
+          "text": "1",
+          "startTime": 2.782608695652174,
+          "endTime": 2.8478260869565215
+         },
+         {
+          "text": "goes",
+          "startTime": 2.9130434782608696,
+          "endTime": 3.1739130434782608
+         },
+         {
+          "text": "here",
+          "startTime": 3.2391304347826084,
+          "endTime": 3.5
+         }
+        ]
+       },
+       "renderEndTime": 3.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 2,
+           "endTime": 2.0652173913043477,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 2.0652173913043477,
+           "endTime": 2.1304347826086953,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 2.1304347826086953,
+           "endTime": 2.1956521739130435,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 2.1956521739130435,
+           "endTime": 2.260869565217391,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 2,
+         "endTime": 2.260869565217391,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 2.3260869565217392,
+           "endTime": 2.3260869565217392
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 2.3260869565217392,
+         "endTime": 2.3260869565217392,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 2.3260869565217392,
+           "endTime": 2.391304347826087,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 2.391304347826087,
+           "endTime": 2.456521739130435,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 2.456521739130435,
+           "endTime": 2.5217391304347827,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 2.5217391304347827,
+           "endTime": 2.5869565217391304,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 2.5869565217391304,
+           "endTime": 2.6521739130434785,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 2.6521739130434785,
+           "endTime": 2.717391304347826,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 2.3260869565217392,
+         "endTime": 2.717391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 2.782608695652174,
+           "endTime": 2.782608695652174
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 2.782608695652174,
+         "endTime": 2.782608695652174,
+         "isWordLike": false
+        },
+        {
+         "text": "1",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "1",
+           "startTime": 2.782608695652174,
+           "endTime": 2.8478260869565215,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 2.782608695652174,
+         "endTime": 2.8478260869565215,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 2.9130434782608696,
+           "endTime": 2.9130434782608696
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 2.9130434782608696,
+         "endTime": 2.9130434782608696,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 2.9130434782608696,
+           "endTime": 2.9782608695652173,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 2.9782608695652173,
+           "endTime": 3.0434782608695654,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 3.0434782608695654,
+           "endTime": 3.108695652173913,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 3.108695652173913,
+           "endTime": 3.1739130434782608,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 2.9130434782608696,
+         "endTime": 3.1739130434782608,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 3.2391304347826084,
+           "endTime": 3.2391304347826084
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 3.2391304347826084,
+         "endTime": 3.2391304347826084,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 3.2391304347826084,
+           "endTime": 3.304347826086956,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 3.304347826086956,
+           "endTime": 3.369565217391304,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 3.369565217391304,
+           "endTime": 3.4347826086956523,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 3.4347826086956523,
+           "endTime": 3.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 3.2391304347826084,
+         "endTime": 3.5,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "editorial-column",
+       "startTime": 0,
+       "endTime": 3.83,
+       "lineIndices": [
+        0,
+        1
+       ],
+       "cues": [
+        {
+         "at": 0,
+         "duration": 0.2608695652173913,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 0.32608695652173914,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 0.32608695652173914,
+         "duration": 0.3913043478260869,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 0.7826086956521738,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 0.7826086956521738,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        },
+        {
+         "at": 0.9130434782608695,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 5,
+         "segmentEnd": 6
+        },
+        {
+         "at": 0.9130434782608695,
+         "duration": 0.26086956521739124,
+         "kind": "enter",
+         "segmentStart": 6,
+         "segmentEnd": 7
+        },
+        {
+         "at": 1.2391304347826086,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 7,
+         "segmentEnd": 8
+        },
+        {
+         "at": 1.2391304347826086,
+         "duration": 0.26086956521739135,
+         "kind": "enter",
+         "segmentStart": 8,
+         "segmentEnd": 9
+        },
+        {
+         "at": 2,
+         "duration": 0.26086956521739113,
+         "kind": "enter",
+         "segmentStart": 9,
+         "segmentEnd": 10
+        },
+        {
+         "at": 2.3260869565217392,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 10,
+         "segmentEnd": 11
+        },
+        {
+         "at": 2.3260869565217392,
+         "duration": 0.3913043478260869,
+         "kind": "enter",
+         "segmentStart": 11,
+         "segmentEnd": 12
+        },
+        {
+         "at": 2.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 12,
+         "segmentEnd": 13
+        },
+        {
+         "at": 2.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 13,
+         "segmentEnd": 14
+        },
+        {
+         "at": 2.9130434782608696,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 14,
+         "segmentEnd": 15
+        },
+        {
+         "at": 2.9130434782608696,
+         "duration": 0.26086956521739113,
+         "kind": "enter",
+         "segmentStart": 15,
+         "segmentEnd": 16
+        },
+        {
+         "at": 3.2391304347826084,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 16,
+         "segmentEnd": 17
+        },
+        {
+         "at": 3.2391304347826084,
+         "duration": 0.2608695652173916,
+         "kind": "accent",
+         "segmentStart": 17,
+         "segmentEnd": 18
+        }
+       ],
+       "camera": {
+        "x": 0.041294117647058814,
+        "y": -0.06121568627450981,
+        "zoom": 1.3301176470588234,
+        "rotation": 0.00015686274509803865
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "fast-blur",
+      "startTime": 3.84,
+      "endTime": 4
+     }
+    },
+    {
+     "id": "sonnet-p1",
+     "kind": "lift",
+     "boundary": "duration-cap",
+     "startTime": 4,
+     "endTime": 7.83,
+     "lines": [
+      {
+       "sourceIndex": 2,
+       "line": {
+        "text": "line number 2 goes here",
+        "fullText": "line number 2 goes here",
+        "startTime": 4,
+        "endTime": 5.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 4,
+          "endTime": 4.260869565217392
+         },
+         {
+          "text": "number",
+          "startTime": 4.326086956521739,
+          "endTime": 4.717391304347826
+         },
+         {
+          "text": "2",
+          "startTime": 4.782608695652174,
+          "endTime": 4.8478260869565215
+         },
+         {
+          "text": "goes",
+          "startTime": 4.913043478260869,
+          "endTime": 5.173913043478261
+         },
+         {
+          "text": "here",
+          "startTime": 5.239130434782608,
+          "endTime": 5.5
+         }
+        ]
+       },
+       "renderEndTime": 5.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 4,
+           "endTime": 4.065217391304348,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 4.065217391304348,
+           "endTime": 4.130434782608695,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 4.130434782608695,
+           "endTime": 4.195652173913044,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 4.195652173913044,
+           "endTime": 4.260869565217392,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 4,
+         "endTime": 4.260869565217392,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 4.326086956521739,
+           "endTime": 4.326086956521739
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 4.326086956521739,
+         "endTime": 4.326086956521739,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 4.326086956521739,
+           "endTime": 4.391304347826087,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 4.391304347826087,
+           "endTime": 4.456521739130435,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 4.456521739130435,
+           "endTime": 4.521739130434783,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 4.521739130434783,
+           "endTime": 4.586956521739131,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 4.586956521739131,
+           "endTime": 4.6521739130434785,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 4.6521739130434785,
+           "endTime": 4.717391304347826,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 4.326086956521739,
+         "endTime": 4.717391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 4.782608695652174,
+           "endTime": 4.782608695652174
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 4.782608695652174,
+         "endTime": 4.782608695652174,
+         "isWordLike": false
+        },
+        {
+         "text": "2",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "2",
+           "startTime": 4.782608695652174,
+           "endTime": 4.8478260869565215,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 4.782608695652174,
+         "endTime": 4.8478260869565215,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 4.913043478260869,
+           "endTime": 4.913043478260869
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 4.913043478260869,
+         "endTime": 4.913043478260869,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 4.913043478260869,
+           "endTime": 4.978260869565217,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 4.978260869565217,
+           "endTime": 5.0434782608695645,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 5.0434782608695645,
+           "endTime": 5.108695652173913,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 5.108695652173913,
+           "endTime": 5.173913043478261,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 4.913043478260869,
+         "endTime": 5.173913043478261,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 5.239130434782608,
+           "endTime": 5.239130434782608
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 5.239130434782608,
+         "endTime": 5.239130434782608,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 5.239130434782608,
+           "endTime": 5.304347826086956,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 5.304347826086956,
+           "endTime": 5.369565217391305,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 5.369565217391305,
+           "endTime": 5.434782608695652,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 5.434782608695652,
+           "endTime": 5.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 5.239130434782608,
+         "endTime": 5.5,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 3,
+       "line": {
+        "text": "line number 3 goes here",
+        "fullText": "line number 3 goes here",
+        "startTime": 6,
+        "endTime": 7.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 6,
+          "endTime": 6.260869565217392
+         },
+         {
+          "text": "number",
+          "startTime": 6.326086956521739,
+          "endTime": 6.717391304347826
+         },
+         {
+          "text": "3",
+          "startTime": 6.782608695652174,
+          "endTime": 6.8478260869565215
+         },
+         {
+          "text": "goes",
+          "startTime": 6.913043478260869,
+          "endTime": 7.173913043478261
+         },
+         {
+          "text": "here",
+          "startTime": 7.239130434782608,
+          "endTime": 7.5
+         }
+        ]
+       },
+       "renderEndTime": 7.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 6,
+           "endTime": 6.065217391304348,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 6.065217391304348,
+           "endTime": 6.130434782608695,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 6.130434782608695,
+           "endTime": 6.195652173913044,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 6.195652173913044,
+           "endTime": 6.260869565217392,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 6,
+         "endTime": 6.260869565217392,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 6.326086956521739,
+           "endTime": 6.326086956521739
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 6.326086956521739,
+         "endTime": 6.326086956521739,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 6.326086956521739,
+           "endTime": 6.391304347826087,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 6.391304347826087,
+           "endTime": 6.456521739130435,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 6.456521739130435,
+           "endTime": 6.521739130434783,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 6.521739130434783,
+           "endTime": 6.586956521739131,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 6.586956521739131,
+           "endTime": 6.6521739130434785,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 6.6521739130434785,
+           "endTime": 6.717391304347826,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 6.326086956521739,
+         "endTime": 6.717391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 6.782608695652174,
+           "endTime": 6.782608695652174
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 6.782608695652174,
+         "endTime": 6.782608695652174,
+         "isWordLike": false
+        },
+        {
+         "text": "3",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "3",
+           "startTime": 6.782608695652174,
+           "endTime": 6.8478260869565215,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 6.782608695652174,
+         "endTime": 6.8478260869565215,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 6.913043478260869,
+           "endTime": 6.913043478260869
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 6.913043478260869,
+         "endTime": 6.913043478260869,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 6.913043478260869,
+           "endTime": 6.978260869565217,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 6.978260869565217,
+           "endTime": 7.0434782608695645,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 7.0434782608695645,
+           "endTime": 7.108695652173913,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 7.108695652173913,
+           "endTime": 7.173913043478261,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 6.913043478260869,
+         "endTime": 7.173913043478261,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 7.239130434782608,
+           "endTime": 7.239130434782608
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 7.239130434782608,
+         "endTime": 7.239130434782608,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 7.239130434782608,
+           "endTime": 7.304347826086956,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 7.304347826086956,
+           "endTime": 7.369565217391305,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 7.369565217391305,
+           "endTime": 7.434782608695652,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 7.434782608695652,
+           "endTime": 7.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 7.239130434782608,
+         "endTime": 7.5,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "fragment-collage",
+       "startTime": 4,
+       "endTime": 7.83,
+       "lineIndices": [
+        2,
+        3
+       ],
+       "cues": [
+        {
+         "at": 4,
+         "duration": 0.2608695652173916,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 4.326086956521739,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 4.326086956521739,
+         "duration": 0.3913043478260869,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 4.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 4.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        },
+        {
+         "at": 4.913043478260869,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 5,
+         "segmentEnd": 6
+        },
+        {
+         "at": 4.913043478260869,
+         "duration": 0.2608695652173916,
+         "kind": "enter",
+         "segmentStart": 6,
+         "segmentEnd": 7
+        },
+        {
+         "at": 5.239130434782608,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 7,
+         "segmentEnd": 8
+        },
+        {
+         "at": 5.239130434782608,
+         "duration": 0.2608695652173916,
+         "kind": "enter",
+         "segmentStart": 8,
+         "segmentEnd": 9
+        },
+        {
+         "at": 6,
+         "duration": 0.2608695652173916,
+         "kind": "enter",
+         "segmentStart": 9,
+         "segmentEnd": 10
+        },
+        {
+         "at": 6.326086956521739,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 10,
+         "segmentEnd": 11
+        },
+        {
+         "at": 6.326086956521739,
+         "duration": 0.3913043478260869,
+         "kind": "enter",
+         "segmentStart": 11,
+         "segmentEnd": 12
+        },
+        {
+         "at": 6.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 12,
+         "segmentEnd": 13
+        },
+        {
+         "at": 6.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 13,
+         "segmentEnd": 14
+        },
+        {
+         "at": 6.913043478260869,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 14,
+         "segmentEnd": 15
+        },
+        {
+         "at": 6.913043478260869,
+         "duration": 0.2608695652173916,
+         "kind": "enter",
+         "segmentStart": 15,
+         "segmentEnd": 16
+        },
+        {
+         "at": 7.239130434782608,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 16,
+         "segmentEnd": 17
+        },
+        {
+         "at": 7.239130434782608,
+         "duration": 0.2608695652173916,
+         "kind": "accent",
+         "segmentStart": 17,
+         "segmentEnd": 18
+        }
+       ],
+       "camera": {
+        "x": -0.022941176470588232,
+        "y": 0.052980392156862746,
+        "zoom": 1.3474509803921568,
+        "rotation": 0.03529411764705882
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "mono-glitch",
+      "startTime": 7.84,
+      "endTime": 8
+     }
+    },
+    {
+     "id": "sonnet-p2",
+     "kind": "outro",
+     "boundary": "duration-cap",
+     "startTime": 8,
+     "endTime": 17.83,
+     "lines": [
+      {
+       "sourceIndex": 4,
+       "line": {
+        "text": "line number 4 goes here",
+        "fullText": "line number 4 goes here",
+        "startTime": 8,
+        "endTime": 9.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 8,
+          "endTime": 8.26086956521739
+         },
+         {
+          "text": "number",
+          "startTime": 8.326086956521738,
+          "endTime": 8.717391304347826
+         },
+         {
+          "text": "4",
+          "startTime": 8.782608695652174,
+          "endTime": 8.847826086956522
+         },
+         {
+          "text": "goes",
+          "startTime": 8.91304347826087,
+          "endTime": 9.173913043478262
+         },
+         {
+          "text": "here",
+          "startTime": 9.23913043478261,
+          "endTime": 9.5
+         }
+        ]
+       },
+       "renderEndTime": 9.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 8,
+           "endTime": 8.065217391304348,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 8.065217391304348,
+           "endTime": 8.130434782608695,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 8.130434782608695,
+           "endTime": 8.195652173913043,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 8.195652173913043,
+           "endTime": 8.26086956521739,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 8,
+         "endTime": 8.26086956521739,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 8.326086956521738,
+           "endTime": 8.326086956521738
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 8.326086956521738,
+         "endTime": 8.326086956521738,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 8.326086956521738,
+           "endTime": 8.391304347826086,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 8.391304347826086,
+           "endTime": 8.456521739130434,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 8.456521739130434,
+           "endTime": 8.521739130434781,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 8.521739130434781,
+           "endTime": 8.58695652173913,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 8.58695652173913,
+           "endTime": 8.652173913043478,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 8.652173913043478,
+           "endTime": 8.717391304347826,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 8.326086956521738,
+         "endTime": 8.717391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 8.782608695652174,
+           "endTime": 8.782608695652174
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 8.782608695652174,
+         "endTime": 8.782608695652174,
+         "isWordLike": false
+        },
+        {
+         "text": "4",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "4",
+           "startTime": 8.782608695652174,
+           "endTime": 8.847826086956522,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 8.782608695652174,
+         "endTime": 8.847826086956522,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 8.91304347826087,
+           "endTime": 8.91304347826087
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 8.91304347826087,
+         "endTime": 8.91304347826087,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 8.91304347826087,
+           "endTime": 8.978260869565217,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 8.978260869565217,
+           "endTime": 9.043478260869566,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 9.043478260869566,
+           "endTime": 9.108695652173914,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 9.108695652173914,
+           "endTime": 9.173913043478262,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 8.91304347826087,
+         "endTime": 9.173913043478262,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 9.23913043478261,
+           "endTime": 9.23913043478261
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 9.23913043478261,
+         "endTime": 9.23913043478261,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 9.23913043478261,
+           "endTime": 9.304347826086957,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 9.304347826086957,
+           "endTime": 9.369565217391305,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 9.369565217391305,
+           "endTime": 9.434782608695652,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 9.434782608695652,
+           "endTime": 9.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 9.23913043478261,
+         "endTime": 9.5,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 5,
+       "line": {
+        "text": "line number 5 goes here",
+        "fullText": "line number 5 goes here",
+        "startTime": 10,
+        "endTime": 11.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 10,
+          "endTime": 10.26086956521739
+         },
+         {
+          "text": "number",
+          "startTime": 10.326086956521738,
+          "endTime": 10.717391304347826
+         },
+         {
+          "text": "5",
+          "startTime": 10.782608695652174,
+          "endTime": 10.847826086956522
+         },
+         {
+          "text": "goes",
+          "startTime": 10.91304347826087,
+          "endTime": 11.173913043478262
+         },
+         {
+          "text": "here",
+          "startTime": 11.23913043478261,
+          "endTime": 11.5
+         }
+        ]
+       },
+       "renderEndTime": 11.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 10,
+           "endTime": 10.065217391304348,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 10.065217391304348,
+           "endTime": 10.130434782608695,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 10.130434782608695,
+           "endTime": 10.195652173913043,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 10.195652173913043,
+           "endTime": 10.26086956521739,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 10,
+         "endTime": 10.26086956521739,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 10.326086956521738,
+           "endTime": 10.326086956521738
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 10.326086956521738,
+         "endTime": 10.326086956521738,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 10.326086956521738,
+           "endTime": 10.391304347826086,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 10.391304347826086,
+           "endTime": 10.456521739130434,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 10.456521739130434,
+           "endTime": 10.521739130434781,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 10.521739130434781,
+           "endTime": 10.58695652173913,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 10.58695652173913,
+           "endTime": 10.652173913043478,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 10.652173913043478,
+           "endTime": 10.717391304347826,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 10.326086956521738,
+         "endTime": 10.717391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 10.782608695652174,
+           "endTime": 10.782608695652174
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 10.782608695652174,
+         "endTime": 10.782608695652174,
+         "isWordLike": false
+        },
+        {
+         "text": "5",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "5",
+           "startTime": 10.782608695652174,
+           "endTime": 10.847826086956522,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 10.782608695652174,
+         "endTime": 10.847826086956522,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 10.91304347826087,
+           "endTime": 10.91304347826087
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 10.91304347826087,
+         "endTime": 10.91304347826087,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 10.91304347826087,
+           "endTime": 10.978260869565217,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 10.978260869565217,
+           "endTime": 11.043478260869566,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 11.043478260869566,
+           "endTime": 11.108695652173914,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 11.108695652173914,
+           "endTime": 11.173913043478262,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 10.91304347826087,
+         "endTime": 11.173913043478262,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 11.23913043478261,
+           "endTime": 11.23913043478261
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 11.23913043478261,
+         "endTime": 11.23913043478261,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 11.23913043478261,
+           "endTime": 11.304347826086957,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 11.304347826086957,
+           "endTime": 11.369565217391305,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 11.369565217391305,
+           "endTime": 11.434782608695652,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 11.434782608695652,
+           "endTime": 11.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 11.23913043478261,
+         "endTime": 11.5,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 6,
+       "line": {
+        "text": "line number 6 goes here",
+        "fullText": "line number 6 goes here",
+        "startTime": 12,
+        "endTime": 13.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 12,
+          "endTime": 12.26086956521739
+         },
+         {
+          "text": "number",
+          "startTime": 12.326086956521738,
+          "endTime": 12.717391304347826
+         },
+         {
+          "text": "6",
+          "startTime": 12.782608695652174,
+          "endTime": 12.847826086956522
+         },
+         {
+          "text": "goes",
+          "startTime": 12.91304347826087,
+          "endTime": 13.173913043478262
+         },
+         {
+          "text": "here",
+          "startTime": 13.23913043478261,
+          "endTime": 13.5
+         }
+        ]
+       },
+       "renderEndTime": 13.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 12,
+           "endTime": 12.065217391304348,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 12.065217391304348,
+           "endTime": 12.130434782608695,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 12.130434782608695,
+           "endTime": 12.195652173913043,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 12.195652173913043,
+           "endTime": 12.26086956521739,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 12,
+         "endTime": 12.26086956521739,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 12.326086956521738,
+           "endTime": 12.326086956521738
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 12.326086956521738,
+         "endTime": 12.326086956521738,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 12.326086956521738,
+           "endTime": 12.391304347826086,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 12.391304347826086,
+           "endTime": 12.456521739130434,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 12.456521739130434,
+           "endTime": 12.521739130434781,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 12.521739130434781,
+           "endTime": 12.58695652173913,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 12.58695652173913,
+           "endTime": 12.652173913043478,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 12.652173913043478,
+           "endTime": 12.717391304347826,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 12.326086956521738,
+         "endTime": 12.717391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 12.782608695652174,
+           "endTime": 12.782608695652174
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 12.782608695652174,
+         "endTime": 12.782608695652174,
+         "isWordLike": false
+        },
+        {
+         "text": "6",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "6",
+           "startTime": 12.782608695652174,
+           "endTime": 12.847826086956522,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 12.782608695652174,
+         "endTime": 12.847826086956522,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 12.91304347826087,
+           "endTime": 12.91304347826087
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 12.91304347826087,
+         "endTime": 12.91304347826087,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 12.91304347826087,
+           "endTime": 12.978260869565217,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 12.978260869565217,
+           "endTime": 13.043478260869566,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 13.043478260869566,
+           "endTime": 13.108695652173914,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 13.108695652173914,
+           "endTime": 13.173913043478262,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 12.91304347826087,
+         "endTime": 13.173913043478262,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 13.23913043478261,
+           "endTime": 13.23913043478261
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 13.23913043478261,
+         "endTime": 13.23913043478261,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 13.23913043478261,
+           "endTime": 13.304347826086957,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 13.304347826086957,
+           "endTime": 13.369565217391305,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 13.369565217391305,
+           "endTime": 13.434782608695652,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 13.434782608695652,
+           "endTime": 13.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 13.23913043478261,
+         "endTime": 13.5,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 7,
+       "line": {
+        "text": "line number 7 goes here",
+        "fullText": "line number 7 goes here",
+        "startTime": 14,
+        "endTime": 15.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 14,
+          "endTime": 14.26086956521739
+         },
+         {
+          "text": "number",
+          "startTime": 14.326086956521738,
+          "endTime": 14.717391304347826
+         },
+         {
+          "text": "7",
+          "startTime": 14.782608695652174,
+          "endTime": 14.847826086956522
+         },
+         {
+          "text": "goes",
+          "startTime": 14.91304347826087,
+          "endTime": 15.173913043478262
+         },
+         {
+          "text": "here",
+          "startTime": 15.23913043478261,
+          "endTime": 15.5
+         }
+        ]
+       },
+       "renderEndTime": 15.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 14,
+           "endTime": 14.065217391304348,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 14.065217391304348,
+           "endTime": 14.130434782608695,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 14.130434782608695,
+           "endTime": 14.195652173913043,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 14.195652173913043,
+           "endTime": 14.26086956521739,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 14,
+         "endTime": 14.26086956521739,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 14.326086956521738,
+           "endTime": 14.326086956521738
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 14.326086956521738,
+         "endTime": 14.326086956521738,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 14.326086956521738,
+           "endTime": 14.391304347826086,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 14.391304347826086,
+           "endTime": 14.456521739130434,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 14.456521739130434,
+           "endTime": 14.521739130434781,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 14.521739130434781,
+           "endTime": 14.58695652173913,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 14.58695652173913,
+           "endTime": 14.652173913043478,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 14.652173913043478,
+           "endTime": 14.717391304347826,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 14.326086956521738,
+         "endTime": 14.717391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 14.782608695652174,
+           "endTime": 14.782608695652174
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 14.782608695652174,
+         "endTime": 14.782608695652174,
+         "isWordLike": false
+        },
+        {
+         "text": "7",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "7",
+           "startTime": 14.782608695652174,
+           "endTime": 14.847826086956522,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 14.782608695652174,
+         "endTime": 14.847826086956522,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 14.91304347826087,
+           "endTime": 14.91304347826087
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 14.91304347826087,
+         "endTime": 14.91304347826087,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 14.91304347826087,
+           "endTime": 14.978260869565217,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 14.978260869565217,
+           "endTime": 15.043478260869566,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 15.043478260869566,
+           "endTime": 15.108695652173914,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 15.108695652173914,
+           "endTime": 15.173913043478262,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 14.91304347826087,
+         "endTime": 15.173913043478262,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 15.23913043478261,
+           "endTime": 15.23913043478261
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 15.23913043478261,
+         "endTime": 15.23913043478261,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 15.23913043478261,
+           "endTime": 15.304347826086957,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 15.304347826086957,
+           "endTime": 15.369565217391305,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 15.369565217391305,
+           "endTime": 15.434782608695652,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 15.434782608695652,
+           "endTime": 15.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 15.23913043478261,
+         "endTime": 15.5,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 8,
+       "line": {
+        "text": "line number 8 goes here",
+        "fullText": "line number 8 goes here",
+        "startTime": 16,
+        "endTime": 17.5,
+        "words": [
+         {
+          "text": "line",
+          "startTime": 16,
+          "endTime": 16.26086956521739
+         },
+         {
+          "text": "number",
+          "startTime": 16.32608695652174,
+          "endTime": 16.717391304347824
+         },
+         {
+          "text": "8",
+          "startTime": 16.782608695652172,
+          "endTime": 16.847826086956523
+         },
+         {
+          "text": "goes",
+          "startTime": 16.91304347826087,
+          "endTime": 17.17391304347826
+         },
+         {
+          "text": "here",
+          "startTime": 17.23913043478261,
+          "endTime": 17.5
+         }
+        ]
+       },
+       "renderEndTime": 17.83,
+       "segments": [
+        {
+         "text": "line",
+         "startOffset": 0,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 16,
+           "endTime": 16.065217391304348,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 16.065217391304348,
+           "endTime": 16.130434782608695,
+           "wordIndex": 0
+          },
+          {
+           "char": "n",
+           "startTime": 16.130434782608695,
+           "endTime": 16.195652173913043,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 16.195652173913043,
+           "endTime": 16.26086956521739,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 16,
+         "endTime": 16.26086956521739,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 4,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 16.32608695652174,
+           "endTime": 16.32608695652174
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 16.32608695652174,
+         "endTime": 16.32608695652174,
+         "isWordLike": false
+        },
+        {
+         "text": "number",
+         "startOffset": 5,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": "n",
+           "startTime": 16.32608695652174,
+           "endTime": 16.391304347826086,
+           "wordIndex": 1
+          },
+          {
+           "char": "u",
+           "startTime": 16.391304347826086,
+           "endTime": 16.456521739130434,
+           "wordIndex": 1
+          },
+          {
+           "char": "m",
+           "startTime": 16.456521739130434,
+           "endTime": 16.52173913043478,
+           "wordIndex": 1
+          },
+          {
+           "char": "b",
+           "startTime": 16.52173913043478,
+           "endTime": 16.58695652173913,
+           "wordIndex": 1
+          },
+          {
+           "char": "e",
+           "startTime": 16.58695652173913,
+           "endTime": 16.652173913043477,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 16.652173913043477,
+           "endTime": 16.717391304347824,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 16.32608695652174,
+         "endTime": 16.717391304347824,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 11,
+         "endOffset": 12,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 16.782608695652172,
+           "endTime": 16.782608695652172
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 16.782608695652172,
+         "endTime": 16.782608695652172,
+         "isWordLike": false
+        },
+        {
+         "text": "8",
+         "startOffset": 12,
+         "endOffset": 13,
+         "graphemes": [
+          {
+           "char": "8",
+           "startTime": 16.782608695652172,
+           "endTime": 16.847826086956523,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 16.782608695652172,
+         "endTime": 16.847826086956523,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 13,
+         "endOffset": 14,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 16.91304347826087,
+           "endTime": 16.91304347826087
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 16.91304347826087,
+         "endTime": 16.91304347826087,
+         "isWordLike": false
+        },
+        {
+         "text": "goes",
+         "startOffset": 14,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "g",
+           "startTime": 16.91304347826087,
+           "endTime": 16.97826086956522,
+           "wordIndex": 3
+          },
+          {
+           "char": "o",
+           "startTime": 16.97826086956522,
+           "endTime": 17.043478260869566,
+           "wordIndex": 3
+          },
+          {
+           "char": "e",
+           "startTime": 17.043478260869566,
+           "endTime": 17.108695652173914,
+           "wordIndex": 3
+          },
+          {
+           "char": "s",
+           "startTime": 17.108695652173914,
+           "endTime": 17.17391304347826,
+           "wordIndex": 3
+          }
+         ],
+         "wordIndices": [
+          3
+         ],
+         "startTime": 16.91304347826087,
+         "endTime": 17.17391304347826,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 18,
+         "endOffset": 19,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 17.23913043478261,
+           "endTime": 17.23913043478261
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 17.23913043478261,
+         "endTime": 17.23913043478261,
+         "isWordLike": false
+        },
+        {
+         "text": "here",
+         "startOffset": 19,
+         "endOffset": 23,
+         "graphemes": [
+          {
+           "char": "h",
+           "startTime": 17.23913043478261,
+           "endTime": 17.304347826086957,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 17.304347826086957,
+           "endTime": 17.369565217391305,
+           "wordIndex": 4
+          },
+          {
+           "char": "r",
+           "startTime": 17.369565217391305,
+           "endTime": 17.434782608695652,
+           "wordIndex": 4
+          },
+          {
+           "char": "e",
+           "startTime": 17.434782608695652,
+           "endTime": 17.5,
+           "wordIndex": 4
+          }
+         ],
+         "wordIndices": [
+          4
+         ],
+         "startTime": 17.23913043478261,
+         "endTime": 17.5,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p2-s0",
+       "kind": "quiet-tableau",
+       "startTime": 8,
+       "endTime": 13.83,
+       "lineIndices": [
+        4,
+        5,
+        6
+       ],
+       "cues": [
+        {
+         "at": 8,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 8.326086956521738,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 8.326086956521738,
+         "duration": 0.3913043478260878,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 8.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 8.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        },
+        {
+         "at": 8.91304347826087,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 5,
+         "segmentEnd": 6
+        },
+        {
+         "at": 8.91304347826087,
+         "duration": 0.26086956521739246,
+         "kind": "enter",
+         "segmentStart": 6,
+         "segmentEnd": 7
+        },
+        {
+         "at": 9.23913043478261,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 7,
+         "segmentEnd": 8
+        },
+        {
+         "at": 9.23913043478261,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 8,
+         "segmentEnd": 9
+        },
+        {
+         "at": 10,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 9,
+         "segmentEnd": 10
+        },
+        {
+         "at": 10.326086956521738,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 10,
+         "segmentEnd": 11
+        },
+        {
+         "at": 10.326086956521738,
+         "duration": 0.3913043478260878,
+         "kind": "enter",
+         "segmentStart": 11,
+         "segmentEnd": 12
+        },
+        {
+         "at": 10.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 12,
+         "segmentEnd": 13
+        },
+        {
+         "at": 10.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 13,
+         "segmentEnd": 14
+        },
+        {
+         "at": 10.91304347826087,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 14,
+         "segmentEnd": 15
+        },
+        {
+         "at": 10.91304347826087,
+         "duration": 0.26086956521739246,
+         "kind": "enter",
+         "segmentStart": 15,
+         "segmentEnd": 16
+        },
+        {
+         "at": 11.23913043478261,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 16,
+         "segmentEnd": 17
+        },
+        {
+         "at": 11.23913043478261,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 17,
+         "segmentEnd": 18
+        },
+        {
+         "at": 12,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 18,
+         "segmentEnd": 19
+        },
+        {
+         "at": 12.326086956521738,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 19,
+         "segmentEnd": 20
+        },
+        {
+         "at": 12.326086956521738,
+         "duration": 0.3913043478260878,
+         "kind": "enter",
+         "segmentStart": 20,
+         "segmentEnd": 21
+        },
+        {
+         "at": 12.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 21,
+         "segmentEnd": 22
+        },
+        {
+         "at": 12.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 22,
+         "segmentEnd": 23
+        },
+        {
+         "at": 12.91304347826087,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 23,
+         "segmentEnd": 24
+        },
+        {
+         "at": 12.91304347826087,
+         "duration": 0.26086956521739246,
+         "kind": "enter",
+         "segmentStart": 24,
+         "segmentEnd": 25
+        },
+        {
+         "at": 13.23913043478261,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 25,
+         "segmentEnd": 26
+        },
+        {
+         "at": 13.23913043478261,
+         "duration": 0.2608695652173907,
+         "kind": "accent",
+         "segmentStart": 26,
+         "segmentEnd": 27
+        }
+       ],
+       "camera": {
+        "x": 0.03705882352941177,
+        "y": -0.06341176470588236,
+        "zoom": 1.211764705882353,
+        "rotation": -0.028078431372549017
+       }
+      },
+      {
+       "id": "p2-s1",
+       "kind": "fragment-collage",
+       "startTime": 14,
+       "endTime": 17.83,
+       "lineIndices": [
+        7,
+        8
+       ],
+       "cues": [
+        {
+         "at": 14,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 14.326086956521738,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 14.326086956521738,
+         "duration": 0.3913043478260878,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 14.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 14.782608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        },
+        {
+         "at": 14.91304347826087,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 5,
+         "segmentEnd": 6
+        },
+        {
+         "at": 14.91304347826087,
+         "duration": 0.26086956521739246,
+         "kind": "enter",
+         "segmentStart": 6,
+         "segmentEnd": 7
+        },
+        {
+         "at": 15.23913043478261,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 7,
+         "segmentEnd": 8
+        },
+        {
+         "at": 15.23913043478261,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 8,
+         "segmentEnd": 9
+        },
+        {
+         "at": 16,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 9,
+         "segmentEnd": 10
+        },
+        {
+         "at": 16.32608695652174,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 10,
+         "segmentEnd": 11
+        },
+        {
+         "at": 16.32608695652174,
+         "duration": 0.39130434782608603,
+         "kind": "enter",
+         "segmentStart": 11,
+         "segmentEnd": 12
+        },
+        {
+         "at": 16.782608695652172,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 12,
+         "segmentEnd": 13
+        },
+        {
+         "at": 16.782608695652172,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 13,
+         "segmentEnd": 14
+        },
+        {
+         "at": 16.91304347826087,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 14,
+         "segmentEnd": 15
+        },
+        {
+         "at": 16.91304347826087,
+         "duration": 0.2608695652173907,
+         "kind": "enter",
+         "segmentStart": 15,
+         "segmentEnd": 16
+        },
+        {
+         "at": 17.23913043478261,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 16,
+         "segmentEnd": 17
+        },
+        {
+         "at": 17.23913043478261,
+         "duration": 0.2608695652173907,
+         "kind": "accent",
+         "segmentStart": 17,
+         "segmentEnd": 18
+        }
+       ],
+       "camera": {
+        "x": 0.08294117647058824,
+        "y": 0.05078431372549021,
+        "zoom": 1.4473725490196079,
+        "rotation": 0.013647058823529408
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "cjk-text",
+  "seed": "42",
+  "program": {
+   "version": 1,
+   "seed": "42",
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "id": "sonnet-p0",
+     "kind": "chorus",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 7.88,
+     "lines": [
+      {
+       "sourceIndex": 0,
+       "line": {
+        "text": "夜の街を歩く",
+        "fullText": "夜の街を歩く",
+        "startTime": 1,
+        "endTime": 3,
+        "words": [
+         {
+          "text": "夜の街を歩く",
+          "startTime": 1,
+          "endTime": 3
+         }
+        ]
+       },
+       "renderEndTime": 3.38,
+       "segments": [
+        {
+         "text": "夜",
+         "startOffset": 0,
+         "endOffset": 1,
+         "graphemes": [
+          {
+           "char": "夜",
+           "startTime": 1,
+           "endTime": 1.3333333333333333,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 1,
+         "endTime": 1.3333333333333333,
+         "isWordLike": true
+        },
+        {
+         "text": "の",
+         "startOffset": 1,
+         "endOffset": 2,
+         "graphemes": [
+          {
+           "char": "の",
+           "startTime": 1.3333333333333333,
+           "endTime": 1.6666666666666665,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 1.3333333333333333,
+         "endTime": 1.6666666666666665,
+         "isWordLike": true
+        },
+        {
+         "text": "街",
+         "startOffset": 2,
+         "endOffset": 3,
+         "graphemes": [
+          {
+           "char": "街",
+           "startTime": 1.6666666666666665,
+           "endTime": 2,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 1.6666666666666665,
+         "endTime": 2,
+         "isWordLike": true
+        },
+        {
+         "text": "を",
+         "startOffset": 3,
+         "endOffset": 4,
+         "graphemes": [
+          {
+           "char": "を",
+           "startTime": 2,
+           "endTime": 2.333333333333333,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 2,
+         "endTime": 2.333333333333333,
+         "isWordLike": true
+        },
+        {
+         "text": "歩く",
+         "startOffset": 4,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": "歩",
+           "startTime": 2.333333333333333,
+           "endTime": 2.6666666666666665,
+           "wordIndex": 0
+          },
+          {
+           "char": "く",
+           "startTime": 2.6666666666666665,
+           "endTime": 3,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 2.333333333333333,
+         "endTime": 3,
+         "isWordLike": true
+        }
+       ]
+      },
+      {
+       "sourceIndex": 1,
+       "line": {
+        "text": "副歌が始まるよ",
+        "fullText": "副歌が始まるよ",
+        "startTime": 5,
+        "endTime": 7.5,
+        "words": [
+         {
+          "text": "副歌が始まるよ",
+          "startTime": 5,
+          "endTime": 7.5
+         }
+        ],
+        "songPart": "副歌"
+       },
+       "renderEndTime": 7.88,
+       "segments": [
+        {
+         "text": "副",
+         "startOffset": 0,
+         "endOffset": 1,
+         "graphemes": [
+          {
+           "char": "副",
+           "startTime": 5,
+           "endTime": 5.357142857142857,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 5,
+         "endTime": 5.357142857142857,
+         "isWordLike": true
+        },
+        {
+         "text": "歌",
+         "startOffset": 1,
+         "endOffset": 2,
+         "graphemes": [
+          {
+           "char": "歌",
+           "startTime": 5.357142857142857,
+           "endTime": 5.714285714285714,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 5.357142857142857,
+         "endTime": 5.714285714285714,
+         "isWordLike": true
+        },
+        {
+         "text": "が",
+         "startOffset": 2,
+         "endOffset": 3,
+         "graphemes": [
+          {
+           "char": "が",
+           "startTime": 5.714285714285714,
+           "endTime": 6.071428571428571,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 5.714285714285714,
+         "endTime": 6.071428571428571,
+         "isWordLike": true
+        },
+        {
+         "text": "始まる",
+         "startOffset": 3,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": "始",
+           "startTime": 6.071428571428571,
+           "endTime": 6.428571428571429,
+           "wordIndex": 0
+          },
+          {
+           "char": "ま",
+           "startTime": 6.428571428571429,
+           "endTime": 6.785714285714286,
+           "wordIndex": 0
+          },
+          {
+           "char": "る",
+           "startTime": 6.785714285714286,
+           "endTime": 7.142857142857142,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 6.071428571428571,
+         "endTime": 7.142857142857142,
+         "isWordLike": true
+        },
+        {
+         "text": "よ",
+         "startOffset": 6,
+         "endOffset": 7,
+         "graphemes": [
+          {
+           "char": "よ",
+           "startTime": 7.142857142857142,
+           "endTime": 7.5,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 7.142857142857142,
+         "endTime": 7.5,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "editorial-column",
+       "startTime": 1,
+       "endTime": 3.38,
+       "lineIndices": [
+        0
+       ],
+       "cues": [
+        {
+         "at": 1,
+         "duration": 0.33333333333333326,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 1.3333333333333333,
+         "duration": 0.33333333333333326,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 1.6666666666666665,
+         "duration": 0.3333333333333335,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 2,
+         "duration": 0.33333333333333304,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 2.333333333333333,
+         "duration": 0.666666666666667,
+         "kind": "accent",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.002470588235294119,
+        "y": 0.057372549019607845,
+        "zoom": 1.3087058823529412,
+        "rotation": -0.005490196078431371
+       }
+      },
+      {
+       "id": "p0-s1",
+       "kind": "tracking-ribbon",
+       "startTime": 5,
+       "endTime": 7.88,
+       "lineIndices": [
+        1
+       ],
+       "cues": [
+        {
+         "at": 5,
+         "duration": 0.35714285714285676,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 5.357142857142857,
+         "duration": 0.35714285714285765,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 5.714285714285714,
+         "duration": 0.35714285714285676,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 6.071428571428571,
+         "duration": 1.0714285714285712,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 7.142857142857142,
+         "duration": 0.35714285714285765,
+         "kind": "accent",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.001764705882352945,
+        "y": 0.008509803921568629,
+        "zoom": 1.280156862745098,
+        "rotation": 0.02117647058823529
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "long-gap-transition",
+  "seed": "song-gap",
+  "program": {
+   "version": 1,
+   "seed": "song-gap",
+   "paragraphGapThreshold": 3.5,
+   "paragraphs": [
+    {
+     "id": "sonnet-p0",
+     "kind": "breath",
+     "boundary": "song-start",
+     "startTime": 1,
+     "endTime": 2.83,
+     "lines": [
+      {
+       "sourceIndex": 0,
+       "line": {
+        "text": "first part done",
+        "fullText": "first part done",
+        "startTime": 1,
+        "endTime": 2.5,
+        "words": [
+         {
+          "text": "first",
+          "startTime": 1,
+          "endTime": 1.5
+         },
+         {
+          "text": "part",
+          "startTime": 1.6,
+          "endTime": 2
+         },
+         {
+          "text": "done",
+          "startTime": 2.1,
+          "endTime": 2.5
+         }
+        ]
+       },
+       "renderEndTime": 2.83,
+       "segments": [
+        {
+         "text": "first",
+         "startOffset": 0,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": "f",
+           "startTime": 1,
+           "endTime": 1.1,
+           "wordIndex": 0
+          },
+          {
+           "char": "i",
+           "startTime": 1.1,
+           "endTime": 1.2,
+           "wordIndex": 0
+          },
+          {
+           "char": "r",
+           "startTime": 1.2,
+           "endTime": 1.3,
+           "wordIndex": 0
+          },
+          {
+           "char": "s",
+           "startTime": 1.3,
+           "endTime": 1.4,
+           "wordIndex": 0
+          },
+          {
+           "char": "t",
+           "startTime": 1.4,
+           "endTime": 1.5,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 1,
+         "endTime": 1.5,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 5,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 1.6,
+           "endTime": 1.6
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 1.6,
+         "endTime": 1.6,
+         "isWordLike": false
+        },
+        {
+         "text": "part",
+         "startOffset": 6,
+         "endOffset": 10,
+         "graphemes": [
+          {
+           "char": "p",
+           "startTime": 1.6,
+           "endTime": 1.7000000000000002,
+           "wordIndex": 1
+          },
+          {
+           "char": "a",
+           "startTime": 1.7000000000000002,
+           "endTime": 1.8,
+           "wordIndex": 1
+          },
+          {
+           "char": "r",
+           "startTime": 1.8,
+           "endTime": 1.9,
+           "wordIndex": 1
+          },
+          {
+           "char": "t",
+           "startTime": 1.9,
+           "endTime": 2,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 1.6,
+         "endTime": 2,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 10,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 2.1,
+           "endTime": 2.1
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 2.1,
+         "endTime": 2.1,
+         "isWordLike": false
+        },
+        {
+         "text": "done",
+         "startOffset": 11,
+         "endOffset": 15,
+         "graphemes": [
+          {
+           "char": "d",
+           "startTime": 2.1,
+           "endTime": 2.2,
+           "wordIndex": 2
+          },
+          {
+           "char": "o",
+           "startTime": 2.2,
+           "endTime": 2.3,
+           "wordIndex": 2
+          },
+          {
+           "char": "n",
+           "startTime": 2.3,
+           "endTime": 2.4,
+           "wordIndex": 2
+          },
+          {
+           "char": "e",
+           "startTime": 2.4,
+           "endTime": 2.5,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 2.1,
+         "endTime": 2.5,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p0-s0",
+       "kind": "quiet-tableau",
+       "startTime": 1,
+       "endTime": 2.83,
+       "lineIndices": [
+        0
+       ],
+       "cues": [
+        {
+         "at": 1,
+         "duration": 0.5,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 1.6,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 1.6,
+         "duration": 0.3999999999999999,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 2.1,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 2.1,
+         "duration": 0.3999999999999999,
+         "kind": "accent",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": -0.03494117647058823,
+        "y": -0.0595686274509804,
+        "zoom": 1.2839215686274512,
+        "rotation": 0.016784313725490198
+       }
+      }
+     ],
+     "transitionOut": {
+      "kind": "mono-glitch",
+      "startTime": 8.7,
+      "endTime": 9
+     }
+    },
+    {
+     "id": "sonnet-p1",
+     "kind": "outro",
+     "boundary": "time-gap",
+     "startTime": 9,
+     "endTime": 11.38,
+     "lines": [
+      {
+       "sourceIndex": 1,
+       "line": {
+        "text": "after long silence",
+        "fullText": "after long silence",
+        "startTime": 9,
+        "endTime": 11,
+        "words": [
+         {
+          "text": "after",
+          "startTime": 9,
+          "endTime": 9.555555555555555
+         },
+         {
+          "text": "long",
+          "startTime": 9.666666666666666,
+          "endTime": 10.11111111111111
+         },
+         {
+          "text": "silence",
+          "startTime": 10.222222222222221,
+          "endTime": 11
+         }
+        ]
+       },
+       "renderEndTime": 11.38,
+       "segments": [
+        {
+         "text": "after",
+         "startOffset": 0,
+         "endOffset": 5,
+         "graphemes": [
+          {
+           "char": "a",
+           "startTime": 9,
+           "endTime": 9.11111111111111,
+           "wordIndex": 0
+          },
+          {
+           "char": "f",
+           "startTime": 9.11111111111111,
+           "endTime": 9.222222222222221,
+           "wordIndex": 0
+          },
+          {
+           "char": "t",
+           "startTime": 9.222222222222221,
+           "endTime": 9.333333333333334,
+           "wordIndex": 0
+          },
+          {
+           "char": "e",
+           "startTime": 9.333333333333334,
+           "endTime": 9.444444444444445,
+           "wordIndex": 0
+          },
+          {
+           "char": "r",
+           "startTime": 9.444444444444445,
+           "endTime": 9.555555555555555,
+           "wordIndex": 0
+          }
+         ],
+         "wordIndices": [
+          0
+         ],
+         "startTime": 9,
+         "endTime": 9.555555555555555,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 5,
+         "endOffset": 6,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 9.666666666666666,
+           "endTime": 9.666666666666666
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 9.666666666666666,
+         "endTime": 9.666666666666666,
+         "isWordLike": false
+        },
+        {
+         "text": "long",
+         "startOffset": 6,
+         "endOffset": 10,
+         "graphemes": [
+          {
+           "char": "l",
+           "startTime": 9.666666666666666,
+           "endTime": 9.777777777777777,
+           "wordIndex": 1
+          },
+          {
+           "char": "o",
+           "startTime": 9.777777777777777,
+           "endTime": 9.88888888888889,
+           "wordIndex": 1
+          },
+          {
+           "char": "n",
+           "startTime": 9.88888888888889,
+           "endTime": 10,
+           "wordIndex": 1
+          },
+          {
+           "char": "g",
+           "startTime": 10,
+           "endTime": 10.11111111111111,
+           "wordIndex": 1
+          }
+         ],
+         "wordIndices": [
+          1
+         ],
+         "startTime": 9.666666666666666,
+         "endTime": 10.11111111111111,
+         "isWordLike": true
+        },
+        {
+         "text": " ",
+         "startOffset": 10,
+         "endOffset": 11,
+         "graphemes": [
+          {
+           "char": " ",
+           "startTime": 10.222222222222221,
+           "endTime": 10.222222222222221
+          }
+         ],
+         "wordIndices": [],
+         "startTime": 10.222222222222221,
+         "endTime": 10.222222222222221,
+         "isWordLike": false
+        },
+        {
+         "text": "silence",
+         "startOffset": 11,
+         "endOffset": 18,
+         "graphemes": [
+          {
+           "char": "s",
+           "startTime": 10.222222222222221,
+           "endTime": 10.333333333333332,
+           "wordIndex": 2
+          },
+          {
+           "char": "i",
+           "startTime": 10.333333333333332,
+           "endTime": 10.444444444444445,
+           "wordIndex": 2
+          },
+          {
+           "char": "l",
+           "startTime": 10.444444444444445,
+           "endTime": 10.555555555555555,
+           "wordIndex": 2
+          },
+          {
+           "char": "e",
+           "startTime": 10.555555555555555,
+           "endTime": 10.666666666666666,
+           "wordIndex": 2
+          },
+          {
+           "char": "n",
+           "startTime": 10.666666666666666,
+           "endTime": 10.777777777777777,
+           "wordIndex": 2
+          },
+          {
+           "char": "c",
+           "startTime": 10.777777777777777,
+           "endTime": 10.88888888888889,
+           "wordIndex": 2
+          },
+          {
+           "char": "e",
+           "startTime": 10.88888888888889,
+           "endTime": 11,
+           "wordIndex": 2
+          }
+         ],
+         "wordIndices": [
+          2
+         ],
+         "startTime": 10.222222222222221,
+         "endTime": 11,
+         "isWordLike": true
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "id": "p1-s0",
+       "kind": "editorial-column",
+       "startTime": 9,
+       "endTime": 11.38,
+       "lineIndices": [
+        1
+       ],
+       "cues": [
+        {
+         "at": 9,
+         "duration": 0.5555555555555554,
+         "kind": "enter",
+         "segmentStart": 0,
+         "segmentEnd": 1
+        },
+        {
+         "at": 9.666666666666666,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 1,
+         "segmentEnd": 2
+        },
+        {
+         "at": 9.666666666666666,
+         "duration": 0.44444444444444464,
+         "kind": "enter",
+         "segmentStart": 2,
+         "segmentEnd": 3
+        },
+        {
+         "at": 10.222222222222221,
+         "duration": 0.08,
+         "kind": "enter",
+         "segmentStart": 3,
+         "segmentEnd": 4
+        },
+        {
+         "at": 10.222222222222221,
+         "duration": 0.7777777777777786,
+         "kind": "accent",
+         "segmentStart": 4,
+         "segmentEnd": 5
+        }
+       ],
+       "camera": {
+        "x": 0.047647058823529403,
+        "y": 0.0019215686274509738,
+        "zoom": 1.3474509803921568,
+        "rotation": 0.005803921568627448
+       }
+      }
+     ],
+     "transitionOut": null
+    }
+   ]
+  }
+ }
+]

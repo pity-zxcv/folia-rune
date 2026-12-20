@@ -1,0 +1,194 @@
+{
+  "parts": {
+    "keys": [
+      "search",
+      "lyrics",
+      "catalog",
+      "recommendations",
+      "mutations",
+      "covers"
+    ],
+    "custom": [
+      "x.demo.cap@1"
+    ],
+    "routes": []
+  },
+  "warnings": [
+    "capability \"songs@1\" is left out: it has no getSong",
+    "capability \"playback.audio@1\" is left out: it has no getAudioSource",
+    "capability \"playback.external@2\" is left out: this host does not implement it",
+    "capability \"playback.surface@1\" is left out: it has no play",
+    "capability \"auth@1\" is left out: it has no getLoginStatus",
+    "capability \"library@1\" is left out: it has no getUserPlaylists",
+    "capability \"reports@1\" is left out: it has no report",
+    "capability \"explore@1\" is left out: it has no getFeed",
+    "capability \"raw@1\" is left out: it has no backend",
+    "capability \"x.other.cap@1\" is left out: a custom capability is named x.demo.<name>@<version>",
+    "capability \"x.bad\" is left out: a custom capability is named x.demo.<name>@<version>",
+    "capability \"unknown@1\" is left out: this host knows no such capability",
+    "capability \"search@99\" is left out: this host does not implement it",
+    "capability \"auth@1x\" is left out: this host knows no such capability"
+  ],
+  "capabilities": {
+    "search": true,
+    "playback": false,
+    "lyrics": true,
+    "auth": false,
+    "userLibrary": false,
+    "playlists": true,
+    "albums": true,
+    "artists": true,
+    "recommendations": true,
+    "mutations": true,
+    "personalFmModes": true,
+    "wordByWordLyrics": true,
+    "historyRecommendations": true,
+    "dailyStyleRecommendations": true,
+    "recommendationPreferences": true,
+    "playlistSubscription": true,
+    "playlistTrackMutations": true,
+    "likes": true,
+    "userAlbums": false,
+    "playbackReports": false,
+    "explore": false,
+    "externalPlayback": false,
+    "songDetail": false
+  },
+  "declaration": {
+    "search": {
+      "access": "account"
+    },
+    "lyrics": {
+      "access": "account",
+      "crossSource": {
+        "linesOnly": true
+      }
+    },
+    "checksAvailability": true
+  },
+  "declarationNoAvailability": {
+    "search": {
+      "access": "account"
+    },
+    "lyrics": {
+      "access": "account",
+      "crossSource": {
+        "linesOnly": true
+      }
+    },
+    "checksAvailability": false
+  },
+  "sparse": {
+    "keys": [
+      "search",
+      "lyrics",
+      "catalog"
+    ],
+    "custom": [],
+    "routes": []
+  },
+  "sparseWarnings": [
+    "capability \"songs@1\" is left out: it has no getSong",
+    "capability \"auth@1\" is left out: it has no getLoginStatus",
+    "capability \"mutations@1\" is left out: it must be an object"
+  ],
+  "sparseCapabilities": {
+    "search": true,
+    "playback": false,
+    "lyrics": true,
+    "auth": false,
+    "userLibrary": false,
+    "playlists": false,
+    "albums": false,
+    "artists": false,
+    "recommendations": false,
+    "mutations": false,
+    "personalFmModes": false,
+    "wordByWordLyrics": true,
+    "historyRecommendations": false,
+    "dailyStyleRecommendations": false,
+    "recommendationPreferences": false,
+    "playlistSubscription": false,
+    "playlistTrackMutations": false,
+    "likes": false,
+    "userAlbums": false,
+    "playbackReports": false,
+    "explore": false,
+    "externalPlayback": false,
+    "songDetail": false
+  },
+  "sparseDeclaration": {
+    "search": {
+      "access": "anonymous"
+    },
+    "lyrics": {
+      "access": "anonymous",
+      "crossSource": {
+        "linesOnly": false
+      }
+    },
+    "checksAvailability": false
+  },
+  "complete": {
+    "keys": [
+      "songs",
+      "audio",
+      "external",
+      "surface",
+      "auth",
+      "library",
+      "reports",
+      "explore",
+      "raw"
+    ],
+    "custom": [],
+    "routes": [
+      "audio",
+      "external",
+      "surface"
+    ]
+  },
+  "completeWarnings": [],
+  "completeCapabilities": {
+    "search": false,
+    "playback": true,
+    "lyrics": false,
+    "auth": true,
+    "userLibrary": true,
+    "playlists": false,
+    "albums": false,
+    "artists": false,
+    "recommendations": false,
+    "mutations": false,
+    "personalFmModes": false,
+    "wordByWordLyrics": false,
+    "historyRecommendations": false,
+    "dailyStyleRecommendations": false,
+    "recommendationPreferences": false,
+    "playlistSubscription": false,
+    "playlistTrackMutations": false,
+    "likes": false,
+    "userAlbums": true,
+    "playbackReports": true,
+    "explore": true,
+    "externalPlayback": true,
+    "songDetail": true
+  },
+  "completeDeclaration": {
+    "songs": {
+      "access": "account",
+      "metadataMatch": false
+    },
+    "checksAvailability": false
+  },
+  "completeDeclarationWithSearch": {
+    "search": {
+      "access": "anonymous"
+    },
+    "songs": {
+      "access": "account",
+      "metadataMatch": true
+    },
+    "checksAvailability": false
+  }
+}

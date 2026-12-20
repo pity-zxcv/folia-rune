@@ -1,0 +1,157 @@
+[
+  [
+    "enqueue",
+    {
+      "state": {
+        "status": "owed",
+        "items": [
+          {
+            "sourceId": "x",
+            "awesome": "awe-x",
+            "reason": "onboarding"
+          },
+          {
+            "sourceId": "y",
+            "awesome": "awe-y",
+            "reason": "onboarding"
+          }
+        ],
+        "isOpen": false,
+        "installing": false,
+        "error": "err-x2",
+        "removing": false,
+        "removeError": null
+      },
+      "answers": null
+    }
+  ],
+  [
+    "close-error-no-record",
+    {
+      "state": {
+        "status": "owed",
+        "items": [
+          {
+            "sourceId": "y",
+            "awesome": "awe-y",
+            "reason": "onboarding"
+          }
+        ],
+        "isOpen": false,
+        "installing": false,
+        "error": null,
+        "removing": false,
+        "removeError": null
+      },
+      "answers": null
+    }
+  ],
+  [
+    "close-second-error-no-record",
+    {
+      "state": {
+        "status": "none",
+        "items": [],
+        "isOpen": false,
+        "installing": false,
+        "error": null,
+        "removing": false,
+        "removeError": null
+      },
+      "answers": "{\"y\":\"closed\"}"
+    }
+  ],
+  [
+    "close-clean-first",
+    {
+      "state": {
+        "status": "owed",
+        "items": [
+          {
+            "sourceId": "y",
+            "awesome": "awe-y",
+            "reason": "used"
+          }
+        ],
+        "isOpen": false,
+        "installing": false,
+        "error": null,
+        "removing": false,
+        "removeError": null
+      },
+      "answers": "{\"x\":\"closed\"}"
+    }
+  ],
+  [
+    "close-clean-second",
+    {
+      "state": {
+        "status": "none",
+        "items": [],
+        "isOpen": false,
+        "installing": false,
+        "error": null,
+        "removing": false,
+        "removeError": null
+      },
+      "answers": "{\"x\":\"closed\",\"y\":\"closed\"}"
+    }
+  ],
+  [
+    "close-installing",
+    {
+      "state": {
+        "status": "none",
+        "items": [],
+        "isOpen": false,
+        "installing": false,
+        "error": null,
+        "removing": false,
+        "removeError": null
+      },
+      "answers": null
+    }
+  ],
+  [
+    "close-removing",
+    {
+      "state": {
+        "status": "owed",
+        "items": [
+          {
+            "sourceId": "x",
+            "awesome": "awe-x",
+            "reason": "used"
+          }
+        ],
+        "isOpen": false,
+        "installing": false,
+        "error": null,
+        "removing": true,
+        "removeError": null
+      },
+      "answers": null
+    }
+  ],
+  [
+    "open",
+    {
+      "state": {
+        "status": "owed",
+        "items": [
+          {
+            "sourceId": "x",
+            "awesome": "awe-x",
+            "reason": "used"
+          }
+        ],
+        "isOpen": true,
+        "installing": false,
+        "error": null,
+        "removing": false,
+        "removeError": null
+      },
+      "answers": null
+    }
+  ]
+]

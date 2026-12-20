@@ -1,0 +1,151 @@
+{
+  "lyrics": {
+    "renderEndNormal": 2.18,
+    "renderEndExisting": 2.63,
+    "renderEndNull": null,
+    "segmentCustom": [
+      {
+        "segment": "one",
+        "index": 0,
+        "isWordLike": true
+      },
+      {
+        "segment": " ",
+        "index": 3,
+        "isWordLike": false
+      },
+      {
+        "segment": "two",
+        "index": 4,
+        "isWordLike": true
+      }
+    ],
+    "segmentInvalid": [
+      {
+        "segment": "one",
+        "index": 0,
+        "isWordLike": true
+      },
+      {
+        "segment": " ",
+        "index": 3,
+        "isWordLike": false
+      },
+      {
+        "segment": "two",
+        "index": 4,
+        "isWordLike": true
+      }
+    ],
+    "segmentAuto": [
+      {
+        "segment": "one",
+        "index": 0,
+        "isWordLike": true
+      },
+      {
+        "segment": " ",
+        "index": 3,
+        "isWordLike": false
+      },
+      {
+        "segment": "two",
+        "index": 4,
+        "isWordLike": true
+      }
+    ],
+    "pureMusic": true,
+    "pureMusicText": false,
+    "recentBefore": {
+      "startTime": 0,
+      "endTime": 2,
+      "fullText": "hello world",
+      "translation": "tr",
+      "words": [
+        {
+          "startTime": 0,
+          "endTime": 1.8,
+          "text": "hello world"
+        }
+      ]
+    },
+    "recentAfter": {
+      "startTime": 2.5,
+      "endTime": 2.6,
+      "fullText": "tiny",
+      "words": [
+        {
+          "startTime": 2.5,
+          "endTime": 2.55,
+          "text": "tiny"
+        }
+      ],
+      "renderHints": {
+        "rawDuration": 0.1,
+        "timingClass": "short",
+        "renderEndTime": 2.63,
+        "lineTransitionMode": "fast",
+        "wordRevealMode": "fast"
+      }
+    },
+    "recentActive": null,
+    "upcomingActive": {
+      "startTime": 2.5,
+      "endTime": 2.6,
+      "fullText": "tiny",
+      "words": [
+        {
+          "startTime": 2.5,
+          "endTime": 2.55,
+          "text": "tiny"
+        }
+      ],
+      "renderHints": {
+        "rawDuration": 0.1,
+        "timingClass": "short",
+        "renderEndTime": 2.63,
+        "lineTransitionMode": "fast",
+        "wordRevealMode": "fast"
+      }
+    },
+    "upcomingGap": {
+      "startTime": 4,
+      "endTime": 7,
+      "fullText": "later line"
+    },
+    "upcomingEnd": null,
+    "upcomingLines": [
+      {
+        "startTime": 2.5,
+        "endTime": 2.6,
+        "fullText": "tiny",
+        "words": [
+          {
+            "startTime": 2.5,
+            "endTime": 2.55,
+            "text": "tiny"
+          }
+        ],
+        "renderHints": {
+          "rawDuration": 0.1,
+          "timingClass": "short",
+          "renderEndTime": 2.63,
+          "lineTransitionMode": "fast",
+          "wordRevealMode": "fast"
+        }
+      },
+      {
+        "startTime": 4,
+        "endTime": 7,
+        "fullText": "later line"
+      }
+    ]
+  },
+  "theme": {
+    "fontWeight": 440,
+    "fontWeightInvalid": 500,
+    "fontStack": "\"My Font, serif\", \"Second Family\", serif, \"獅尾四季春加糖SC\", \"Iowan Old Style\", \"Noto Serif CJK SC\", \"Noto Serif JP\", \"Source Han Serif SC\", \"Songti SC\", \"STSong\", \"Georgia\", serif",
+    "translationFontStack": "\"My Font, serif\", \"Second Family\", serif, \"獅尾四季春加糖SC\", \"Folia Noto Serif SC\", \"Iowan Old Style\", Georgia, \"Times New Roman\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", \"STSong\", \"SimSun\", \"Noto Serif JP\", \"Source Han Serif JP\", \"Yu Mincho\", \"MS PMincho\", serif",
+    "builtinSans": "\"Inter\", \"Noto Sans CJK SC\", \"Noto Sans JP\", \"Source Han Sans SC\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Helvetica Neue\", Arial, sans-serif"
+  }
+}

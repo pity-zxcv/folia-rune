@@ -1,0 +1,57 @@
+[
+  [],
+  [
+    {
+      "key": "mode",
+      "labelKey": "personalFmMode.category.mode",
+      "labelFallback": "Mode",
+      "indices": [
+        0
+      ]
+    },
+    {
+      "key": "mood",
+      "labelKey": "personalFmMode.category.mood",
+      "labelFallback": "Mood",
+      "indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "genre",
+      "labelKey": "personalFmMode.category.genre",
+      "labelFallback": "Genre",
+      "indices": [
+        3
+      ]
+    },
+    {
+      "key": "language",
+      "labelKey": "personalFmMode.category.language",
+      "labelFallback": "Language",
+      "indices": [
+        4
+      ]
+    }
+  ],
+  [
+    {
+      "key": "mode",
+      "labelKey": "personalFmMode.category.mode",
+      "labelFallback": "Mode",
+      "indices": [
+        3
+      ]
+    },
+    {
+      "key": "genre",
+      "labelKey": "personalFmMode.category.genre",
+      "labelFallback": "Genre",
+      "indices": [
+        0,
+        2
+      ]
+    }
+  ]
+]

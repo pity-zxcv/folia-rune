@@ -1,0 +1,129 @@
+[
+  {
+    "out": {
+      "mainText": "",
+      "translationText": ""
+    }
+  },
+  {
+    "input": [],
+    "out": {
+      "mainText": "",
+      "translationText": ""
+    }
+  },
+  {
+    "input": null,
+    "out": {
+      "mainText": "",
+      "translationText": ""
+    }
+  },
+  {
+    "input": [
+      {
+        "start": 1000,
+        "value": "alpha"
+      }
+    ],
+    "out": {
+      "mainText": "[00:01.00]alpha",
+      "translationText": ""
+    }
+  },
+  {
+    "input": [
+      {
+        "start": 1000,
+        "value": "alpha"
+      },
+      {
+        "start": 1000,
+        "value": "trans"
+      },
+      {
+        "start": 500,
+        "value": "earlier"
+      },
+      {
+        "start": 500,
+        "value": "early trans"
+      }
+    ],
+    "out": {
+      "mainText": "[00:00.50]earlier\n[00:01.00]alpha",
+      "translationText": "[00:00.50]early trans\n[00:01.00]trans"
+    }
+  },
+  {
+    "input": [
+      {
+        "start": 0,
+        "value": "zero"
+      },
+      {
+        "value": "missing start"
+      },
+      {
+        "start": null,
+        "value": "null start"
+      },
+      {
+        "start": null,
+        "value": "nan start"
+      }
+    ],
+    "out": {
+      "mainText": "[00:00.00]zero",
+      "translationText": "[00:00.00]missing start"
+    }
+  },
+  {
+    "input": [
+      {
+        "start": 1000,
+        "value": "  "
+      },
+      {
+        "start": 2000,
+        "value": "main only"
+      },
+      {
+        "start": 3000,
+        "value": ""
+      },
+      {
+        "start": 4000,
+        "value": "a"
+      },
+      {
+        "start": 4000,
+        "value": "b"
+      },
+      {
+        "start": 4000,
+        "value": "ignored third"
+      }
+    ],
+    "out": {
+      "mainText": "[00:02.00]main only\n[00:04.00]a",
+      "translationText": "[00:04.00]b"
+    }
+  },
+  {
+    "input": [
+      {
+        "start": -500,
+        "value": "negative"
+      },
+      {
+        "start": 1500.9,
+        "value": "fraction"
+      }
+    ],
+    "out": {
+      "mainText": "[00:00.00]negative\n[00:01.50]fraction",
+      "translationText": ""
+    }
+  }
+]

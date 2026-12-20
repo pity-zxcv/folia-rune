@@ -1,0 +1,50 @@
+{
+  "constants": {
+    "minGap": 5000,
+    "perHour": 60
+  },
+  "trace": [
+    {
+      "label": "first",
+      "now": 100000,
+      "sent": true,
+      "calls": 1
+    },
+    {
+      "label": "tooSoon",
+      "now": 104999,
+      "sent": false,
+      "calls": 0
+    },
+    {
+      "label": "exactGap",
+      "now": 105000,
+      "sent": true,
+      "calls": 1
+    },
+    {
+      "label": "failureStillCounts",
+      "now": 106000,
+      "sent": false,
+      "calls": 0
+    },
+    {
+      "label": "hourlyCeiling",
+      "now": 500000,
+      "sent": true,
+      "calls": 1
+    },
+    {
+      "label": "afterHourFirstExpires",
+      "now": 3700000,
+      "sent": true,
+      "calls": 1
+    },
+    {
+      "label": "inFlightBlock",
+      "first": true,
+      "blocked": false,
+      "calls": 62
+    }
+  ]
+}

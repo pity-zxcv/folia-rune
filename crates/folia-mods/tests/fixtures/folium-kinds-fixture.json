@@ -1,0 +1,184 @@
+{
+  "kinds": {
+    "visualizers": {
+      "use": "歌词动画模式",
+      "uiOnly": false,
+      "permission": null,
+      "mounts": {
+        "visualizer": "visualizer",
+        "visualizer-settings": "settings"
+      }
+    },
+    "tunings": {
+      "use": "给声明了 Folium 可调键的内置模式调参",
+      "uiOnly": false,
+      "permission": null,
+      "mounts": {
+        "tuning": "settings"
+      }
+    },
+    "commands": {
+      "use": "命令：出现在模组面板与命令面板",
+      "uiOnly": true,
+      "permission": null,
+      "mounts": {}
+    },
+    "backgrounds": {
+      "use": "背景类型（出现在背景选择器，预览与导出同样生效）",
+      "uiOnly": false,
+      "permission": null,
+      "mounts": {
+        "background": "background",
+        "background-settings": "settings"
+      }
+    },
+    "stageLayers": {
+      "use": "播放页图层",
+      "uiOnly": true,
+      "permission": "stageLayers",
+      "mounts": {
+        "stage-layer": "stageLayer"
+      }
+    },
+    "settingsSections": {
+      "use": "模组自己的设置，显示在模组面板里该模组展开后的区域",
+      "uiOnly": false,
+      "permission": null,
+      "mounts": {
+        "settings-section": "settings"
+      }
+    },
+    "playerPanelTabs": {
+      "use": "播放器面板的标签页",
+      "uiOnly": true,
+      "permission": null,
+      "mounts": {
+        "panel-tab": "panelTab"
+      }
+    },
+    "homeTabs": {
+      "use": "首页导航末尾的整页（网格与 Bravais 首页都有），用 `folium.ui.openHomeTab` 打开",
+      "uiOnly": true,
+      "permission": null,
+      "mounts": {
+        "home-tab": "homeTab"
+      }
+    },
+    "progressButtons": {
+      "use": "进度条左右的按钮（`progress.leading` / `progress.trailing`）",
+      "uiOnly": true,
+      "permission": null,
+      "mounts": {
+        "progress-button": "progressButton"
+      }
+    },
+    "progressLayers": {
+      "use": "叠在进度条轨道上的图层",
+      "uiOnly": true,
+      "permission": null,
+      "mounts": {
+        "progress-layer": "progressLayer"
+      }
+    },
+    "styles": {
+      "use": "模组 CSS，只针对公开 part",
+      "uiOnly": true,
+      "permission": null,
+      "mounts": {}
+    }
+  },
+  "names": [
+    "visualizers",
+    "tunings",
+    "commands",
+    "backgrounds",
+    "stageLayers",
+    "settingsSections",
+    "playerPanelTabs",
+    "homeTabs",
+    "progressButtons",
+    "progressLayers",
+    "styles"
+  ],
+  "notice": {
+    "visualizer": "visualizer",
+    "visualizer-settings": "settings",
+    "tuning": "settings",
+    "background": "background",
+    "background-settings": "settings",
+    "stage-layer": "stageLayer",
+    "settings-section": "settings",
+    "panel-tab": "panelTab",
+    "home-tab": "homeTab",
+    "progress-button": "progressButton",
+    "progress-layer": "progressLayer"
+  },
+  "lookups": [
+    [
+      "visualizers",
+      "visualizer",
+      "visualizer",
+      "visualizer"
+    ],
+    [
+      "visualizers",
+      "settings",
+      "visualizer-settings",
+      "visualizer-settings"
+    ],
+    [
+      "tunings",
+      "settings",
+      "tuning",
+      "tuning"
+    ],
+    [
+      "backgrounds",
+      "background",
+      "background",
+      "background"
+    ],
+    [
+      "backgrounds",
+      "settings",
+      "background-settings",
+      "background-settings"
+    ],
+    [
+      "stageLayers",
+      "stageLayer",
+      "stage-layer",
+      "stage-layer"
+    ],
+    [
+      "settingsSections",
+      "settings",
+      "settings-section",
+      "settings-section"
+    ],
+    [
+      "playerPanelTabs",
+      "panelTab",
+      "panel-tab",
+      "panel-tab"
+    ],
+    [
+      "homeTabs",
+      "homeTab",
+      "home-tab",
+      "home-tab"
+    ],
+    [
+      "progressButtons",
+      "progressButton",
+      "progress-button",
+      "progress-button"
+    ],
+    [
+      "progressLayers",
+      "progressLayer",
+      "progress-layer",
+      "progress-layer"
+    ]
+  ]
+}

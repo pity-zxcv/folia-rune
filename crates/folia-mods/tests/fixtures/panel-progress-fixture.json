@@ -1,0 +1,56 @@
+{
+  "panelId": "folium:m:tab",
+  "panelNoMount": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "playerPanelTabs.register: mount must be a function"
+    }
+  },
+  "panelGood": {
+    "value": {
+      "id": "m:tab"
+    },
+    "error": null
+  },
+  "progressBadSlot": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "progressButtons.register: slot must be one of progress.leading, progress.trailing"
+    }
+  },
+  "progressNoMount": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "progressButtons.register: mount must be a function"
+    }
+  },
+  "progressBadHide": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "progressButtons.register: hideWhenCollapsed must be a boolean"
+    }
+  },
+  "progressGood": {
+    "value": {
+      "id": "m:b"
+    },
+    "error": null
+  },
+  "layerNoMount": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "progressLayers.register: mount must be a function"
+    }
+  },
+  "layerGood": {
+    "value": {
+      "id": "m:l"
+    },
+    "error": null
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "sourceTextResponse": {
+    "ok": true,
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "a": "b"
+    },
+    "text": "{\"x\":1}",
+    "json": {
+      "x": 1
+    },
+    "bytes": [
+      123,
+      34,
+      120,
+      34,
+      58,
+      49,
+      125
+    ]
+  },
+  "sourceCall": [
+    [
+      "net",
+      "https://x.test/a",
+      {
+        "method": "POST",
+        "headers": {
+          "h": "v"
+        },
+        "responseType": "base64",
+        "session": "s1"
+      }
+    ]
+  ],
+  "sourceBase64": {
+    "ok": false,
+    "status": 404,
+    "textBeforeBuffer": "h�",
+    "bytes": [
+      104,
+      233
+    ],
+    "textAfterBuffer": "h�"
+  },
+  "base64Call": [
+    [
+      "net",
+      "https://x.test/b",
+      {
+        "responseType": "base64"
+      }
+    ]
+  ],
+  "ordinary": {
+    "status": 201,
+    "text": "abc",
+    "hasArrayBuffer": false
+  },
+  "ordinaryCall": [
+    [
+      "net2",
+      "https://x.test/c",
+      {
+        "other": 2
+      }
+    ]
+  ],
+  "failure": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "denied"
+    }
+  },
+  "exportContext": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "net-unavailable-in-export-context"
+    }
+  }
+}

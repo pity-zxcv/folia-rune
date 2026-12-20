@@ -1,0 +1,67 @@
+[
+  [
+    "wanted",
+    [
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+    ]
+  ],
+  [
+    "success",
+    {
+      "appended": 2,
+      "writes": [
+        [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      ],
+      "queue": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "requests": 1
+    }
+  ],
+  [
+    "stale-ending",
+    {
+      "appended": 0,
+      "writes": [],
+      "queue": [
+        "a",
+        "b"
+      ]
+    }
+  ],
+  [
+    "stale-mode",
+    {
+      "appended": 0,
+      "writes": []
+    }
+  ],
+  [
+    "stale-song",
+    {
+      "appended": 0,
+      "writes": []
+    }
+  ],
+  [
+    "fetch-failed",
+    {
+      "appended": 0,
+      "writes": [],
+      "requests": 1
+    }
+  ]
+]

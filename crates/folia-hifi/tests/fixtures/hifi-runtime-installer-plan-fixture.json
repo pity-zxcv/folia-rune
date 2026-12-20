@@ -1,0 +1,63 @@
+{
+  "targets": {
+    "win32X64": {
+      "version": "0.42.0",
+      "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-x86_64-pc-windows-msvc.zip",
+      "bytes": 28696222,
+      "sha256": "8dd69cbab079086765fa5d873c09513b2834b85d146c1301718a757e8c0595ef",
+      "archive": "zip",
+      "tarball": null,
+      "executable": "mpv.exe",
+      "minOsVersion": null
+    },
+    "win32Arm64": {
+      "version": "0.42.0",
+      "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-aarch64-pc-windows-msvc.zip",
+      "bytes": 26137532,
+      "sha256": "8e7d12a532dea783d891ee97eeee2c3c052be71e5644abad6dffb615396c035d",
+      "archive": "zip",
+      "tarball": null,
+      "executable": "mpv.exe",
+      "minOsVersion": null
+    },
+    "darwinArm64Mac15": {
+      "version": "0.42.0",
+      "url": "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-macos-15-arm.zip",
+      "bytes": 48835385,
+      "sha256": "be1b8d2445e6880860869c080b8710dee189721f1fa4689840db6a2c10d7be69",
+      "archive": "zip+tar.gz",
+      "tarball": "mpv.tar.gz",
+      "executable": "mpv.app/Contents/MacOS/mpv",
+      "minOsVersion": "15.0"
+    },
+    "darwinArm64Mac14": {
+      "version": "0.41.0",
+      "url": "https://github.com/mpv-player/mpv/releases/download/v0.41.0/mpv-v0.41.0-macos-14-arm.zip",
+      "bytes": 43693888,
+      "sha256": "5c96f9b21355fc0a11d2e2161ad65f33031070e9fb3f6bd9865fb459b94587e6",
+      "archive": "zip+tar.gz",
+      "tarball": "mpv.tar.gz",
+      "executable": "mpv.app/Contents/MacOS/mpv",
+      "minOsVersion": "14.0"
+    },
+    "darwinX64Mac14": null,
+    "linuxX64": null
+  },
+  "winDownloadSources": [
+    "https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-x86_64-pc-windows-msvc.zip",
+    "https://gh-proxy.com/https://github.com/mpv-player/mpv/releases/download/v0.42.0/mpv-v0.42.0-x86_64-pc-windows-msvc.zip"
+  ],
+  "safeEntries": {
+    "file": [
+      "mpv.exe"
+    ],
+    "nested": [
+      "mpv.app",
+      "Contents",
+      "MacOS",
+      "mpv"
+    ],
+    "directory": null,
+    "empty": null
+  }
+}

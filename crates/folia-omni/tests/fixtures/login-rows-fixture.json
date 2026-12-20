@@ -1,0 +1,339 @@
+{
+  "providers": [
+    {
+      "providerId": "off",
+      "availability": {
+        "configured": false,
+        "reason": null
+      },
+      "requiresAccount": true,
+      "status": "signedOut",
+      "hydration": "ready",
+      "error": null
+    },
+    {
+      "providerId": "accountless",
+      "availability": {
+        "configured": true,
+        "reason": null
+      },
+      "requiresAccount": false,
+      "status": "signedOut",
+      "hydration": "ready",
+      "error": null
+    },
+    {
+      "providerId": "signed",
+      "availability": {
+        "configured": true,
+        "reason": null
+      },
+      "requiresAccount": true,
+      "status": "authenticated",
+      "hydration": "ready",
+      "error": null
+    },
+    {
+      "providerId": "checking",
+      "availability": {
+        "configured": true,
+        "reason": null
+      },
+      "requiresAccount": true,
+      "status": "unknown",
+      "hydration": "ready",
+      "error": null
+    },
+    {
+      "providerId": "loading",
+      "availability": {
+        "configured": true,
+        "reason": null
+      },
+      "requiresAccount": true,
+      "status": "signedOut",
+      "hydration": "loading",
+      "error": null
+    },
+    {
+      "providerId": "ranout",
+      "availability": {
+        "configured": true,
+        "reason": null
+      },
+      "requiresAccount": true,
+      "status": "signedOut",
+      "hydration": "ready",
+      "error": "auth-required"
+    },
+    {
+      "providerId": "out",
+      "availability": {
+        "configured": true,
+        "reason": null
+      },
+      "requiresAccount": true,
+      "status": "signedOut",
+      "hydration": "ready",
+      "error": null
+    },
+    {
+      "providerId": "gone",
+      "availability": {
+        "configured": true,
+        "reason": "runtime-unavailable"
+      },
+      "requiresAccount": true,
+      "status": "signedOut",
+      "hydration": "ready",
+      "error": null
+    }
+  ],
+  "statuses": [
+    {
+      "id": "off",
+      "status": "off"
+    },
+    {
+      "id": "accountless",
+      "status": "accountless"
+    },
+    {
+      "id": "signed",
+      "status": "signed-in"
+    },
+    {
+      "id": "checking",
+      "status": "checking"
+    },
+    {
+      "id": "loading",
+      "status": "checking"
+    },
+    {
+      "id": "ranout",
+      "status": "ran-out"
+    },
+    {
+      "id": "out",
+      "status": "signed-out"
+    },
+    {
+      "id": "gone",
+      "status": "signed-out"
+    }
+  ],
+  "ordered": [
+    "out",
+    "signed",
+    "ranout",
+    "off",
+    "accountless",
+    "checking",
+    "loading"
+  ],
+  "pill": "out",
+  "seenCases": [
+    {
+      "before": {
+        "shownId": "a",
+        "signedIn": false,
+        "known": false
+      },
+      "now": {
+        "shownId": "b",
+        "signedIn": true,
+        "known": true
+      },
+      "unfold": false
+    },
+    {
+      "before": {
+        "shownId": "a",
+        "signedIn": false,
+        "known": true
+      },
+      "now": {
+        "shownId": "b",
+        "signedIn": true,
+        "known": true
+      },
+      "unfold": true
+    },
+    {
+      "before": {
+        "shownId": "a",
+        "signedIn": false,
+        "known": true
+      },
+      "now": {
+        "shownId": "a",
+        "signedIn": true,
+        "known": true
+      },
+      "unfold": true
+    },
+    {
+      "before": {
+        "shownId": "a",
+        "signedIn": true,
+        "known": true
+      },
+      "now": {
+        "shownId": "a",
+        "signedIn": false,
+        "known": true
+      },
+      "unfold": false
+    }
+  ],
+  "seenNext": [
+    {
+      "seen": {
+        "shownId": "b",
+        "signedIn": true,
+        "known": true
+      },
+      "unfolds": true
+    },
+    {
+      "seen": {
+        "shownId": "a",
+        "signedIn": false,
+        "known": true
+      },
+      "unfolds": false
+    }
+  ],
+  "caseTexts": {
+    "code-expired": {
+      "title": "login.caseCodeExpired"
+    },
+    "expired-after-scan": {
+      "title": "login.caseNotConfirmed",
+      "note": "login.caseCodeExpired"
+    },
+    "browser-unfinished": {
+      "title": "login.caseUnfinished"
+    },
+    "not-authorized": {
+      "title": "login.caseNotAuthorized"
+    },
+    "unreachable": {
+      "title": "login.caseUnreachable",
+      "note": "login.noteCheckNetwork"
+    },
+    "no-answer": {
+      "title": "login.caseNoAnswer",
+      "note": "login.noteCheckNetwork"
+    },
+    "refused": {
+      "title": "login.caseRefused",
+      "note": "login.noteRetryLater"
+    },
+    "retry-later": {
+      "title": "login.caseRetryLater"
+    },
+    "device-limit": {
+      "title": "login.caseDeviceLimit",
+      "note": "login.noteDeviceLimit"
+    },
+    "wrong-scan-app": {
+      "title": "login.caseWrongScanApp",
+      "note": "login.noteWrongScanApp"
+    },
+    "local-service-stopped": {
+      "title": "login.caseLocalService"
+    },
+    "local-service-unavailable": {
+      "title": "login.caseLocalService"
+    },
+    "cannot-listen": {
+      "title": "login.caseCannotListen"
+    },
+    "no-browser": {
+      "title": "login.caseNoBrowser"
+    },
+    "browser-still-open": {
+      "title": "login.caseBrowserStillOpen",
+      "note": "login.noteCloseBrowser"
+    },
+    "browser-closed-early": {
+      "title": "login.caseBrowserClosedEarly"
+    },
+    "browser-unread": {
+      "title": "login.caseBrowserUnread"
+    },
+    "browser-not-opened": {
+      "title": "login.caseBrowserNotOpened"
+    },
+    "account-not-read": {
+      "title": "login.caseAccountNotRead"
+    },
+    "unknown": {
+      "title": "login.caseUnknown",
+      "note": "login.noteUnknown"
+    }
+  },
+  "kindTexts": {
+    "A": "login.kindUnfinished",
+    "B": "login.kindUnreachable",
+    "C": "login.kindRefused",
+    "D": "login.kindLocalService",
+    "E": "login.kindBrowser",
+    "F": "login.kindAccount",
+    "G": "login.kindUnknown"
+  },
+  "steps": [
+    {
+      "step": "start",
+      "browser": false,
+      "text": "login.stepStartCode"
+    },
+    {
+      "step": "start",
+      "browser": true,
+      "text": "login.stepStartBrowser"
+    },
+    {
+      "step": "open",
+      "browser": false,
+      "text": "login.stepOpen"
+    },
+    {
+      "step": "open",
+      "browser": true,
+      "text": "login.stepOpen"
+    },
+    {
+      "step": "wait",
+      "browser": false,
+      "text": "login.stepWaitPhone"
+    },
+    {
+      "step": "wait",
+      "browser": true,
+      "text": "login.stepWaitBrowser"
+    },
+    {
+      "step": "check",
+      "browser": false,
+      "text": "login.stepCheck"
+    },
+    {
+      "step": "check",
+      "browser": true,
+      "text": "login.stepCheck"
+    },
+    {
+      "step": "account",
+      "browser": false,
+      "text": "login.stepAccount"
+    },
+    {
+      "step": "account",
+      "browser": true,
+      "text": "login.stepAccount"
+    }
+  ]
+}

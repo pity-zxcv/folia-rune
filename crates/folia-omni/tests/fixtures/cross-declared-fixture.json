@@ -1,0 +1,81 @@
+{
+  "lyrics": [
+    {
+      "sourceId": "netease",
+      "access": "anonymous",
+      "checksAvailability": true,
+      "fallback": "standby"
+    },
+    {
+      "sourceId": "amll",
+      "access": "anonymous",
+      "checksAvailability": false,
+      "hostOwned": true
+    },
+    {
+      "sourceId": "qq",
+      "access": "account",
+      "checksAvailability": false,
+      "fallback": "standby"
+    },
+    {
+      "sourceId": "kugou",
+      "access": "anonymous",
+      "checksAvailability": false,
+      "fallback": "only"
+    },
+    {
+      "sourceId": "zsource",
+      "access": "anonymous",
+      "checksAvailability": false,
+      "hostOwned": true
+    }
+  ],
+  "metadata": [
+    {
+      "sourceId": "netease",
+      "access": "anonymous",
+      "checksAvailability": false,
+      "fallback": "standby"
+    },
+    {
+      "sourceId": "qq",
+      "access": "account",
+      "checksAvailability": false,
+      "fallback": "standby"
+    },
+    {
+      "sourceId": "kugou",
+      "access": "anonymous",
+      "checksAvailability": false,
+      "fallback": "only"
+    },
+    {
+      "sourceId": "zsource",
+      "access": "anonymous",
+      "checksAvailability": false
+    },
+    {
+      "sourceId": "xmeta",
+      "access": "account",
+      "checksAvailability": true
+    }
+  ],
+  "search": [
+    {
+      "sourceId": "netease",
+      "access": "anonymous",
+      "checksAvailability": true
+    },
+    {
+      "sourceId": "qq",
+      "access": "anonymous",
+      "checksAvailability": true
+    },
+    {
+      "sourceId": "xmeta",
+      "access": "account",
+      "checksAvailability": true
+    }
+  ]
+}

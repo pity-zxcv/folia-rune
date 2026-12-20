@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "label": "startLimit",
+      "out": 5000
+    },
+    {
+      "label": "source:ordinary",
+      "out": false
+    },
+    {
+      "label": "source:source",
+      "out": true
+    },
+    {
+      "label": "source:missing",
+      "out": false
+    },
+    {
+      "label": "starts:main:ordinaryNoContexts",
+      "out": true
+    },
+    {
+      "label": "starts:main:sourceNoContexts",
+      "out": true
+    },
+    {
+      "label": "starts:main:mainOnly",
+      "out": true
+    },
+    {
+      "label": "starts:main:exportOnly",
+      "out": false
+    },
+    {
+      "label": "starts:main:sourceBoth",
+      "out": true
+    },
+    {
+      "label": "starts:main:emptyContexts",
+      "out": false
+    },
+    {
+      "label": "starts:export:ordinaryNoContexts",
+      "out": true
+    },
+    {
+      "label": "starts:export:sourceNoContexts",
+      "out": false
+    },
+    {
+      "label": "starts:export:mainOnly",
+      "out": false
+    },
+    {
+      "label": "starts:export:exportOnly",
+      "out": true
+    },
+    {
+      "label": "starts:export:sourceBoth",
+      "out": false
+    },
+    {
+      "label": "starts:export:emptyContexts",
+      "out": false
+    },
+    {
+      "label": "nameFallback",
+      "out": "never-started"
+    }
+  ]
+}

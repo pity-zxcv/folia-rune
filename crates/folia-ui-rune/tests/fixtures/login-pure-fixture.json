@@ -1,0 +1,427 @@
+{
+  "rows": [
+    {
+      "label": "underStart",
+      "out": {
+        "side": "under",
+        "left": 100,
+        "top": 126,
+        "maxHeight": 166
+      }
+    },
+    {
+      "label": "underEnd",
+      "out": {
+        "side": "under",
+        "right": 250,
+        "top": 126,
+        "maxHeight": 166
+      }
+    },
+    {
+      "label": "flipToOver",
+      "out": {
+        "side": "over",
+        "left": 75,
+        "bottom": 86,
+        "maxHeight": 206
+      }
+    },
+    {
+      "label": "moreRoomUnder",
+      "out": {
+        "side": "over",
+        "left": 75,
+        "bottom": 146,
+        "maxHeight": 146
+      }
+    },
+    {
+      "label": "fillScroll",
+      "out": {
+        "side": "under",
+        "left": 21,
+        "right": -5,
+        "top": 143,
+        "maxHeight": 166
+      }
+    },
+    {
+      "label": "clampLeft",
+      "out": {
+        "side": "under",
+        "left": 8,
+        "top": 126,
+        "maxHeight": 166
+      }
+    },
+    {
+      "label": "clampRight",
+      "out": {
+        "side": "under",
+        "left": 292,
+        "top": 126,
+        "maxHeight": 166
+      }
+    },
+    {
+      "label": "shade:#ff0000",
+      "out": {
+        "light": "#ff281d",
+        "dark": "#e60000",
+        "corner": "rgba(209, 0, 0, 0.7)",
+        "tick": "#ed0000",
+        "surface": "radial-gradient(85% 120% at 10% -12%, rgba(255, 255, 255, 0.1), transparent 60%), radial-gradient(75% 110% at 104% 112%, rgba(209, 0, 0, 0.7), transparent 64%), linear-gradient(135deg, #ff281d, #ff0000 46%, #e60000)"
+      }
+    },
+    {
+      "label": "shade:#31c27c",
+      "out": {
+        "light": "#43cf88",
+        "dark": "#00ab63",
+        "corner": "rgba(0, 154, 83, 0.7)",
+        "tick": "#009552",
+        "surface": "radial-gradient(85% 120% at 10% -12%, rgba(255, 255, 255, 0.1), transparent 60%), radial-gradient(75% 110% at 104% 112%, rgba(0, 154, 83, 0.7), transparent 64%), linear-gradient(135deg, #43cf88, #31c27c 46%, #00ab63)"
+      }
+    },
+    {
+      "label": "shade:yellow",
+      "out": {
+        "light": "yellow",
+        "dark": "yellow",
+        "corner": "transparent",
+        "tick": "yellow",
+        "surface": "yellow"
+      }
+    },
+    {
+      "label": "shade:rgb(1,2,3)",
+      "out": {
+        "light": "#040609",
+        "dark": "#000000",
+        "corner": "rgba(0, 0, 0, 0.7)",
+        "tick": "#010203",
+        "surface": "radial-gradient(85% 120% at 10% -12%, rgba(255, 255, 255, 0.1), transparent 60%), radial-gradient(75% 110% at 104% 112%, rgba(0, 0, 0, 0.7), transparent 64%), linear-gradient(135deg, #040609, rgb(1,2,3) 46%, #000000)"
+      }
+    },
+    {
+      "label": "shade:not-a-color",
+      "out": {
+        "light": "not-a-color",
+        "dark": "not-a-color",
+        "corner": "transparent",
+        "tick": "not-a-color",
+        "surface": "not-a-color"
+      }
+    },
+    {
+      "label": "frame:initial",
+      "out": {
+        "source": 1,
+        "cover": 0,
+        "disc": 0,
+        "phone": 0,
+        "person": 0,
+        "rings": [
+          {
+            "at": 0,
+            "opacity": 0
+          },
+          {
+            "at": 0.9613825478043178,
+            "opacity": 0
+          }
+        ],
+        "arc": {
+          "opacity": 0,
+          "turn": 0
+        },
+        "gather": 0,
+        "front": null,
+        "light": 0,
+        "picture": {
+          "opacity": 0,
+          "lift": 1,
+          "scale": 1.2,
+          "settle": 0
+        },
+        "line1": 0,
+        "line2": 0,
+        "watermark": {
+          "opacity": 0,
+          "drift": 1
+        },
+        "ping": {
+          "opacity": 0,
+          "scale": 1
+        },
+        "tick": 0,
+        "leaving": false,
+        "words": 1,
+        "flight": null,
+        "ended": false
+      }
+    },
+    {
+      "label": "frame:scanning",
+      "out": {
+        "source": 1,
+        "cover": 0,
+        "disc": 0,
+        "phone": 0,
+        "person": 0,
+        "rings": [
+          {
+            "at": 0.8048124785777081,
+            "opacity": 0
+          },
+          {
+            "at": 0.9979084386697666,
+            "opacity": 0
+          }
+        ],
+        "arc": {
+          "opacity": 0,
+          "turn": 150
+        },
+        "gather": 0,
+        "front": null,
+        "light": 0,
+        "picture": {
+          "opacity": 0,
+          "lift": 1,
+          "scale": 1.2,
+          "settle": 0
+        },
+        "line1": 0,
+        "line2": 0,
+        "watermark": {
+          "opacity": 0,
+          "drift": 1
+        },
+        "ping": {
+          "opacity": 0,
+          "scale": 1
+        },
+        "tick": 0,
+        "leaving": false,
+        "words": 1,
+        "flight": null,
+        "ended": false
+      }
+    },
+    {
+      "label": "frame:confirming",
+      "out": {
+        "source": 1,
+        "cover": 0,
+        "disc": 0,
+        "phone": 0,
+        "person": 0,
+        "rings": [
+          {
+            "at": 0.8048124785777081,
+            "opacity": 0
+          },
+          {
+            "at": 0.9979084386697666,
+            "opacity": 0
+          }
+        ],
+        "arc": {
+          "opacity": 0,
+          "turn": 150
+        },
+        "gather": 0,
+        "front": null,
+        "light": 0,
+        "picture": {
+          "opacity": 0,
+          "lift": 1,
+          "scale": 1.2,
+          "settle": 0
+        },
+        "line1": 0,
+        "line2": 0,
+        "watermark": {
+          "opacity": 0,
+          "drift": 1
+        },
+        "ping": {
+          "opacity": 0,
+          "scale": 1
+        },
+        "tick": 0,
+        "leaving": false,
+        "words": 1,
+        "flight": null,
+        "ended": false
+      }
+    },
+    {
+      "label": "frame:landed",
+      "out": {
+        "source": 1,
+        "cover": 1,
+        "disc": 0,
+        "phone": 0,
+        "person": 0,
+        "rings": [
+          {
+            "at": 0.9756849679298722,
+            "opacity": 0
+          },
+          {
+            "at": 0.23724810497264276,
+            "opacity": 0
+          }
+        ],
+        "arc": {
+          "opacity": 0,
+          "turn": 300
+        },
+        "gather": 1,
+        "front": 1,
+        "light": 0,
+        "picture": {
+          "opacity": 1,
+          "lift": 0,
+          "scale": 1,
+          "settle": 1
+        },
+        "line1": 1,
+        "line2": 1,
+        "watermark": {
+          "opacity": 1,
+          "drift": 0.005806156013157149
+        },
+        "ping": {
+          "opacity": 0.038757966755375794,
+          "scale": 1.6457388465424738
+        },
+        "tick": 0.9979084386697665,
+        "leaving": false,
+        "words": 1,
+        "flight": null,
+        "ended": false
+      }
+    },
+    {
+      "label": "frame:leaving",
+      "out": {
+        "source": 1,
+        "cover": 1,
+        "disc": 0,
+        "phone": 0,
+        "person": 0,
+        "rings": [
+          {
+            "at": 0.4380061918918865,
+            "opacity": 0
+          },
+          {
+            "at": 0.9852943168033066,
+            "opacity": 0
+          }
+        ],
+        "arc": {
+          "opacity": 0,
+          "turn": 240
+        },
+        "gather": 1,
+        "front": 1,
+        "light": 0,
+        "picture": {
+          "opacity": 1,
+          "lift": 0,
+          "scale": 1,
+          "settle": 1
+        },
+        "line1": 1,
+        "line2": 1,
+        "watermark": {
+          "opacity": 1,
+          "drift": 0
+        },
+        "ping": {
+          "opacity": 0,
+          "scale": 1.7
+        },
+        "tick": 1,
+        "leaving": true,
+        "words": 0,
+        "flight": {
+          "across": 0.045697337926572074,
+          "down": 0.14856397163270352,
+          "opacity": 1,
+          "ring": 0.954302662073428,
+          "mark": 0
+        },
+        "ended": false
+      }
+    },
+    {
+      "label": "frame:browserDone",
+      "out": {
+        "source": 0.8945385563497401,
+        "cover": 1,
+        "disc": 0,
+        "phone": 0,
+        "person": 0,
+        "rings": [
+          {
+            "at": 0.9756849679298722,
+            "opacity": 0
+          },
+          {
+            "at": 0.23724810497264276,
+            "opacity": 0
+          }
+        ],
+        "arc": {
+          "opacity": 0,
+          "turn": 300
+        },
+        "gather": 1,
+        "front": 0.03946684996023876,
+        "light": 0.1567860005626633,
+        "picture": {
+          "opacity": 0,
+          "lift": 1,
+          "scale": 1.2,
+          "settle": 0
+        },
+        "line1": 0,
+        "line2": 0,
+        "watermark": {
+          "opacity": 0,
+          "drift": 0.6879570990771491
+        },
+        "ping": {
+          "opacity": 0,
+          "scale": 1
+        },
+        "tick": 0,
+        "leaving": false,
+        "words": 1,
+        "flight": null,
+        "ended": false
+      }
+    },
+    {
+      "label": "plays",
+      "reduced": false,
+      "normal": true,
+      "constants": {
+        "LOGIN_DONE": {
+          "front": 110,
+          "shown": 740,
+          "leave": 1260,
+          "end": 1800
+        },
+        "POPOVER_GAP": 6,
+        "POPOVER_GUTTER": 8
+      }
+    }
+  ]
+}

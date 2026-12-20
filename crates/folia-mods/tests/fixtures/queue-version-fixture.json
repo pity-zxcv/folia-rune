@@ -1,0 +1,27 @@
+{
+  "sameArray": true,
+  "sameKeys": true,
+  "changedKeys": true,
+  "kindChanged": true,
+  "replace": {
+    "sameAsRead": true,
+    "take": {
+      "version": "hujg1l.4",
+      "writer": "mod-a"
+    }
+  },
+  "takeAgain": {
+    "version": "hujg1l.4",
+    "writer": null
+  },
+  "afterDrop": {
+    "version": "hujg1l.5",
+    "writer": null
+  },
+  "afterDropMatchesVersion": true,
+  "counterSuffixes": [
+    ".1",
+    ".2",
+    ".4"
+  ]
+}

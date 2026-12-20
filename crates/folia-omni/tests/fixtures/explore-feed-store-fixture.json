@@ -1,0 +1,859 @@
+{
+  "key": "p:u:en",
+  "initial": {
+    "key": "p:u:en",
+    "feed": {
+      "read": 1,
+      "sections": [
+        {
+          "id": "s1",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i1",
+                "name": "i1"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i2",
+                "name": "i2"
+              }
+            }
+          ],
+          "moreCursor": "sec1"
+        },
+        {
+          "id": "s2",
+          "title": "Second",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ]
+        }
+      ],
+      "kept": {
+        "s1": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i1",
+                "name": "i1"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i2",
+                "name": "i2"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 2,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "sec1"
+        },
+        "s2": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false
+        }
+      },
+      "pages": 1,
+      "status": "ready",
+      "refreshing": false,
+      "refreshFailed": false,
+      "loadingMore": false,
+      "moreFailed": false,
+      "loadingSectionIds": [],
+      "nextCursor": "page2"
+    }
+  },
+  "feedCallsAfterInitial": [
+    [
+      null,
+      1
+    ],
+    [
+      "empty1",
+      0
+    ],
+    [
+      "empty2",
+      0
+    ]
+  ],
+  "afterLoadMore": {
+    "key": "p:u:en",
+    "feed": {
+      "read": 1,
+      "sections": [
+        {
+          "id": "s1",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i1",
+                "name": "i1"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i2",
+                "name": "i2"
+              }
+            }
+          ],
+          "moreCursor": "sec1"
+        },
+        {
+          "id": "s2",
+          "title": "Second",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "copy",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "copyitem",
+                "name": "copyitem"
+              }
+            }
+          ],
+          "moreCursor": "duplicate-title"
+        },
+        {
+          "id": "s3",
+          "title": "Third",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "t1",
+                "name": "t1"
+              }
+            }
+          ],
+          "moreCursor": "sec3"
+        }
+      ],
+      "kept": {
+        "s1": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i1",
+                "name": "i1"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i2",
+                "name": "i2"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 2,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "sec1"
+        },
+        "s2": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false
+        },
+        "copy": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "copyitem",
+                "name": "copyitem"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "duplicate-title"
+        },
+        "s3": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "t1",
+                "name": "t1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "sec3"
+        }
+      },
+      "pages": 2,
+      "status": "ready",
+      "refreshing": false,
+      "refreshFailed": false,
+      "loadingMore": false,
+      "moreFailed": false,
+      "loadingSectionIds": [],
+      "nextCursor": "page3"
+    }
+  },
+  "afterLoadMoreOf": {
+    "key": "p:u:en",
+    "feed": {
+      "read": 1,
+      "sections": [
+        {
+          "id": "s1",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i1",
+                "name": "i1"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i2",
+                "name": "i2"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i3",
+                "name": "i3"
+              }
+            }
+          ],
+          "moreCursor": "sec1b"
+        },
+        {
+          "id": "s2",
+          "title": "Second",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "copy",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "copyitem",
+                "name": "copyitem"
+              }
+            }
+          ],
+          "moreCursor": "duplicate-title"
+        },
+        {
+          "id": "s3",
+          "title": "Third",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "t1",
+                "name": "t1"
+              }
+            }
+          ],
+          "moreCursor": "sec3"
+        }
+      ],
+      "kept": {
+        "s1": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i1",
+                "name": "i1"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i2",
+                "name": "i2"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i3",
+                "name": "i3"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 2,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "sec1b"
+        },
+        "s2": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false
+        },
+        "copy": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "copyitem",
+                "name": "copyitem"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "duplicate-title"
+        },
+        "s3": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "t1",
+                "name": "t1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "sec3"
+        }
+      },
+      "pages": 2,
+      "status": "ready",
+      "refreshing": false,
+      "refreshFailed": false,
+      "loadingMore": false,
+      "moreFailed": false,
+      "loadingSectionIds": [],
+      "nextCursor": "page3"
+    }
+  },
+  "afterRefresh": {
+    "key": "p:u:en",
+    "feed": {
+      "read": 2,
+      "sections": [
+        {
+          "id": "s1",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i4",
+                "name": "i4"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i5",
+                "name": "i5"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Second",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "copy",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "copyitem",
+                "name": "copyitem"
+              }
+            }
+          ],
+          "moreCursor": "duplicate-title"
+        },
+        {
+          "id": "s3",
+          "title": "Third",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "t1",
+                "name": "t1"
+              }
+            }
+          ],
+          "moreCursor": "sec3"
+        }
+      ],
+      "kept": {
+        "s1": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i1",
+                "name": "i1"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i2",
+                "name": "i2"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i3",
+                "name": "i3"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i4",
+                "name": "i4"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i5",
+                "name": "i5"
+              }
+            }
+          ],
+          "from": 3,
+          "size": 2,
+          "batch": 1,
+          "wentRound": false
+        },
+        "s2": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false
+        },
+        "copy": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "copyitem",
+                "name": "copyitem"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "duplicate-title"
+        },
+        "s3": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "t1",
+                "name": "t1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "sec3"
+        }
+      },
+      "pages": 2,
+      "status": "ready",
+      "refreshing": false,
+      "refreshFailed": false,
+      "loadingMore": false,
+      "moreFailed": false,
+      "loadingSectionIds": [],
+      "nextCursor": "page3"
+    }
+  },
+  "sectionCalls": [
+    "sec1",
+    "sec1b",
+    "duplicate-title",
+    "sec3"
+  ],
+  "afterNoteSaved": {
+    "key": "p:u:en",
+    "feed": {
+      "read": 2,
+      "sections": [
+        {
+          "id": "s1",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i4",
+                "name": "i4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Second",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "copy",
+          "title": "First",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "copyitem",
+                "name": "copyitem"
+              }
+            }
+          ],
+          "moreCursor": "duplicate-title"
+        },
+        {
+          "id": "s3",
+          "title": "Third",
+          "items": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "t1",
+                "name": "t1"
+              }
+            }
+          ],
+          "moreCursor": "sec3"
+        }
+      ],
+      "kept": {
+        "s1": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i1",
+                "name": "i1"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i2",
+                "name": "i2"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i3",
+                "name": "i3"
+              }
+            },
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "i4",
+                "name": "i4"
+              }
+            }
+          ],
+          "from": 3,
+          "size": 2,
+          "batch": 1,
+          "wentRound": false
+        },
+        "s2": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "x1",
+                "name": "x1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false
+        },
+        "copy": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "copyitem",
+                "name": "copyitem"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "duplicate-title"
+        },
+        "s3": {
+          "pool": [
+            {
+              "kind": "collection",
+              "collection": {
+                "providerId": "p",
+                "type": "playlist",
+                "id": "t1",
+                "name": "t1"
+              }
+            }
+          ],
+          "from": 0,
+          "size": 1,
+          "batch": 0,
+          "wentRound": false,
+          "cursor": "sec3"
+        }
+      },
+      "pages": 2,
+      "status": "ready",
+      "refreshing": false,
+      "refreshFailed": false,
+      "loadingMore": false,
+      "moreFailed": false,
+      "loadingSectionIds": [],
+      "nextCursor": "page3"
+    }
+  },
+  "afterClear": {
+    "key": null,
+    "feed": null
+  }
+}

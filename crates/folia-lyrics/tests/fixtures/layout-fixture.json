@@ -1,0 +1,4842 @@
+{
+  "segmentation": {
+    "boundaries": [
+      {
+        "input": [
+          "abc"
+        ],
+        "out": [
+          {
+            "segment": "abc",
+            "index": 0,
+            "isWordLike": true
+          }
+        ]
+      },
+      {
+        "input": [
+          " one ",
+          "two "
+        ],
+        "out": [
+          {
+            "segment": " one ",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": "two ",
+            "index": 5,
+            "isWordLike": true
+          }
+        ]
+      },
+      {
+        "input": [
+          "",
+          "a ",
+          " b"
+        ],
+        "out": [
+          {
+            "segment": "",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": "a ",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": " b",
+            "index": 2,
+            "isWordLike": true
+          }
+        ]
+      }
+    ],
+    "text": [
+      {
+        "input": "",
+        "out": []
+      },
+      {
+        "input": "世 界 。",
+        "out": [
+          {
+            "segment": "世",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": " ",
+            "index": 1,
+            "isWordLike": false
+          },
+          {
+            "segment": "界",
+            "index": 2,
+            "isWordLike": true
+          },
+          {
+            "segment": " ",
+            "index": 3,
+            "isWordLike": false
+          },
+          {
+            "segment": "。",
+            "index": 4,
+            "isWordLike": false
+          }
+        ]
+      },
+      {
+        "input": "hello, world",
+        "out": [
+          {
+            "segment": "hello",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": ",",
+            "index": 5,
+            "isWordLike": false
+          },
+          {
+            "segment": " ",
+            "index": 6,
+            "isWordLike": false
+          },
+          {
+            "segment": "world",
+            "index": 7,
+            "isWordLike": true
+          }
+        ]
+      },
+      {
+        "input": "abc def",
+        "out": [
+          {
+            "segment": "abc",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": " ",
+            "index": 3,
+            "isWordLike": false
+          },
+          {
+            "segment": "def",
+            "index": 4,
+            "isWordLike": true
+          }
+        ]
+      }
+    ],
+    "valid": [
+      {
+        "input": {
+          "text": "abc",
+          "b": [
+            "abc"
+          ]
+        },
+        "out": true
+      },
+      {
+        "input": {
+          "text": "abc",
+          "b": [
+            "ab",
+            "c"
+          ]
+        },
+        "out": true
+      },
+      {
+        "input": {
+          "text": "abc",
+          "b": [
+            "ab"
+          ]
+        },
+        "out": false
+      },
+      {
+        "input": {
+          "text": "abc",
+          "b": []
+        },
+        "out": false
+      },
+      {
+        "input": {
+          "text": "abc",
+          "b": null
+        },
+        "out": false
+      }
+    ],
+    "line": [
+      {
+        "input": {
+          "fullText": "世 界 。",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            },
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ]
+        },
+        "out": [
+          {
+            "segment": "世",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": " ",
+            "index": 1,
+            "isWordLike": false
+          },
+          {
+            "segment": "界",
+            "index": 2,
+            "isWordLike": true
+          },
+          {
+            "segment": " ",
+            "index": 3,
+            "isWordLike": false
+          },
+          {
+            "segment": "。",
+            "index": 4,
+            "isWordLike": false
+          }
+        ],
+        "key": "",
+        "override": false
+      },
+      {
+        "input": {
+          "fullText": "海风吹过远方",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ]
+        },
+        "out": [
+          {
+            "segment": "海风",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": "吹",
+            "index": 2,
+            "isWordLike": true
+          },
+          {
+            "segment": "过",
+            "index": 3,
+            "isWordLike": true
+          },
+          {
+            "segment": "远方",
+            "index": 4,
+            "isWordLike": true
+          }
+        ],
+        "key": "",
+        "override": false
+      },
+      {
+        "input": {
+          "fullText": "It’s unbelievable",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            },
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            },
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ]
+        },
+        "out": [
+          {
+            "segment": "It’s",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": " ",
+            "index": 4,
+            "isWordLike": false
+          },
+          {
+            "segment": "unbelievable",
+            "index": 5,
+            "isWordLike": true
+          }
+        ],
+        "key": "",
+        "override": false
+      },
+      {
+        "input": {
+          "fullText": "hello, world",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            },
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ]
+        },
+        "out": [
+          {
+            "segment": "hello",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": ",",
+            "index": 5,
+            "isWordLike": false
+          },
+          {
+            "segment": " ",
+            "index": 6,
+            "isWordLike": false
+          },
+          {
+            "segment": "world",
+            "index": 7,
+            "isWordLike": true
+          }
+        ],
+        "key": "",
+        "override": false
+      },
+      {
+        "input": {
+          "fullText": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "wordSegments": [
+            "abc"
+          ]
+        },
+        "out": [
+          {
+            "segment": "abc",
+            "index": 0,
+            "isWordLike": true
+          }
+        ],
+        "key": "3",
+        "override": true
+      },
+      {
+        "input": {
+          "fullText": "one two",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "wordSegments": [
+            " one ",
+            "two "
+          ]
+        },
+        "out": [
+          {
+            "segment": "one",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": " ",
+            "index": 3,
+            "isWordLike": false
+          },
+          {
+            "segment": "two",
+            "index": 4,
+            "isWordLike": true
+          }
+        ],
+        "key": "5,4",
+        "override": false
+      },
+      {
+        "input": {
+          "fullText": "世界",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "autoWordSegments": [
+            "世界"
+          ]
+        },
+        "out": [
+          {
+            "segment": "世界",
+            "index": 0,
+            "isWordLike": true
+          }
+        ],
+        "key": "a2",
+        "override": false
+      },
+      {
+        "input": {
+          "fullText": "世界",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "wordSegments": [
+            "世",
+            "界"
+          ],
+          "autoWordSegments": [
+            "x"
+          ]
+        },
+        "out": [
+          {
+            "segment": "世",
+            "index": 0,
+            "isWordLike": true
+          },
+          {
+            "segment": "界",
+            "index": 1,
+            "isWordLike": true
+          }
+        ],
+        "key": "1,1",
+        "override": true
+      }
+    ]
+  },
+  "single": [
+    {
+      "input": {
+        "fullText": "世 界 。",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": " ",
+            "startTime": 2,
+            "endTime": 2
+          },
+          {
+            "text": "。",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 2,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "。",
+          "words": [
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "海风吹过远方",
+        "words": [
+          {
+            "text": "海风吹",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "过",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": "远",
+            "startTime": 2,
+            "endTime": 3
+          },
+          {
+            "text": "方",
+            "startTime": 3,
+            "endTime": 4
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "海风吹",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "过",
+          "words": [
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "远",
+          "words": [
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        },
+        {
+          "text": "方",
+          "words": [
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ],
+          "startTime": 3,
+          "endTime": 4,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "It",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "’",
+          "words": [
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 1.2,
+          "isSemantic": false
+        },
+        {
+          "text": "s",
+          "words": [
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.2,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "hello, world",
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": ",",
+            "startTime": 1,
+            "endTime": 1.1
+          },
+          {
+            "text": " world",
+            "startTime": 1.1,
+            "endTime": 2
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "hello",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": ",",
+          "words": [
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            }
+          ],
+          "startTime": 1,
+          "endTime": 1.1,
+          "isSemantic": false
+        },
+        {
+          "text": " world",
+          "words": [
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.1,
+          "endTime": 2,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "abc",
+        "words": [
+          {
+            "text": "abc",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "abc"
+        ]
+      },
+      "out": [
+        {
+          "text": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "one two",
+        "words": [
+          {
+            "text": "one",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "two",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          " one ",
+          "two "
+        ]
+      },
+      "out": [
+        {
+          "text": "one",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "two",
+          "words": [
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "autoWordSegments": [
+          "世界"
+        ]
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "世",
+          "界"
+        ],
+        "autoWordSegments": [
+          "x"
+        ]
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    }
+  ],
+  "cjk": [
+    {
+      "input": {
+        "fullText": "世 界 。",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": " ",
+            "startTime": 2,
+            "endTime": 2
+          },
+          {
+            "text": "。",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "世 ",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界 。",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            },
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 1,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "海风吹过远方",
+        "words": [
+          {
+            "text": "海风吹",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "过",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": "远",
+            "startTime": 2,
+            "endTime": 3
+          },
+          {
+            "text": "方",
+            "startTime": 3,
+            "endTime": 4
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "海风吹",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "过",
+          "words": [
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "远方",
+          "words": [
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ],
+          "startTime": 2,
+          "endTime": 4,
+          "isSemantic": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "It",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "’",
+          "words": [
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 1.2,
+          "isSemantic": false
+        },
+        {
+          "text": "s",
+          "words": [
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.2,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "hello, world",
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": ",",
+            "startTime": 1,
+            "endTime": 1.1
+          },
+          {
+            "text": " world",
+            "startTime": 1.1,
+            "endTime": 2
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "hello",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": ",",
+          "words": [
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            }
+          ],
+          "startTime": 1,
+          "endTime": 1.1,
+          "isSemantic": false
+        },
+        {
+          "text": " world",
+          "words": [
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.1,
+          "endTime": 2,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "abc",
+        "words": [
+          {
+            "text": "abc",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "abc"
+        ]
+      },
+      "out": [
+        {
+          "text": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "one two",
+        "words": [
+          {
+            "text": "one",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "two",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          " one ",
+          "two "
+        ]
+      },
+      "out": [
+        {
+          "text": "one",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "two",
+          "words": [
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "autoWordSegments": [
+          "世界"
+        ]
+      },
+      "out": [
+        {
+          "text": "世界",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "世",
+          "界"
+        ],
+        "autoWordSegments": [
+          "x"
+        ]
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    }
+  ],
+  "sticky": [
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "It’s",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            },
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 0,
+          "endTime": 2,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世 界 。",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": " ",
+            "startTime": 2,
+            "endTime": 2
+          },
+          {
+            "text": "。",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 2,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "。",
+          "words": [
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "海风吹过远方",
+        "words": [
+          {
+            "text": "海风吹",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "过",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": "远",
+            "startTime": 2,
+            "endTime": 3
+          },
+          {
+            "text": "方",
+            "startTime": 3,
+            "endTime": 4
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "海风吹",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "过",
+          "words": [
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "远",
+          "words": [
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        },
+        {
+          "text": "方",
+          "words": [
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ],
+          "startTime": 3,
+          "endTime": 4,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "It’s",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            },
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 0,
+          "endTime": 2,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "hello, world",
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": ",",
+            "startTime": 1,
+            "endTime": 1.1
+          },
+          {
+            "text": " world",
+            "startTime": 1.1,
+            "endTime": 2
+          }
+        ]
+      },
+      "out": [
+        {
+          "text": "hello,",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1.1,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " world",
+          "words": [
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.1,
+          "endTime": 2,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "abc",
+        "words": [
+          {
+            "text": "abc",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "abc"
+        ]
+      },
+      "out": [
+        {
+          "text": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "one two",
+        "words": [
+          {
+            "text": "one",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "two",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          " one ",
+          "two "
+        ]
+      },
+      "out": [
+        {
+          "text": "one",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "two",
+          "words": [
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "autoWordSegments": [
+          "世界"
+        ]
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "世",
+          "界"
+        ],
+        "autoWordSegments": [
+          "x"
+        ]
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    }
+  ],
+  "post": [
+    {
+      "input": {
+        "fullText": "世 界 。",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": " ",
+            "startTime": 2,
+            "endTime": 2
+          },
+          {
+            "text": "。",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 2,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "。",
+          "words": [
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世 界 。",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": " ",
+            "startTime": 2,
+            "endTime": 2
+          },
+          {
+            "text": "。",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "世 ",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界 。",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            },
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 1,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世 界 。",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": " ",
+            "startTime": 2,
+            "endTime": 2
+          },
+          {
+            "text": "。",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 2,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "。",
+          "words": [
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世 界 。",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": " ",
+            "startTime": 2,
+            "endTime": 2
+          },
+          {
+            "text": "。",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "世 ",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界 。",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            },
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 1,
+          "endTime": 3,
+          "isSemantic": false,
+          "isSticky": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "海风吹过远方",
+        "words": [
+          {
+            "text": "海风吹",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "过",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": "远",
+            "startTime": 2,
+            "endTime": 3
+          },
+          {
+            "text": "方",
+            "startTime": 3,
+            "endTime": 4
+          }
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "海风吹",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "过",
+          "words": [
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "远",
+          "words": [
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        },
+        {
+          "text": "方",
+          "words": [
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ],
+          "startTime": 3,
+          "endTime": 4,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "海风吹过远方",
+        "words": [
+          {
+            "text": "海风吹",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "过",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": "远",
+            "startTime": 2,
+            "endTime": 3
+          },
+          {
+            "text": "方",
+            "startTime": 3,
+            "endTime": 4
+          }
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "海风吹",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "过",
+          "words": [
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "远方",
+          "words": [
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ],
+          "startTime": 2,
+          "endTime": 4,
+          "isSemantic": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "海风吹过远方",
+        "words": [
+          {
+            "text": "海风吹",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "过",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": "远",
+            "startTime": 2,
+            "endTime": 3
+          },
+          {
+            "text": "方",
+            "startTime": 3,
+            "endTime": 4
+          }
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "海风吹",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "过",
+          "words": [
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "远",
+          "words": [
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        },
+        {
+          "text": "方",
+          "words": [
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ],
+          "startTime": 3,
+          "endTime": 4,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "海风吹过远方",
+        "words": [
+          {
+            "text": "海风吹",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "过",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": "远",
+            "startTime": 2,
+            "endTime": 3
+          },
+          {
+            "text": "方",
+            "startTime": 3,
+            "endTime": 4
+          }
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "海风吹",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "过",
+          "words": [
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "远方",
+          "words": [
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ],
+          "startTime": 2,
+          "endTime": 4,
+          "isSemantic": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "It",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "’",
+          "words": [
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 1.2,
+          "isSemantic": false
+        },
+        {
+          "text": "s",
+          "words": [
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.2,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "It",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "’",
+          "words": [
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 1.2,
+          "isSemantic": false
+        },
+        {
+          "text": "s",
+          "words": [
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.2,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "It’s",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            },
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 0,
+          "endTime": 2,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "It’s",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            },
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 0,
+          "endTime": 2,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "hello, world",
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": ",",
+            "startTime": 1,
+            "endTime": 1.1
+          },
+          {
+            "text": " world",
+            "startTime": 1.1,
+            "endTime": 2
+          }
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "hello",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": ",",
+          "words": [
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            }
+          ],
+          "startTime": 1,
+          "endTime": 1.1,
+          "isSemantic": false
+        },
+        {
+          "text": " world",
+          "words": [
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.1,
+          "endTime": 2,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "hello, world",
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": ",",
+            "startTime": 1,
+            "endTime": 1.1
+          },
+          {
+            "text": " world",
+            "startTime": 1.1,
+            "endTime": 2
+          }
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "hello",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": ",",
+          "words": [
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            }
+          ],
+          "startTime": 1,
+          "endTime": 1.1,
+          "isSemantic": false
+        },
+        {
+          "text": " world",
+          "words": [
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.1,
+          "endTime": 2,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "hello, world",
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": ",",
+            "startTime": 1,
+            "endTime": 1.1
+          },
+          {
+            "text": " world",
+            "startTime": 1.1,
+            "endTime": 2
+          }
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "hello,",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1.1,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " world",
+          "words": [
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.1,
+          "endTime": 2,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "hello, world",
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": ",",
+            "startTime": 1,
+            "endTime": 1.1
+          },
+          {
+            "text": " world",
+            "startTime": 1.1,
+            "endTime": 2
+          }
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "hello,",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1.1,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " world",
+          "words": [
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.1,
+          "endTime": 2,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "abc",
+        "words": [
+          {
+            "text": "abc",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "abc"
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "abc",
+        "words": [
+          {
+            "text": "abc",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "abc"
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "abc",
+        "words": [
+          {
+            "text": "abc",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "abc"
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "abc",
+        "words": [
+          {
+            "text": "abc",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "abc"
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "one two",
+        "words": [
+          {
+            "text": "one",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "two",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          " one ",
+          "two "
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "one",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "two",
+          "words": [
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "one two",
+        "words": [
+          {
+            "text": "one",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "two",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          " one ",
+          "two "
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "one",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "two",
+          "words": [
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "one two",
+        "words": [
+          {
+            "text": "one",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "two",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          " one ",
+          "two "
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "one",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "two",
+          "words": [
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "one two",
+        "words": [
+          {
+            "text": "one",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "two",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          " one ",
+          "two "
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "one",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "two",
+          "words": [
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "autoWordSegments": [
+          "世界"
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "autoWordSegments": [
+          "世界"
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "世界",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "autoWordSegments": [
+          "世界"
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "autoWordSegments": [
+          "世界"
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "世界",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": true
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "世",
+          "界"
+        ],
+        "autoWordSegments": [
+          "x"
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "世",
+          "界"
+        ],
+        "autoWordSegments": [
+          "x"
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": false
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "世",
+          "界"
+        ],
+        "autoWordSegments": [
+          "x"
+        ]
+      },
+      "options": {
+        "semantic": false,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "世",
+          "界"
+        ],
+        "autoWordSegments": [
+          "x"
+        ]
+      },
+      "options": {
+        "semantic": true,
+        "sticky": true
+      },
+      "out": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ]
+    }
+  ],
+  "display": [
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "units": [
+        {
+          "text": "It’s",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            },
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 0,
+          "endTime": 2,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ],
+      "out": [
+        {
+          "text": "It’s",
+          "startTime": 0,
+          "endTime": 2
+        },
+        {
+          "text": " unbelievable",
+          "startTime": 2,
+          "endTime": 3
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世 界 。",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": " ",
+            "startTime": 2,
+            "endTime": 2
+          },
+          {
+            "text": "。",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "units": [
+        {
+          "text": "世 ",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界 。",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 1,
+              "endTime": 2
+            },
+            {
+              "text": " ",
+              "startTime": 2,
+              "endTime": 2
+            },
+            {
+              "text": "。",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 1,
+          "endTime": 3,
+          "isSemantic": false,
+          "isSticky": true
+        }
+      ],
+      "out": [
+        {
+          "text": "世",
+          "startTime": 0,
+          "endTime": 1
+        },
+        {
+          "text": " ",
+          "startTime": 0,
+          "endTime": 1
+        },
+        {
+          "text": "界 。",
+          "startTime": 1,
+          "endTime": 3
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "海风吹过远方",
+        "words": [
+          {
+            "text": "海风吹",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "过",
+            "startTime": 1,
+            "endTime": 2
+          },
+          {
+            "text": "远",
+            "startTime": 2,
+            "endTime": 3
+          },
+          {
+            "text": "方",
+            "startTime": 3,
+            "endTime": 4
+          }
+        ]
+      },
+      "units": [
+        {
+          "text": "海风吹",
+          "words": [
+            {
+              "text": "海风吹",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "过",
+          "words": [
+            {
+              "text": "过",
+              "startTime": 1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1,
+          "endTime": 2,
+          "isSemantic": false
+        },
+        {
+          "text": "远方",
+          "words": [
+            {
+              "text": "远",
+              "startTime": 2,
+              "endTime": 3
+            },
+            {
+              "text": "方",
+              "startTime": 3,
+              "endTime": 4
+            }
+          ],
+          "startTime": 2,
+          "endTime": 4,
+          "isSemantic": true
+        }
+      ],
+      "out": [
+        {
+          "text": "海风吹",
+          "startTime": 0,
+          "endTime": 1
+        },
+        {
+          "text": "过",
+          "startTime": 1,
+          "endTime": 2
+        },
+        {
+          "text": "远",
+          "startTime": 2,
+          "endTime": 3
+        },
+        {
+          "text": "方",
+          "startTime": 3,
+          "endTime": 4
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "It’s unbelievable",
+        "words": [
+          {
+            "text": "It",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "’",
+            "startTime": 1,
+            "endTime": 1.2
+          },
+          {
+            "text": "s",
+            "startTime": 1.2,
+            "endTime": 2
+          },
+          {
+            "text": " unbelievable",
+            "startTime": 2,
+            "endTime": 3
+          }
+        ]
+      },
+      "units": [
+        {
+          "text": "It’s",
+          "words": [
+            {
+              "text": "It",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "’",
+              "startTime": 1,
+              "endTime": 1.2
+            },
+            {
+              "text": "s",
+              "startTime": 1.2,
+              "endTime": 2
+            }
+          ],
+          "startTime": 0,
+          "endTime": 2,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " unbelievable",
+          "words": [
+            {
+              "text": " unbelievable",
+              "startTime": 2,
+              "endTime": 3
+            }
+          ],
+          "startTime": 2,
+          "endTime": 3,
+          "isSemantic": false
+        }
+      ],
+      "out": [
+        {
+          "text": "It’s",
+          "startTime": 0,
+          "endTime": 2
+        },
+        {
+          "text": " unbelievable",
+          "startTime": 2,
+          "endTime": 3
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "hello, world",
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": ",",
+            "startTime": 1,
+            "endTime": 1.1
+          },
+          {
+            "text": " world",
+            "startTime": 1.1,
+            "endTime": 2
+          }
+        ]
+      },
+      "units": [
+        {
+          "text": "hello,",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": ",",
+              "startTime": 1,
+              "endTime": 1.1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1.1,
+          "isSemantic": false,
+          "isSticky": true
+        },
+        {
+          "text": " world",
+          "words": [
+            {
+              "text": " world",
+              "startTime": 1.1,
+              "endTime": 2
+            }
+          ],
+          "startTime": 1.1,
+          "endTime": 2,
+          "isSemantic": false
+        }
+      ],
+      "out": [
+        {
+          "text": "hello,",
+          "startTime": 0,
+          "endTime": 1.1
+        },
+        {
+          "text": " world",
+          "startTime": 1.1,
+          "endTime": 2
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "abc",
+        "words": [
+          {
+            "text": "abc",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "abc"
+        ]
+      },
+      "units": [
+        {
+          "text": "abc",
+          "words": [
+            {
+              "text": "abc",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ],
+      "out": [
+        {
+          "text": "abc",
+          "startTime": 0,
+          "endTime": 1
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "one two",
+        "words": [
+          {
+            "text": "one",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": " ",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "two",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          " one ",
+          "two "
+        ]
+      },
+      "units": [
+        {
+          "text": "one",
+          "words": [
+            {
+              "text": "one",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": " ",
+          "words": [
+            {
+              "text": " ",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "two",
+          "words": [
+            {
+              "text": "two",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ],
+      "out": [
+        {
+          "text": "one",
+          "startTime": 0,
+          "endTime": 1
+        },
+        {
+          "text": " ",
+          "startTime": 0,
+          "endTime": 1
+        },
+        {
+          "text": "two",
+          "startTime": 0,
+          "endTime": 1
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "autoWordSegments": [
+          "世界"
+        ]
+      },
+      "units": [
+        {
+          "text": "世界",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            },
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": true
+        }
+      ],
+      "out": [
+        {
+          "text": "世",
+          "startTime": 0,
+          "endTime": 1
+        },
+        {
+          "text": "界",
+          "startTime": 0,
+          "endTime": 1
+        }
+      ]
+    },
+    {
+      "input": {
+        "fullText": "世界",
+        "words": [
+          {
+            "text": "世",
+            "startTime": 0,
+            "endTime": 1
+          },
+          {
+            "text": "界",
+            "startTime": 0,
+            "endTime": 1
+          }
+        ],
+        "wordSegments": [
+          "世",
+          "界"
+        ],
+        "autoWordSegments": [
+          "x"
+        ]
+      },
+      "units": [
+        {
+          "text": "世",
+          "words": [
+            {
+              "text": "世",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        },
+        {
+          "text": "界",
+          "words": [
+            {
+              "text": "界",
+              "startTime": 0,
+              "endTime": 1
+            }
+          ],
+          "startTime": 0,
+          "endTime": 1,
+          "isSemantic": false
+        }
+      ],
+      "out": [
+        {
+          "text": "世",
+          "startTime": 0,
+          "endTime": 1
+        },
+        {
+          "text": "界",
+          "startTime": 0,
+          "endTime": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "trace": [
+    {
+      "label": "initial",
+      "ids": [],
+      "version": 0,
+      "events": []
+    },
+    {
+      "label": "zeta",
+      "ids": [
+        "zeta"
+      ],
+      "version": 1,
+      "events": [
+        "heard0"
+      ]
+    },
+    {
+      "label": "netease",
+      "ids": [
+        "netease",
+        "zeta"
+      ],
+      "version": 2,
+      "events": [
+        "heard0",
+        "heard1"
+      ]
+    },
+    {
+      "label": "alpha",
+      "ids": [
+        "netease",
+        "zeta",
+        "alpha"
+      ],
+      "version": 3,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2"
+      ]
+    },
+    {
+      "label": "qq",
+      "ids": [
+        "netease",
+        "qq",
+        "zeta",
+        "alpha"
+      ],
+      "version": 4,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3"
+      ]
+    },
+    {
+      "label": "zetaReplaced",
+      "ids": [
+        "netease",
+        "qq",
+        "zeta",
+        "alpha"
+      ],
+      "version": 5,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3",
+        "heard4"
+      ]
+    },
+    {
+      "label": "missingUnregister",
+      "ids": [
+        "netease",
+        "qq",
+        "zeta",
+        "alpha"
+      ],
+      "version": 5,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3",
+        "heard4"
+      ]
+    },
+    {
+      "label": "alphaUnregister",
+      "ids": [
+        "netease",
+        "qq",
+        "zeta"
+      ],
+      "version": 6,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3",
+        "heard4",
+        "heard5"
+      ]
+    },
+    {
+      "label": "afterUnsubscribe",
+      "ids": [
+        "netease",
+        "qq",
+        "zeta",
+        "beta"
+      ],
+      "version": 7,
+      "events": [
+        "heard0",
+        "heard1",
+        "heard2",
+        "heard3",
+        "heard4",
+        "heard5"
+      ]
+    }
+  ],
+  "sorting": {
+    "input": [
+      "beta",
+      "zz",
+      "qq",
+      "netease",
+      "aa",
+      "zeta"
+    ],
+    "sorted": [
+      "netease",
+      "qq",
+      "zeta",
+      "beta",
+      "zz",
+      "aa"
+    ]
+  },
+  "playback": {
+    "extNoRoute": {
+      "external": true,
+      "surface": false,
+      "online": true
+    },
+    "extAudio": {
+      "external": false,
+      "surface": false,
+      "online": true
+    },
+    "extSurface": {
+      "external": true,
+      "surface": true,
+      "online": true
+    },
+    "extSurfaceNoMount": {
+      "external": true,
+      "surface": false,
+      "online": true
+    },
+    "extMountNotFunction": {
+      "external": true,
+      "surface": false,
+      "online": true
+    },
+    "noCapability": {
+      "external": false,
+      "surface": false,
+      "online": false
+    },
+    "playback": {
+      "external": false,
+      "surface": false,
+      "online": true
+    },
+    "playbackNoObject": {
+      "external": false,
+      "surface": false,
+      "online": false
+    },
+    "externalCanPlayFalse": {
+      "external": true,
+      "surface": false,
+      "online": false
+    },
+    "externalCanPlayTrue": {
+      "external": true,
+      "surface": false,
+      "online": true
+    },
+    "missingProvider": {
+      "external": false,
+      "surface": false,
+      "online": false
+    },
+    "local": {
+      "external": false,
+      "online": false
+    }
+  },
+  "requiredError": {
+    "name": "OnlineProviderError",
+    "message": "Online music provider is not registered: missingProvider",
+    "code": "unavailable",
+    "providerId": "missingProvider"
+  }
+}

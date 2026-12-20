@@ -1,0 +1,200 @@
+{
+  "initial": {
+    "appLanguagePreference": "en",
+    "pinnedCommandIds": [
+      "a",
+      null,
+      "b"
+    ],
+    "isSubSettingsViewOpen": false,
+    "settingsModalState": {
+      "isOpen": false,
+      "initialTab": "help",
+      "initialSubview": null,
+      "initialVisualizerSection": null,
+      "initialAnchor": null
+    },
+    "lastSeenGuideVersion": "v1",
+    "isUserGuideModalOpen": false
+  },
+  "afterOpenDefault": {
+    "appLanguagePreference": "en",
+    "pinnedCommandIds": [
+      "a",
+      null,
+      "b"
+    ],
+    "isSubSettingsViewOpen": false,
+    "settingsModalState": {
+      "isOpen": true,
+      "initialTab": "help",
+      "initialSubview": null,
+      "initialVisualizerSection": null,
+      "initialAnchor": null,
+      "requestSeq": 1
+    },
+    "lastSeenGuideVersion": "v1",
+    "isUserGuideModalOpen": false
+  },
+  "afterOpenAnchored": {
+    "appLanguagePreference": "en",
+    "pinnedCommandIds": [
+      "a",
+      null,
+      "b"
+    ],
+    "isSubSettingsViewOpen": false,
+    "settingsModalState": {
+      "isOpen": true,
+      "initialTab": "options",
+      "initialSubview": "visualizer",
+      "initialVisualizerSection": "subtitle",
+      "initialAnchor": {
+        "id": "playerGeneral",
+        "rowId": "row-a",
+        "seq": 1
+      },
+      "requestSeq": 2
+    },
+    "lastSeenGuideVersion": "v1",
+    "isUserGuideModalOpen": false
+  },
+  "afterOpenSame": {
+    "appLanguagePreference": "en",
+    "pinnedCommandIds": [
+      "a",
+      null,
+      "b"
+    ],
+    "isSubSettingsViewOpen": false,
+    "settingsModalState": {
+      "isOpen": true,
+      "initialTab": "options",
+      "initialSubview": "visualizer",
+      "initialVisualizerSection": "subtitle",
+      "initialAnchor": {
+        "id": "playerGeneral",
+        "rowId": "row-a",
+        "seq": 2
+      },
+      "requestSeq": 3
+    },
+    "lastSeenGuideVersion": "v1",
+    "isUserGuideModalOpen": false
+  },
+  "afterClose": {
+    "appLanguagePreference": "en",
+    "pinnedCommandIds": [
+      "a",
+      null,
+      "b"
+    ],
+    "isSubSettingsViewOpen": false,
+    "settingsModalState": {
+      "isOpen": false,
+      "initialTab": "options",
+      "initialSubview": "visualizer",
+      "initialVisualizerSection": "subtitle",
+      "initialAnchor": {
+        "id": "playerGeneral",
+        "rowId": "row-a",
+        "seq": 2
+      },
+      "requestSeq": 3
+    },
+    "lastSeenGuideVersion": "v1",
+    "isUserGuideModalOpen": false
+  },
+  "afterFlags": {
+    "appLanguagePreference": "en",
+    "pinnedCommandIds": [
+      "a",
+      null,
+      "b"
+    ],
+    "isSubSettingsViewOpen": true,
+    "settingsModalState": {
+      "isOpen": false,
+      "initialTab": "options",
+      "initialSubview": "visualizer",
+      "initialVisualizerSection": "subtitle",
+      "initialAnchor": {
+        "id": "playerGeneral",
+        "rowId": "row-a",
+        "seq": 2
+      },
+      "requestSeq": 3
+    },
+    "lastSeenGuideVersion": "v1",
+    "isUserGuideModalOpen": true
+  },
+  "guideStored": "v2",
+  "invalidSlotUnchanged": true,
+  "afterPinned": {
+    "appLanguagePreference": "en",
+    "pinnedCommandIds": [
+      "a",
+      null,
+      "b"
+    ],
+    "isSubSettingsViewOpen": true,
+    "settingsModalState": {
+      "isOpen": false,
+      "initialTab": "options",
+      "initialSubview": "visualizer",
+      "initialVisualizerSection": "subtitle",
+      "initialAnchor": {
+        "id": "playerGeneral",
+        "rowId": "row-a",
+        "seq": 2
+      },
+      "requestSeq": 3
+    },
+    "lastSeenGuideVersion": "v2",
+    "isUserGuideModalOpen": true
+  },
+  "pinnedStored": "[\"a\",null,\"b\"]",
+  "afterLanguage": {
+    "appLanguagePreference": "zh-CN",
+    "pinnedCommandIds": [
+      "a",
+      null,
+      "b"
+    ],
+    "isSubSettingsViewOpen": true,
+    "settingsModalState": {
+      "isOpen": false,
+      "initialTab": "options",
+      "initialSubview": "visualizer",
+      "initialVisualizerSection": "subtitle",
+      "initialAnchor": {
+        "id": "playerGeneral",
+        "rowId": "row-a",
+        "seq": 2
+      },
+      "requestSeq": 3
+    },
+    "lastSeenGuideVersion": "v2",
+    "isUserGuideModalOpen": true
+  },
+  "applied": [
+    "zh-CN"
+  ],
+  "status": [
+    {
+      "type": "info",
+      "text": "notifications.langManual||options.appLanguageZhCN|zh-CN|"
+    }
+  ],
+  "languageStored": "en",
+  "statusAfterSystem": [
+    {
+      "type": "info",
+      "text": "notifications.langManual||options.appLanguageZhCN|zh-CN|"
+    },
+    {
+      "type": "info",
+      "text": "notifications.langFollowSystem||"
+    }
+  ]
+}

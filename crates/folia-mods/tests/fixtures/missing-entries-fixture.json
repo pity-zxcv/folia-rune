@@ -1,0 +1,32 @@
+{
+  "beforeRegistered": {
+    "visualizerMode": "classic",
+    "backgroundMode": "particles",
+    "random": true
+  },
+  "afterUnregistered": {
+    "visualizerMode": "classic",
+    "backgroundMode": "particles",
+    "random": true
+  },
+  "afterRegistered": {
+    "visualizerMode": "mod:mm:viz",
+    "backgroundMode": "mod:mm:bg",
+    "random": true
+  },
+  "afterVisualizerRemoved": {
+    "visualizerMode": "mod:mm:viz",
+    "backgroundMode": "mod:mm:bg",
+    "random": true
+  },
+  "nonModSaved": {
+    "visualizerMode": "mod:mm:viz",
+    "backgroundMode": "mod:mm:bg",
+    "random": true
+  },
+  "neverRegistered": {
+    "visualizerMode": "classic",
+    "backgroundMode": "particles",
+    "random": true
+  }
+}

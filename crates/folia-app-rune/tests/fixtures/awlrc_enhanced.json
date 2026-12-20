@@ -1,0 +1,167 @@
+{
+  "inputs": {
+    "AWLRC_SIMPLE": "<02:43.97>first line here\n<02:45.500>second line\n<03:00.0>third line",
+    "AWLRC_PADDED": "<00:01.000>alpha\n<00:02.250>beta",
+    "AWLRC_WITH_TAGS": "<00:01.000>alpha <00:01.500>beta on one line",
+    "ENHANCED_SIMPLE": "[00:01.00]first <00:01.50>word <00:02.00>timed\n[00:04.00]second line",
+    "ENHANCED_MIXED": "[00:01.00]<00:01.20>a<00:01.50>bc <00:02.00>def\n[00:05.00]plain enhanced line",
+    "LRC_TRANSLATION": "[00:01.00]translation one\n[00:04.00]translation two"
+  },
+  "cases": {
+    "awlrc-simple": {
+      "wordByWord": true,
+      "lines": []
+    },
+    "awlrc-padded": {
+      "wordByWord": true,
+      "lines": []
+    },
+    "awlrc-with-tags": {
+      "wordByWord": true,
+      "lines": []
+    },
+    "awlrc-translation": {
+      "wordByWord": true,
+      "lines": []
+    },
+    "enhanced-simple": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 1.5,
+          "endTime": 4,
+          "fullText": "word timed",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "word ",
+              "startTime": 1.5,
+              "endTime": 2
+            },
+            {
+              "text": "timed",
+              "startTime": 2,
+              "endTime": 4
+            }
+          ]
+        },
+        {
+          "startTime": 4,
+          "endTime": 9,
+          "fullText": "second line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "second",
+              "startTime": 4,
+              "endTime": 6.442857142857143
+            },
+            {
+              "text": "line",
+              "startTime": 6.442857142857143,
+              "endTime": 8.5
+            }
+          ]
+        }
+      ]
+    },
+    "enhanced-mixed": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 1.2,
+          "endTime": 5,
+          "fullText": "abc def",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "a",
+              "startTime": 1.2,
+              "endTime": 1.5
+            },
+            {
+              "text": "bc ",
+              "startTime": 1.5,
+              "endTime": 2
+            },
+            {
+              "text": "def",
+              "startTime": 2,
+              "endTime": 5
+            }
+          ]
+        },
+        {
+          "startTime": 5,
+          "endTime": 10,
+          "fullText": "plain enhanced line",
+          "translation": null,
+          "romanization": null,
+          "words": [
+            {
+              "text": "plain",
+              "startTime": 5,
+              "endTime": 6.418918918918919
+            },
+            {
+              "text": "enhanced",
+              "startTime": 6.418918918918919,
+              "endTime": 8.202702702702704
+            },
+            {
+              "text": "line",
+              "startTime": 8.202702702702704,
+              "endTime": 9.5
+            }
+          ]
+        }
+      ]
+    },
+    "enhanced-translation": {
+      "wordByWord": true,
+      "lines": [
+        {
+          "startTime": 1.5,
+          "endTime": 4,
+          "fullText": "word timed",
+          "translation": "translation one",
+          "romanization": null,
+          "words": [
+            {
+              "text": "word ",
+              "startTime": 1.5,
+              "endTime": 2
+            },
+            {
+              "text": "timed",
+              "startTime": 2,
+              "endTime": 4
+            }
+          ]
+        },
+        {
+          "startTime": 4,
+          "endTime": 9,
+          "fullText": "second line",
+          "translation": "translation two",
+          "romanization": null,
+          "words": [
+            {
+              "text": "second",
+              "startTime": 4,
+              "endTime": 6.442857142857143
+            },
+            {
+              "text": "line",
+              "startTime": 6.442857142857143,
+              "endTime": 8.5
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

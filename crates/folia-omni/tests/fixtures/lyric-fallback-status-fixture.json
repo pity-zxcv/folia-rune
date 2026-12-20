@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "switched-off"
+  },
+  {
+    "kind": "source"
+  },
+  {
+    "kind": "not-in-build"
+  },
+  {
+    "kind": "not-in-build"
+  },
+  {
+    "kind": "fallback"
+  },
+  {
+    "kind": "paused",
+    "until": 123
+  },
+  {
+    "kind": "source"
+  },
+  {
+    "kind": "paused",
+    "until": 123
+  },
+  {
+    "kind": "waiting"
+  },
+  {
+    "kind": "waiting"
+  },
+  {
+    "kind": "source"
+  }
+]

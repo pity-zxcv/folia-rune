@@ -1,0 +1,120 @@
+{
+  "toastDefault": {
+    "value": null,
+    "error": null
+  },
+  "toastType": {
+    "value": null,
+    "error": null
+  },
+  "panelNone": {
+    "value": null,
+    "error": null
+  },
+  "panelTab": {
+    "value": null,
+    "error": null
+  },
+  "navigateBad": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "ui.navigate: unknown view \"bad\""
+    }
+  },
+  "navigateHome": {
+    "value": null,
+    "error": null
+  },
+  "calls": [
+    [
+      "toast",
+      "hello",
+      "info",
+      null
+    ],
+    [
+      "toast",
+      "hello",
+      "error",
+      5
+    ],
+    [
+      "panel",
+      null
+    ],
+    [
+      "panel",
+      "folium:ui:tab"
+    ],
+    [
+      "navigate",
+      "home"
+    ]
+  ],
+  "openMissingTab": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "home-tab-not-registered:missing"
+    }
+  },
+  "embedBadUrl": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "embed-invalid-url:not a url"
+    }
+  },
+  "embedHttp": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "embed-origin-not-declared:http://ok.test (add it to \"embedOrigins\" in mod.json)"
+    }
+  },
+  "embedUndeclared": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "embed-origin-not-declared:https://other.test (add it to \"embedOrigins\" in mod.json)"
+    }
+  },
+  "embedBadContainer": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "embed requires a container element"
+    }
+  },
+  "embedGood": {
+    "error": null
+  },
+  "embedFrame": {
+    "src": "https://ok.test/x?y=1",
+    "title": "T",
+    "sandbox": "allow-scripts allow-same-origin allow-presentation allow-forms",
+    "allow": "autoplay",
+    "referrerpolicy": "strict-origin-when-cross-origin",
+    "style": "border: 0px; width: 100%; height: 100%; display: block;"
+  },
+  "embedDispose": {
+    "value": null,
+    "error": null
+  },
+  "frameAfterDispose": true,
+  "embedNoPermission": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "permission-denied:net.embed"
+    }
+  },
+  "exportToast": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "ui-unavailable-in-export-context"
+    }
+  }
+}

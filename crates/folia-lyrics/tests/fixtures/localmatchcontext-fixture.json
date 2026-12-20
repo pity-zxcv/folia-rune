@@ -1,0 +1,485 @@
+[
+  {
+    "input": {
+      "name": "fallback-imported-metadata",
+      "ready": [
+        "qq"
+      ],
+      "paused": [],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "noAutoMatch": false
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Imported A, Imported B",
+      "album": "Imported Album",
+      "durationMs": 123000
+    },
+    "shouldRun": true,
+    "shouldRefresh": false
+  },
+  {
+    "input": {
+      "name": "resolved-wins-and-title-used",
+      "ready": [
+        "qq"
+      ],
+      "paused": [],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "Title",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "noAutoMatch": false
+      },
+      "resolved": {
+        "artistNames": [
+          "Resolved"
+        ],
+        "albumName": "Resolved Album"
+      }
+    },
+    "context": {
+      "title": "Title",
+      "artist": "Resolved",
+      "album": "Resolved Album",
+      "durationMs": 123000
+    },
+    "shouldRun": true,
+    "shouldRefresh": false
+  },
+  {
+    "input": {
+      "name": "online-metadata-and-candidate",
+      "ready": [
+        "qq"
+      ],
+      "paused": [],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "onlineMetadata": {
+          "source": "qq",
+          "songId": 99,
+          "artists": [
+            {
+              "name": "Online A"
+            }
+          ],
+          "album": {
+            "name": "Online Album"
+          }
+        },
+        "noAutoMatch": false
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Online A",
+      "album": "Online Album",
+      "durationMs": 123000,
+      "metadataCandidate": {
+        "source": "qq",
+        "songId": 99
+      }
+    },
+    "shouldRun": true,
+    "shouldRefresh": false
+  },
+  {
+    "input": {
+      "name": "source-not-local-identity",
+      "ready": [
+        "qq"
+      ],
+      "paused": [],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "onlineMetadata": {
+          "source": "netease",
+          "songId": 99,
+          "artists": [],
+          "album": {}
+        },
+        "noAutoMatch": false
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Imported A, Imported B",
+      "album": "Imported Album",
+      "durationMs": 123000
+    },
+    "shouldRun": true,
+    "shouldRefresh": false
+  },
+  {
+    "input": {
+      "name": "not-ready-not-paused-no-candidate",
+      "ready": [],
+      "paused": [],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "onlineMetadata": {
+          "source": "qq",
+          "songId": 99,
+          "artists": [],
+          "album": {}
+        },
+        "noAutoMatch": false
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Imported A, Imported B",
+      "album": "Imported Album",
+      "durationMs": 123000
+    },
+    "shouldRun": true,
+    "shouldRefresh": false
+  },
+  {
+    "input": {
+      "name": "paused-retains-candidate",
+      "ready": [],
+      "paused": [
+        "qq"
+      ],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "onlineMetadata": {
+          "source": "qq",
+          "songId": 99,
+          "artists": [],
+          "album": {}
+        },
+        "noAutoMatch": true
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Imported A, Imported B",
+      "album": "Imported Album",
+      "durationMs": 123000,
+      "metadataCandidate": {
+        "source": "qq",
+        "songId": 99
+      }
+    },
+    "shouldRun": false,
+    "shouldRefresh": false
+  },
+  {
+    "input": {
+      "name": "unsettled-retains-candidate",
+      "ready": [],
+      "paused": [],
+      "settled": false,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "onlineMetadata": {
+          "source": "qq",
+          "songId": 99,
+          "artists": [],
+          "album": {}
+        },
+        "noAutoMatch": true
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Imported A, Imported B",
+      "album": "Imported Album",
+      "durationMs": 123000,
+      "metadataCandidate": {
+        "source": "qq",
+        "songId": 99
+      }
+    },
+    "shouldRun": false,
+    "shouldRefresh": false
+  },
+  {
+    "input": {
+      "name": "blank-song-id-no-candidate",
+      "ready": [
+        "qq"
+      ],
+      "paused": [],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "onlineMetadata": {
+          "source": "qq",
+          "songId": "  ",
+          "artists": [],
+          "album": {}
+        },
+        "noAutoMatch": false
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Imported A, Imported B",
+      "album": "Imported Album",
+      "durationMs": 123000
+    },
+    "shouldRun": true,
+    "shouldRefresh": false
+  },
+  {
+    "input": {
+      "name": "refresh-flags",
+      "ready": [
+        "qq"
+      ],
+      "paused": [],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "onlineMetadata": {
+          "source": "qq",
+          "songId": 99,
+          "artists": [],
+          "album": {}
+        },
+        "noAutoMatch": true,
+        "markedPureMusic": false,
+        "hasManualLyricSelection": false,
+        "matchedLyrics": {
+          "lines": [
+            {
+              "fullText": "x"
+            }
+          ]
+        }
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Imported A, Imported B",
+      "album": "Imported Album",
+      "durationMs": 123000,
+      "metadataCandidate": {
+        "source": "qq",
+        "songId": 99
+      }
+    },
+    "shouldRun": true,
+    "shouldRefresh": true
+  },
+  {
+    "input": {
+      "name": "refresh-blocked-manual",
+      "ready": [
+        "qq"
+      ],
+      "paused": [],
+      "settled": true,
+      "platform_sources": {
+        "qq": {
+          "localMetadataIdentity": true
+        },
+        "netease": {
+          "localMetadataIdentity": false
+        }
+      },
+      "song": {
+        "title": "",
+        "fileName": "file.name.mp3",
+        "duration": 123000,
+        "importedMetadata": {
+          "artistNames": [
+            "Imported A",
+            "Imported B"
+          ],
+          "albumName": "Imported Album"
+        },
+        "onlineMetadata": {
+          "source": "qq",
+          "songId": 99,
+          "artists": [],
+          "album": {}
+        },
+        "noAutoMatch": false,
+        "hasManualLyricSelection": true,
+        "matchedLyrics": {
+          "lines": [
+            {
+              "fullText": "x"
+            }
+          ]
+        }
+      }
+    },
+    "context": {
+      "title": "file.name",
+      "artist": "Imported A, Imported B",
+      "album": "Imported Album",
+      "durationMs": 123000,
+      "metadataCandidate": {
+        "source": "qq",
+        "songId": 99
+      }
+    },
+    "shouldRun": true,
+    "shouldRefresh": false
+  }
+]

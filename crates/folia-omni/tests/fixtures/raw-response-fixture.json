@@ -1,0 +1,232 @@
+{
+  "plain": {
+    "ok": true,
+    "nil": null,
+    "text": "hello",
+    "integer": 1,
+    "decimal": 1.5,
+    "nan": null,
+    "inf": null,
+    "negInf": null,
+    "arr": [
+      null,
+      null,
+      null,
+      {
+        "keep": 2
+      }
+    ],
+    "nested": {
+      "valid": [
+        {
+          "keep": "yes"
+        }
+      ]
+    },
+    "deep": {
+      "next": {
+        "depth": 1,
+        "next": {
+          "depth": 2,
+          "next": {
+            "depth": 3,
+            "next": {
+              "depth": 4,
+              "next": {
+                "depth": 5,
+                "next": {
+                  "depth": 6,
+                  "next": {
+                    "depth": 7,
+                    "next": {
+                      "depth": 8,
+                      "next": {
+                        "depth": 9,
+                        "next": {
+                          "depth": 10,
+                          "next": {
+                            "depth": 11,
+                            "next": {
+                              "depth": 12,
+                              "next": {
+                                "depth": 13,
+                                "next": {
+                                  "depth": 14,
+                                  "next": {
+                                    "depth": 15,
+                                    "next": {
+                                      "depth": 16,
+                                      "next": {
+                                        "depth": 17,
+                                        "next": {
+                                          "depth": 18,
+                                          "next": {
+                                            "depth": 19,
+                                            "next": {
+                                              "depth": 20,
+                                              "next": {
+                                                "depth": 21,
+                                                "next": {
+                                                  "depth": 22,
+                                                  "next": {
+                                                    "depth": 23,
+                                                    "next": {
+                                                      "depth": 24,
+                                                      "next": {
+                                                        "depth": 25,
+                                                        "next": {
+                                                          "depth": 26,
+                                                          "next": {
+                                                            "depth": 27,
+                                                            "next": {
+                                                              "depth": 28,
+                                                              "next": {
+                                                                "depth": 29,
+                                                                "next": {
+                                                                  "depth": 30,
+                                                                  "next": {
+                                                                    "depth": 31,
+                                                                    "next": {
+                                                                      "depth": 32,
+                                                                      "next": {
+                                                                        "depth": 33,
+                                                                        "next": {
+                                                                          "depth": 34,
+                                                                          "next": {
+                                                                            "depth": 35,
+                                                                            "next": {
+                                                                              "depth": 36,
+                                                                              "next": {
+                                                                                "depth": 37,
+                                                                                "next": {
+                                                                                  "depth": 38,
+                                                                                  "next": {
+                                                                                    "depth": 39,
+                                                                                    "next": {
+                                                                                      "depth": 40,
+                                                                                      "next": {
+                                                                                        "depth": 41,
+                                                                                        "next": {
+                                                                                          "depth": 42,
+                                                                                          "next": {
+                                                                                            "depth": 43,
+                                                                                            "next": {
+                                                                                              "depth": 44,
+                                                                                              "next": {
+                                                                                                "depth": 45,
+                                                                                                "next": {
+                                                                                                  "depth": 46,
+                                                                                                  "next": {
+                                                                                                    "depth": 47,
+                                                                                                    "next": {
+                                                                                                      "depth": 48,
+                                                                                                      "next": {
+                                                                                                        "depth": 49,
+                                                                                                        "next": {
+                                                                                                          "depth": 50,
+                                                                                                          "next": {
+                                                                                                            "depth": 51,
+                                                                                                            "next": {
+                                                                                                              "depth": 52,
+                                                                                                              "next": {
+                                                                                                                "depth": 53,
+                                                                                                                "next": {
+                                                                                                                  "depth": 54,
+                                                                                                                  "next": {
+                                                                                                                    "depth": 55,
+                                                                                                                    "next": {
+                                                                                                                      "depth": 56,
+                                                                                                                      "next": {
+                                                                                                                        "depth": 57,
+                                                                                                                        "next": {
+                                                                                                                          "depth": 58,
+                                                                                                                          "next": {
+                                                                                                                            "depth": 59,
+                                                                                                                            "next": {
+                                                                                                                              "depth": 60,
+                                                                                                                              "next": {
+                                                                                                                                "depth": 61,
+                                                                                                                                "next": {
+                                                                                                                                  "depth": 62
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  }
+                                                                                                }
+                                                                                              }
+                                                                                            }
+                                                                                          }
+                                                                                        }
+                                                                                      }
+                                                                                    }
+                                                                                  }
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "platform": {
+    "keep": 1
+  },
+  "primitive": {
+    "string": "x",
+    "number": null,
+    "bool": false,
+    "nil": null,
+    "undef": null
+  },
+  "arrayRoot": [
+    null,
+    null,
+    {
+      "keep": 1
+    }
+  ]
+}

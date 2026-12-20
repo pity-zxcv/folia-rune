@@ -1,0 +1,508 @@
+{
+  "amll": [
+    {
+      "out": ""
+    },
+    {
+      "platform": null,
+      "out": ""
+    },
+    {
+      "platform": "netease",
+      "out": ""
+    },
+    {
+      "platform": "qq",
+      "out": ""
+    }
+  ],
+  "provider": [
+    {
+      "out": ""
+    },
+    {
+      "platform": null,
+      "out": ""
+    },
+    {
+      "platform": "netease",
+      "out": ""
+    },
+    {
+      "platform": "qq",
+      "out": ""
+    },
+    {
+      "source": "netease",
+      "out": ""
+    },
+    {
+      "source": "netease",
+      "platform": null,
+      "out": ""
+    },
+    {
+      "source": "netease",
+      "platform": "netease",
+      "out": ""
+    },
+    {
+      "source": "netease",
+      "platform": "qq",
+      "out": ""
+    },
+    {
+      "source": "amll",
+      "out": "AMLLDB"
+    },
+    {
+      "source": "amll",
+      "platform": null,
+      "out": "AMLLDB"
+    },
+    {
+      "source": "amll",
+      "platform": "netease",
+      "out": "AMLLDB"
+    },
+    {
+      "source": "amll",
+      "platform": "qq",
+      "out": "AMLLDB"
+    },
+    {
+      "source": "qq",
+      "out": ""
+    },
+    {
+      "source": "qq",
+      "platform": null,
+      "out": ""
+    },
+    {
+      "source": "qq",
+      "platform": "netease",
+      "out": ""
+    },
+    {
+      "source": "qq",
+      "platform": "qq",
+      "out": ""
+    },
+    {
+      "source": "custom-source",
+      "out": ""
+    },
+    {
+      "source": "custom-source",
+      "platform": null,
+      "out": ""
+    },
+    {
+      "source": "custom-source",
+      "platform": "netease",
+      "out": ""
+    },
+    {
+      "source": "custom-source",
+      "platform": "qq",
+      "out": ""
+    }
+  ],
+  "preference": [
+    {},
+    {
+      "source": "netease",
+      "out": ""
+    },
+    {
+      "source": "amll",
+      "out": "AMLLDB"
+    },
+    {
+      "source": "qq",
+      "out": ""
+    },
+    {
+      "source": "custom-source",
+      "out": ""
+    }
+  ],
+  "native": [
+    {
+      "song": null
+    },
+    {},
+    {
+      "song": {}
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "netease"
+        }
+      }
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq"
+        }
+      }
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "local",
+          "providerId": "netease"
+        }
+      }
+    }
+  ],
+  "online": [
+    {
+      "song": null,
+      "matched": null,
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": null,
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": null,
+      "matched": {},
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": null,
+      "matched": {
+        "matchedLyricsSource": "amll"
+      },
+      "providerLabel": "Provider",
+      "out": "AMLLDB"
+    },
+    {
+      "song": null,
+      "matched": {
+        "matchedLyricsSource": "netease",
+        "matchedLyricsProviderPlatform": "qq"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": null,
+      "matched": {
+        "matchedLyricsSource": "custom-source",
+        "matchedLyricsProviderPlatform": "netease"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "matched": null,
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "matched": {},
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "matched": {
+        "matchedLyricsSource": "amll"
+      },
+      "providerLabel": "Provider",
+      "out": "AMLLDB"
+    },
+    {
+      "matched": {
+        "matchedLyricsSource": "netease",
+        "matchedLyricsProviderPlatform": "qq"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "matched": {
+        "matchedLyricsSource": "custom-source",
+        "matchedLyricsProviderPlatform": "netease"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": {},
+      "matched": null,
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {},
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {},
+      "matched": {},
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {},
+      "matched": {
+        "matchedLyricsSource": "amll"
+      },
+      "providerLabel": "Provider",
+      "out": "AMLLDB"
+    },
+    {
+      "song": {},
+      "matched": {
+        "matchedLyricsSource": "netease",
+        "matchedLyricsProviderPlatform": "qq"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": {},
+      "matched": {
+        "matchedLyricsSource": "custom-source",
+        "matchedLyricsProviderPlatform": "netease"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "netease"
+        }
+      },
+      "matched": null,
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "netease"
+        }
+      },
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "netease"
+        }
+      },
+      "matched": {},
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "netease"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "amll"
+      },
+      "providerLabel": "Provider",
+      "out": "AMLLDB"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "netease"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "netease",
+        "matchedLyricsProviderPlatform": "qq"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "netease"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "custom-source",
+        "matchedLyricsProviderPlatform": "netease"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq"
+        }
+      },
+      "matched": null,
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq"
+        }
+      },
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq"
+        }
+      },
+      "matched": {},
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "amll"
+      },
+      "providerLabel": "Provider",
+      "out": "AMLLDB"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "netease",
+        "matchedLyricsProviderPlatform": "qq"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "qq"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "custom-source",
+        "matchedLyricsProviderPlatform": "netease"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "local",
+          "providerId": "netease"
+        }
+      },
+      "matched": null,
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "local",
+          "providerId": "netease"
+        }
+      },
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "local",
+          "providerId": "netease"
+        }
+      },
+      "matched": {},
+      "providerLabel": "Provider",
+      "out": "Provider"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "local",
+          "providerId": "netease"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "amll"
+      },
+      "providerLabel": "Provider",
+      "out": "AMLLDB"
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "local",
+          "providerId": "netease"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "netease",
+        "matchedLyricsProviderPlatform": "qq"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    },
+    {
+      "song": {
+        "sourceRef": {
+          "kind": "local",
+          "providerId": "netease"
+        }
+      },
+      "matched": {
+        "matchedLyricsSource": "custom-source",
+        "matchedLyricsProviderPlatform": "netease"
+      },
+      "providerLabel": "Provider",
+      "out": ""
+    }
+  ]
+}

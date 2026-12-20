@@ -1,0 +1,143 @@
+{
+  "basicLyrics": {
+    "ready": [
+      "host",
+      "ready",
+      "dupe",
+      "matchingLyrics",
+      "matchingSearch",
+      "accountSignedIn"
+    ],
+    "skipped": [
+      {
+        "sourceId": "notEnabled",
+        "reason": "not-enabled"
+      },
+      {
+        "sourceId": "matchingAccount",
+        "reason": "matching-only"
+      },
+      {
+        "sourceId": "needsConfigured",
+        "reason": "not-configured"
+      },
+      {
+        "sourceId": "runtimeUnavailable",
+        "reason": "runtime-unavailable"
+      },
+      {
+        "sourceId": "accountSignedOut",
+        "reason": "needs-account"
+      }
+    ],
+    "routes": {
+      "host": "source",
+      "ready": "source",
+      "dupe": "source",
+      "matchingLyrics": "source",
+      "matchingSearch": "source",
+      "accountSignedIn": "source"
+    },
+    "standIns": {}
+  },
+  "basicSearch": {
+    "ready": [
+      "host",
+      "ready",
+      "dupe",
+      "accountSignedIn"
+    ],
+    "skipped": [
+      {
+        "sourceId": "notEnabled",
+        "reason": "not-enabled"
+      },
+      {
+        "sourceId": "matchingLyrics",
+        "reason": "matching-only"
+      },
+      {
+        "sourceId": "matchingSearch",
+        "reason": "matching-only"
+      },
+      {
+        "sourceId": "matchingAccount",
+        "reason": "matching-only"
+      },
+      {
+        "sourceId": "needsConfigured",
+        "reason": "not-configured"
+      },
+      {
+        "sourceId": "runtimeUnavailable",
+        "reason": "runtime-unavailable"
+      },
+      {
+        "sourceId": "accountSignedOut",
+        "reason": "needs-account"
+      }
+    ],
+    "routes": {
+      "host": "source",
+      "ready": "source",
+      "dupe": "source",
+      "accountSignedIn": "source"
+    },
+    "standIns": {}
+  },
+  "fallbacks": {
+    "ready": [
+      "standbyOnPaused",
+      "standbyOnReadyPaused",
+      "onlyOn"
+    ],
+    "skipped": [
+      {
+        "sourceId": "standbyOffSkipped",
+        "reason": "fallback-off"
+      },
+      {
+        "sourceId": "standbyPausedSkipped",
+        "reason": "fallback-paused"
+      },
+      {
+        "sourceId": "standbyUnsettledSkipped",
+        "reason": "not-enabled"
+      },
+      {
+        "sourceId": "standbyNoFallbackField",
+        "reason": "not-enabled"
+      },
+      {
+        "sourceId": "switchedOffNoStandIn",
+        "reason": "not-enabled"
+      },
+      {
+        "sourceId": "onlyOff",
+        "reason": "fallback-off"
+      },
+      {
+        "sourceId": "onlyPaused",
+        "reason": "fallback-paused"
+      },
+      {
+        "sourceId": "onlyUnsettled",
+        "reason": "not-enabled"
+      },
+      {
+        "sourceId": "onlySwitchedOff",
+        "reason": "not-enabled"
+      }
+    ],
+    "routes": {
+      "standbyOnPaused": "fallback",
+      "standbyOnReadyPaused": "fallback",
+      "onlyOn": "fallback"
+    },
+    "standIns": {
+      "standbyOnPaused": "not-enabled",
+      "standbyOnReadyPaused": "paused",
+      "onlyOn": "not-enabled"
+    }
+  }
+}

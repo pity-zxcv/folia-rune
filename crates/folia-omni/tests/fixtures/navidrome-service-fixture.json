@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "label": "firstStream",
+      "url": "https://music.example/base/rest/stream?u=user+name&t=5c575135c1befa1f77e5eee46873cc07&s=0001020304050607&v=1.16.1&c=Folia&f=json&id=song+1"
+    },
+    {
+      "label": "repeatStream",
+      "url": "https://music.example/base/rest/stream?u=user+name&t=5c575135c1befa1f77e5eee46873cc07&s=0001020304050607&v=1.16.1&c=Folia&f=json&id=song+1"
+    },
+    {
+      "label": "opusStream",
+      "url": "https://music.example/base/rest/stream?u=user+name&t=10f01c5806a68571aecef99b7dfbbcf0&s=08090a0b0c0d0e0f&v=1.16.1&c=Folia&f=json&id=song+1&format=opus"
+    },
+    {
+      "label": "cover",
+      "url": "https://music.example/base/rest/getCoverArt?u=user+name&t=d47c96e162a984b81e7ee84da105cc90&s=1011121314151617&v=1.16.1&c=Folia&f=json&id=cover+1&size=600"
+    },
+    {
+      "label": "song",
+      "song": {
+        "id": -123,
+        "name": "Title",
+        "artists": [
+          {
+            "id": 0,
+            "name": "Artist"
+          }
+        ],
+        "album": {
+          "id": 0,
+          "name": "Album",
+          "coverUrl": "https://music.example/base/rest/getCoverArt?u=user+name&t=d47c96e162a984b81e7ee84da105cc90&s=1011121314151617&v=1.16.1&c=Folia&f=json&id=cover+1&size=600"
+        },
+        "durationMs": 12500,
+        "isNavidrome": true,
+        "sourceRef": {
+          "kind": "navidrome",
+          "mediaId": "abc123def"
+        },
+        "navidromeData": {
+          "id": "abc123def",
+          "streamUrl": "https://music.example/base/rest/stream?u=user+name&t=471cfdbfa0bf0625601c863824065f00&s=18191a1b1c1d1e1f&v=1.16.1&c=Folia&f=json&id=abc123def",
+          "coverArtUrl": "https://music.example/base/rest/getCoverArt?u=user+name&t=d47c96e162a984b81e7ee84da105cc90&s=1011121314151617&v=1.16.1&c=Folia&f=json&id=cover+1&size=600",
+          "albumId": "al",
+          "artistId": "ar",
+          "path": "/x",
+          "bitRate": 320,
+          "suffix": "flac",
+          "contentType": "audio/flac",
+          "bitDepth": 24,
+          "samplingRate": 96000,
+          "channelCount": 2,
+          "starred": "2024-01-01",
+          "replayGain": {
+            "trackGain": -7.5
+          }
+        }
+      }
+    }
+  ]
+}

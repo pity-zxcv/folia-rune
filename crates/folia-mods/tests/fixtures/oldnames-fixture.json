@@ -1,0 +1,192 @@
+{
+  "rows": [
+    {
+      "key": "subscribe",
+      "old": "ctx.subscribe",
+      "now": "ctx.onChange",
+      "adviceText": "removed in Folium 2, use ctx.onChange",
+      "inStrings": null,
+      "matches": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "key": "currentTime",
+      "old": "ctx.currentTime",
+      "now": "ctx.lyricTime (visualizers, stage layers) or ctx.playbackTime (progress buttons and layers)",
+      "adviceText": "removed in Folium 2, use ctx.lyricTime (visualizers, stage layers) or ctx.playbackTime (progress buttons and layers)",
+      "inStrings": null,
+      "matches": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "key": "clockOn",
+      "old": "ctx.currentTime.on",
+      "now": "ctx.onLyricTime or ctx.onPlaybackTime",
+      "adviceText": "removed in Folium 2, use ctx.onLyricTime or ctx.onPlaybackTime",
+      "inStrings": null,
+      "matches": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "key": "onTime",
+      "old": "ctx.onTime",
+      "now": "ctx.onLyricTime or ctx.onPlaybackTime",
+      "adviceText": "removed in Folium 2, use ctx.onLyricTime or ctx.onPlaybackTime",
+      "inStrings": null,
+      "matches": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "key": "params",
+      "old": "params (of a settings section handle, of ctx in a settingsPanel)",
+      "now": "settings",
+      "adviceText": "removed in Folium 2, use settings",
+      "inStrings": null,
+      "matches": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "key": "settingsSubscribe",
+      "old": "params.subscribe",
+      "now": "settings.onChange",
+      "adviceText": "removed in Folium 2, use settings.onChange",
+      "inStrings": null,
+      "matches": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "key": "controlButtons",
+      "old": "folium.registries.controlButtons",
+      "now": "folium.registries.progressButtons",
+      "adviceText": "removed in Folium 2, use folium.registries.progressButtons",
+      "inStrings": null,
+      "matches": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "key": "tuningParams",
+      "old": "tunings.register({ params })",
+      "now": "tunings.register({ settings })",
+      "adviceText": "removed in Folium 2, use tunings.register({ settings })",
+      "inStrings": null,
+      "matches": [
+        true,
+        false
+      ]
+    },
+    {
+      "key": "controlButtonMount",
+      "old": "data-folium-kind=\"control-button\"",
+      "now": "data-folium-kind=\"progress-button\"",
+      "adviceText": "removed in Folium 2, use data-folium-kind=\"progress-button\"",
+      "inStrings": true,
+      "matches": [
+        true,
+        false
+      ]
+    },
+    {
+      "key": "internals",
+      "old": "folium.internals",
+      "now": null,
+      "adviceText": "removed in Folium 2, nothing takes its place",
+      "inStrings": null,
+      "matches": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "key": "lyricsLrc",
+      "old": "getLyrics answering { lrc, translationLrc }",
+      "now": "{ main: { format: 'lrc', text, translationText } }",
+      "adviceText": "removed in Folium 2, use { main: { format: 'lrc', text, translationText } }",
+      "inStrings": null,
+      "matches": [
+        null
+      ]
+    },
+    {
+      "key": "unknownEvent",
+      "old": "folium.events.on('<a name that is no event>')",
+      "now": null,
+      "adviceText": "does nothing; Folium 2 throws unknown-event:<name>",
+      "inStrings": null,
+      "matches": [
+        null
+      ]
+    }
+  ],
+  "registry": {
+    "controlButtons": "progressButtons"
+  },
+  "sequence": [
+    {
+      "a": [
+        "one"
+      ]
+    },
+    {
+      "a": [
+        "one",
+        "two"
+      ]
+    },
+    {
+      "a": [
+        "one",
+        "two"
+      ],
+      "b": [
+        "other"
+      ]
+    },
+    {
+      "b": [
+        "other"
+      ]
+    },
+    {
+      "b": [
+        "other"
+      ]
+    },
+    {
+      "afterSay": {
+        "b": [
+          "other"
+        ],
+        "m": [
+          "ctx.subscribe: removed in Folium 2, use ctx.onChange"
+        ]
+      },
+      "warnings": [
+        [
+          "[Folium:m] ctx.subscribe: removed in Folium 2, use ctx.onChange"
+        ]
+      ]
+    }
+  ]
+}

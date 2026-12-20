@@ -1,0 +1,303 @@
+{
+  "flags": [
+    {
+      "input": null,
+      "out": false
+    },
+    {
+      "input": null,
+      "out": false
+    },
+    {
+      "input": {},
+      "out": false
+    },
+    {
+      "input": {
+        "pureMusic": false
+      },
+      "out": false
+    },
+    {
+      "input": {
+        "pureMusic": true
+      },
+      "out": true
+    },
+    {
+      "input": {
+        "lrc": {
+          "pureMusic": true
+        }
+      },
+      "out": true
+    },
+    {
+      "input": {
+        "yrc": {
+          "pureMusic": 1
+        },
+        "ytlrc": {},
+        "tlyric": {
+          "pureMusic": 0
+        }
+      },
+      "out": true
+    }
+  ],
+  "texts": [
+    {
+      "input": null,
+      "out": false
+    },
+    {
+      "input": "",
+      "out": false
+    },
+    {
+      "input": "纯音乐，请欣赏",
+      "out": true
+    },
+    {
+      "input": "纯音乐请欣赏",
+      "out": true
+    },
+    {
+      "input": "此歌曲为没有填词的纯音乐，请您欣赏",
+      "out": true
+    },
+    {
+      "input": "本曲目为无歌词的纯音乐 请你欣赏",
+      "out": true
+    },
+    {
+      "input": "歌名 - 歌手\n纯音乐，请欣赏",
+      "out": true
+    },
+    {
+      "input": "作词：某人\n纯音乐，请欣赏",
+      "out": true
+    },
+    {
+      "input": "纯音乐，请欣赏\n普通歌词",
+      "out": false
+    },
+    {
+      "input": "正文有纯音乐三字",
+      "out": false
+    },
+    {
+      "input": "[00:01.00]纯<0,100,0>音<100,100,0>乐，请欣赏",
+      "out": true
+    },
+    {
+      "input": "{\"json\":true}\n纯音乐，请欣赏",
+      "out": true
+    },
+    {
+      "input": "　\n[ti:x]",
+      "out": false
+    }
+  ],
+  "lines": [
+    {
+      "input": null,
+      "out": false
+    },
+    {
+      "input": [],
+      "out": false
+    },
+    {
+      "input": [
+        {
+          "fullText": "纯音乐，请欣赏"
+        }
+      ],
+      "out": true
+    },
+    {
+      "input": [
+        {
+          "fullText": "纯音乐，请欣赏"
+        },
+        {
+          "fullText": "詞 : someone"
+        }
+      ],
+      "out": true
+    },
+    {
+      "input": [
+        {
+          "fullText": "纯音乐，请欣赏"
+        },
+        {
+          "fullText": "real lyric"
+        }
+      ],
+      "out": false
+    }
+  ],
+  "exportable": [
+    {
+      "input": null,
+      "out": false
+    },
+    {
+      "input": {
+        "lines": []
+      },
+      "out": false
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "fullText": "......"
+          }
+        ]
+      },
+      "out": false
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "fullText": "  "
+          }
+        ]
+      },
+      "out": false
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "fullText": "......"
+          },
+          {
+            "fullText": "abc"
+          }
+        ]
+      },
+      "out": true
+    }
+  ],
+  "beforeOrigin": [
+    {
+      "input": {
+        "lines": [
+          {
+            "isChorus": true
+          },
+          {
+            "isChorus": true
+          }
+        ]
+      },
+      "out": true
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "isChorus": true,
+            "chorusOrigin": "text"
+          }
+        ]
+      },
+      "out": false
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "isChorus": true,
+            "chorusOrigin": null
+          },
+          {
+            "isChorus": true
+          }
+        ]
+      },
+      "out": false
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "isChorus": false
+          },
+          {
+            "isChorus": true
+          }
+        ]
+      },
+      "out": true
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "isChorus": true
+          },
+          {
+            "isChorus": false,
+            "chorusOrigin": "source"
+          }
+        ]
+      },
+      "out": true
+    }
+  ],
+  "judge": [
+    {
+      "input": null,
+      "out": "noLyrics"
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "fullText": "......"
+          }
+        ]
+      },
+      "out": "noLyrics"
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "fullText": "纯音乐，请欣赏"
+          }
+        ]
+      },
+      "out": "pureMusic"
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "fullText": "纯音乐，请欣赏"
+          },
+          {
+            "fullText": "real lyric"
+          }
+        ]
+      },
+      "out": "export"
+    },
+    {
+      "input": {
+        "lines": [
+          {
+            "fullText": "abc"
+          }
+        ]
+      },
+      "out": "export"
+    }
+  ]
+}

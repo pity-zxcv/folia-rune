@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "label": "currentLocal",
+      "out": true
+    },
+    {
+      "label": "alreadyHifi",
+      "out": true
+    },
+    {
+      "label": "currentWebRoute",
+      "out": false
+    },
+    {
+      "label": "currentOnline",
+      "out": true
+    },
+    {
+      "label": "nextLocal",
+      "out": true
+    },
+    {
+      "label": "nextWebRoute",
+      "out": false
+    },
+    {
+      "label": "navidromeNext",
+      "out": true
+    },
+    {
+      "label": "noNext",
+      "out": true
+    },
+    {
+      "label": "loopWrap",
+      "out": true
+    },
+    {
+      "label": "noWrap",
+      "out": true
+    },
+    {
+      "label": "fmNoWrap",
+      "out": true
+    }
+  ]
+}

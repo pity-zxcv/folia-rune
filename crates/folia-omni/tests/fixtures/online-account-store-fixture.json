@@ -1,0 +1,93 @@
+{
+  "effective": [
+    "a",
+    "b",
+    "b",
+    "",
+    "x"
+  ],
+  "reconcile": {
+    "firstPreserved": true,
+    "secondPreserved": true,
+    "exactArrayReference": true,
+    "equalCopyArrayReference": true,
+    "changedFirstPreserved": false,
+    "changedFirstNew": true,
+    "reorderedIdentity": [
+      "2",
+      "1"
+    ],
+    "rankKeys": [
+      "listening_rank"
+    ]
+  },
+  "storeFirstCollections": [
+    "playlist:a",
+    "cloud:cloud",
+    "listening_rank:rank",
+    "playlist:b"
+  ],
+  "patchWithoutCollectionsPreservesArray": true,
+  "equivalentCollectionsPreserveArray": true,
+  "equivalentItemsPreserved": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "accountAfterEquivalent": {
+    "status": "authenticated",
+    "user": {
+      "id": "u"
+    },
+    "collections": [
+      {
+        "providerId": "p",
+        "id": "a",
+        "type": "playlist",
+        "name": "name-a"
+      },
+      {
+        "providerId": "p",
+        "id": "cloud",
+        "type": "cloud",
+        "name": "name-cloud"
+      },
+      {
+        "providerId": "p",
+        "id": "rank",
+        "type": "listening_rank",
+        "name": "name-rank"
+      },
+      {
+        "providerId": "p",
+        "id": "b",
+        "type": "playlist",
+        "name": "name-b"
+      }
+    ],
+    "likedSongIds": [],
+    "wantedLikes": {},
+    "hydration": "loading",
+    "freshness": "refreshing"
+  },
+  "cleared": {
+    "status": "anonymous",
+    "user": null,
+    "collections": [],
+    "likedSongIds": [],
+    "wantedLikes": {},
+    "hydration": "ready",
+    "freshness": "fresh",
+    "error": "auth-required"
+  },
+  "missingAfterClear": {
+    "status": "anonymous",
+    "user": null,
+    "collections": [],
+    "likedSongIds": [],
+    "wantedLikes": {},
+    "hydration": "ready",
+    "freshness": "fresh"
+  }
+}

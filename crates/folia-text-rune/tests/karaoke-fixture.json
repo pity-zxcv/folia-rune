@@ -1,0 +1,269 @@
+{
+  "lines": [
+    {
+      "lang": "ja",
+      "text": "夜の闇を駆け抜けて、光を探し続ける",
+      "start_ms": 0,
+      "end_ms": 4420,
+      "graphemes": [
+        {
+          "text": "夜",
+          "start_ms": 0,
+          "end_ms": 260
+        },
+        {
+          "text": "の",
+          "start_ms": 260,
+          "end_ms": 520
+        },
+        {
+          "text": "闇",
+          "start_ms": 520,
+          "end_ms": 780
+        },
+        {
+          "text": "を",
+          "start_ms": 780,
+          "end_ms": 1040
+        },
+        {
+          "text": "駆",
+          "start_ms": 1040,
+          "end_ms": 1300
+        },
+        {
+          "text": "け",
+          "start_ms": 1300,
+          "end_ms": 1560
+        },
+        {
+          "text": "抜",
+          "start_ms": 1560,
+          "end_ms": 1820
+        },
+        {
+          "text": "け",
+          "start_ms": 1820,
+          "end_ms": 2080
+        },
+        {
+          "text": "て",
+          "start_ms": 2080,
+          "end_ms": 2340
+        },
+        {
+          "text": "、",
+          "start_ms": 2340,
+          "end_ms": 2600
+        },
+        {
+          "text": "光",
+          "start_ms": 2600,
+          "end_ms": 2860
+        },
+        {
+          "text": "を",
+          "start_ms": 2860,
+          "end_ms": 3120
+        },
+        {
+          "text": "探",
+          "start_ms": 3120,
+          "end_ms": 3380
+        },
+        {
+          "text": "し",
+          "start_ms": 3380,
+          "end_ms": 3640
+        },
+        {
+          "text": "続",
+          "start_ms": 3640,
+          "end_ms": 3900
+        },
+        {
+          "text": "け",
+          "start_ms": 3900,
+          "end_ms": 4160
+        },
+        {
+          "text": "る",
+          "start_ms": 4160,
+          "end_ms": 4420
+        }
+      ]
+    },
+    {
+      "lang": "zh",
+      "text": "在黑暗中奔跑，继续寻找光芒",
+      "start_ms": 8000,
+      "end_ms": 11900,
+      "graphemes": [
+        {
+          "text": "在",
+          "start_ms": 8000,
+          "end_ms": 8300
+        },
+        {
+          "text": "黑",
+          "start_ms": 8300,
+          "end_ms": 8600
+        },
+        {
+          "text": "暗",
+          "start_ms": 8600,
+          "end_ms": 8900
+        },
+        {
+          "text": "中",
+          "start_ms": 8900,
+          "end_ms": 9200
+        },
+        {
+          "text": "奔",
+          "start_ms": 9200,
+          "end_ms": 9500
+        },
+        {
+          "text": "跑",
+          "start_ms": 9500,
+          "end_ms": 9800
+        },
+        {
+          "text": "，",
+          "start_ms": 9800,
+          "end_ms": 10100
+        },
+        {
+          "text": "继",
+          "start_ms": 10100,
+          "end_ms": 10400
+        },
+        {
+          "text": "续",
+          "start_ms": 10400,
+          "end_ms": 10700
+        },
+        {
+          "text": "寻",
+          "start_ms": 10700,
+          "end_ms": 11000
+        },
+        {
+          "text": "找",
+          "start_ms": 11000,
+          "end_ms": 11300
+        },
+        {
+          "text": "光",
+          "start_ms": 11300,
+          "end_ms": 11600
+        },
+        {
+          "text": "芒",
+          "start_ms": 11600,
+          "end_ms": 11900
+        }
+      ]
+    },
+    {
+      "lang": "ko",
+      "text": "어둠 속을 달려 빛을 계속 찾는다",
+      "start_ms": 16000,
+      "end_ms": 20340,
+      "graphemes": [
+        {
+          "text": "어",
+          "start_ms": 16000,
+          "end_ms": 16280
+        },
+        {
+          "text": "둠",
+          "start_ms": 16280,
+          "end_ms": 16560
+        },
+        {
+          "text": " ",
+          "start_ms": 16560,
+          "end_ms": 16700
+        },
+        {
+          "text": "속",
+          "start_ms": 16700,
+          "end_ms": 16980
+        },
+        {
+          "text": "을",
+          "start_ms": 16980,
+          "end_ms": 17260
+        },
+        {
+          "text": " ",
+          "start_ms": 17260,
+          "end_ms": 17400
+        },
+        {
+          "text": "달",
+          "start_ms": 17400,
+          "end_ms": 17680
+        },
+        {
+          "text": "려",
+          "start_ms": 17680,
+          "end_ms": 17960
+        },
+        {
+          "text": " ",
+          "start_ms": 17960,
+          "end_ms": 18100
+        },
+        {
+          "text": "빛",
+          "start_ms": 18100,
+          "end_ms": 18380
+        },
+        {
+          "text": "을",
+          "start_ms": 18380,
+          "end_ms": 18660
+        },
+        {
+          "text": " ",
+          "start_ms": 18660,
+          "end_ms": 18800
+        },
+        {
+          "text": "계",
+          "start_ms": 18800,
+          "end_ms": 19080
+        },
+        {
+          "text": "속",
+          "start_ms": 19080,
+          "end_ms": 19360
+        },
+        {
+          "text": " ",
+          "start_ms": 19360,
+          "end_ms": 19500
+        },
+        {
+          "text": "찾",
+          "start_ms": 19500,
+          "end_ms": 19780
+        },
+        {
+          "text": "는",
+          "start_ms": 19780,
+          "end_ms": 20060
+        },
+        {
+          "text": "다",
+          "start_ms": 20060,
+          "end_ms": 20340
+        }
+      ]
+    }
+  ],
+  "note": "grapheme timing fixture for KS-5 karaoke wipe. seek positions relative to mono clock of fixture; harness controls playback position via /api/debug/scene lyrics_seek_ms"
+}

@@ -1,0 +1,101 @@
+[
+  [
+    "two-valid",
+    {
+      "registered": [
+        "a1",
+        "a2",
+        "b1"
+      ],
+      "registrations": [
+        {
+          "id": "mod-a",
+          "sources": [
+            "a1",
+            "a2"
+          ]
+        },
+        {
+          "id": "mod-b",
+          "sources": [
+            "b1"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "import-rejected",
+    {
+      "registered": [
+        "a1",
+        "a2"
+      ],
+      "registrations": [
+        {
+          "id": "mod-a",
+          "sources": [
+            "a1",
+            "a2"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "invalid-skipped",
+    {
+      "registered": [
+        "b1"
+      ],
+      "registrations": [
+        {
+          "id": "mod-b",
+          "sources": [
+            "b1"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "earlier-ids-taken",
+    {
+      "registered": [
+        "a1",
+        "a2"
+      ],
+      "registrations": [
+        {
+          "id": "mod-a",
+          "sources": [
+            "a1",
+            "a2"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "register-failure-still-takes-ids",
+    {
+      "registered": [],
+      "registrations": [
+        {
+          "id": "mod-a",
+          "sources": [
+            "a1",
+            "a2"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "bundled-clash",
+    {
+      "registered": [],
+      "registrations": []
+    }
+  ]
+]

@@ -1,0 +1,22 @@
+{
+  "lyricsShown": "acct",
+  "lyricsNullAccount": "ctx",
+  "lyricsMatching": null,
+  "previewNotice": "status.songPreviewOnly",
+  "clipUnknown": 0,
+  "levelUnknown": null,
+  "availability": {
+    "song": {
+      "state": "available"
+    },
+    "narration": {
+      "state": "unavailable",
+      "reason": "kind"
+    }
+  },
+  "report": {
+    "song": true,
+    "narration": true
+  },
+  "reportMatching": false
+}

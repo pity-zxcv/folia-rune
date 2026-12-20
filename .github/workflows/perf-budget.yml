@@ -1,0 +1,73 @@
+# Performance budget gate (Phase 5): builds the release Rune app and runs
+# tools/perfbench against perf-budgets.toml. Fails the job when a budget is
+# exceeded. GPU memory and frame timings are reported as optional metrics:
+# hosted Windows runners may expose no GPU (WARP) or no GPU performance
+# counters, and neither metric gates a run.
+name: Perf budget
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [rune-migration, main]
+
+concurrency:
+  group: perf-budget-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_BUILD_JOBS: '4'
+  CARGO_INCREMENTAL: '0'
+  RUSTC_WRAPPER: ''
+
+jobs:
+  perf-budget:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install toolchain from rust-toolchain.toml
+        run: rustup toolchain install
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            . -> target
+          cache-on-failure: true
+
+      - name: Build release Rune app
+        run: cargo build --release --locked -p folia-app-rune --bin folia-app-rune
+
+      # perfbench.ps1 uses only stock windows-latest facilities: Windows
+      # PowerShell 5.1, its built-in Add-Type C# compiler for Win32 P/Invoke
+      # helpers, and optional performance counters that are skipped under
+      # -GpuOptional. Fail fast if the runner image lacks the built-in C#
+      # compiler instead of failing later inside the benchmark.
+      - name: Verify built-in Windows PowerShell C# helper
+        shell: powershell
+        run: |
+          Add-Type -TypeDefinition 'public static class PerfProbe { public static int Sum(int a, int b) { return a + b; } }' -Language CSharp
+          if ([PerfProbe]::Sum(1, 2) -ne 3) { throw 'Add-Type C# self-test failed' }
+
+      # The script launches the real release binary with an isolated profile
+      # (FOLIA_HOME), locale en, the debug API on a loopback port and
+      # RUNE_FRAME_LOG for frame timings. It exits non-zero when any budget in
+      # perf-budgets.toml is exceeded. -GpuOptional only marks GPU metrics as
+      # optional (and skips the GPU counter provider probe); they never gate.
+      - name: Run performance budget bench
+        shell: cmd
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File tools\perfbench\perfbench.ps1 -Exe target\release\folia-app-rune.exe -BudgetsPath perf-budgets.toml -OutDir perf-results -Runs 3 -GpuOptional -WorkRoot "%RUNNER_TEMP%\folia-perfbench"
+
+      - name: Upload performance report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: perf-budget-report
+          path: perf-results/
+          if-no-files-found: warn

@@ -1,0 +1,1008 @@
+{
+  "overrideConfirmed": {
+    "overrides": {
+      "qq": "qq"
+    },
+    "refused": {},
+    "pendingOverride": {},
+    "sources": {
+      "qq": [
+        {
+          "localId": "qq",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {},
+    "brokenInstall": [
+      "kugou",
+      "bodian",
+      "ytm",
+      "spotify",
+      "appleMusic",
+      "fnmusic",
+      "lxmusic"
+    ],
+    "claimHolders": {}
+  },
+  "overrideUnconfirmed": {
+    "overrides": {},
+    "refused": {
+      "qq": {
+        "reason": "override-unconfirmed",
+        "detail": "qq"
+      }
+    },
+    "pendingOverride": {
+      "qq": "qq"
+    },
+    "sources": {
+      "qq": [
+        {
+          "localId": "qq",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {},
+    "brokenInstall": [
+      "kugou",
+      "bodian",
+      "ytm",
+      "spotify",
+      "appleMusic",
+      "fnmusic",
+      "lxmusic"
+    ],
+    "claimHolders": {}
+  },
+  "externalTakeoverHeld": {
+    "overrides": {},
+    "refused": {},
+    "pendingOverride": {},
+    "sources": {
+      "kugou": [
+        {
+          "localId": "kugou",
+          "sourceId": "kugou",
+          "legacy": {
+            "storeKeys": [
+              "KUGOU_API_SESSION_V2",
+              "KUGOU_API_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "qq": [
+        {
+          "localId": "qq",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "bodian": [
+        {
+          "localId": "bodian",
+          "sourceId": "bodian",
+          "legacy": {
+            "storeKeys": [
+              "BODIAN_SESSION_V2",
+              "BODIAN_DEVICE_ID"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "ytm": [
+        {
+          "localId": "ytm",
+          "sourceId": "ytm",
+          "legacy": {
+            "storeKeys": [
+              "YTM_SESSION_V1",
+              "YTM_WEB_SESSION_V1"
+            ],
+            "partitions": [
+              "folia-ytm",
+              "folia-ytm-sandbox"
+            ],
+            "userDataDirs": [
+              "ytm-sign-in"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "spotify": [
+        {
+          "localId": "spotify",
+          "sourceId": "spotify",
+          "legacy": {
+            "storeKeys": [
+              "SPOTIFY_SESSION_V1",
+              "SPOTIFY_SOLOIST_V1",
+              "SPOTIFY_PLAYBACK_V1",
+              "SPOTIFY_DEVICE_ID"
+            ],
+            "partitions": [
+              "folia-spotify"
+            ],
+            "userDataDirs": [
+              "soloist"
+            ],
+            "native": [
+              "librespot"
+            ],
+            "cacheDirs": [
+              "spotify"
+            ]
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "apple-music": [
+        {
+          "localId": "appleMusic",
+          "sourceId": "appleMusic",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [],
+            "userDataDirs": [
+              "apple-music-companion"
+            ],
+            "native": [
+              "apple-music-companion"
+            ]
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "fnmusic": [
+        {
+          "localId": "fnmusic",
+          "sourceId": "fnmusic",
+          "legacy": {
+            "storeKeys": [
+              "fnmusic-config",
+              "fnmusic-device-id"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "lxmusic": [
+        {
+          "localId": "lxmusic",
+          "sourceId": "lxmusic",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [
+              "folia-lxmusic-sandbox"
+            ],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "folium-netease": [
+        {
+          "localId": "main",
+          "sourceId": "netease",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": [],
+            "ownNative": []
+          },
+          "takeover": true,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {},
+    "brokenInstall": [],
+    "claimHolders": {
+      "netease": "folium-netease"
+    }
+  },
+  "externalTakeoverUnconfirmed": {
+    "overrides": {},
+    "refused": {},
+    "pendingOverride": {},
+    "sources": {
+      "kugou": [
+        {
+          "localId": "kugou",
+          "sourceId": "kugou",
+          "legacy": {
+            "storeKeys": [
+              "KUGOU_API_SESSION_V2",
+              "KUGOU_API_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "qq": [
+        {
+          "localId": "qq",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "bodian": [
+        {
+          "localId": "bodian",
+          "sourceId": "bodian",
+          "legacy": {
+            "storeKeys": [
+              "BODIAN_SESSION_V2",
+              "BODIAN_DEVICE_ID"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "ytm": [
+        {
+          "localId": "ytm",
+          "sourceId": "ytm",
+          "legacy": {
+            "storeKeys": [
+              "YTM_SESSION_V1",
+              "YTM_WEB_SESSION_V1"
+            ],
+            "partitions": [
+              "folia-ytm",
+              "folia-ytm-sandbox"
+            ],
+            "userDataDirs": [
+              "ytm-sign-in"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "spotify": [
+        {
+          "localId": "spotify",
+          "sourceId": "spotify",
+          "legacy": {
+            "storeKeys": [
+              "SPOTIFY_SESSION_V1",
+              "SPOTIFY_SOLOIST_V1",
+              "SPOTIFY_PLAYBACK_V1",
+              "SPOTIFY_DEVICE_ID"
+            ],
+            "partitions": [
+              "folia-spotify"
+            ],
+            "userDataDirs": [
+              "soloist"
+            ],
+            "native": [
+              "librespot"
+            ],
+            "cacheDirs": [
+              "spotify"
+            ]
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "apple-music": [
+        {
+          "localId": "appleMusic",
+          "sourceId": "appleMusic",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [],
+            "userDataDirs": [
+              "apple-music-companion"
+            ],
+            "native": [
+              "apple-music-companion"
+            ]
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "fnmusic": [
+        {
+          "localId": "fnmusic",
+          "sourceId": "fnmusic",
+          "legacy": {
+            "storeKeys": [
+              "fnmusic-config",
+              "fnmusic-device-id"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "lxmusic": [
+        {
+          "localId": "lxmusic",
+          "sourceId": "lxmusic",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [
+              "folia-lxmusic-sandbox"
+            ],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "folium-netease": [
+        {
+          "localId": "main",
+          "sourceId": "folium.folium-netease.main",
+          "legacy": null,
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {
+      "folium-netease": [
+        "claim-unconfirmed"
+      ]
+    },
+    "brokenInstall": [],
+    "claimHolders": {}
+  },
+  "retiredVerifiedHeld": {
+    "overrides": {},
+    "refused": {},
+    "pendingOverride": {},
+    "sources": {
+      "kugou": [
+        {
+          "localId": "kugou",
+          "sourceId": "kugou",
+          "legacy": {
+            "storeKeys": [
+              "KUGOU_API_SESSION_V2",
+              "KUGOU_API_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "qq": [
+        {
+          "localId": "qq",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "bodian": [
+        {
+          "localId": "bodian",
+          "sourceId": "bodian",
+          "legacy": {
+            "storeKeys": [
+              "BODIAN_SESSION_V2",
+              "BODIAN_DEVICE_ID"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "ytm": [
+        {
+          "localId": "ytm",
+          "sourceId": "ytm",
+          "legacy": {
+            "storeKeys": [
+              "YTM_SESSION_V1",
+              "YTM_WEB_SESSION_V1"
+            ],
+            "partitions": [
+              "folia-ytm",
+              "folia-ytm-sandbox"
+            ],
+            "userDataDirs": [
+              "ytm-sign-in"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "spotify": [
+        {
+          "localId": "spotify",
+          "sourceId": "spotify",
+          "legacy": {
+            "storeKeys": [
+              "SPOTIFY_SESSION_V1",
+              "SPOTIFY_SOLOIST_V1",
+              "SPOTIFY_PLAYBACK_V1",
+              "SPOTIFY_DEVICE_ID"
+            ],
+            "partitions": [
+              "folia-spotify"
+            ],
+            "userDataDirs": [
+              "soloist"
+            ],
+            "native": [
+              "librespot"
+            ],
+            "cacheDirs": [
+              "spotify"
+            ]
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "apple-music": [
+        {
+          "localId": "appleMusic",
+          "sourceId": "appleMusic",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [],
+            "userDataDirs": [
+              "apple-music-companion"
+            ],
+            "native": [
+              "apple-music-companion"
+            ]
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "fnmusic": [
+        {
+          "localId": "fnmusic",
+          "sourceId": "fnmusic",
+          "legacy": {
+            "storeKeys": [
+              "fnmusic-config",
+              "fnmusic-device-id"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "lxmusic": [
+        {
+          "localId": "lxmusic",
+          "sourceId": "lxmusic",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [
+              "folia-lxmusic-sandbox"
+            ],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "qishui": [
+        {
+          "localId": "qishui",
+          "sourceId": "qishui",
+          "legacy": {
+            "storeKeys": [
+              "QISHUI_SESSION_V1",
+              "QISHUI_DEVICE_ID"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": [],
+            "ownNative": []
+          },
+          "takeover": true,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {},
+    "brokenInstall": [],
+    "claimHolders": {
+      "qishui": "qishui"
+    }
+  },
+  "retiredUnsigned": {
+    "overrides": {},
+    "refused": {},
+    "pendingOverride": {},
+    "sources": {
+      "kugou": [
+        {
+          "localId": "kugou",
+          "sourceId": "kugou",
+          "legacy": {
+            "storeKeys": [
+              "KUGOU_API_SESSION_V2",
+              "KUGOU_API_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "qq": [
+        {
+          "localId": "qq",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "bodian": [
+        {
+          "localId": "bodian",
+          "sourceId": "bodian",
+          "legacy": {
+            "storeKeys": [
+              "BODIAN_SESSION_V2",
+              "BODIAN_DEVICE_ID"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "ytm": [
+        {
+          "localId": "ytm",
+          "sourceId": "ytm",
+          "legacy": {
+            "storeKeys": [
+              "YTM_SESSION_V1",
+              "YTM_WEB_SESSION_V1"
+            ],
+            "partitions": [
+              "folia-ytm",
+              "folia-ytm-sandbox"
+            ],
+            "userDataDirs": [
+              "ytm-sign-in"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "spotify": [
+        {
+          "localId": "spotify",
+          "sourceId": "spotify",
+          "legacy": {
+            "storeKeys": [
+              "SPOTIFY_SESSION_V1",
+              "SPOTIFY_SOLOIST_V1",
+              "SPOTIFY_PLAYBACK_V1",
+              "SPOTIFY_DEVICE_ID"
+            ],
+            "partitions": [
+              "folia-spotify"
+            ],
+            "userDataDirs": [
+              "soloist"
+            ],
+            "native": [
+              "librespot"
+            ],
+            "cacheDirs": [
+              "spotify"
+            ]
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "apple-music": [
+        {
+          "localId": "appleMusic",
+          "sourceId": "appleMusic",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [],
+            "userDataDirs": [
+              "apple-music-companion"
+            ],
+            "native": [
+              "apple-music-companion"
+            ]
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "fnmusic": [
+        {
+          "localId": "fnmusic",
+          "sourceId": "fnmusic",
+          "legacy": {
+            "storeKeys": [
+              "fnmusic-config",
+              "fnmusic-device-id"
+            ],
+            "partitions": [],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "lxmusic": [
+        {
+          "localId": "lxmusic",
+          "sourceId": "lxmusic",
+          "legacy": {
+            "storeKeys": [],
+            "partitions": [
+              "folia-lxmusic-sandbox"
+            ],
+            "userDataDirs": [],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "qishui": [
+        {
+          "localId": "qishui",
+          "sourceId": "folium.qishui.qishui",
+          "legacy": null,
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {
+      "qishui": [
+        "claim-not-official"
+      ]
+    },
+    "brokenInstall": [],
+    "claimHolders": {}
+  },
+  "invalidSignature": {
+    "overrides": {},
+    "refused": {},
+    "pendingOverride": {},
+    "sources": {
+      "qq-community": [
+        {
+          "localId": "main",
+          "sourceId": "folium.qq-community.main",
+          "legacy": null,
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {
+      "qq-community": [
+        "claim-signature-invalid"
+      ]
+    },
+    "brokenInstall": [],
+    "claimHolders": {}
+  },
+  "claimOutside": {
+    "overrides": {},
+    "refused": {},
+    "pendingOverride": {},
+    "sources": {
+      "greedy": [
+        {
+          "localId": "main",
+          "sourceId": "folium.greedy.main",
+          "legacy": null,
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {
+      "greedy": [
+        "claim-outside-row"
+      ]
+    },
+    "brokenInstall": [],
+    "claimHolders": {}
+  },
+  "claimTaken": {
+    "overrides": {},
+    "refused": {
+      "aaa": {
+        "reason": "claim-taken",
+        "detail": "bbb"
+      }
+    },
+    "pendingOverride": {},
+    "sources": {
+      "aaa": [
+        {
+          "localId": "main",
+          "sourceId": "folium.aaa.main",
+          "legacy": null,
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "bbb": [
+        {
+          "localId": "main",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": [],
+            "ownNative": []
+          },
+          "takeover": true,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {},
+    "brokenInstall": [],
+    "claimHolders": {
+      "qq": "bbb"
+    }
+  },
+  "bundledMissing": {
+    "overrides": {},
+    "refused": {
+      "qq-community": {
+        "reason": "bundled-source-missing",
+        "detail": "qq"
+      }
+    },
+    "pendingOverride": {},
+    "sources": {
+      "qq-community": [
+        {
+          "localId": "main",
+          "sourceId": "folium.qq-community.main",
+          "legacy": null,
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {},
+    "brokenInstall": [
+      "qq"
+    ],
+    "claimHolders": {}
+  },
+  "carriedOverride": {
+    "overrides": {
+      "qq": "qq-community"
+    },
+    "refused": {},
+    "pendingOverride": {},
+    "sources": {
+      "qq": [
+        {
+          "localId": "qq",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ],
+      "qq-community": [
+        {
+          "localId": "main",
+          "sourceId": "qq",
+          "legacy": {
+            "storeKeys": [
+              "QQ_API_AUTH_SESSION_V1"
+            ],
+            "partitions": [],
+            "userDataDirs": [
+              "qq-auth-state"
+            ],
+            "native": []
+          },
+          "takeover": false,
+          "keepForMatching": false,
+          "offByDefault": false
+        }
+      ]
+    },
+    "notes": {},
+    "brokenInstall": [],
+    "claimHolders": {}
+  }
+}

@@ -1,0 +1,395 @@
+{
+ "transitions": [
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 0,
+   "prev": null,
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 0,
+   "prev": "ascend",
+   "result": "flash"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 0,
+   "prev": "flash",
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 0,
+   "prev": "bloom",
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 1,
+   "prev": null,
+   "result": "flash"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 1,
+   "prev": "ascend",
+   "result": "flash"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 1,
+   "prev": "flash",
+   "result": "bloom"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 1,
+   "prev": "bloom",
+   "result": "flash"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 2,
+   "prev": null,
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 2,
+   "prev": "ascend",
+   "result": "bloom"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 2,
+   "prev": "flash",
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 2,
+   "prev": "bloom",
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 3,
+   "prev": null,
+   "result": "flash"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 3,
+   "prev": "ascend",
+   "result": "flash"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 3,
+   "prev": "flash",
+   "result": "bloom"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 3,
+   "prev": "bloom",
+   "result": "flash"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 4,
+   "prev": null,
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 4,
+   "prev": "ascend",
+   "result": "flash"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 4,
+   "prev": "flash",
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 4,
+   "prev": "bloom",
+   "result": "ascend"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 5,
+   "prev": null,
+   "result": "bloom"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 5,
+   "prev": "ascend",
+   "result": "bloom"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 5,
+   "prev": "flash",
+   "result": "bloom"
+  },
+  {
+   "seed": "fixture-song-seed-001",
+   "paragraph": 5,
+   "prev": "bloom",
+   "result": "flash"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 0,
+   "prev": null,
+   "result": "bloom"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 0,
+   "prev": "ascend",
+   "result": "bloom"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 0,
+   "prev": "flash",
+   "result": "bloom"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 0,
+   "prev": "bloom",
+   "result": "flash"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 1,
+   "prev": null,
+   "result": "ascend"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 1,
+   "prev": "ascend",
+   "result": "flash"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 1,
+   "prev": "flash",
+   "result": "ascend"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 1,
+   "prev": "bloom",
+   "result": "ascend"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 2,
+   "prev": null,
+   "result": "bloom"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 2,
+   "prev": "ascend",
+   "result": "bloom"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 2,
+   "prev": "flash",
+   "result": "bloom"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 2,
+   "prev": "bloom",
+   "result": "flash"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 3,
+   "prev": null,
+   "result": "ascend"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 3,
+   "prev": "ascend",
+   "result": "bloom"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 3,
+   "prev": "flash",
+   "result": "ascend"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 3,
+   "prev": "bloom",
+   "result": "ascend"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 4,
+   "prev": null,
+   "result": "flash"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 4,
+   "prev": "ascend",
+   "result": "flash"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 4,
+   "prev": "flash",
+   "result": "bloom"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 4,
+   "prev": "bloom",
+   "result": "flash"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 5,
+   "prev": null,
+   "result": "ascend"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 5,
+   "prev": "ascend",
+   "result": "flash"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 5,
+   "prev": "flash",
+   "result": "ascend"
+  },
+  {
+   "seed": "alt-seed-two",
+   "paragraph": 5,
+   "prev": "bloom",
+   "result": "ascend"
+  }
+ ],
+ "enterDurations": [
+  {
+   "kind": "ascend",
+   "result": 0.9
+  },
+  {
+   "kind": "flash",
+   "result": 0.45
+  },
+  {
+   "kind": "bloom",
+   "result": 0.9
+  }
+ ],
+ "durations": [
+  {
+   "kind": "ascend",
+   "gap2": 1.1,
+   "gap8": 1.1
+  },
+  {
+   "kind": "flash",
+   "gap2": 0.5,
+   "gap8": 0.5
+  },
+  {
+   "kind": "bloom",
+   "gap2": 1.1,
+   "gap8": 1.1
+  }
+ ],
+ "pulses": [
+  {
+   "args": [
+    0,
+    0.5,
+    1
+   ],
+   "result": {
+    "scale": 1.0225,
+    "rotation": 0
+   }
+  },
+  {
+   "args": [
+    0.5,
+    1,
+    -1
+   ],
+   "result": {
+    "scale": 1.0625,
+    "rotation": -0.013962634
+   }
+  },
+  {
+   "args": [
+    1,
+    2,
+    1
+   ],
+   "result": {
+    "scale": 1.125,
+    "rotation": 0.027925268
+   }
+  },
+  {
+   "args": [
+    2,
+    0.2,
+    -1
+   ],
+   "result": {
+    "scale": 1.079,
+    "rotation": -0.055850536
+   }
+  }
+ ],
+ "rescales": [
+  {
+   "args": [
+    0.5,
+    1,
+    1
+   ],
+   "result": 0.5
+  },
+  {
+   "args": [
+    0.8,
+    0.6,
+    1
+   ],
+   "result": 1.333333333
+  },
+  {
+   "args": [
+    0.3,
+    1,
+    0.5
+   ],
+   "result": 0.15
+  }
+ ]
+}

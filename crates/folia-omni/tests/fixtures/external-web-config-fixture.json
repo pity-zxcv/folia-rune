@@ -1,0 +1,83 @@
+{
+  "mixed": {
+    "entries": [
+      {
+        "module": "https://folia.example/mods/one.js",
+        "apiBase": "/api/one"
+      },
+      {
+        "module": "https://sources.example/two.js?x=1#hash",
+        "apiBase": "https://api.example/root"
+      },
+      {
+        "module": "https://folia.example/app/three.js",
+        "apiBase": "/build-api"
+      }
+    ],
+    "warnings": [
+      "[ExternalWebSources] runtime entry 2 lists https://sources.example/two.js?x=1#hash again: ignored",
+      "[ExternalWebSources] build entry 1 lists https://folia.example/mods/one.js again: ignored"
+    ]
+  },
+  "invalidEntries": {
+    "entries": [
+      {
+        "module": "https://folia.example/app/not%20a%20url",
+        "apiBase": "/x"
+      }
+    ],
+    "warnings": [
+      "[ExternalWebSources] runtime entry 0 refused: an entry must be an object { module, apiBase }",
+      "[ExternalWebSources] runtime entry 1 refused: an entry must be an object { module, apiBase }",
+      "[ExternalWebSources] runtime entry 2 refused: an entry must be an object { module, apiBase }",
+      "[ExternalWebSources] runtime entry 3 refused: module must be a non-empty string",
+      "[ExternalWebSources] runtime entry 4 refused: module must be a non-empty string",
+      "[ExternalWebSources] runtime entry 5 refused: apiBase must be a string",
+      "[ExternalWebSources] runtime entry 6 refused: apiBase must be a string",
+      "[ExternalWebSources] runtime entry 7 refused: module \"ftp://bad.example/mod.js\" is not an http(s) address",
+      "[ExternalWebSources] runtime entry 9 refused: apiBase \"//evil.example/api\" is neither a path on this origin nor an http(s) address",
+      "[ExternalWebSources] runtime entry 10 refused: apiBase \"ftp://evil.example/api\" is neither a path on this origin nor an http(s) address"
+    ]
+  },
+  "runtimeNotArray": {
+    "entries": [],
+    "warnings": [
+      "[ExternalWebSources] runtime-config webSources is not an array: ignored"
+    ]
+  },
+  "runtimeIgnored": {
+    "entries": [],
+    "warnings": []
+  },
+  "buildInvalidJson": {
+    "entries": [],
+    "warnings": [
+      "[ExternalWebSources] VITE_FOLIA_WEB_SOURCES is not valid JSON: ignored"
+    ]
+  },
+  "buildNotArray": {
+    "entries": [],
+    "warnings": [
+      "[ExternalWebSources] VITE_FOLIA_WEB_SOURCES is not a JSON array: ignored"
+    ]
+  },
+  "buildEmpty": {
+    "entries": [],
+    "warnings": []
+  },
+  "noBaseRelative": {
+    "entries": [],
+    "warnings": [
+      "[ExternalWebSources] runtime entry 0 refused: module \"relative.js\" is not an http(s) address"
+    ]
+  },
+  "urlNormalization": {
+    "entries": [
+      {
+        "module": "http://example.com/b.js",
+        "apiBase": "https://EXAMPLE.COM/api"
+      }
+    ],
+    "warnings": []
+  }
+}

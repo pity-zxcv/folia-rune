@@ -1,0 +1,214 @@
+[
+  {
+    "name": "no-diff",
+    "output": {
+      "uploadedCount": 0,
+      "downloadedCount": 0,
+      "checkedLocalThemeCount": 1,
+      "diffBucketCount": 0,
+      "skippedRemoteThemeScan": true
+    },
+    "calls": {
+      "putThemes": [],
+      "saves": [],
+      "upserts": [],
+      "manifest": 1,
+      "bucketFetches": []
+    },
+    "storage": {
+      "folia_sync_theme_watermark_v1": "{\"remoteThemesUpdatedAt\":\"remote-state\",\"remoteThemeCount\":0,\"localRegistrySignature\":\"1:2024-01-01T00:00:00.000Z:4122382446\"}"
+    }
+  },
+  {
+    "name": "mixed-diff",
+    "output": {
+      "uploadedCount": 2,
+      "downloadedCount": 2,
+      "checkedLocalThemeCount": 3,
+      "diffBucketCount": 4,
+      "skippedRemoteThemeScan": false
+    },
+    "calls": {
+      "putThemes": [
+        [
+          {
+            "fingerprint": "fp-upload",
+            "theme": {
+              "light": {
+                "name": "AI Light",
+                "backgroundColor": "#eeeeee",
+                "primaryColor": "#ffffff",
+                "accentColor": "#222222",
+                "secondaryColor": "#333333",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI",
+                "description": ""
+              },
+              "dark": {
+                "name": "AI Dark",
+                "backgroundColor": "#111111",
+                "primaryColor": "#ffffff",
+                "accentColor": "#222222",
+                "secondaryColor": "#333333",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI",
+                "description": ""
+              }
+            },
+            "source": "auto",
+            "updatedAt": "2024-01-05T00:00:00.000Z"
+          },
+          {
+            "fingerprint": "fp-localnewer",
+            "theme": {
+              "light": {
+                "name": "AI Light",
+                "backgroundColor": "#eeeeee",
+                "primaryColor": "#ffffff",
+                "accentColor": "#222222",
+                "secondaryColor": "#333333",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI",
+                "description": ""
+              },
+              "dark": {
+                "name": "AI Dark",
+                "backgroundColor": "#111111",
+                "primaryColor": "#ffffff",
+                "accentColor": "#222222",
+                "secondaryColor": "#333333",
+                "fontStyle": "sans",
+                "animationIntensity": "normal",
+                "wordColors": [],
+                "lyricsIcons": [],
+                "provider": "AI",
+                "description": ""
+              }
+            },
+            "source": "edited",
+            "updatedAt": "2024-01-06T00:00:00.000Z"
+          }
+        ]
+      ],
+      "saves": [
+        [
+          "dual_theme_sync_fp-download",
+          {
+            "light": {
+              "name": "AI Light",
+              "backgroundColor": "#eeeeee",
+              "primaryColor": "#ffffff",
+              "accentColor": "#aabbcc",
+              "secondaryColor": "#333333",
+              "fontStyle": "sans",
+              "animationIntensity": "normal",
+              "wordColors": [],
+              "lyricsIcons": [],
+              "provider": "AI",
+              "description": ""
+            },
+            "dark": {
+              "name": "AI Dark",
+              "backgroundColor": "#111111",
+              "primaryColor": "#ffffff",
+              "accentColor": "#aabbcc",
+              "secondaryColor": "#333333",
+              "fontStyle": "sans",
+              "animationIntensity": "normal",
+              "wordColors": [],
+              "lyricsIcons": [],
+              "provider": "AI",
+              "description": ""
+            }
+          }
+        ],
+        [
+          "cache-fp-conflict",
+          {
+            "light": {
+              "name": "AI Light",
+              "backgroundColor": "#eeeeee",
+              "primaryColor": "#ffffff",
+              "accentColor": "#ddeeff",
+              "secondaryColor": "#333333",
+              "fontStyle": "sans",
+              "animationIntensity": "normal",
+              "wordColors": [],
+              "lyricsIcons": [],
+              "provider": "AI",
+              "description": ""
+            },
+            "dark": {
+              "name": "AI Dark",
+              "backgroundColor": "#111111",
+              "primaryColor": "#ffffff",
+              "accentColor": "#ddeeff",
+              "secondaryColor": "#333333",
+              "fontStyle": "sans",
+              "animationIntensity": "normal",
+              "wordColors": [],
+              "lyricsIcons": [],
+              "provider": "AI",
+              "description": ""
+            }
+          }
+        ]
+      ],
+      "upserts": [
+        [
+          {
+            "fingerprint": "fp-download",
+            "cacheKey": "dual_theme_sync_fp-download",
+            "updatedAt": "2024-01-04T00:00:00.000Z",
+            "source": "auto"
+          },
+          {
+            "fingerprint": "fp-conflict",
+            "cacheKey": "cache-fp-conflict",
+            "updatedAt": "2024-01-04T00:00:00.000Z",
+            "source": "fallback"
+          }
+        ]
+      ],
+      "manifest": 1,
+      "bucketFetches": [
+        [
+          128,
+          130,
+          198,
+          199
+        ]
+      ]
+    },
+    "registryAfterMock": [
+      {
+        "fingerprint": "fp-upload",
+        "cacheKey": "cache-fp-upload",
+        "updatedAt": "2024-01-05T00:00:00.000Z",
+        "source": "auto"
+      },
+      {
+        "fingerprint": "fp-localnewer",
+        "cacheKey": "cache-fp-localnewer",
+        "updatedAt": "2024-01-06T00:00:00.000Z",
+        "source": "edited"
+      },
+      {
+        "fingerprint": "fp-conflict",
+        "cacheKey": "cache-fp-conflict",
+        "updatedAt": "2024-01-01T00:00:00.000Z",
+        "source": "manual"
+      }
+    ],
+    "storage": {}
+  }
+]

@@ -1,0 +1,254 @@
+{
+  "normalizations": [
+    {
+      "input": " P ",
+      "out": "p"
+    },
+    {
+      "input": "X y",
+      "out": "x y"
+    },
+    {
+      "input": "",
+      "out": ""
+    }
+  ],
+  "validations": [
+    {
+      "label": "valid",
+      "commands": [
+        {
+          "id": "play",
+          "executeShortcut": "pl",
+          "title": "play"
+        },
+        {
+          "id": "pause",
+          "executeShortcut": "pa",
+          "title": "pause"
+        },
+        {
+          "id": "queue",
+          "executeShortcut": "q",
+          "title": "queue"
+        },
+        {
+          "id": "upper",
+          "executeShortcut": " X ",
+          "title": "upper"
+        }
+      ],
+      "error": null
+    },
+    {
+      "label": "sameKey",
+      "commands": [
+        {
+          "id": "a",
+          "executeShortcut": "p",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "executeShortcut": "p",
+          "title": "b"
+        }
+      ],
+      "error": "[CommandPalette] Commands \"a\" and \"b\" both use execute shortcut \"p\""
+    },
+    {
+      "label": "firstPrefix",
+      "commands": [
+        {
+          "id": "a",
+          "executeShortcut": "p",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "executeShortcut": "pa",
+          "title": "b"
+        }
+      ],
+      "error": "[CommandPalette] Execute shortcut \"p\" (a) is a prefix of \"pa\" (b)"
+    },
+    {
+      "label": "secondPrefix",
+      "commands": [
+        {
+          "id": "a",
+          "executeShortcut": "pa",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "executeShortcut": "p",
+          "title": "b"
+        }
+      ],
+      "error": "[CommandPalette] Execute shortcut \"p\" (b) is a prefix of \"pa\" (a)"
+    },
+    {
+      "label": "empty",
+      "commands": [
+        {
+          "id": "a",
+          "executeShortcut": "  ",
+          "title": "a"
+        }
+      ],
+      "error": "[CommandPalette] Command \"a\" declares an empty executeShortcut"
+    },
+    {
+      "label": "disjointViews",
+      "commands": [
+        {
+          "id": "a",
+          "executeShortcut": "p",
+          "scope": "player-surface",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "executeShortcut": "p",
+          "scope": "lattice",
+          "title": "b"
+        }
+      ],
+      "error": null
+    },
+    {
+      "label": "sameView",
+      "commands": [
+        {
+          "id": "a",
+          "executeShortcut": "p",
+          "scope": "player-surface",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "executeShortcut": "p",
+          "scope": "player-surface",
+          "title": "b"
+        }
+      ],
+      "error": "[CommandPalette] Commands \"a\" and \"b\" both use execute shortcut \"p\""
+    },
+    {
+      "label": "suiteOwners",
+      "commands": [
+        {
+          "id": "a",
+          "executeShortcut": "p",
+          "scope": "suite-chrome",
+          "scopeOwner": "one",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "executeShortcut": "p",
+          "scope": "suite-chrome",
+          "scopeOwner": "two",
+          "title": "b"
+        }
+      ],
+      "error": null
+    },
+    {
+      "label": "suiteSameOwner",
+      "commands": [
+        {
+          "id": "a",
+          "executeShortcut": "p",
+          "scope": "suite-chrome",
+          "scopeOwner": "one",
+          "title": "a"
+        },
+        {
+          "id": "b",
+          "executeShortcut": "p",
+          "scope": "suite-chrome",
+          "scopeOwner": "one",
+          "title": "b"
+        }
+      ],
+      "error": "[CommandPalette] Commands \"a\" and \"b\" both use execute shortcut \"p\""
+    }
+  ],
+  "resolutions": [
+    {
+      "buffer": "",
+      "status": "prefix",
+      "command": null,
+      "candidates": [
+        "play",
+        "pause",
+        "queue",
+        "upper"
+      ]
+    },
+    {
+      "buffer": " ",
+      "status": "prefix",
+      "command": null,
+      "candidates": [
+        "play",
+        "pause",
+        "queue",
+        "upper"
+      ]
+    },
+    {
+      "buffer": "pl",
+      "status": "exact",
+      "command": "play",
+      "candidates": []
+    },
+    {
+      "buffer": "PL",
+      "status": "exact",
+      "command": "play",
+      "candidates": []
+    },
+    {
+      "buffer": "pa",
+      "status": "exact",
+      "command": "pause",
+      "candidates": []
+    },
+    {
+      "buffer": "q",
+      "status": "exact",
+      "command": "queue",
+      "candidates": []
+    },
+    {
+      "buffer": "x",
+      "status": "exact",
+      "command": "upper",
+      "candidates": []
+    },
+    {
+      "buffer": "z",
+      "status": "none",
+      "command": null,
+      "candidates": []
+    },
+    {
+      "buffer": " X ",
+      "status": "exact",
+      "command": "upper",
+      "candidates": []
+    },
+    {
+      "buffer": "p",
+      "status": "prefix",
+      "command": null,
+      "candidates": [
+        "play",
+        "pause"
+      ]
+    }
+  ]
+}

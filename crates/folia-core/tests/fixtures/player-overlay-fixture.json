@@ -1,0 +1,86 @@
+{
+  "clips": [
+    {
+      "name": "inside",
+      "output": {
+        "left": 20,
+        "top": 30,
+        "width": 20,
+        "height": 10
+      }
+    },
+    {
+      "name": "cross",
+      "output": {
+        "left": 10,
+        "top": 20,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "name": "outside",
+      "output": null
+    },
+    {
+      "name": "touching",
+      "output": null
+    },
+    {
+      "name": "invalid",
+      "output": null
+    },
+    {
+      "name": "negative",
+      "output": {
+        "left": 10,
+        "top": 90,
+        "width": 15,
+        "height": 10
+      }
+    }
+  ],
+  "frozen": {
+    "bounds": {
+      "left": 10,
+      "top": 20,
+      "width": 100,
+      "height": 80
+    },
+    "insets": {
+      "top": 12.5,
+      "left": 0,
+      "right": 100,
+      "bottom": 0
+    },
+    "obstacles": [
+      {
+        "role": "panel",
+        "kind": "sheet",
+        "rect": {
+          "left": 80,
+          "top": 70,
+          "width": 30,
+          "height": 30
+        }
+      },
+      {
+        "role": "control",
+        "kind": "button",
+        "rect": {
+          "left": 10,
+          "top": 20,
+          "width": 15,
+          "height": 10
+        }
+      }
+    ]
+  },
+  "same": true,
+  "differentInset": false,
+  "differentOrder": false,
+  "nulls": {
+    "both": true,
+    "one": false
+  }
+}

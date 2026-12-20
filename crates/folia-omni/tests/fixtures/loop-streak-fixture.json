@@ -1,0 +1,106 @@
+{
+  "sequence": [
+    {
+      "now": 1000,
+      "streak": {
+        "count": 1,
+        "lastAt": 1000
+      },
+      "triggered": false
+    },
+    {
+      "now": 1200,
+      "streak": {
+        "count": 2,
+        "lastAt": 1200
+      },
+      "triggered": false
+    },
+    {
+      "now": 2600,
+      "streak": {
+        "count": 0,
+        "lastAt": 2600
+      },
+      "triggered": true
+    },
+    {
+      "now": 2700,
+      "streak": {
+        "count": 1,
+        "lastAt": 2700
+      },
+      "triggered": false
+    },
+    {
+      "now": 2800,
+      "streak": {
+        "count": 2,
+        "lastAt": 2800
+      },
+      "triggered": false
+    },
+    {
+      "now": 5000,
+      "streak": {
+        "count": 1,
+        "lastAt": 5000
+      },
+      "triggered": false
+    },
+    {
+      "now": 5100,
+      "streak": {
+        "count": 2,
+        "lastAt": 5100
+      },
+      "triggered": false
+    },
+    {
+      "now": 6500,
+      "streak": {
+        "count": 0,
+        "lastAt": 6500
+      },
+      "triggered": true
+    },
+    {
+      "now": 6600,
+      "streak": {
+        "count": 1,
+        "lastAt": 6600
+      },
+      "triggered": false
+    },
+    {
+      "now": 6700,
+      "streak": {
+        "count": 2,
+        "lastAt": 6700
+      },
+      "triggered": false
+    },
+    {
+      "now": 6701,
+      "streak": {
+        "count": 0,
+        "lastAt": 6701
+      },
+      "triggered": true
+    }
+  ],
+  "exactGap": {
+    "streak": {
+      "count": 2,
+      "lastAt": 2500
+    },
+    "triggered": false
+  },
+  "overGap": {
+    "streak": {
+      "count": 1,
+      "lastAt": 2501
+    },
+    "triggered": false
+  }
+}

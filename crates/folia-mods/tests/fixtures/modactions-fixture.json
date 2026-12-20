@@ -1,0 +1,46 @@
+{
+  "rows": [
+    {
+      "kind": "open",
+      "url": "https://example.test/repo"
+    },
+    {
+      "kind": "install"
+    },
+    {
+      "kind": "busy"
+    },
+    {
+      "kind": "update"
+    },
+    {
+      "kind": "tryLoad"
+    },
+    {
+      "kind": "toggle"
+    },
+    {
+      "kind": "needsFolia",
+      "range": ">=3"
+    },
+    {
+      "kind": "needsFolia",
+      "range": null
+    },
+    {
+      "kind": "needsCommunity"
+    },
+    {
+      "kind": "needsCommunity"
+    },
+    {
+      "kind": "install"
+    }
+  ],
+  "uninstall": [
+    false,
+    false,
+    false,
+    true
+  ]
+}

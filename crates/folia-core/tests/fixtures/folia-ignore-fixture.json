@@ -1,0 +1,180 @@
+{
+  "ruleCount": 8,
+  "decisions": [
+    {
+      "path": "a.log",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "dir/a.log",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "keep.log",
+      "directory": false,
+      "decision": false,
+      "ignored": false
+    },
+    {
+      "path": "dir/keep.log",
+      "directory": false,
+      "decision": false,
+      "ignored": false
+    },
+    {
+      "path": "build",
+      "directory": true,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "build",
+      "directory": false,
+      "decision": null,
+      "ignored": false
+    },
+    {
+      "path": "x/build",
+      "directory": true,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "rooted.txt",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "x/rooted.txt",
+      "directory": false,
+      "decision": null,
+      "ignored": false
+    },
+    {
+      "path": "temp1",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "x/temp1",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "x/y/temp1",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "temp12",
+      "directory": false,
+      "decision": null,
+      "ignored": false
+    },
+    {
+      "path": "docs/a.md",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "docs/x/a.md",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "x/docs/a.md",
+      "directory": false,
+      "decision": null,
+      "ignored": false
+    },
+    {
+      "path": "#literal.txt",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "!literal.txt",
+      "directory": false,
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "#comment",
+      "directory": false,
+      "decision": null,
+      "ignored": false
+    },
+    {
+      "path": "other.txt",
+      "directory": false,
+      "decision": null,
+      "ignored": false
+    }
+  ],
+  "baseRuleCount": 1,
+  "base": [
+    {
+      "path": "root/sub/a.log",
+      "decision": true,
+      "ignored": true
+    },
+    {
+      "path": "root/sub",
+      "decision": null,
+      "ignored": false
+    },
+    {
+      "path": "root/other/a.log",
+      "decision": null,
+      "ignored": false
+    },
+    {
+      "path": "root/sub/deep/a.log",
+      "decision": true,
+      "ignored": true
+    }
+  ],
+  "layered": [
+    {
+      "path": "x.tmp",
+      "ignored": true
+    },
+    {
+      "path": "restore.tmp",
+      "ignored": false
+    },
+    {
+      "path": "dir/restore.tmp",
+      "ignored": false
+    }
+  ],
+  "normalization": [
+    {
+      "path": "\\a.log",
+      "decision": true
+    },
+    {
+      "path": "./a.log",
+      "decision": true
+    },
+    {
+      "path": "/a.log/",
+      "decision": true
+    },
+    {
+      "path": "dir//a.log",
+      "decision": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "refusedStale": {
+    "refused": "a whole read begun after it was applied before it"
+  },
+  "refusedSignedOut": {
+    "refused": "its user is no longer the one signed in"
+  },
+  "refusedUndefinedUser": {
+    "refused": "its user is no longer the one signed in"
+  },
+  "refusedDifferentUser": {
+    "refused": "its user is no longer the one signed in"
+  },
+  "numericSameUser": {
+    "ids": [],
+    "added": 0,
+    "removed": 0,
+    "pressed": []
+  },
+  "refusedEmptyWhole": {
+    "refused": "it is empty while items are held"
+  },
+  "emptyWholeCountedEmpty": {
+    "ids": [],
+    "added": 0,
+    "removed": 1,
+    "pressed": []
+  },
+  "wholePlain": {
+    "ids": [
+      1,
+      "2",
+      "x"
+    ],
+    "added": 2,
+    "removed": 1,
+    "pressed": []
+  },
+  "wholePressed": {
+    "ids": [
+      "heldPlain",
+      "readPlain",
+      "heldPressed"
+    ],
+    "added": 1,
+    "removed": 0,
+    "pressed": [
+      "readPressed",
+      "heldPressed"
+    ]
+  },
+  "partialKeepsHeld": {
+    "ids": [
+      "old",
+      "pressedDrop",
+      "new"
+    ],
+    "added": 1,
+    "removed": 1,
+    "pressed": [
+      "pressedDrop"
+    ]
+  },
+  "partialDuplicateIds": {
+    "ids": [
+      1,
+      2,
+      3
+    ],
+    "added": 1,
+    "removed": 0,
+    "pressed": []
+  }
+}

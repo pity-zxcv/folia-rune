@@ -1,0 +1,75 @@
+{
+  "inert": {
+    "id": "mod:undefined"
+  },
+  "version1": {
+    "major": 1,
+    "minor": 10,
+    "hasSources": false
+  },
+  "version2": {
+    "major": 2,
+    "minor": 2,
+    "hasSources": true
+  },
+  "unknownEvent": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "unknown-event:nope"
+    }
+  },
+  "omniHookDenied": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "experimental-not-declared:omni.hooks (add it to \"experimental\" in mod.json)"
+    }
+  },
+  "stagePermission": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "permission-denied:stageLayers"
+    }
+  },
+  "rpcBadName": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "rpc.on requires a name matching /^[a-zA-Z0-9][a-zA-Z0-9._-]*$/"
+    }
+  },
+  "rpcBadListener": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "rpc.on requires a listener function"
+    }
+  },
+  "exported": {
+    "storageGet": {
+      "name": "Error",
+      "message": "storage-unavailable-in-export-context"
+    },
+    "rpcCall": {
+      "name": "Error",
+      "message": "rpc-unavailable-in-export-context"
+    },
+    "inertRegister": {
+      "value": {
+        "id": "mod:tab"
+      },
+      "error": null
+    },
+    "rpcListenerType": "function"
+  },
+  "stoppedEvent": "function",
+  "host": {
+    "folium": {
+      "major": 2,
+      "minor": 2
+    },
+    "folia": null
+  }
+}

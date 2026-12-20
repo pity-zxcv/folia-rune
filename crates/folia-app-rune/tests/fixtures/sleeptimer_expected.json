@@ -1,0 +1,222 @@
+[
+ {
+  "input": "",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 30
+  }
+ },
+ {
+  "input": "",
+  "configured": 0,
+  "result": {
+   "ok": false,
+   "code": "duration-required"
+  }
+ },
+ {
+  "input": "30",
+  "configured": 0,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 30
+  }
+ },
+ {
+  "input": "45",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 45
+  }
+ },
+ {
+  "input": "--on",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 30
+  }
+ },
+ {
+  "input": "--on",
+  "configured": 0,
+  "result": {
+   "ok": false,
+   "code": "duration-required"
+  }
+ },
+ {
+  "input": "--off",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "disable"
+  }
+ },
+ {
+  "input": "--off 30",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "unexpected-minutes"
+  }
+ },
+ {
+  "input": "--on 45",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 45
+  }
+ },
+ {
+  "input": "--on --off",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "conflicting-options"
+  }
+ },
+ {
+  "input": "--off --on",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "conflicting-options"
+  }
+ },
+ {
+  "input": "0",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "invalid-minutes"
+  }
+ },
+ {
+  "input": "-5",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "invalid-minutes"
+  }
+ },
+ {
+  "input": "abc",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "invalid-minutes"
+  }
+ },
+ {
+  "input": "30 45",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "invalid-minutes"
+  }
+ },
+ {
+  "input": "999999",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "minutes-out-of-range"
+  }
+ },
+ {
+  "input": "60000",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "minutes-out-of-range"
+  }
+ },
+ {
+  "input": "--bad",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "unknown-option",
+   "token": "bad"
+  }
+ },
+ {
+  "input": "--o",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "incomplete-option",
+   "token": "o"
+  }
+ },
+ {
+  "input": "30 --on",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 30
+  }
+ },
+ {
+  "input": "--enable",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 30
+  }
+ },
+ {
+  "input": "--disable",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "disable"
+  }
+ },
+ {
+  "input": "1",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 1
+  }
+ },
+ {
+  "input": "59940",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 59940
+  }
+ },
+ {
+  "input": "59939",
+  "configured": 30,
+  "result": {
+   "ok": true,
+   "action": "enable",
+   "totalMinutes": 59939
+  }
+ },
+ {
+  "input": "--on 30 --off",
+  "configured": 30,
+  "result": {
+   "ok": false,
+   "code": "conflicting-options"
+  }
+ }
+]

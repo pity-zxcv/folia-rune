@@ -1,0 +1,480 @@
+{
+  "formatCases": [
+    {
+      "kind": "rate",
+      "inputs": [
+        44100,
+        96000,
+        352800,
+        null,
+        0
+      ],
+      "out": [
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"}",
+        "hifi.signal.sampleRate|{\"value\":\"96\"}",
+        "hifi.signal.sampleRate|{\"value\":\"352.8\"}",
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "dsd",
+      "inputs": [
+        2822400,
+        5644800,
+        1536000,
+        1000000,
+        null
+      ],
+      "out": [
+        "hifi.signal.dsdRate|{\"multiple\":64}",
+        "hifi.signal.dsdRate|{\"multiple\":128}",
+        "hifi.signal.dsdRate|{\"multiple\":32}",
+        "hifi.signal.dsdRateMhz|{\"value\":\"1\"}",
+        null
+      ]
+    },
+    {
+      "kind": "bits",
+      "inputs": [
+        16,
+        24,
+        null,
+        0
+      ],
+      "out": [
+        "hifi.signal.bitDepth|{\"bits\":16}",
+        "hifi.signal.bitDepth|{\"bits\":24}",
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "channels",
+      "inputs": [
+        1,
+        2,
+        6,
+        null
+      ],
+      "out": [
+        "hifi.signal.channelsMono|{}",
+        "hifi.signal.channelsStereo|{}",
+        "hifi.signal.channelsCount|{\"count\":6}",
+        null
+      ]
+    },
+    {
+      "kind": "depth",
+      "inputs": [
+        {
+          "sampleFormat": "s32",
+          "bitDepth": 32
+        },
+        {
+          "sampleFormat": "floatp",
+          "bitDepth": 32
+        },
+        {
+          "sampleFormat": "double",
+          "bitDepth": 64
+        },
+        {
+          "sampleFormat": "F32LE",
+          "bitDepth": null
+        },
+        {
+          "sampleFormat": "weird",
+          "bitDepth": null
+        }
+      ],
+      "out": [
+        "hifi.signal.bitDepth|{\"bits\":32}",
+        "hifi.signal.floatDepth|{\"bits\":32}",
+        "hifi.signal.floatDepth|{\"bits\":64}",
+        "hifi.signal.floatDepth|{\"bits\":32}",
+        "weird"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "label": "bit",
+      "path": {
+        "verdict": "bit-perfect",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      },
+      "badge": "hifi.signal.sampleRate|{\"value\":\"44.1\"} / hifi.signal.bitDepth|{\"bits\":24}",
+      "tone": "accent",
+      "valuePreserving": false,
+      "verdictTone": "accent",
+      "verdictLabel": "hifi.signal.verdictShort.bitPerfect|{}",
+      "verdictTitle": "hifi.signal.verdict.bitPerfect|{}",
+      "stageFormats": [
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":24} · hifi.signal.channelsStereo|{}",
+        null,
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":32} · hifi.signal.channelsStereo|{}",
+        null,
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":32} · hifi.signal.channelsStereo|{}"
+      ]
+    },
+    {
+      "label": "floatInt",
+      "path": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "floatp",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "float-to-int"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "float-to-int"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      },
+      "badge": "hifi.signal.sampleRate|{\"value\":\"44.1\"} / hifi.signal.bitDepth|{\"bits\":32}",
+      "tone": "accent",
+      "valuePreserving": true,
+      "verdictTone": "muted",
+      "verdictLabel": "hifi.signal.verdictShort.converted|{}",
+      "verdictTitle": "hifi.signal.verdict.converted|{}",
+      "stageFormats": [
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":24} · hifi.signal.channelsStereo|{}",
+        null,
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.floatDepth|{\"bits\":32} · hifi.signal.channelsStereo|{}",
+        null,
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":32} · hifi.signal.channelsStereo|{}"
+      ]
+    },
+    {
+      "label": "toFloat",
+      "path": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "to-float"
+            ],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "float",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "to-float"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      },
+      "badge": "hifi.signal.sampleRate|{\"value\":\"44.1\"} / hifi.signal.floatDepth|{\"bits\":32}",
+      "tone": "accent",
+      "valuePreserving": true,
+      "verdictTone": "muted",
+      "verdictLabel": "hifi.signal.verdictShort.converted|{}",
+      "verdictTitle": "hifi.signal.verdict.converted|{}",
+      "stageFormats": [
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":24} · hifi.signal.channelsStereo|{}",
+        null,
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":32} · hifi.signal.channelsStereo|{}",
+        null,
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.floatDepth|{\"bits\":32} · hifi.signal.channelsStereo|{}"
+      ]
+    },
+    {
+      "label": "resample",
+      "path": {
+        "verdict": "converted",
+        "stages": [
+          {
+            "id": "source",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "sampleFormat": "flac",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "flac"
+          },
+          {
+            "id": "transport",
+            "status": "passthrough",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "decode",
+            "status": "passthrough",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "ffmpeg"
+          },
+          {
+            "id": "process",
+            "status": "bypassed",
+            "conversions": [],
+            "format": null,
+            "detail": null
+          },
+          {
+            "id": "output",
+            "status": "converted",
+            "conversions": [
+              "resample"
+            ],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 32,
+              "sampleFormat": "s32",
+              "channels": 2,
+              "dsdRate": null
+            },
+            "detail": "wasapi/dac"
+          }
+        ],
+        "conversions": [
+          "resample"
+        ],
+        "output": {
+          "ao": "wasapi",
+          "device": "wasapi/dac",
+          "exclusive": true
+        },
+        "system": null
+      },
+      "badge": "hifi.signal.sampleRate|{\"value\":\"48\"} / hifi.signal.bitDepth|{\"bits\":32}",
+      "tone": "muted",
+      "valuePreserving": false,
+      "verdictTone": "muted",
+      "verdictLabel": "hifi.signal.verdictShort.converted|{}",
+      "verdictTitle": "hifi.signal.verdict.converted|{}",
+      "stageFormats": [
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":24} · hifi.signal.channelsStereo|{}",
+        null,
+        "hifi.signal.sampleRate|{\"value\":\"44.1\"} · hifi.signal.bitDepth|{\"bits\":32} · hifi.signal.channelsStereo|{}",
+        null,
+        "hifi.signal.sampleRate|{\"value\":\"48\"} · hifi.signal.bitDepth|{\"bits\":32} · hifi.signal.channelsStereo|{}"
+      ]
+    }
+  ],
+  "lossless": [
+    {
+      "conversion": "dop",
+      "out": true
+    },
+    {
+      "conversion": "float-to-int",
+      "out": true
+    },
+    {
+      "conversion": "to-float",
+      "out": true
+    },
+    {
+      "conversion": "format",
+      "out": false
+    },
+    {
+      "conversion": "resample",
+      "out": false
+    },
+    {
+      "conversion": "channels",
+      "out": false
+    },
+    {
+      "conversion": "volume",
+      "out": false
+    },
+    {
+      "conversion": "shared-mixer",
+      "out": false
+    },
+    {
+      "conversion": "filter",
+      "out": false
+    },
+    {
+      "conversion": "dsd-to-pcm",
+      "out": false
+    }
+  ]
+}

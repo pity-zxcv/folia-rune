@@ -1,0 +1,424 @@
+{
+  "hints": [
+    {
+      "input": {
+        "startTime": 0,
+        "endTime": 5
+      },
+      "out": {
+        "rawDuration": 5,
+        "timingClass": "normal",
+        "renderEndTime": 5.38,
+        "lineTransitionMode": "normal",
+        "wordRevealMode": "normal"
+      }
+    },
+    {
+      "input": {
+        "startTime": 0,
+        "endTime": 0.15
+      },
+      "out": {
+        "rawDuration": 0.15,
+        "timingClass": "short",
+        "renderEndTime": 0.213,
+        "lineTransitionMode": "fast",
+        "wordRevealMode": "fast"
+      }
+    },
+    {
+      "input": {
+        "startTime": 0,
+        "endTime": 0.05
+      },
+      "out": {
+        "rawDuration": 0.05,
+        "timingClass": "micro",
+        "renderEndTime": 0.067,
+        "lineTransitionMode": "none",
+        "wordRevealMode": "instant"
+      }
+    },
+    {
+      "input": {
+        "startTime": 1,
+        "endTime": 4,
+        "words": [
+          {
+            "endTime": 3.5
+          }
+        ]
+      },
+      "out": {
+        "rawDuration": 3,
+        "timingClass": "normal",
+        "renderEndTime": 4,
+        "lineTransitionMode": "normal",
+        "wordRevealMode": "normal"
+      }
+    },
+    {
+      "input": {
+        "startTime": 0,
+        "endTime": 5,
+        "renderHints": {
+          "rawDuration": 5,
+          "timingClass": "normal",
+          "renderEndTime": 5.38,
+          "lineTransitionMode": "normal",
+          "wordRevealMode": "normal"
+        }
+      },
+      "out": {
+        "rawDuration": 5,
+        "timingClass": "normal",
+        "renderEndTime": 5.38,
+        "lineTransitionMode": "normal",
+        "wordRevealMode": "normal"
+      }
+    }
+  ],
+  "linesInput": [
+    {
+      "startTime": 0,
+      "endTime": 5
+    },
+    {
+      "startTime": 0,
+      "endTime": 0.15
+    },
+    {
+      "startTime": 0,
+      "endTime": 0.05
+    },
+    {
+      "startTime": 1,
+      "endTime": 4,
+      "words": [
+        {
+          "endTime": 3.5
+        }
+      ]
+    },
+    {
+      "startTime": 0,
+      "endTime": 5,
+      "renderHints": {
+        "rawDuration": 5,
+        "timingClass": "normal",
+        "renderEndTime": 5.38,
+        "lineTransitionMode": "normal",
+        "wordRevealMode": "normal"
+      }
+    }
+  ],
+  "lines": {
+    "value": [
+      {
+        "startTime": 0,
+        "endTime": 5,
+        "renderHints": {
+          "rawDuration": 5,
+          "timingClass": "normal",
+          "renderEndTime": 5.38,
+          "lineTransitionMode": "normal",
+          "wordRevealMode": "normal"
+        }
+      },
+      {
+        "startTime": 0,
+        "endTime": 0.15,
+        "renderHints": {
+          "rawDuration": 0.15,
+          "timingClass": "short",
+          "renderEndTime": 0.213,
+          "lineTransitionMode": "fast",
+          "wordRevealMode": "fast"
+        }
+      },
+      {
+        "startTime": 0,
+        "endTime": 0.05,
+        "renderHints": {
+          "rawDuration": 0.05,
+          "timingClass": "micro",
+          "renderEndTime": 0.067,
+          "lineTransitionMode": "none",
+          "wordRevealMode": "instant"
+        }
+      },
+      {
+        "startTime": 1,
+        "endTime": 4,
+        "words": [
+          {
+            "endTime": 3.5
+          }
+        ],
+        "renderHints": {
+          "rawDuration": 3,
+          "timingClass": "normal",
+          "renderEndTime": 4,
+          "lineTransitionMode": "normal",
+          "wordRevealMode": "normal"
+        }
+      },
+      {
+        "startTime": 0,
+        "endTime": 5,
+        "renderHints": {
+          "rawDuration": 5,
+          "timingClass": "normal",
+          "renderEndTime": 5.38,
+          "lineTransitionMode": "normal",
+          "wordRevealMode": "normal"
+        }
+      }
+    ],
+    "changed": true
+  },
+  "dataInput": {
+    "title": "T",
+    "lines": [
+      {
+        "startTime": 0,
+        "endTime": 5
+      },
+      {
+        "startTime": 6,
+        "endTime": 10,
+        "renderHints": {
+          "rawDuration": 4,
+          "timingClass": "normal",
+          "renderEndTime": 10.38,
+          "lineTransitionMode": "normal",
+          "wordRevealMode": "normal"
+        }
+      }
+    ]
+  },
+  "data": {
+    "value": {
+      "title": "T",
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 5,
+          "renderHints": {
+            "rawDuration": 5,
+            "timingClass": "normal",
+            "renderEndTime": 5.38,
+            "lineTransitionMode": "normal",
+            "wordRevealMode": "normal"
+          }
+        },
+        {
+          "startTime": 6,
+          "endTime": 10,
+          "renderHints": {
+            "rawDuration": 4,
+            "timingClass": "normal",
+            "renderEndTime": 10.38,
+            "lineTransitionMode": "normal",
+            "wordRevealMode": "normal"
+          }
+        }
+      ]
+    },
+    "changed": true
+  },
+  "nullData": {
+    "value": null,
+    "changed": false
+  },
+  "carrierInput": {
+    "id": 1,
+    "matchedLyrics": {
+      "title": "T",
+      "lines": [
+        {
+          "startTime": 0,
+          "endTime": 5
+        },
+        {
+          "startTime": 6,
+          "endTime": 10,
+          "renderHints": {
+            "rawDuration": 4,
+            "timingClass": "normal",
+            "renderEndTime": 10.38,
+            "lineTransitionMode": "normal",
+            "wordRevealMode": "normal"
+          }
+        }
+      ]
+    }
+  },
+  "carrier": {
+    "value": {
+      "id": 1,
+      "matchedLyrics": {
+        "title": "T",
+        "lines": [
+          {
+            "startTime": 0,
+            "endTime": 5,
+            "renderHints": {
+              "rawDuration": 5,
+              "timingClass": "normal",
+              "renderEndTime": 5.38,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "startTime": 6,
+            "endTime": 10,
+            "renderHints": {
+              "rawDuration": 4,
+              "timingClass": "normal",
+              "renderEndTime": 10.38,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ]
+      }
+    },
+    "changed": true
+  },
+  "songsInput": [
+    {
+      "id": 1,
+      "matchedLyrics": {
+        "title": "T",
+        "lines": [
+          {
+            "startTime": 0,
+            "endTime": 5
+          },
+          {
+            "startTime": 6,
+            "endTime": 10,
+            "renderHints": {
+              "rawDuration": 4,
+              "timingClass": "normal",
+              "renderEndTime": 10.38,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "matchedLyrics": {
+        "lines": [
+          {
+            "startTime": 0,
+            "endTime": 5,
+            "renderHints": {
+              "rawDuration": 5,
+              "timingClass": "normal",
+              "renderEndTime": 5.38,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 3
+    }
+  ],
+  "songs": {
+    "value": [
+      {
+        "id": 1,
+        "matchedLyrics": {
+          "title": "T",
+          "lines": [
+            {
+              "startTime": 0,
+              "endTime": 5,
+              "renderHints": {
+                "rawDuration": 5,
+                "timingClass": "normal",
+                "renderEndTime": 5.38,
+                "lineTransitionMode": "normal",
+                "wordRevealMode": "normal"
+              }
+            },
+            {
+              "startTime": 6,
+              "endTime": 10,
+              "renderHints": {
+                "rawDuration": 4,
+                "timingClass": "normal",
+                "renderEndTime": 10.38,
+                "lineTransitionMode": "normal",
+                "wordRevealMode": "normal"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 2,
+        "matchedLyrics": {
+          "lines": [
+            {
+              "startTime": 0,
+              "endTime": 5,
+              "renderHints": {
+                "rawDuration": 5,
+                "timingClass": "normal",
+                "renderEndTime": 5.38,
+                "lineTransitionMode": "normal",
+                "wordRevealMode": "normal"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 3
+      }
+    ],
+    "changed": true,
+    "changedSongs": [
+      {
+        "id": 1,
+        "matchedLyrics": {
+          "title": "T",
+          "lines": [
+            {
+              "startTime": 0,
+              "endTime": 5,
+              "renderHints": {
+                "rawDuration": 5,
+                "timingClass": "normal",
+                "renderEndTime": 5.38,
+                "lineTransitionMode": "normal",
+                "wordRevealMode": "normal"
+              }
+            },
+            {
+              "startTime": 6,
+              "endTime": 10,
+              "renderHints": {
+                "rawDuration": 4,
+                "timingClass": "normal",
+                "renderEndTime": 10.38,
+                "lineTransitionMode": "normal",
+                "wordRevealMode": "normal"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

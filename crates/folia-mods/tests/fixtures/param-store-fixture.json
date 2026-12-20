@@ -1,0 +1,57 @@
+{
+  "normalize": {
+    "a": {
+      "x": 1
+    },
+    "nested": {
+      "ok": true
+    }
+  },
+  "initial": {
+    "s1": {
+      "a": 1
+    }
+  },
+  "merged": {
+    "s1": {
+      "a": 1,
+      "b": 2
+    }
+  },
+  "afterExclude": {
+    "s1": {
+      "a": 1,
+      "b": 2
+    },
+    "sec": {
+      "keep": 1
+    }
+  },
+  "afterSecretWrite": {
+    "s1": {
+      "a": 1,
+      "b": 2
+    },
+    "sec": {
+      "keep": 1,
+      "other": 4
+    }
+  },
+  "afterImport": {
+    "sec": {
+      "other": 6
+    }
+  },
+  "afterReset": {},
+  "accessInitial": {
+    "name": ""
+  },
+  "accessAfterSet": {
+    "get": {
+      "name": "n"
+    },
+    "stored": {
+      "name": "n"
+    }
+  }
+}

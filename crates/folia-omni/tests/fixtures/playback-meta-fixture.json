@@ -1,0 +1,65 @@
+[
+  [
+    "missing",
+    {
+      "artist": null,
+      "cover": null
+    }
+  ],
+  [
+    "plain",
+    {
+      "artist": "A, B",
+      "cover": "cover"
+    }
+  ],
+  [
+    "empty-artist-names",
+    {
+      "artist": null,
+      "cover": "c"
+    }
+  ],
+  [
+    "no-artists",
+    {
+      "artist": null,
+      "cover": "c"
+    }
+  ],
+  [
+    "navidrome-nested-carrier",
+    {
+      "artist": "N1, N2",
+      "cover": null
+    }
+  ],
+  [
+    "navidrome-self-carrier",
+    {
+      "artist": "S1, S2",
+      "cover": null
+    }
+  ],
+  [
+    "navidrome-fallback-shape",
+    {
+      "artist": null,
+      "cover": null
+    }
+  ],
+  [
+    "navidrome-primary-wins",
+    {
+      "artist": "P",
+      "cover": null
+    }
+  ],
+  [
+    "no-cover",
+    {
+      "artist": "A",
+      "cover": null
+    }
+  ]
+]

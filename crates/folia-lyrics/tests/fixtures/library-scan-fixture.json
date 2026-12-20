@@ -1,0 +1,161 @@
+{
+  "rows": 200,
+  "scan": {
+    "checked": 3,
+    "total": 3,
+    "complete": false,
+    "perRule": {
+      "contains": {
+        "songs": 2,
+        "lines": 4,
+        "midLines": 4,
+        "overHalfSongs": 0,
+        "examples": [
+          {
+            "text": "middle chorus here",
+            "title": "Song A",
+            "mid": true
+          },
+          {
+            "text": "chorus tail",
+            "title": "Song A",
+            "mid": true
+          },
+          {
+            "text": "middle chorus here",
+            "title": "Song B",
+            "mid": true
+          },
+          {
+            "text": "chorus tail",
+            "title": "Song B",
+            "mid": true
+          }
+        ],
+        "midExamples": [
+          {
+            "text": "middle chorus here",
+            "title": "Song A",
+            "mid": true
+          },
+          {
+            "text": "chorus tail",
+            "title": "Song A",
+            "mid": true
+          },
+          {
+            "text": "middle chorus here",
+            "title": "Song B",
+            "mid": true
+          }
+        ]
+      },
+      "prefix": {
+        "songs": 2,
+        "lines": 2,
+        "midLines": 0,
+        "overHalfSongs": 0,
+        "examples": [
+          {
+            "text": "OP: opening",
+            "title": "Song A",
+            "mid": false
+          },
+          {
+            "text": "OP: opening",
+            "title": "Song B",
+            "mid": false
+          }
+        ],
+        "midExamples": []
+      },
+      "midword": {
+        "songs": 2,
+        "lines": 2,
+        "midLines": 2,
+        "overHalfSongs": 0,
+        "examples": [
+          {
+            "text": "middle chorus here",
+            "title": "Song A",
+            "mid": true
+          },
+          {
+            "text": "middle chorus here",
+            "title": "Song B",
+            "mid": true
+          }
+        ],
+        "midExamples": [
+          {
+            "text": "middle chorus here",
+            "title": "Song A",
+            "mid": true
+          },
+          {
+            "text": "middle chorus here",
+            "title": "Song B",
+            "mid": true
+          }
+        ]
+      },
+      "written": {
+        "songs": 0,
+        "lines": 0,
+        "midLines": 0,
+        "overHalfSongs": 0,
+        "examples": [],
+        "midExamples": []
+      }
+    },
+    "removedLines": 6,
+    "removedSongs": 2,
+    "midLines": 4,
+    "songs": [
+      {
+        "key": "a",
+        "title": "Song A",
+        "mid": true,
+        "lines": [
+          {
+            "text": "OP: opening",
+            "ruleId": "prefix",
+            "mid": false
+          },
+          {
+            "text": "middle chorus here",
+            "ruleId": "contains",
+            "mid": true
+          },
+          {
+            "text": "chorus tail",
+            "ruleId": "contains",
+            "mid": true
+          }
+        ]
+      },
+      {
+        "key": "b",
+        "title": "Song B",
+        "mid": true,
+        "lines": [
+          {
+            "text": "OP: opening",
+            "ruleId": "prefix",
+            "mid": false
+          },
+          {
+            "text": "middle chorus here",
+            "ruleId": "contains",
+            "mid": true
+          },
+          {
+            "text": "chorus tail",
+            "ruleId": "contains",
+            "mid": true
+          }
+        ]
+      }
+    ]
+  }
+}

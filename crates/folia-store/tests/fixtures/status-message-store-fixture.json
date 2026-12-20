@@ -1,0 +1,508 @@
+{
+  "initial": {
+    "message": null,
+    "entries": []
+  },
+  "afterAlpha": {
+    "message": {
+      "type": "info",
+      "text": "alpha"
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      }
+    ]
+  },
+  "afterRepeatedAlpha": {
+    "message": {
+      "type": "info",
+      "text": "alpha"
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      }
+    ]
+  },
+  "afterBeta": {
+    "message": {
+      "type": "success",
+      "text": "beta",
+      "channel": "play-mode"
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      },
+      {
+        "key": "channel:play-mode#2",
+        "revision": 0,
+        "message": {
+          "type": "success",
+          "text": "beta",
+          "channel": "play-mode"
+        }
+      }
+    ]
+  },
+  "afterAlphaTwo": {
+    "message": {
+      "type": "info",
+      "text": "alpha-two"
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      },
+      {
+        "key": "channel:play-mode#2",
+        "revision": 0,
+        "message": {
+          "type": "success",
+          "text": "beta",
+          "channel": "play-mode"
+        }
+      },
+      {
+        "key": "toast:3",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "alpha-two"
+        }
+      }
+    ]
+  },
+  "afterGamma": {
+    "message": {
+      "type": "info",
+      "text": "alpha-two"
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      },
+      {
+        "key": "channel:play-mode#2",
+        "revision": 1,
+        "message": {
+          "type": "error",
+          "text": "gamma",
+          "channel": "play-mode"
+        }
+      },
+      {
+        "key": "toast:3",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "alpha-two"
+        }
+      }
+    ]
+  },
+  "afterManualLoading": {
+    "message": {
+      "type": "info",
+      "text": "manual-loading",
+      "activity": "loading",
+      "activityId": 1
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      },
+      {
+        "key": "channel:play-mode#2",
+        "revision": 1,
+        "message": {
+          "type": "error",
+          "text": "gamma",
+          "channel": "play-mode"
+        }
+      },
+      {
+        "key": "toast:3",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "alpha-two"
+        }
+      },
+      {
+        "key": "activity:1#4",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "manual-loading",
+          "activity": "loading",
+          "activityId": 1
+        }
+      }
+    ]
+  },
+  "afterActivityUpdate": {
+    "message": {
+      "type": "info",
+      "text": "manual-done",
+      "activity": "success",
+      "activityId": 1,
+      "durationMs": 850
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      },
+      {
+        "key": "channel:play-mode#2",
+        "revision": 1,
+        "message": {
+          "type": "error",
+          "text": "gamma",
+          "channel": "play-mode"
+        }
+      },
+      {
+        "key": "toast:3",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "alpha-two"
+        }
+      },
+      {
+        "key": "activity:1#4",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "manual-done",
+          "activity": "success",
+          "activityId": 1,
+          "durationMs": 850
+        }
+      }
+    ]
+  },
+  "afterChannelCreate": {
+    "message": {
+      "type": "info",
+      "text": "theme-created",
+      "channel": "song-theme"
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      },
+      {
+        "key": "channel:play-mode#2",
+        "revision": 1,
+        "message": {
+          "type": "error",
+          "text": "gamma",
+          "channel": "play-mode"
+        }
+      },
+      {
+        "key": "toast:3",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "alpha-two"
+        }
+      },
+      {
+        "key": "activity:1#4",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "manual-done",
+          "activity": "success",
+          "activityId": 1,
+          "durationMs": 850
+        }
+      },
+      {
+        "key": "channel:song-theme#5",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "theme-created",
+          "channel": "song-theme"
+        }
+      }
+    ]
+  },
+  "afterChannelDrop": {
+    "message": {
+      "type": "info",
+      "text": "manual-done",
+      "activity": "success",
+      "activityId": 1,
+      "durationMs": 850
+    },
+    "entries": [
+      {
+        "key": "toast:1",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "alpha"
+        }
+      },
+      {
+        "key": "channel:play-mode#2",
+        "revision": 1,
+        "message": {
+          "type": "error",
+          "text": "gamma",
+          "channel": "play-mode"
+        }
+      },
+      {
+        "key": "toast:3",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "alpha-two"
+        }
+      },
+      {
+        "key": "activity:1#4",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "manual-done",
+          "activity": "success",
+          "activityId": 1,
+          "durationMs": 850
+        }
+      }
+    ]
+  },
+  "afterDismiss": {
+    "message": {
+      "type": "info",
+      "text": "manual-done",
+      "activity": "success",
+      "activityId": 1,
+      "durationMs": 850
+    },
+    "entries": [
+      {
+        "key": "channel:play-mode#2",
+        "revision": 1,
+        "message": {
+          "type": "error",
+          "text": "gamma",
+          "channel": "play-mode"
+        }
+      },
+      {
+        "key": "toast:3",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "alpha-two"
+        }
+      },
+      {
+        "key": "activity:1#4",
+        "revision": 1,
+        "message": {
+          "type": "info",
+          "text": "manual-done",
+          "activity": "success",
+          "activityId": 1,
+          "durationMs": 850
+        }
+      }
+    ]
+  },
+  "afterCap": {
+    "message": {
+      "type": "info",
+      "text": "cap-6"
+    },
+    "entries": [
+      {
+        "key": "toast:8",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "cap-2"
+        }
+      },
+      {
+        "key": "toast:9",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "cap-3"
+        }
+      },
+      {
+        "key": "toast:10",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "cap-4"
+        }
+      },
+      {
+        "key": "toast:11",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "cap-5"
+        }
+      },
+      {
+        "key": "toast:12",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "text": "cap-6"
+        }
+      }
+    ]
+  },
+  "quickLoader": {
+    "message": null,
+    "entries": []
+  },
+  "revisedLoader": {
+    "message": {
+      "type": "info",
+      "activity": "loading",
+      "activityId": 3,
+      "text": "retrying",
+      "persistent": true,
+      "channel": "playback-load"
+    },
+    "entries": [
+      {
+        "key": "channel:playback-load#13",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "activity": "loading",
+          "activityId": 3,
+          "text": "retrying",
+          "persistent": true,
+          "channel": "playback-load"
+        }
+      }
+    ]
+  },
+  "completedLoader": {
+    "message": {
+      "type": "success",
+      "activity": "success",
+      "activityId": 3,
+      "channel": "playback-load",
+      "text": "retry-done",
+      "durationMs": 850
+    },
+    "entries": [
+      {
+        "key": "channel:playback-load#13",
+        "revision": 1,
+        "message": {
+          "type": "success",
+          "activity": "success",
+          "activityId": 3,
+          "channel": "playback-load",
+          "text": "retry-done",
+          "durationMs": 850
+        }
+      }
+    ]
+  },
+  "shownFailureLoader": {
+    "message": {
+      "type": "info",
+      "activity": "loading",
+      "activityId": 4,
+      "text": "failing",
+      "persistent": true,
+      "channel": "playback-load"
+    },
+    "entries": [
+      {
+        "key": "channel:playback-load#14",
+        "revision": 0,
+        "message": {
+          "type": "info",
+          "activity": "loading",
+          "activityId": 4,
+          "text": "failing",
+          "persistent": true,
+          "channel": "playback-load"
+        }
+      }
+    ]
+  },
+  "failedLoader": {
+    "message": {
+      "type": "error",
+      "activity": "error",
+      "activityId": 4,
+      "channel": "playback-load",
+      "text": "failed-text"
+    },
+    "entries": [
+      {
+        "key": "channel:playback-load#14",
+        "revision": 1,
+        "message": {
+          "type": "error",
+          "activity": "error",
+          "activityId": 4,
+          "channel": "playback-load",
+          "text": "failed-text"
+        }
+      }
+    ]
+  }
+}

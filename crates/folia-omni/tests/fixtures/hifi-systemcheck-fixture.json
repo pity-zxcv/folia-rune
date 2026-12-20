@@ -1,0 +1,1204 @@
+{
+  "cases": [
+    {
+      "check": {
+        "id": "rate",
+        "ok": true,
+        "detail": ""
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.rateOk\",\"params\":{\"rate\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"48\\\"}}\"}}"
+    },
+    {
+      "check": {
+        "id": "rate",
+        "ok": false,
+        "detail": ""
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.rateWarn\",\"params\":{\"from\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}}\",\"to\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"48\\\"}}\"}}"
+    },
+    {
+      "check": {
+        "id": "rate",
+        "ok": null,
+        "detail": ""
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.rateWarn\",\"params\":{\"from\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}}\",\"to\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"48\\\"}}\"}}"
+    },
+    {
+      "check": {
+        "id": "filters",
+        "ok": true,
+        "detail": "Filter A"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.filtersOk\"}"
+    },
+    {
+      "check": {
+        "id": "filters",
+        "ok": false,
+        "detail": "Filter A"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.filtersWarn\",\"params\":{\"names\":\"Filter A\"}}"
+    },
+    {
+      "check": {
+        "id": "filters",
+        "ok": null,
+        "detail": "Filter A"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.filtersWarn\",\"params\":{\"names\":\"Filter A\"}}"
+    },
+    {
+      "check": {
+        "id": "streamVolume",
+        "ok": true,
+        "detail": "87%"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.streamVolumeOk\"}"
+    },
+    {
+      "check": {
+        "id": "streamVolume",
+        "ok": false,
+        "detail": "87%"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.streamVolumeWarn\",\"params\":{\"volume\":\"87%\"}}"
+    },
+    {
+      "check": {
+        "id": "streamVolume",
+        "ok": null,
+        "detail": "87%"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.streamVolumeWarn\",\"params\":{\"volume\":\"87%\"}}"
+    },
+    {
+      "check": {
+        "id": "deviceVolume",
+        "ok": true,
+        "detail": "93%"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.deviceVolumeOk\"}"
+    },
+    {
+      "check": {
+        "id": "deviceVolume",
+        "ok": false,
+        "detail": "93%"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.deviceVolumeWarn\",\"params\":{\"volume\":\"93%\"}}"
+    },
+    {
+      "check": {
+        "id": "deviceVolume",
+        "ok": null,
+        "detail": "93%"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.deviceVolumeWarn\",\"params\":{\"volume\":\"93%\"}}"
+    },
+    {
+      "check": {
+        "id": "otherStreams",
+        "ok": true,
+        "detail": "Firefox, VLC"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.otherStreamsOk\"}"
+    },
+    {
+      "check": {
+        "id": "otherStreams",
+        "ok": false,
+        "detail": "Firefox, VLC"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.otherStreamsWarn\",\"params\":{\"names\":\"Firefox, VLC\"}}"
+    },
+    {
+      "check": {
+        "id": "otherStreams",
+        "ok": null,
+        "detail": "Firefox, VLC"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.otherStreamsWarn\",\"params\":{\"names\":\"Firefox, VLC\"}}"
+    },
+    {
+      "check": {
+        "id": "channels",
+        "ok": true,
+        "detail": ""
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.channelsOk\"}"
+    },
+    {
+      "check": {
+        "id": "channels",
+        "ok": false,
+        "detail": ""
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.channelsWarn\",\"params\":{\"from\":\"{\\\"key\\\":\\\"hifi.signal.channelsStereo\\\"}\",\"to\":\"{\\\"key\\\":\\\"hifi.signal.channelsCount\\\",\\\"params\\\":{\\\"count\\\":4}}\"}}"
+    },
+    {
+      "check": {
+        "id": "channels",
+        "ok": null,
+        "detail": ""
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.channelsWarn\",\"params\":{\"from\":\"{\\\"key\\\":\\\"hifi.signal.channelsStereo\\\"}\",\"to\":\"{\\\"key\\\":\\\"hifi.signal.channelsCount\\\",\\\"params\\\":{\\\"count\\\":4}}\"}}"
+    },
+    {
+      "check": {
+        "id": "rate",
+        "ok": false,
+        "detail": "unknown"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "Virtual Sink"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.rateVirtual\",\"params\":{\"name\":\"Virtual Sink\"}}"
+    },
+    {
+      "check": {
+        "id": "rate",
+        "ok": true,
+        "detail": null
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": null,
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": null,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.rateOk\",\"params\":{\"rate\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}}\"}}"
+    },
+    {
+      "check": {
+        "id": "rate",
+        "ok": false,
+        "detail": null
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": null,
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": null,
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": null,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.rateUnknown\"}"
+    },
+    {
+      "check": {
+        "id": "otherStreams",
+        "ok": false,
+        "detail": "Music Player (Folia), Firefox, Folia"
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.otherStreamsWarn\",\"params\":{\"names\":\"{\\\"key\\\":\\\"hifi.signal.system.ownStream\\\",\\\"params\\\":{\\\"name\\\":\\\"Music Player\\\"}}, Firefox, Folia\"}}"
+    },
+    {
+      "check": {
+        "id": "otherStreams",
+        "ok": false,
+        "detail": ""
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": {
+              "sampleRate": 44100,
+              "bitDepth": 24,
+              "channels": 2,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.otherStreamsWarn\",\"params\":{\"names\":\"\"}}"
+    },
+    {
+      "check": {
+        "id": "channels",
+        "ok": false,
+        "detail": null
+      },
+      "path": {
+        "verdict": "rate-passthrough",
+        "stages": [
+          {
+            "id": "output",
+            "conversions": [],
+            "format": null,
+            "status": "converted",
+            "detail": null
+          },
+          {
+            "id": "system",
+            "conversions": [],
+            "format": {
+              "sampleRate": 48000,
+              "bitDepth": 24,
+              "channels": 4,
+              "sampleFormat": "s24",
+              "dsdRate": null
+            },
+            "status": "converted",
+            "detail": "PipeWire Device"
+          }
+        ],
+        "system": {
+          "checks": [],
+          "deviceRate": 48000,
+          "forceRate": null,
+          "allowedRates": [
+            44100,
+            48000
+          ]
+        },
+        "output": {
+          "exclusive": false
+        }
+      },
+      "out": "{\"key\":\"hifi.signal.system.channelsWarnPlain\"}"
+    }
+  ]
+}

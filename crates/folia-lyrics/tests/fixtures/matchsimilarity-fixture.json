@@ -1,0 +1,647 @@
+{
+  "similarity": [
+    {
+      "a": "lemon",
+      "b": "melon",
+      "out": 0.14285714285714285
+    },
+    {
+      "a": "lemon",
+      "b": "lemon",
+      "out": 1
+    },
+    {
+      "a": "sayuris melody",
+      "b": "sayuris melody",
+      "out": 1
+    },
+    {
+      "a": "千本桜",
+      "b": "千本樱",
+      "out": 0.5
+    },
+    {
+      "a": "深藍",
+      "b": "深蓝",
+      "out": 0.3333333333333333
+    },
+    {
+      "a": "love",
+      "b": "lovely",
+      "out": 0.6
+    },
+    {
+      "a": "nightof bloom",
+      "b": "night of bloom",
+      "out": 1
+    },
+    {
+      "a": "main theme",
+      "b": "main theme",
+      "out": 1
+    },
+    {
+      "a": "abc",
+      "b": "cba",
+      "out": 0
+    },
+    {
+      "a": "あいう",
+      "b": "あいう",
+      "out": 1
+    }
+  ],
+  "names": [
+    {
+      "written": "Ai",
+      "normalized": "ai",
+      "key": "ai",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Ai Otsuka",
+      "normalized": "ai otsuka",
+      "key": "ai otsuka",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Kenshi Yonezu",
+      "normalized": "kenshi yonezu",
+      "key": "kenshi yonezu",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Kotaro Oshio",
+      "normalized": "kotaro oshio",
+      "key": "kotaro oshio",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Kotarou Oshio",
+      "normalized": "kotarou oshio",
+      "key": "kotaro oshio",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Official HIGE DANdism",
+      "normalized": "official hige dandism",
+      "key": "official hige dandism",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Official髭男dism",
+      "normalized": "official髭男dism",
+      "key": "official髭男dism",
+      "han": [
+        "髭",
+        "男"
+      ],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Printemps",
+      "normalized": "printemps",
+      "key": "printemps",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Someone Else",
+      "normalized": "someone else",
+      "key": "someone else",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "TENMON",
+      "normalized": "tenmon",
+      "key": "tenmon",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Target Artist",
+      "normalized": "target artist",
+      "key": "target artist",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "Yonezu Kenshi",
+      "normalized": "yonezu kenshi",
+      "key": "yonezu kenshi",
+      "han": [],
+      "characters": null,
+      "hasKana": false
+    },
+    {
+      "written": "つるの剛史",
+      "normalized": "tsuruno刚史",
+      "key": "tsuruno刚史",
+      "han": [
+        "刚",
+        "史"
+      ],
+      "characters": [
+        "つ",
+        "る",
+        "の",
+        "刚",
+        "史"
+      ],
+      "hasKana": true
+    },
+    {
+      "written": "つるの剛士",
+      "normalized": "tsuruno刚士",
+      "key": "tsuruno刚士",
+      "han": [
+        "刚",
+        "士"
+      ],
+      "characters": [
+        "つ",
+        "る",
+        "の",
+        "刚",
+        "士"
+      ],
+      "hasKana": true
+    },
+    {
+      "written": "ジョン",
+      "normalized": "jon",
+      "key": "jon",
+      "han": [],
+      "characters": [
+        "ジ",
+        "ョ",
+        "ン"
+      ],
+      "hasKana": true
+    },
+    {
+      "written": "ジョン・レノン",
+      "normalized": "jonrenon",
+      "key": "jonrenon",
+      "han": [],
+      "characters": [
+        "ジ",
+        "ョ",
+        "ン",
+        "レ",
+        "ノ"
+      ],
+      "hasKana": true
+    },
+    {
+      "written": "ヨルシカ",
+      "normalized": "yorushika",
+      "key": "yorushika",
+      "han": [],
+      "characters": [
+        "ヨ",
+        "ル",
+        "シ",
+        "カ"
+      ],
+      "hasKana": true
+    },
+    {
+      "written": "中岛美雪",
+      "normalized": "中岛美雪",
+      "key": "中岛美雪",
+      "han": [
+        "中",
+        "岛",
+        "美",
+        "雪"
+      ],
+      "characters": [
+        "中",
+        "岛",
+        "美",
+        "雪"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "中島みゆき",
+      "normalized": "中岛miyuki",
+      "key": "中岛miyuki",
+      "han": [
+        "中",
+        "岛"
+      ],
+      "characters": [
+        "中",
+        "岛",
+        "み",
+        "ゆ",
+        "き"
+      ],
+      "hasKana": true
+    },
+    {
+      "written": "周华健",
+      "normalized": "周华健",
+      "key": "周华健",
+      "han": [
+        "周",
+        "华",
+        "健"
+      ],
+      "characters": [
+        "周",
+        "华",
+        "健"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "周杰伦",
+      "normalized": "周杰伦",
+      "key": "周杰伦",
+      "han": [
+        "周",
+        "杰",
+        "伦"
+      ],
+      "characters": [
+        "周",
+        "杰",
+        "伦"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "天門",
+      "normalized": "天门",
+      "key": "天门",
+      "han": [
+        "天",
+        "门"
+      ],
+      "characters": [
+        "天",
+        "门"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "宇多田ヒカル",
+      "normalized": "宇多田hikaru",
+      "key": "宇多田hikaru",
+      "han": [
+        "宇",
+        "多",
+        "田"
+      ],
+      "characters": [
+        "宇",
+        "多",
+        "田",
+        "ヒ",
+        "カ",
+        "ル"
+      ],
+      "hasKana": true
+    },
+    {
+      "written": "宇多田光",
+      "normalized": "宇多田光",
+      "key": "宇多田光",
+      "han": [
+        "宇",
+        "多",
+        "田",
+        "光"
+      ],
+      "characters": [
+        "宇",
+        "多",
+        "田",
+        "光"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "小泉花陽(CV.久保ユリカ)",
+      "normalized": "小泉花阳cv久保yurika",
+      "key": "小泉花阳cv久保yurika",
+      "han": [
+        "小",
+        "泉",
+        "花",
+        "阳",
+        "久",
+        "保"
+      ],
+      "characters": null,
+      "hasKana": true
+    },
+    {
+      "written": "水樹奈々",
+      "normalized": "水树奈々",
+      "key": "水树奈々",
+      "han": [
+        "水",
+        "树",
+        "奈",
+        "々"
+      ],
+      "characters": [
+        "水",
+        "树",
+        "奈",
+        "々"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "水樹奈奈",
+      "normalized": "水树奈奈",
+      "key": "水树奈奈",
+      "han": [
+        "水",
+        "树",
+        "奈"
+      ],
+      "characters": [
+        "水",
+        "树",
+        "奈"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "沢野弘之",
+      "normalized": "沢野弘之",
+      "key": "泽野弘之",
+      "han": [
+        "泽",
+        "野",
+        "弘",
+        "之"
+      ],
+      "characters": [
+        "泽",
+        "野",
+        "弘",
+        "之"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "泽野弘之",
+      "normalized": "泽野弘之",
+      "key": "泽野弘之",
+      "han": [
+        "泽",
+        "野",
+        "弘",
+        "之"
+      ],
+      "characters": [
+        "泽",
+        "野",
+        "弘",
+        "之"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "王菲",
+      "normalized": "王菲",
+      "key": "王菲",
+      "han": [
+        "王",
+        "菲"
+      ],
+      "characters": [
+        "王",
+        "菲"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "王菲菲",
+      "normalized": "王菲菲",
+      "key": "王菲菲",
+      "han": [
+        "王",
+        "菲"
+      ],
+      "characters": [
+        "王",
+        "菲"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "米津玄師",
+      "normalized": "米津玄师",
+      "key": "米津玄师",
+      "han": [
+        "米",
+        "津",
+        "玄",
+        "师"
+      ],
+      "characters": [
+        "米",
+        "津",
+        "玄",
+        "师"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "結城さくな",
+      "normalized": "结城sakuna",
+      "key": "结城sakuna",
+      "han": [
+        "结",
+        "城"
+      ],
+      "characters": [
+        "结",
+        "城",
+        "さ",
+        "く",
+        "な"
+      ],
+      "hasKana": true
+    },
+    {
+      "written": "茅原实里",
+      "normalized": "茅原实里",
+      "key": "茅原实里",
+      "han": [
+        "茅",
+        "原",
+        "实",
+        "里"
+      ],
+      "characters": [
+        "茅",
+        "原",
+        "实",
+        "里"
+      ],
+      "hasKana": false
+    },
+    {
+      "written": "茅原実里",
+      "normalized": "茅原実里",
+      "key": "茅原实里",
+      "han": [
+        "茅",
+        "原",
+        "实",
+        "里"
+      ],
+      "characters": [
+        "茅",
+        "原",
+        "实",
+        "里"
+      ],
+      "hasKana": false
+    }
+  ],
+  "same": [
+    {
+      "a": "茅原実里",
+      "b": "茅原实里",
+      "name": true,
+      "credit": true
+    },
+    {
+      "a": "沢野弘之",
+      "b": "泽野弘之",
+      "name": true,
+      "credit": true
+    },
+    {
+      "a": "水樹奈々",
+      "b": "水樹奈奈",
+      "name": true,
+      "credit": true
+    },
+    {
+      "a": "周杰伦",
+      "b": "周华健",
+      "name": false,
+      "credit": false
+    },
+    {
+      "a": "王菲",
+      "b": "王菲菲",
+      "name": false,
+      "credit": false
+    },
+    {
+      "a": "つるの剛士",
+      "b": "つるの剛史",
+      "name": false,
+      "credit": false
+    },
+    {
+      "a": "Kenshi Yonezu",
+      "b": "Yonezu Kenshi",
+      "name": true,
+      "credit": true
+    },
+    {
+      "a": "Kotarou Oshio",
+      "b": "Kotaro Oshio",
+      "name": true,
+      "credit": true
+    },
+    {
+      "a": "中島みゆき",
+      "b": "中岛美雪",
+      "name": false,
+      "credit": false
+    },
+    {
+      "a": "宇多田ヒカル",
+      "b": "宇多田光",
+      "name": false,
+      "credit": false
+    },
+    {
+      "a": "ジョン・レノン",
+      "b": "ジョン",
+      "name": false,
+      "credit": false
+    },
+    {
+      "a": "Official髭男dism",
+      "b": "Official HIGE DANdism",
+      "name": false,
+      "credit": false
+    },
+    {
+      "a": "Ai",
+      "b": "Ai Otsuka",
+      "name": false,
+      "credit": false
+    }
+  ],
+  "written": [
+    {
+      "a": "米津玄師",
+      "b": "Kenshi Yonezu",
+      "out": false
+    },
+    {
+      "a": "TENMON",
+      "b": "天門",
+      "out": false
+    },
+    {
+      "a": "中島みゆき",
+      "b": "中岛美雪",
+      "out": false
+    },
+    {
+      "a": "宇多田ヒカル",
+      "b": "宇多田光",
+      "out": false
+    },
+    {
+      "a": "小泉花陽(CV.久保ユリカ)",
+      "b": "Printemps",
+      "out": false
+    },
+    {
+      "a": "Target Artist",
+      "b": "Someone Else",
+      "out": true
+    },
+    {
+      "a": "ヨルシカ",
+      "b": "結城さくな",
+      "out": true
+    }
+  ]
+}

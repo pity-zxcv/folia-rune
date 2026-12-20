@@ -1,0 +1,51 @@
+# Third-party notices
+
+Folia Rune is distributed under AGPL-3.0-only. This file summarizes third-party code, data, and assets whose licenses and attribution notices are retained in the repository. Inclusion in this file does not change the license of the component.
+
+## Rune and its vendored dependency graph
+
+`vendor/rune/` contains a pinned fork of Rune:
+
+- upstream source: `https://github.com/anomalyco/rune` commit `afd6ec07e892747bbc90e80b55fab338f8ec15ee`
+- Folia pin: `https://github.com/pity-zxcv/rune` commit `50c9bf8a060a6b6d925dea7e2e6ba120e05acac3`
+- license: MIT (`vendor/rune/LICENSE`)
+
+Rune's vendored dependency copies are included because Folia builds against their exact patched revisions. Their licenses are retained beside the sources and documented in `vendor/rune/VENDORED.md` and `vendor/rune/THIRD_PARTY_NOTICES.md`:
+
+- `wgpu-hal` and `naga` — MIT or Apache-2.0
+- `winit` — Apache-2.0
+- `sctk-adwaita` — MIT
+- `parley_engine` — Apache-2.0 or MIT
+- AccessKit crates (`accesskit_windows`, `accesskit_atspi_common`, `accesskit_unix`, `accesskit_macos`) — MIT or Apache-2.0
+- `tiny-skia-path` / `rune-tiny-skia-path` — BSD-3-Clause
+- Rune font assets Inter and IBM Plex Mono — see `vendor/rune/crates/rune/assets/*-LICENSE.txt`
+- Chromium cursor bitmap attribution retained in `vendor/rune/THIRD_PARTY_NOTICES.md`
+
+## librespot
+
+`vendor/librespot-core/` contains the patched `librespot-core` crate used by the Spotify provider. It comes from the librespot project (`https://github.com/librespot-org/librespot`), crates.io version 0.8.0 / upstream commit `d36f9f1907e8cc9d68a93f8ebc6b627b1bf7267d` (`core` path), and is MIT-licensed; the upstream license text is retained at `vendor/librespot-core/LICENSE`. The wider Spotify implementation also uses protocol knowledge informed by librespot.
+
+## Visual and runtime assets
+
+- `assets/nebbia/nebbia-strokes.bin.gz` is generated from AnimCJK stroke data and distributed under the Arphic Public License. See `assets/nebbia/NOTICE.txt`, `COPYING.txt`, and `ARPHICPL.TXT`.
+- `assets/nebbia/nebbiaRaindrop.png` comes from SardineFish's raindrop-fx and is MIT-licensed. See `assets/nebbia/nebbiaRaindrop.LICENSE.txt`.
+- `assets/paper-shaders/` contains third-party shader assets and attribution; see that directory's `LICENSE` and `NOTICE`.
+- `assets/cinema/` contains attribution and the Three.js license in `NOTICE` and `THREE-LICENSE.txt`.
+- `assets/preview/NOTICE.txt` records preview-asset attribution.
+- `assets/models/` contains license and notice files for downloaded analysis models, including Beat This and Demucs. Model binaries are fetched by `.github/fetch_runtime.py` from pinned manifests and are not committed to this repository.
+- `assets/acoustics/LICENSE.md`, `assets/analysis/NOTICE.txt`, and `assets/analysis/LICENSE-LLVM.txt` describe runtime acoustic/analysis components fetched by the pinned runtime helper.
+- `assets/netease-api/` contains the NetEase Cloud Music API reference material and its license/notice.
+- Platform icons under `assets/platforms/` are trademarks of their respective owners. They are not licensed under AGPL and are used only to identify those services.
+
+## Upstream design and protocol references
+
+Folia Rune is an unofficial port of `chthollyphile/folia-major` and is based on `Techuouo520/Folia-rust`. It also uses behavior or protocol knowledge informed by these public projects:
+
+- NeteaseCloudMusicApi Enhanced — `https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced`
+- KuGouMusicApi — `https://github.com/MakcRe/KuGouMusicApi`
+- qq-music-api — `https://github.com/yakult-green-tea/qq-music-api`
+- bodian-music-api — `https://github.com/Mintcolour/bodian-music-api`
+- qishui-music-api — `https://github.com/GSQZ/qishui-music-api`
+- librespot — `https://github.com/librespot-org/librespot`
+
+Those projects remain the work of their respective authors. Their inclusion here is attribution, not a claim of endorsement.

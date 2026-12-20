@@ -1,0 +1,745 @@
+{
+  "lines": [
+    {
+      "words": [
+        {
+          "text": "hello",
+          "startTime": 0,
+          "endTime": 0.45,
+          "syllables": [
+            {
+              "text": "he",
+              "startTime": 0,
+              "endTime": 0.2,
+              "endsWithSpace": true,
+              "ruby": [
+                {
+                  "text": "r",
+                  "startTime": 0,
+                  "endTime": 0.1
+                }
+              ],
+              "obscene": false,
+              "emptyBeat": 1
+            }
+          ]
+        }
+      ],
+      "startTime": 0,
+      "endTime": 0.5,
+      "fullText": "hello",
+      "renderHints": {
+        "rawDuration": 0.5,
+        "timingClass": "normal",
+        "renderEndTime": 0.69,
+        "lineTransitionMode": "normal",
+        "wordRevealMode": "normal"
+      },
+      "translation": "tr",
+      "romanization": "ro",
+      "alternateTexts": [
+        {
+          "role": "translation",
+          "language": "en",
+          "text": "alt",
+          "syllables": [
+            {
+              "text": "he",
+              "startTime": 0,
+              "endTime": 0.2,
+              "endsWithSpace": true,
+              "ruby": [
+                {
+                  "text": "r",
+                  "startTime": 0,
+                  "endTime": 0.1
+                }
+              ],
+              "obscene": false,
+              "emptyBeat": 1
+            }
+          ]
+        }
+      ],
+      "id": "lineid",
+      "agentId": "agent",
+      "songPart": "verse",
+      "blockIndex": 2,
+      "isChorus": false,
+      "chorusEffect": "bars",
+      "backgroundVocals": [
+        {
+          "text": "back",
+          "startTime": 0.1,
+          "endTime": 0.4,
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 0.45,
+              "syllables": [
+                {
+                  "text": "he",
+                  "startTime": 0,
+                  "endTime": 0.2,
+                  "endsWithSpace": true,
+                  "ruby": [
+                    {
+                      "text": "r",
+                      "startTime": 0,
+                      "endTime": 0.1
+                    }
+                  ],
+                  "obscene": false,
+                  "emptyBeat": 1
+                }
+              ]
+            }
+          ],
+          "agentId": "a",
+          "translation": "bt",
+          "romanization": "br",
+          "alternateTexts": [
+            {
+              "role": "translation",
+              "language": "en",
+              "text": "alt",
+              "syllables": [
+                {
+                  "text": "he",
+                  "startTime": 0,
+                  "endTime": 0.2,
+                  "endsWithSpace": true,
+                  "ruby": [
+                    {
+                      "text": "r",
+                      "startTime": 0,
+                      "endTime": 0.1
+                    }
+                  ],
+                  "obscene": false,
+                  "emptyBeat": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "wordSegments": [
+        "hello"
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "x",
+          "startTime": 1,
+          "endTime": 1.05
+        }
+      ],
+      "startTime": 1,
+      "endTime": 1.05,
+      "fullText": "x",
+      "renderHints": {
+        "rawDuration": 0.050000000000000044,
+        "timingClass": "micro",
+        "renderEndTime": 1.067,
+        "lineTransitionMode": "none",
+        "wordRevealMode": "instant"
+      },
+      "isChorus": true,
+      "backgroundVocals": [
+        {
+          "text": "back",
+          "startTime": 0.1,
+          "endTime": 0.4,
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 0,
+              "endTime": 0.45,
+              "syllables": [
+                {
+                  "text": "he",
+                  "startTime": 0,
+                  "endTime": 0.2,
+                  "endsWithSpace": true,
+                  "ruby": [
+                    {
+                      "text": "r",
+                      "startTime": 0,
+                      "endTime": 0.1
+                    }
+                  ],
+                  "obscene": false,
+                  "emptyBeat": 1
+                }
+              ]
+            }
+          ],
+          "agentId": "a",
+          "translation": "bt",
+          "romanization": "br",
+          "alternateTexts": [
+            {
+              "role": "translation",
+              "language": "en",
+              "text": "alt",
+              "syllables": [
+                {
+                  "text": "he",
+                  "startTime": 0,
+                  "endTime": 0.2,
+                  "endsWithSpace": true,
+                  "ruby": [
+                    {
+                      "text": "r",
+                      "startTime": 0,
+                      "endTime": 0.1
+                    }
+                  ],
+                  "obscene": false,
+                  "emptyBeat": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "linesEmpty": [
+    [],
+    []
+  ],
+  "theme": [
+    {
+      "name": "default",
+      "backgroundColor": "#09090b",
+      "primaryColor": "#fafafa",
+      "accentColor": "#fafafa",
+      "secondaryColor": "#a1a1aa",
+      "fontStyle": "sans",
+      "animationIntensity": "normal",
+      "isDaylight": true
+    },
+    {
+      "name": "n",
+      "backgroundColor": "bg",
+      "primaryColor": "p",
+      "accentColor": "a",
+      "secondaryColor": "s",
+      "fontStyle": "serif",
+      "fontWeight": 500,
+      "animationIntensity": "low",
+      "wordColors": [
+        {
+          "word": "x",
+          "color": "red"
+        }
+      ],
+      "isDaylight": false
+    },
+    {
+      "name": "default",
+      "backgroundColor": "#09090b",
+      "primaryColor": "#fafafa",
+      "accentColor": "#fafafa",
+      "secondaryColor": "#a1a1aa",
+      "fontStyle": "sans",
+      "fontFamily": "Font",
+      "fontFamilyStack": [
+        "A"
+      ],
+      "animationIntensity": "normal",
+      "lyricsIcons": [
+        "i"
+      ],
+      "provider": "p",
+      "description": "d",
+      "isDaylight": true
+    }
+  ],
+  "songs": [
+    {
+      "id": "123",
+      "title": "Song",
+      "artist": "A / B",
+      "album": "Al",
+      "source": "kugou",
+      "ref": "song-1"
+    },
+    {
+      "id": "l",
+      "title": "Local",
+      "artist": "",
+      "album": null,
+      "source": "local",
+      "ref": "song-2"
+    },
+    {
+      "id": "st",
+      "title": "Stage",
+      "artist": "",
+      "album": null,
+      "source": "stage",
+      "ref": "song-3"
+    },
+    {
+      "id": null,
+      "title": "X",
+      "artist": "",
+      "album": null,
+      "source": "navidrome",
+      "ref": "song-4"
+    },
+    null
+  ],
+  "refPrefix": "song-",
+  "songMeta": [
+    {
+      "id": null,
+      "title": "T",
+      "artist": "A",
+      "album": "Al",
+      "source": null,
+      "ref": null
+    },
+    null,
+    {
+      "id": null,
+      "title": "",
+      "artist": "A",
+      "album": null,
+      "source": null,
+      "ref": null
+    }
+  ],
+  "failureReasons": [
+    "auth",
+    "restricted",
+    "restricted",
+    "restricted",
+    "restricted",
+    "restricted",
+    "restricted",
+    "restricted",
+    "taken-down",
+    "network",
+    "network",
+    "network",
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown"
+  ],
+  "fromLines": {
+    "converted": [
+      {
+        "words": [
+          {
+            "text": "hello",
+            "startTime": 0,
+            "endTime": 0.45,
+            "syllables": [
+              {
+                "text": "he",
+                "startTime": 0,
+                "endTime": 0.2,
+                "endsWithSpace": true,
+                "ruby": [
+                  {
+                    "text": "r",
+                    "startTime": 0,
+                    "endTime": 0.1
+                  }
+                ],
+                "obscene": false,
+                "emptyBeat": 1
+              }
+            ]
+          }
+        ],
+        "startTime": 0,
+        "endTime": 0.5,
+        "fullText": "hello",
+        "translation": "tr",
+        "romanization": "ro",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "language": "en",
+            "text": "alt",
+            "syllables": [
+              {
+                "text": "he",
+                "startTime": 0,
+                "endTime": 0.2,
+                "endsWithSpace": true,
+                "ruby": [
+                  {
+                    "text": "r",
+                    "startTime": 0,
+                    "endTime": 0.1
+                  }
+                ],
+                "obscene": false,
+                "emptyBeat": 1
+              }
+            ]
+          }
+        ],
+        "id": "lineid",
+        "agentId": "agent",
+        "songPart": "verse",
+        "blockIndex": 2,
+        "isChorus": false,
+        "chorusEffect": "bars",
+        "backgroundVocals": [
+          {
+            "text": "back",
+            "startTime": 0.1,
+            "endTime": 0.4,
+            "words": [
+              {
+                "text": "hello",
+                "startTime": 0,
+                "endTime": 0.45,
+                "syllables": [
+                  {
+                    "text": "he",
+                    "startTime": 0,
+                    "endTime": 0.2,
+                    "endsWithSpace": true,
+                    "ruby": [
+                      {
+                        "text": "r",
+                        "startTime": 0,
+                        "endTime": 0.1
+                      }
+                    ],
+                    "obscene": false,
+                    "emptyBeat": 1
+                  }
+                ]
+              }
+            ],
+            "agentId": "a",
+            "translation": "bt",
+            "romanization": "br",
+            "alternateTexts": [
+              {
+                "role": "translation",
+                "language": "en",
+                "text": "alt",
+                "syllables": [
+                  {
+                    "text": "he",
+                    "startTime": 0,
+                    "endTime": 0.2,
+                    "endsWithSpace": true,
+                    "ruby": [
+                      {
+                        "text": "r",
+                        "startTime": 0,
+                        "endTime": 0.1
+                      }
+                    ],
+                    "obscene": false,
+                    "emptyBeat": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "wordSegments": [
+          "hello"
+        ]
+      },
+      {
+        "words": [
+          {
+            "text": "new",
+            "startTime": 2,
+            "endTime": 2.1,
+            "syllables": [
+              {
+                "text": "he",
+                "startTime": 0,
+                "endTime": 0.2,
+                "endsWithSpace": true,
+                "ruby": [
+                  {
+                    "text": "r",
+                    "startTime": 0,
+                    "endTime": 0.1
+                  }
+                ],
+                "obscene": false,
+                "emptyBeat": 1
+              }
+            ]
+          },
+          {
+            "text": "",
+            "startTime": 2,
+            "endTime": 2.1
+          },
+          {
+            "text": "words",
+            "startTime": 2.1,
+            "endTime": 2.3
+          }
+        ],
+        "startTime": 2,
+        "endTime": 2.3,
+        "fullText": "new words",
+        "translation": "tr",
+        "romanization": "ro",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "language": "en",
+            "text": "alt",
+            "syllables": [
+              {
+                "text": "he",
+                "startTime": 0,
+                "endTime": 0.2,
+                "endsWithSpace": true,
+                "ruby": [
+                  {
+                    "text": "r",
+                    "startTime": 0,
+                    "endTime": 0.1
+                  }
+                ],
+                "obscene": false,
+                "emptyBeat": 1
+              }
+            ]
+          }
+        ],
+        "id": "id",
+        "agentId": "agent",
+        "songPart": "chorus",
+        "blockIndex": 1,
+        "isChorus": true,
+        "chorusEffect": "beams",
+        "chorusOrigin": "text",
+        "backgroundVocals": [
+          {
+            "text": "back",
+            "startTime": 0.1,
+            "endTime": 0.4,
+            "words": [
+              {
+                "text": "hello",
+                "startTime": 0,
+                "endTime": 0.45,
+                "syllables": [
+                  {
+                    "text": "he",
+                    "startTime": 0,
+                    "endTime": 0.2,
+                    "endsWithSpace": true,
+                    "ruby": [
+                      {
+                        "text": "r",
+                        "startTime": 0,
+                        "endTime": 0.1
+                      }
+                    ],
+                    "obscene": false,
+                    "emptyBeat": 1
+                  }
+                ]
+              }
+            ],
+            "agentId": "a",
+            "translation": "bt",
+            "romanization": "br",
+            "alternateTexts": [
+              {
+                "role": "translation",
+                "language": "en",
+                "text": "alt",
+                "syllables": [
+                  {
+                    "text": "he",
+                    "startTime": 0,
+                    "endTime": 0.2,
+                    "endsWithSpace": true,
+                    "ruby": [
+                      {
+                        "text": "r",
+                        "startTime": 0,
+                        "endTime": 0.1
+                      }
+                    ],
+                    "obscene": false,
+                    "emptyBeat": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "wordSegments": [
+          "new ",
+          "words"
+        ],
+        "renderHints": {
+          "rawDuration": 0.2999999999999998,
+          "timingClass": "normal",
+          "renderEndTime": 2.54,
+          "lineTransitionMode": "normal",
+          "wordRevealMode": "normal"
+        }
+      },
+      {
+        "words": [
+          {
+            "text": "new",
+            "startTime": 2,
+            "endTime": 2.1,
+            "syllables": [
+              {
+                "text": "he",
+                "startTime": 0,
+                "endTime": 0.2,
+                "endsWithSpace": true,
+                "ruby": [
+                  {
+                    "text": "r",
+                    "startTime": 0,
+                    "endTime": 0.1
+                  }
+                ],
+                "obscene": false,
+                "emptyBeat": 1
+              }
+            ]
+          },
+          {
+            "text": "",
+            "startTime": 2,
+            "endTime": 2.1
+          },
+          {
+            "text": "words",
+            "startTime": 2.1,
+            "endTime": 2.3
+          }
+        ],
+        "startTime": 3,
+        "endTime": 3.2,
+        "fullText": "abc",
+        "translation": "tr",
+        "romanization": "ro",
+        "alternateTexts": [
+          {
+            "role": "translation",
+            "language": "en",
+            "text": "alt",
+            "syllables": [
+              {
+                "text": "he",
+                "startTime": 0,
+                "endTime": 0.2,
+                "endsWithSpace": true,
+                "ruby": [
+                  {
+                    "text": "r",
+                    "startTime": 0,
+                    "endTime": 0.1
+                  }
+                ],
+                "obscene": false,
+                "emptyBeat": 1
+              }
+            ]
+          }
+        ],
+        "id": "id",
+        "agentId": "agent",
+        "songPart": "chorus",
+        "blockIndex": 1,
+        "isChorus": false,
+        "backgroundVocals": [
+          {
+            "text": "back",
+            "startTime": 0.1,
+            "endTime": 0.4,
+            "words": [
+              {
+                "text": "hello",
+                "startTime": 0,
+                "endTime": 0.45,
+                "syllables": [
+                  {
+                    "text": "he",
+                    "startTime": 0,
+                    "endTime": 0.2,
+                    "endsWithSpace": true,
+                    "ruby": [
+                      {
+                        "text": "r",
+                        "startTime": 0,
+                        "endTime": 0.1
+                      }
+                    ],
+                    "obscene": false,
+                    "emptyBeat": 1
+                  }
+                ]
+              }
+            ],
+            "agentId": "a",
+            "translation": "bt",
+            "romanization": "br",
+            "alternateTexts": [
+              {
+                "role": "translation",
+                "language": "en",
+                "text": "alt",
+                "syllables": [
+                  {
+                    "text": "he",
+                    "startTime": 0,
+                    "endTime": 0.2,
+                    "endsWithSpace": true,
+                    "ruby": [
+                      {
+                        "text": "r",
+                        "startTime": 0,
+                        "endTime": 0.1
+                      }
+                    ],
+                    "obscene": false,
+                    "emptyBeat": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "renderHints": {
+          "rawDuration": 0.20000000000000018,
+          "timingClass": "normal",
+          "renderEndTime": 3.24,
+          "lineTransitionMode": "normal",
+          "wordRevealMode": "normal"
+        }
+      }
+    ],
+    "preserved": true,
+    "count": 3
+  },
+  "fromEmpty": []
+}

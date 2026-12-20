@@ -1,0 +1,21 @@
+[package]
+name = "folia-text-rune"
+description = "Lyric/karaoke text rendering on the rune shell: folia-render-text glyph atlas driven as a shell compositor VisualProducer"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+folia-core = { path = "../folia-core" }
+folia-lyrics = { path = "../folia-lyrics" }
+folia-render-text = { path = "../folia-render-text" }
+folia-shell-rune = { path = "../folia-shell-rune" }
+rune.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

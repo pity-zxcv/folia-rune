@@ -1,0 +1,72 @@
+[
+  [
+    "no-window",
+    {
+      "supported": false,
+      "reason": "file-system-api-unavailable"
+    }
+  ],
+  [
+    "electron",
+    {
+      "supported": true,
+      "reason": null
+    }
+  ],
+  [
+    "no-location",
+    {
+      "supported": false,
+      "reason": "file-system-api-unavailable"
+    }
+  ],
+  [
+    "http-host",
+    {
+      "supported": false,
+      "reason": "insecure-http"
+    }
+  ],
+  [
+    "localhost-http",
+    {
+      "supported": true,
+      "reason": null
+    }
+  ],
+  [
+    "127-http",
+    {
+      "supported": true,
+      "reason": null
+    }
+  ],
+  [
+    "v6-http",
+    {
+      "supported": true,
+      "reason": null
+    }
+  ],
+  [
+    "insecure-context",
+    {
+      "supported": false,
+      "reason": "insecure-http"
+    }
+  ],
+  [
+    "no-picker",
+    {
+      "supported": false,
+      "reason": "file-system-api-unavailable"
+    }
+  ],
+  [
+    "https-supported",
+    {
+      "supported": true,
+      "reason": null
+    }
+  ]
+]

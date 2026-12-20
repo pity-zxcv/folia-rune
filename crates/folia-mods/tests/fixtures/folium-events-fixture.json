@@ -1,0 +1,73 @@
+{
+  "has0": true,
+  "emit": [
+    [
+      "high1",
+      1
+    ],
+    [
+      "high2",
+      1
+    ],
+    [
+      "normal",
+      1
+    ],
+    [
+      "low",
+      1
+    ]
+  ],
+  "afterRemove": [
+    [
+      "high1",
+      2
+    ],
+    [
+      "high2",
+      2
+    ],
+    [
+      "low",
+      2
+    ]
+  ],
+  "afterMod": [
+    [
+      "high2",
+      3
+    ],
+    [
+      "low",
+      3
+    ]
+  ],
+  "errors": [
+    "events.on(playback.songChanged): unknown priority \"bad\"",
+    "events.on(playback.songChanged): unknown priority \"\""
+  ],
+  "per": [
+    [
+      "a",
+      "mA",
+      1
+    ],
+    [
+      "a2",
+      "mA",
+      1
+    ],
+    [
+      "b",
+      "mB",
+      2
+    ]
+  ],
+  "hook": {
+    "items": [
+      "one",
+      "two"
+    ],
+    "done": false
+  }
+}

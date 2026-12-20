@@ -1,0 +1,156 @@
+{
+  "neteaseIds": [
+    {
+      "input": 123,
+      "output": "netease:id:123"
+    },
+    {
+      "input": " abc ",
+      "output": "netease:id:abc"
+    },
+    {
+      "input": "",
+      "output": null
+    },
+    {
+      "input": 0,
+      "output": "netease:id:0"
+    },
+    {
+      "input": null,
+      "output": null
+    }
+  ],
+  "songs": [
+    {
+      "input": {
+        "id": 123,
+        "name": "  Song   Name  ",
+        "artists": [
+          {
+            "name": " Artist   One "
+          },
+          {
+            "name": ""
+          }
+        ],
+        "durationMs": 123456
+      },
+      "fingerprint": "netease:id:123",
+      "candidates": [
+        "netease:id:123",
+        "netease|song name|artist one|125"
+      ]
+    },
+    {
+      "input": {
+        "id": "abc",
+        "providerId": "qq",
+        "name": "QQ Song",
+        "artists": [
+          {
+            "name": "QQ Artist"
+          }
+        ],
+        "durationMs": 60000
+      },
+      "fingerprint": "qq:id:abc",
+      "candidates": [
+        "qq:id:abc",
+        "qq|qq song|qq artist|60"
+      ]
+    },
+    {
+      "input": {
+        "id": "ignored",
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "ytm",
+          "mediaId": "media-1"
+        },
+        "name": "YT",
+        "artists": [
+          {
+            "name": "YT Artist"
+          }
+        ],
+        "durationMs": 61000
+      },
+      "fingerprint": "ytm:id:media-1",
+      "candidates": [
+        "ytm:id:media-1",
+        "ytm|yt|yt artist|60"
+      ]
+    },
+    {
+      "input": {
+        "id": "x",
+        "isLocal": true,
+        "localRef": {
+          "songId": "L1"
+        },
+        "name": "Local",
+        "artists": [
+          {
+            "name": "Local Artist"
+          }
+        ],
+        "durationMs": 999
+      },
+      "fingerprint": "local|local|local artist|1000",
+      "candidates": [
+        "local|local|local artist|1000"
+      ]
+    },
+    {
+      "input": {
+        "id": "n1",
+        "isNavidrome": true,
+        "navidromeData": {
+          "id": "nav-id",
+          "title": "Nav Title",
+          "artistName": "Nav Artist",
+          "durationMs": 62000
+        },
+        "name": "",
+        "artists": [],
+        "durationMs": 0
+      },
+      "fingerprint": "navidrome|nav title|nav artist|60",
+      "candidates": [
+        "navidrome|nav title|nav artist|60"
+      ]
+    },
+    {
+      "input": {
+        "id": "st",
+        "isStage": true,
+        "name": "Stage",
+        "artists": [
+          {
+            "name": "Stage Artist"
+          }
+        ],
+        "durationMs": 1234
+      },
+      "fingerprint": "stage|stage|stage artist|0",
+      "candidates": [
+        "stage|stage|stage artist|0"
+      ]
+    },
+    {
+      "input": {
+        "id": "empty"
+      },
+      "fingerprint": "netease:id:empty",
+      "candidates": [
+        "netease:id:empty"
+      ]
+    },
+    {
+      "input": null,
+      "fingerprint": null,
+      "candidates": []
+    }
+  ]
+}

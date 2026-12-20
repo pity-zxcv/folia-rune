@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.rgba binary
+*.png binary
+*.gz binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.woff2 binary
+*.flac binary
+*.mp3 binary
+*.ogg binary
+*.wav binary

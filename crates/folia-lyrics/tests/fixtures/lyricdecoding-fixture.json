@@ -1,0 +1,179 @@
+[
+  {
+    "name": "utf8",
+    "bytes": [
+      91,
+      48,
+      48,
+      58,
+      48,
+      49,
+      46,
+      48,
+      48,
+      93,
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    "isKrc": false,
+    "text": "[00:01.00]hello",
+    "fileText": "[00:01.00]hello"
+  },
+  {
+    "name": "bom-utf8",
+    "bytes": [
+      239,
+      187,
+      191,
+      97,
+      98,
+      99
+    ],
+    "isKrc": false,
+    "text": "abc",
+    "fileText": "abc"
+  },
+  {
+    "name": "bom-utf16le",
+    "bytes": [
+      255,
+      254,
+      97,
+      0,
+      98,
+      0,
+      45,
+      78
+    ],
+    "isKrc": false,
+    "text": "ab中",
+    "fileText": "ab中"
+  },
+  {
+    "name": "bom-utf16be",
+    "bytes": [
+      254,
+      255,
+      0,
+      97,
+      0,
+      98,
+      78,
+      45
+    ],
+    "isKrc": false,
+    "text": "ab中",
+    "fileText": "ab中"
+  },
+  {
+    "name": "gb18030",
+    "bytes": [
+      214,
+      208,
+      206,
+      196,
+      32,
+      97
+    ],
+    "isKrc": false,
+    "text": "中文 a",
+    "fileText": "中文 a"
+  },
+  {
+    "name": "line-endings",
+    "bytes": [
+      97,
+      13,
+      98,
+      13,
+      10,
+      99,
+      13,
+      100
+    ],
+    "isKrc": false,
+    "text": "a\rb\r\nc\rd",
+    "fileText": "a\nb\nc\nd"
+  },
+  {
+    "name": "krc",
+    "bytes": [
+      107,
+      114,
+      99,
+      49,
+      56,
+      219,
+      234,
+      65,
+      110,
+      130,
+      70,
+      119,
+      133,
+      5,
+      1,
+      165,
+      179,
+      96,
+      13,
+      132,
+      243,
+      46,
+      140,
+      184,
+      136,
+      196,
+      200,
+      31,
+      142,
+      253,
+      36,
+      32,
+      220,
+      228,
+      108,
+      96,
+      167,
+      226,
+      55,
+      227,
+      94,
+      50,
+      105,
+      228,
+      95,
+      234
+    ],
+    "isKrc": true,
+    "text": "krc18坳An侳w�\u0005\u0001コ`\r勼.尭埬�\u001f廄$ 茕l`р7鉤2i鋉�",
+    "fileText": "[00:01.00]中文歌词\n[00:02.00]next"
+  },
+  {
+    "name": "krc-short",
+    "bytes": [
+      107,
+      114,
+      99,
+      49
+    ],
+    "isKrc": true,
+    "text": "krc1",
+    "fileError": "Invalid KRC data: too short"
+  },
+  {
+    "name": "not-krc-close",
+    "bytes": [
+      107,
+      114,
+      99,
+      50
+    ],
+    "isKrc": false,
+    "text": "krc2",
+    "fileText": "krc2"
+  }
+]

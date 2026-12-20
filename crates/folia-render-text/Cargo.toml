@@ -1,0 +1,17 @@
+[package]
+name = "folia-render-text"
+description = "iced-free text stack for Folia: vendored Font type, cosmic-text shaping, glyph sprite atlas"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+bytemuck = { workspace = true, features = ["derive"] }
+cosmic-text.workspace = true
+glam.workspace = true
+parking_lot.workspace = true
+tracing.workspace = true
+unicode-script.workspace = true
+unicode-vo.workspace = true
+wgpu = "30.0.1"

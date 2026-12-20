@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "label": "show",
+      "state": {
+        "current": {
+          "trackKey": "t1",
+          "songKey": "s1",
+          "origin": "local",
+          "localSourceKey": "l1"
+        },
+        "loadState": "ready",
+        "loadError": null,
+        "sourceSpec": {
+          "codec": "x"
+        },
+        "next": null
+      }
+    },
+    {
+      "label": "reshowClearsPatch",
+      "state": {
+        "current": {
+          "trackKey": "t2",
+          "songKey": "s2",
+          "origin": "local",
+          "localSourceKey": null
+        },
+        "loadState": "loading",
+        "loadError": null,
+        "sourceSpec": null,
+        "next": null
+      }
+    },
+    {
+      "label": "clear",
+      "state": {
+        "current": null,
+        "loadState": "failed",
+        "loadError": "x",
+        "sourceSpec": null,
+        "next": null
+      }
+    },
+    {
+      "label": "attempts",
+      "a": 1,
+      "b": 2,
+      "currentA": false,
+      "currentB": true
+    },
+    {
+      "label": "trackKeyChecks",
+      "nullOut": false,
+      "missing": false,
+      "wrong": false
+    }
+  ]
+}

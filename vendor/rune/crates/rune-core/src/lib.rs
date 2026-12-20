@@ -1,0 +1,102 @@
+//! Foundation primitives for Rune: colour, design tokens, themes, vector shapes, state
+//! machines, clocks, off-UI tasks, tracked state reads, growth curves, live values, latest-wins
+//! background requests, launch marks, app directories, and preferences, with no GPU or windowing
+//! dependencies. Apps normally reach these modules and types through `rune`, which re-exports them.
+
+pub mod blend_mode;
+#[doc(hidden)]
+pub mod cold;
+pub mod color;
+pub mod color_matrix;
+pub mod diagnostic;
+pub mod dirs;
+pub mod env;
+pub mod gradient;
+pub mod growth;
+#[doc(hidden)]
+pub mod languages;
+pub mod latest;
+pub mod live;
+pub mod machine;
+#[cfg(target_vendor = "apple")]
+#[doc(hidden)]
+pub mod main_queue;
+pub mod marks;
+pub mod prefs;
+pub mod selector;
+pub mod shape;
+pub mod sync;
+pub mod task;
+pub mod theme;
+pub mod time;
+pub mod tok;
+pub mod tracked;
+pub mod vector;
+
+pub use blend_mode::BlendMode;
+pub use color::Color;
+pub use color::oklch;
+pub use color::oklch_mapped;
+pub use color::oklch_wide;
+pub use color::oklcha;
+pub use color::oklcha_mapped;
+pub use color::oklcha_wide;
+pub use color_matrix::ColorMatrix;
+pub use diagnostic::{Diagnostic, DiagnosticCode, DiagnosticGuard, DiagnosticSeverity, DiagnosticSubsystem, MAX_DIAGNOSTIC_MESSAGE_BYTES, clear_diagnostic_hook, on_diagnostic, tap_diagnostics};
+pub use gradient::Gradient;
+pub use gradient::MAX_GRADIENT_STOPS;
+pub use growth::GROWTH;
+pub use growth::StreamEdge;
+pub use growth::edge;
+pub use latest::Latest;
+pub use live::{Live, LiveRev, LiveShape, LiveText, Tween};
+pub use selector::Selector;
+pub use selector::SelectorInvalidator;
+pub use shape::Area;
+pub use shape::DEFAULT_DIAGRAM_PATH_TOLERANCE;
+pub use shape::DiagramPaintKind;
+pub use shape::DiagramPathKey;
+pub use shape::DiagramPathSpec;
+pub use shape::DiagramPathTransform;
+pub use shape::FillRule;
+pub use shape::Gradient as ShapeGradient;
+pub use shape::{DEFAULT_MITER_LIMIT, LineCap, LineJoin, StrokeStyle};
+pub use shape::Path;
+pub use shape::PathBackendChoice;
+pub use shape::PathBudget;
+pub use shape::PathCommand;
+pub use shape::PathFallbackReason;
+pub use shape::RadialRadius;
+pub use shape::Shape;
+pub use theme::Theme;
+pub use time::LocalTime;
+pub use tok::Family;
+pub use tok::OpticalSize;
+pub use tok::TextStyle;
+pub use tracked::Reads;
+pub use tracked::Tracked;
+pub use tracked::TrackedToken;
+pub use tracked::tracked_reads;
+pub use vector::{Affine2, MorphPath, ResolvedPaint, ShapeSink, Track, TrackActivity, TrackEasing, TrackKey, Transform2D, VectorFill, VectorFit, VectorGeometry, VectorGroup, VectorLerp, VectorNode, VectorPaint, VectorPlayer, VectorScene, VectorShape, VectorSink, VectorStep, VectorStroke};
+
+/// Wakes the shell from another thread (new data arrived); a no-op headless.
+pub type Waker = std::sync::Arc<dyn Fn() + Send + Sync>;
+
+/// Fast non-cryptographic hash map (`FxHashMap`) for runtime node ids and paths.
+pub type HashMap<K, V> = rustc_hash::FxHashMap<K, V>;
+
+/// Fast non-cryptographic hash set (`FxHashSet`) for runtime node ids and paths.
+pub type HashSet<T> = rustc_hash::FxHashSet<T>;
+
+/// How a scope combines its contents. The completed scope still uses source-over on its parent
+/// unless that parent also requests additive composition.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum Blend {
+    #[default]
+    SourceOver,
+    /// Premultiplied One/One addition, clamped when the isolated scope is composited.
+    PlusLighter,
+}
+
+#[cfg(test)]
+mod wasm_target_tests;

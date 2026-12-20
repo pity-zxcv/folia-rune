@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "label": "key",
+      "out": "de1d4c8e9f4987306d611b0b0bff616b"
+    },
+    {
+      "label": "keyNumber",
+      "out": "73124965b10f5518c5b72b0c8b118372"
+    },
+    {
+      "label": "keyAgainSame",
+      "same": true
+    },
+    {
+      "label": "none",
+      "out": {
+        "providerId": "qq",
+        "status": "signed-out",
+        "user": null,
+        "accountKey": null
+      }
+    },
+    {
+      "label": "unknown",
+      "out": {
+        "providerId": "qq",
+        "status": "unknown",
+        "user": null,
+        "accountKey": null
+      }
+    },
+    {
+      "label": "noacct",
+      "out": {
+        "providerId": "qq",
+        "status": "signed-out",
+        "user": null,
+        "accountKey": null
+      }
+    },
+    {
+      "label": "user",
+      "out": {
+        "providerId": "qq",
+        "status": "signed-in",
+        "user": {
+          "nickname": "Nick",
+          "avatarUrl": "avatar"
+        },
+        "accountKey": "de1d4c8e9f4987306d611b0b0bff616b"
+      }
+    },
+    {
+      "label": "emptyAvatar",
+      "out": {
+        "providerId": "qq",
+        "status": "signed-in",
+        "user": {
+          "nickname": "7"
+        },
+        "accountKey": "de1d4c8e9f4987306d611b0b0bff616b"
+      }
+    }
+  ]
+}

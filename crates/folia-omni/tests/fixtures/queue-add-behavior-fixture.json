@@ -1,0 +1,202 @@
+{
+  "appendNew": {
+    "nextQueue": [
+      {
+        "id": 1,
+        "name": "song-1"
+      },
+      {
+        "id": 2,
+        "name": "song-2"
+      },
+      {
+        "id": 3,
+        "name": "song-3"
+      },
+      {
+        "id": 4,
+        "name": "song-4"
+      }
+    ],
+    "affectedSongs": [
+      {
+        "id": 3,
+        "name": "song-3"
+      },
+      {
+        "id": 4,
+        "name": "song-4"
+      }
+    ],
+    "changed": true
+  },
+  "appendReordersExistingAndSkipsCurrent": {
+    "nextQueue": [
+      {
+        "id": 1,
+        "name": "song-1"
+      },
+      {
+        "id": 3,
+        "name": "song-3"
+      },
+      {
+        "id": 2,
+        "name": "song-2"
+      },
+      {
+        "id": 4,
+        "name": "song-4"
+      }
+    ],
+    "affectedSongs": [
+      {
+        "id": 2,
+        "name": "song-2"
+      },
+      {
+        "id": 4,
+        "name": "song-4"
+      }
+    ],
+    "changed": true
+  },
+  "nextAfterCurrent": {
+    "nextQueue": [
+      {
+        "id": 1,
+        "name": "song-1"
+      },
+      {
+        "id": 2,
+        "name": "song-2"
+      },
+      {
+        "id": 4,
+        "name": "song-4"
+      },
+      {
+        "id": 5,
+        "name": "song-5"
+      },
+      {
+        "id": 3,
+        "name": "song-3"
+      }
+    ],
+    "affectedSongs": [
+      {
+        "id": 4,
+        "name": "song-4"
+      },
+      {
+        "id": 5,
+        "name": "song-5"
+      }
+    ],
+    "changed": true
+  },
+  "nextWithoutAnchor": {
+    "nextQueue": [
+      {
+        "id": 3,
+        "name": "song-3"
+      },
+      {
+        "id": 1,
+        "name": "song-1"
+      },
+      {
+        "id": 2,
+        "name": "song-2"
+      }
+    ],
+    "affectedSongs": [
+      {
+        "id": 3,
+        "name": "song-3"
+      }
+    ],
+    "changed": true
+  },
+  "emptyTargets": {
+    "nextQueue": [
+      {
+        "id": 1,
+        "name": "song-1"
+      }
+    ],
+    "affectedSongs": [],
+    "changed": false
+  },
+  "sources": {
+    "nextQueue": [
+      {
+        "id": "s1",
+        "name": "song-s1",
+        "isStage": true
+      },
+      {
+        "id": "l2",
+        "name": "song-l2",
+        "isLocal": true,
+        "localRef": {
+          "songId": 7
+        }
+      },
+      {
+        "id": "n1",
+        "name": "song-n1",
+        "sourceRef": {
+          "kind": "navidrome",
+          "mediaId": "nav-1"
+        }
+      }
+    ],
+    "affectedSongs": [
+      {
+        "id": "l2",
+        "name": "song-l2",
+        "isLocal": true,
+        "localRef": {
+          "songId": 7
+        }
+      },
+      {
+        "id": "n1",
+        "name": "song-n1",
+        "sourceRef": {
+          "kind": "navidrome",
+          "mediaId": "nav-1"
+        }
+      }
+    ],
+    "changed": true
+  },
+  "playNowExisting": [
+    {
+      "id": 1,
+      "name": "song-1"
+    },
+    {
+      "id": 2,
+      "name": "song-2"
+    }
+  ],
+  "playNowEmptyWithCurrentAppend": [
+    {
+      "id": 1,
+      "name": "song-1"
+    },
+    {
+      "id": 2,
+      "name": "song-2"
+    }
+  ],
+  "playNowEmptyNext": [
+    {
+      "id": 2,
+      "name": "song-2"
+    }
+  ]
+}

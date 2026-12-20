@@ -1,0 +1,200 @@
+[
+  {
+    "label": "initial",
+    "netease": null,
+    "qq": null,
+    "list": [],
+    "events": []
+  },
+  {
+    "label": "declareNetease",
+    "netease": {
+      "checksAvailability": false,
+      "search": {
+        "access": "anonymous"
+      }
+    },
+    "qq": null,
+    "list": [
+      [
+        "netease",
+        {
+          "checksAvailability": false,
+          "search": {
+            "access": "anonymous"
+          }
+        }
+      ]
+    ],
+    "events": [
+      "heard0"
+    ]
+  },
+  {
+    "label": "declareQq",
+    "netease": {
+      "checksAvailability": false,
+      "search": {
+        "access": "anonymous"
+      }
+    },
+    "qq": {
+      "checksAvailability": true
+    },
+    "list": [
+      [
+        "netease",
+        {
+          "checksAvailability": false,
+          "search": {
+            "access": "anonymous"
+          }
+        }
+      ],
+      [
+        "qq",
+        {
+          "checksAvailability": true
+        }
+      ]
+    ],
+    "events": [
+      "heard0",
+      "heard1"
+    ]
+  },
+  {
+    "label": "redeclareNetease",
+    "netease": {
+      "checksAvailability": true,
+      "lyrics": {
+        "access": "account",
+        "crossSource": null
+      }
+    },
+    "qq": {
+      "checksAvailability": true
+    },
+    "list": [
+      [
+        "netease",
+        {
+          "checksAvailability": true,
+          "lyrics": {
+            "access": "account",
+            "crossSource": null
+          }
+        }
+      ],
+      [
+        "qq",
+        {
+          "checksAvailability": true
+        }
+      ]
+    ],
+    "events": [
+      "heard0",
+      "heard1",
+      "heard2"
+    ]
+  },
+  {
+    "label": "staleUndeclareDoesNothing",
+    "netease": {
+      "checksAvailability": true,
+      "lyrics": {
+        "access": "account",
+        "crossSource": null
+      }
+    },
+    "qq": {
+      "checksAvailability": true
+    },
+    "list": [
+      [
+        "netease",
+        {
+          "checksAvailability": true,
+          "lyrics": {
+            "access": "account",
+            "crossSource": null
+          }
+        }
+      ],
+      [
+        "qq",
+        {
+          "checksAvailability": true
+        }
+      ]
+    ],
+    "events": [
+      "heard0",
+      "heard1",
+      "heard2"
+    ]
+  },
+  {
+    "label": "currentUndeclareRemoves",
+    "netease": null,
+    "qq": {
+      "checksAvailability": true
+    },
+    "list": [
+      [
+        "qq",
+        {
+          "checksAvailability": true
+        }
+      ]
+    ],
+    "events": [
+      "heard0",
+      "heard1",
+      "heard2",
+      "heard3"
+    ]
+  },
+  {
+    "label": "qqRemoved",
+    "netease": null,
+    "qq": null,
+    "list": [],
+    "events": [
+      "heard0",
+      "heard1",
+      "heard2",
+      "heard3",
+      "heard4"
+    ]
+  },
+  {
+    "label": "afterUnsubscribe",
+    "netease": {
+      "checksAvailability": false,
+      "search": {
+        "access": "anonymous"
+      }
+    },
+    "qq": null,
+    "list": [
+      [
+        "netease",
+        {
+          "checksAvailability": false,
+          "search": {
+            "access": "anonymous"
+          }
+        }
+      ]
+    ],
+    "events": [
+      "heard0",
+      "heard1",
+      "heard2",
+      "heard3",
+      "heard4"
+    ]
+  }
+]

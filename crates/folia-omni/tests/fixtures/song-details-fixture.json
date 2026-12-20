@@ -1,0 +1,177 @@
+{
+  "bulk": {
+    "details": [
+      {
+        "status": "found",
+        "song": {
+          "id": 1,
+          "name": "s1",
+          "artists": [],
+          "album": {
+            "id": "",
+            "name": ""
+          },
+          "durationMs": 1,
+          "sourceRef": {
+            "kind": "online",
+            "providerId": "sd-p",
+            "mediaId": "1"
+          }
+        }
+      },
+      {
+        "status": "missing"
+      },
+      {
+        "status": "failed",
+        "error": {
+          "name": "Error",
+          "message": "group bad"
+        }
+      },
+      {
+        "status": "failed",
+        "error": {
+          "name": "Error",
+          "message": "group bad"
+        }
+      },
+      {
+        "status": "missing"
+      }
+    ],
+    "calls": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5
+      ]
+    ]
+  },
+  "single": {
+    "details": [
+      {
+        "status": "found",
+        "song": {
+          "id": "x",
+          "name": "sx",
+          "artists": [],
+          "album": {
+            "id": "",
+            "name": ""
+          },
+          "durationMs": 1,
+          "sourceRef": {
+            "kind": "online",
+            "providerId": "sd-p",
+            "mediaId": "x"
+          }
+        }
+      },
+      {
+        "status": "failed",
+        "error": {
+          "name": "Error",
+          "message": "one bad"
+        }
+      },
+      {
+        "status": "missing"
+      },
+      {
+        "status": "found",
+        "song": {
+          "id": "y",
+          "name": "sy",
+          "artists": [],
+          "album": {
+            "id": "",
+            "name": ""
+          },
+          "durationMs": 1,
+          "sourceRef": {
+            "kind": "online",
+            "providerId": "sd-p",
+            "mediaId": "y"
+          }
+        }
+      }
+    ],
+    "calls": [
+      "x",
+      "bad",
+      "none",
+      "y"
+    ]
+  },
+  "refused": {
+    "details": [
+      {
+        "status": "skipped",
+        "error": {
+          "message": "quota"
+        }
+      },
+      {
+        "status": "skipped",
+        "error": {
+          "message": "quota"
+        }
+      },
+      {
+        "status": "skipped",
+        "error": {
+          "message": "quota"
+        }
+      }
+    ],
+    "calls": []
+  },
+  "wrappedFailure": {
+    "details": [
+      {
+        "status": "found",
+        "song": {
+          "id": 1,
+          "name": "s1",
+          "artists": [],
+          "album": {
+            "id": "",
+            "name": ""
+          },
+          "durationMs": 1,
+          "sourceRef": {
+            "kind": "online",
+            "providerId": "sd-p",
+            "mediaId": "1"
+          }
+        }
+      },
+      {
+        "status": "missing"
+      },
+      {
+        "status": "failed",
+        "error": {
+          "name": "Error",
+          "message": "group bad"
+        }
+      }
+    ],
+    "calls": [
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ]
+  }
+}

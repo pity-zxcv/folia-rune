@@ -1,0 +1,208 @@
+{
+  "empty": {
+    "input": {
+      "rects": {},
+      "viewport": {
+        "width": 1000,
+        "height": 800
+      },
+      "chrome": {
+        "top": 40,
+        "bottom": 30
+      }
+    },
+    "result": {}
+  },
+  "unchanged": {
+    "input": {
+      "rects": {
+        "a": {
+          "left": 100,
+          "top": 100,
+          "width": 200,
+          "height": 100,
+          "radius": "4px"
+        },
+        "b": {
+          "left": 400,
+          "top": 220,
+          "width": 100,
+          "height": 80
+        }
+      },
+      "viewport": {
+        "width": 1000,
+        "height": 800
+      },
+      "chrome": {
+        "top": 40,
+        "bottom": 30
+      }
+    },
+    "result": {
+      "a": {
+        "left": 100,
+        "top": 100,
+        "width": 200,
+        "height": 100,
+        "radius": "4px"
+      },
+      "b": {
+        "left": 400,
+        "top": 220,
+        "width": 100,
+        "height": 80
+      }
+    }
+  },
+  "clampTop": {
+    "input": {
+      "rects": {
+        "a": {
+          "left": 100,
+          "top": 10,
+          "width": 200,
+          "height": 100
+        },
+        "b": {
+          "left": 400,
+          "top": 130,
+          "width": 100,
+          "height": 80
+        }
+      },
+      "viewport": {
+        "width": 1000,
+        "height": 800
+      },
+      "chrome": {
+        "top": 40,
+        "bottom": 30
+      }
+    },
+    "result": {
+      "a": {
+        "left": 100,
+        "top": 64,
+        "width": 200,
+        "height": 100
+      },
+      "b": {
+        "left": 400,
+        "top": 184,
+        "width": 100,
+        "height": 80
+      }
+    }
+  },
+  "scaleHeight": {
+    "input": {
+      "rects": {
+        "a": {
+          "left": 100,
+          "top": 0,
+          "width": 200,
+          "height": 500
+        },
+        "b": {
+          "left": 400,
+          "top": 520,
+          "width": 100,
+          "height": 380
+        }
+      },
+      "viewport": {
+        "width": 1000,
+        "height": 800
+      },
+      "chrome": {
+        "top": 40,
+        "bottom": 30
+      }
+    },
+    "result": {
+      "a": {
+        "left": 196.8888888888889,
+        "top": 64,
+        "width": 151.55555555555554,
+        "height": 378.8888888888889
+      },
+      "b": {
+        "left": 424.22222222222223,
+        "top": 458.0444444444444,
+        "width": 75.77777777777777,
+        "height": 287.9555555555556
+      }
+    }
+  },
+  "rightShift": {
+    "input": {
+      "rects": {
+        "a": {
+          "left": 700,
+          "top": 100,
+          "width": 200,
+          "height": 100
+        },
+        "b": {
+          "left": 920,
+          "top": 220,
+          "width": 100,
+          "height": 80
+        }
+      },
+      "viewport": {
+        "width": 1000,
+        "height": 800
+      },
+      "chrome": {
+        "top": 40,
+        "bottom": 30,
+        "right": 180
+      },
+      "gap": 10
+    },
+    "result": {
+      "a": {
+        "left": 490,
+        "top": 100,
+        "width": 200,
+        "height": 100
+      },
+      "b": {
+        "left": 710,
+        "top": 220,
+        "width": 100,
+        "height": 80
+      }
+    }
+  },
+  "noHeight": {
+    "input": {
+      "rects": {
+        "a": {
+          "left": 100,
+          "top": 10,
+          "width": 200,
+          "height": 100
+        }
+      },
+      "viewport": {
+        "width": 1000,
+        "height": 100
+      },
+      "chrome": {
+        "top": 80,
+        "bottom": 30
+      }
+    },
+    "result": {
+      "a": {
+        "left": 100,
+        "top": 10,
+        "width": 200,
+        "height": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/rune",
+    "crates/rune-core",
+    "crates/rune-edit",
+    "crates/rune-gpu",
+    "crates/rune-image",
+    "crates/rune-justify",
+    "crates/rune-media",
+    "crates/rune-motion",
+    "crates/rune-paint",
+    "crates/rune-present",
+    "crates/rune-preview",
+    "crates/rune-spell",
+    "crates/rune-staging",
+    "crates/rune-taffy",
+    "crates/rune-text",
+    "crates/rune-transfer",
+    "crates/procwatch",
+]
+exclude = ["vendor/accesskit_atspi_common", "vendor/accesskit_macos", "vendor/accesskit_unix", "vendor/accesskit_windows", "vendor/naga", "vendor/parley_engine", "vendor/sctk-adwaita", "vendor/tiny-skia-path", "vendor/wgpu-hal", "vendor/winit"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+blake3 = "1"
+block2 = "0.6"
+brotli-decompressor = { version = "5", default-features = false, features = ["std"] }
+bytemuck = { version = "1.25", features = ["derive"] }
+half = "2"
+image = { version = "0.25", default-features = false }
+jpeg-decoder = { version = "0.3", default-features = false }
+js-sys = "0.3"
+libc = "0.2"
+moxcms = "0.8"
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false }
+objc2-core-foundation = { version = "0.3", default-features = false }
+objc2-core-graphics = { version = "0.3", default-features = false }
+objc2-core-video = { version = "0.3", default-features = false }
+objc2-foundation = { version = "0.3", default-features = false }
+objc2-metal = { version = "0.3", default-features = false }
+parley = { version = "0.12", default-features = false }
+parley_engine = { version = "0.12", default-features = false }
+png = "0.18"
+pollster = "1"
+procwatch = { path = "crates/procwatch" }
+resvg = { version = "0.50", default-features = false }
+rune-core = { path = "crates/rune-core", default-features = false }
+rune-edit = { path = "crates/rune-edit" }
+rune-gpu = { path = "crates/rune-gpu", default-features = false }
+rune-image = { path = "crates/rune-image", default-features = false }
+rune-justify = { path = "crates/rune-justify" }
+rune-media = { path = "crates/rune-media", default-features = false }
+rune-motion = { path = "crates/rune-motion" }
+rune-paint = { path = "crates/rune-paint" }
+rune-present = { path = "crates/rune-present" }
+rune-preview = { path = "crates/rune-preview" }
+rune-spell = { path = "crates/rune-spell", default-features = false }
+rune-staging = { path = "crates/rune-staging" }
+rune-taffy = { path = "crates/rune-taffy" }
+rune-text = { path = "crates/rune-text", default-features = false }
+rune-transfer = { path = "crates/rune-transfer", default-features = false }
+rustc-hash = "2"
+serde = "1"
+serde_json = "1"
+skrifa = "0.44"
+taffy = { version = "0.15", default-features = false }
+unicode-segmentation = "1.13"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = "0.3"
+wgpu = { version = "~30.0.1", default-features = false }
+wgpu-naga-bridge = "~30.0.1"
+windows = "0.62"
+windows-core = "0.62"
+windows-sys = "0.61"
+winit = { version = "0.30.13", default-features = false }
+zeno = "0.3.3"
+zeroize = "1.8"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+unsafe_code = "deny"

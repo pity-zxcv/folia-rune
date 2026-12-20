@@ -1,0 +1,32 @@
+{
+  "before": [
+    null,
+    null
+  ],
+  "held": [
+    true,
+    {
+      "modId": "m",
+      "origin": "sources"
+    },
+    {
+      "v": 1
+    },
+    null
+  ],
+  "errors": [
+    "provider \"a\" already exists",
+    "provider \"a\" already exists",
+    "provider \"netease\" already exists"
+  ],
+  "replace": true,
+  "released": [
+    null,
+    null
+  ],
+  "releaseTwice": null,
+  "capType": [
+    null,
+    null
+  ]
+}

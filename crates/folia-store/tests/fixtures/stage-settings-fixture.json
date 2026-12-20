@@ -1,0 +1,282 @@
+{
+  "initial": {
+    "enableNowPlayingStage": false,
+    "enablePlayerCapStage": false,
+    "playerCapHost": "localhost:8765",
+    "playerCapPlayer": "",
+    "playerCapTimeBasis": "play_time",
+    "playerCapSticky": true,
+    "webObsThemeMode": "builtin",
+    "stageTrackPillMode": "auto",
+    "stageTrackPillTimeoutSec": 10,
+    "stageTrackPillOnHome": false,
+    "stageTrackPillInObs": false,
+    "stageTrackPillPosition": null,
+    "obsKeepMainWindowAnimation": false
+  },
+  "cases": [
+    {
+      "label": "source-now",
+      "state": {
+        "enableNowPlayingStage": true,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "localhost:8765",
+        "playerCapPlayer": "",
+        "playerCapTimeBasis": "play_time",
+        "playerCapSticky": true,
+        "webObsThemeMode": "builtin",
+        "stageTrackPillMode": "auto",
+        "stageTrackPillTimeoutSec": 10,
+        "stageTrackPillOnHome": false,
+        "stageTrackPillInObs": false,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": false
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "source-cap",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": true,
+        "playerCapHost": "localhost:8765",
+        "playerCapPlayer": "",
+        "playerCapTimeBasis": "play_time",
+        "playerCapSticky": true,
+        "webObsThemeMode": "builtin",
+        "stageTrackPillMode": "auto",
+        "stageTrackPillTimeoutSec": 10,
+        "stageTrackPillOnHome": false,
+        "stageTrackPillInObs": false,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": false
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "source-null",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "localhost:8765",
+        "playerCapPlayer": "",
+        "playerCapTimeBasis": "play_time",
+        "playerCapSticky": true,
+        "webObsThemeMode": "builtin",
+        "stageTrackPillMode": "auto",
+        "stageTrackPillTimeoutSec": 10,
+        "stageTrackPillOnHome": false,
+        "stageTrackPillInObs": false,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": false
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "playercap-fields",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "host:1",
+        "playerCapPlayer": "mpv",
+        "playerCapTimeBasis": "timestamp",
+        "playerCapSticky": false,
+        "webObsThemeMode": "builtin",
+        "stageTrackPillMode": "auto",
+        "stageTrackPillTimeoutSec": 10,
+        "stageTrackPillOnHome": false,
+        "stageTrackPillInObs": false,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": false
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "webobs-ai",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "host:1",
+        "playerCapPlayer": "mpv",
+        "playerCapTimeBasis": "timestamp",
+        "playerCapSticky": false,
+        "webObsThemeMode": "ai",
+        "stageTrackPillMode": "auto",
+        "stageTrackPillTimeoutSec": 10,
+        "stageTrackPillOnHome": false,
+        "stageTrackPillInObs": false,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": false
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "pill-mode-never",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "host:1",
+        "playerCapPlayer": "mpv",
+        "playerCapTimeBasis": "timestamp",
+        "playerCapSticky": false,
+        "webObsThemeMode": "ai",
+        "stageTrackPillMode": "never",
+        "stageTrackPillTimeoutSec": 10,
+        "stageTrackPillOnHome": false,
+        "stageTrackPillInObs": false,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": false
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "pill-timeout-low",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "host:1",
+        "playerCapPlayer": "mpv",
+        "playerCapTimeBasis": "timestamp",
+        "playerCapSticky": false,
+        "webObsThemeMode": "ai",
+        "stageTrackPillMode": "never",
+        "stageTrackPillTimeoutSec": 3,
+        "stageTrackPillOnHome": false,
+        "stageTrackPillInObs": false,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": false
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "pill-timeout-high",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "host:1",
+        "playerCapPlayer": "mpv",
+        "playerCapTimeBasis": "timestamp",
+        "playerCapSticky": false,
+        "webObsThemeMode": "ai",
+        "stageTrackPillMode": "never",
+        "stageTrackPillTimeoutSec": 60,
+        "stageTrackPillOnHome": false,
+        "stageTrackPillInObs": false,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": false
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "pill-toggles",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "host:1",
+        "playerCapPlayer": "mpv",
+        "playerCapTimeBasis": "timestamp",
+        "playerCapSticky": false,
+        "webObsThemeMode": "ai",
+        "stageTrackPillMode": "never",
+        "stageTrackPillTimeoutSec": 60,
+        "stageTrackPillOnHome": true,
+        "stageTrackPillInObs": true,
+        "stageTrackPillPosition": null,
+        "obsKeepMainWindowAnimation": true
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    },
+    {
+      "label": "pill-pos",
+      "state": {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false,
+        "playerCapHost": "host:1",
+        "playerCapPlayer": "mpv",
+        "playerCapTimeBasis": "timestamp",
+        "playerCapSticky": false,
+        "webObsThemeMode": "ai",
+        "stageTrackPillMode": "never",
+        "stageTrackPillTimeoutSec": 60,
+        "stageTrackPillOnHome": true,
+        "stageTrackPillInObs": true,
+        "stageTrackPillPosition": {
+          "x": 1,
+          "y": 0
+        },
+        "obsKeepMainWindowAnimation": true
+      },
+      "storage": {
+        "clear": null,
+        "getItem": null,
+        "key": null,
+        "length": null,
+        "removeItem": null,
+        "setItem": null
+      }
+    }
+  ]
+}

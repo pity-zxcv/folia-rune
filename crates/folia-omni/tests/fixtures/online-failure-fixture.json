@@ -1,0 +1,402 @@
+{
+  "caseIds": [
+    "unreachable",
+    "local-service-stopped",
+    "retry-later",
+    "sign-in-needed",
+    "account-refused",
+    "subscription-required",
+    "purchase-required",
+    "entitlement-required",
+    "preview-only",
+    "region-restricted",
+    "not-configured",
+    "taken-down",
+    "no-audio",
+    "audio-unplayable",
+    "not-public",
+    "refused",
+    "unknown"
+  ],
+  "cases": {
+    "refusalAuth": {
+      "case": "sign-in-needed",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "errorCode": "auth-required"
+      }
+    },
+    "refusalSubscription": {
+      "case": "subscription-required",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "errorCode": "subscription-required"
+      }
+    },
+    "refusalPreview": {
+      "case": "preview-only",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "errorCode": "preview-only"
+      }
+    },
+    "refusalRegion": {
+      "case": "region-restricted",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "errorCode": "region-restricted"
+      }
+    },
+    "refusalNotPublic": {
+      "case": "not-public",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "errorCode": "not-public"
+      }
+    },
+    "namedCase": {
+      "case": "taken-down",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "case": "taken-down"
+      }
+    },
+    "invalidNamedCase": {
+      "case": "unknown",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "case": "unknown"
+      }
+    },
+    "retryAfter": {
+      "case": "retry-later",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "retryAfterMs": 2500
+      }
+    },
+    "status429": {
+      "case": "retry-later",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "httpStatus": 429
+      }
+    },
+    "status500": {
+      "case": "unreachable",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "httpStatus": 500
+      }
+    },
+    "status400": {
+      "case": "refused",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "httpStatus": 400
+      }
+    },
+    "status399": {
+      "case": "unknown",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "httpStatus": 399
+      }
+    },
+    "networkError": {
+      "case": "unreachable",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "errorCode": "network"
+      }
+    },
+    "notPlayableError": {
+      "case": "no-audio",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "errorCode": "not-playable"
+      }
+    },
+    "platformCode": {
+      "case": "refused",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "code": "123.5"
+      }
+    },
+    "platformMessage": {
+      "case": "refused",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "message": "platform said no"
+      }
+    },
+    "unknown": {
+      "case": "unknown",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {}
+    },
+    "providerThrownFacts": {
+      "case": "retry-later",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "httpStatus": 503,
+        "retryAfterMs": 1200,
+        "errorCode": "network"
+      }
+    },
+    "detailOverridesThrown": {
+      "case": "retry-later",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "httpStatus": 404,
+        "retryAfterMs": 100,
+        "errorCode": "network"
+      }
+    },
+    "notedError": {
+      "case": "taken-down",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "case": "taken-down",
+        "message": "gone",
+        "httpStatus": 410
+      }
+    },
+    "timeoutError": {
+      "case": "unreachable",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "errorCode": "network",
+        "timedOut": true
+      }
+    },
+    "signedOutAt": {
+      "case": "unknown",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "signedOut": true
+      }
+    },
+    "signedOutDetail": {
+      "case": "unknown",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "signedOut": true
+      }
+    },
+    "normalization": {
+      "case": "no-audio",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "case": "no-audio",
+        "code": "",
+        "upstreamCode": "42"
+      }
+    },
+    "validNormalization": {
+      "case": "region-restricted",
+      "operation": "playback-url",
+      "providerId": "netease",
+      "facts": {
+        "case": "region-restricted",
+        "code": "E_REGION",
+        "message": "region",
+        "httpStatus": 403,
+        "upstreamCode": "U1",
+        "retryAfterMs": 0,
+        "likelyCause": "region"
+      }
+    }
+  },
+  "behavior": {
+    "unreachable": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": true,
+      "autoRetry": [
+        1000,
+        3000
+      ]
+    },
+    "local-service-stopped": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": true,
+      "autoRetry": []
+    },
+    "retry-later": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "sign-in-needed": {
+      "stopsDefault": true,
+      "stopsAutoSkip": true,
+      "retry": false,
+      "autoRetry": []
+    },
+    "account-refused": {
+      "stopsDefault": true,
+      "stopsAutoSkip": true,
+      "retry": false,
+      "autoRetry": []
+    },
+    "subscription-required": {
+      "stopsDefault": true,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "purchase-required": {
+      "stopsDefault": true,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "entitlement-required": {
+      "stopsDefault": true,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "preview-only": {
+      "stopsDefault": true,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "region-restricted": {
+      "stopsDefault": true,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "not-configured": {
+      "stopsDefault": true,
+      "stopsAutoSkip": true,
+      "retry": false,
+      "autoRetry": []
+    },
+    "taken-down": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "no-audio": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "audio-unplayable": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "not-public": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": false,
+      "autoRetry": []
+    },
+    "refused": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": true,
+      "autoRetry": []
+    },
+    "unknown": {
+      "stopsDefault": false,
+      "stopsAutoSkip": false,
+      "retry": true,
+      "autoRetry": []
+    }
+  },
+  "retryDelays": {
+    "unreachable": [
+      1000,
+      3000
+    ],
+    "unreachableTimedOut": [
+      2000
+    ]
+  },
+  "media": {
+    "nullMedia": {
+      "case": "audio-unplayable",
+      "operation": "media",
+      "providerId": "netease",
+      "facts": {}
+    },
+    "code1": {
+      "case": "audio-unplayable",
+      "operation": "media",
+      "providerId": "netease",
+      "facts": {
+        "code": "1",
+        "message": "aborted"
+      }
+    },
+    "code2": {
+      "case": "unreachable",
+      "operation": "media",
+      "providerId": "netease",
+      "facts": {
+        "code": "2",
+        "message": "network"
+      }
+    },
+    "code3": {
+      "case": "audio-unplayable",
+      "operation": "media",
+      "providerId": "netease",
+      "facts": {
+        "code": "3",
+        "message": "decode"
+      }
+    },
+    "code4NoProvider": {
+      "case": "audio-unplayable",
+      "operation": "media",
+      "facts": {
+        "code": "4"
+      }
+    },
+    "fractional": {
+      "case": "audio-unplayable",
+      "operation": "media",
+      "providerId": "netease",
+      "facts": {
+        "message": "odd"
+      }
+    }
+  }
+}

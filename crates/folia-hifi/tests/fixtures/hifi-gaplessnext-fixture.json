@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "label": "happy",
+      "out": "local:l2",
+      "sameNext": true
+    },
+    {
+      "label": "webRoute",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "noCurrent",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "promoted",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "loading",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "engineWrong",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "engineError",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "loopOne",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "playerNotThere",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "sameSongNext",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "noNext",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "loopAround",
+      "out": "local:l2",
+      "sameNext": false
+    },
+    {
+      "label": "navidromeNext",
+      "out": "navidrome:n",
+      "sameNext": true
+    },
+    {
+      "label": "onlineNext",
+      "out": null,
+      "sameNext": false
+    },
+    {
+      "label": "routeWeb",
+      "out": null,
+      "sameNext": false
+    }
+  ],
+  "keys": {
+    "local1": "local:l1",
+    "local2": "local:l2",
+    "navi": "navidrome:n",
+    "online": "online:qq:o"
+  }
+}

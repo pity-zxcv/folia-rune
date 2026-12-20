@@ -1,0 +1,84 @@
+{
+  "normal": {
+    "requested": [
+      "folia-mod://mod-a/locales/en.json",
+      "folia-mod://mod-a/locales/zh-CN.json",
+      "folia-mod://mod-a/locales/zh-TW.json",
+      "folia-mod://mod-a/locales/in.json",
+      "folia-mod://mod-a/locales/vi.json"
+    ],
+    "added": [],
+    "removed": [],
+    "unloadType": "function"
+  },
+  "cleaned": {
+    "requested": [
+      "folia-mod://mod-a/i18n/en.json",
+      "folia-mod://mod-a/i18n/zh-CN.json",
+      "folia-mod://mod-a/i18n/zh-TW.json",
+      "folia-mod://mod-a/i18n/in.json",
+      "folia-mod://mod-a/i18n/vi.json"
+    ],
+    "added": [],
+    "removed": [],
+    "unloadType": "function"
+  },
+  "empty": {
+    "requested": [],
+    "added": [],
+    "removed": [],
+    "unloadType": "function"
+  },
+  "noClient": {
+    "requested": [],
+    "added": [],
+    "removed": [],
+    "unloadType": "function"
+  },
+  "badOrigin": {
+    "requested": [],
+    "added": [],
+    "removed": [],
+    "unloadType": "function"
+  },
+  "resourceAcceptance": {
+    "requested": [
+      "folia-mod://mod-a/locales/en.json",
+      "folia-mod://mod-a/locales/zh-CN.json",
+      "folia-mod://mod-a/locales/zh-TW.json",
+      "folia-mod://mod-a/locales/in.json",
+      "folia-mod://mod-a/locales/vi.json"
+    ],
+    "added": [
+      {
+        "language": "en",
+        "namespace": "folium-mod/mod-a",
+        "resources": {
+          "hello": "Hello"
+        },
+        "deep": true,
+        "overwrite": true
+      },
+      {
+        "language": "in",
+        "namespace": "folium-mod/mod-a",
+        "resources": {
+          "in": "yes"
+        },
+        "deep": true,
+        "overwrite": true
+      }
+    ],
+    "removed": [
+      {
+        "language": "en",
+        "namespace": "folium-mod/mod-a"
+      },
+      {
+        "language": "in",
+        "namespace": "folium-mod/mod-a"
+      }
+    ],
+    "unloadType": "function"
+  }
+}

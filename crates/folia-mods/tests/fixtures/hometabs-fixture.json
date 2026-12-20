@@ -1,0 +1,86 @@
+{
+  "validation": [
+    {
+      "thrown": "homeTabs.register: mount must be a function"
+    },
+    {
+      "thrown": "homeTabs.register: label must contain localized text"
+    },
+    {
+      "thrown": "homeTabs.register: label must contain localized text"
+    },
+    {
+      "thrown": "homeTabs.register: label must contain localized text"
+    },
+    {
+      "thrown": "homeTabs.register: order must be finite"
+    }
+  ],
+  "selectMissing": false,
+  "before": {
+    "activeId": null,
+    "list": []
+  },
+  "afterRegister": {
+    "activeId": null,
+    "list": [
+      {
+        "id": "m:tab",
+        "modId": "m",
+        "name": "tab",
+        "def": {
+          "id": "tab",
+          "mount": "function",
+          "label": {
+            "en": "Tab"
+          },
+          "order": 2,
+          "extra": "kept"
+        }
+      }
+    ]
+  },
+  "selectValid": true,
+  "afterSelect": {
+    "activeId": "m:tab",
+    "list": [
+      {
+        "id": "m:tab",
+        "modId": "m",
+        "name": "tab",
+        "def": {
+          "id": "tab",
+          "mount": "function",
+          "label": {
+            "en": "Tab"
+          },
+          "order": 2,
+          "extra": "kept"
+        }
+      }
+    ]
+  },
+  "afterClose": {
+    "activeId": null,
+    "list": [
+      {
+        "id": "m:tab",
+        "modId": "m",
+        "name": "tab",
+        "def": {
+          "id": "tab",
+          "mount": "function",
+          "label": {
+            "en": "Tab"
+          },
+          "order": 2,
+          "extra": "kept"
+        }
+      }
+    ]
+  },
+  "afterRemoveActive": {
+    "activeId": null,
+    "list": []
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "mock": {
+    "dimensions": {
+      "blob:bg": [
+        2000,
+        1000
+      ],
+      "blob:portrait": [
+        900,
+        500
+      ],
+      "blob:emoji": [
+        300,
+        200
+      ],
+      "blob:avatar": [
+        600,
+        400
+      ],
+      "blob:gif-portrait": [
+        900,
+        500
+      ],
+      "blob:gif-emoji": [
+        300,
+        200
+      ],
+      "blob:gif-avatar": [
+        600,
+        400
+      ],
+      "blob:big-avatar-0": [
+        600,
+        400
+      ],
+      "blob:big-avatar-1": [
+        600,
+        400
+      ],
+      "blob:big-avatar-2": [
+        600,
+        400
+      ],
+      "blob:big-avatar-3": [
+        600,
+        400
+      ]
+    },
+    "blobs": {
+      "blob:bg": {
+        "type": "image/png",
+        "text": "background",
+        "size": null,
+        "byteFiller": null
+      },
+      "blob:portrait": {
+        "type": "image/png",
+        "text": "portrait",
+        "size": null,
+        "byteFiller": null
+      },
+      "blob:emoji": {
+        "type": "image/png",
+        "text": "emoji",
+        "size": null,
+        "byteFiller": null
+      },
+      "blob:avatar": {
+        "type": "image/png",
+        "text": "avatar",
+        "size": null,
+        "byteFiller": null
+      },
+      "blob:gif-portrait": {
+        "type": "image/gif",
+        "text": "tiny-gif-bytes",
+        "size": null,
+        "byteFiller": null
+      },
+      "blob:gif-emoji": {
+        "type": "image/gif",
+        "text": "tiny-gif-bytes",
+        "size": null,
+        "byteFiller": null
+      },
+      "blob:gif-avatar": {
+        "type": "image/gif",
+        "text": "tiny-gif-bytes",
+        "size": null,
+        "byteFiller": null
+      },
+      "blob:big-avatar-0": {
+        "type": "image/gif",
+        "text": null,
+        "size": 3900000,
+        "byteFiller": "x"
+      },
+      "blob:big-avatar-1": {
+        "type": "image/gif",
+        "text": null,
+        "size": 3900000,
+        "byteFiller": "x"
+      },
+      "blob:big-avatar-2": {
+        "type": "image/gif",
+        "text": null,
+        "size": 3900000,
+        "byteFiller": "x"
+      },
+      "blob:big-avatar-3": {
+        "type": "image/gif",
+        "text": null,
+        "size": 3900000,
+        "byteFiller": "x"
+      }
+    }
+  },
+  "cases": {
+    "none": {
+      "sources": {
+        "monetBackground": "none",
+        "nomandBackground": "none",
+        "portrait": "default",
+        "emojis": "default",
+        "avatars": "default"
+      },
+      "assets": {
+        "monetBackgroundImage": {
+          "id": "background",
+          "name": "background.png",
+          "url": "blob:bg"
+        },
+        "monetPortraitImage": {
+          "id": "portrait",
+          "name": "portrait.png",
+          "url": "blob:portrait"
+        },
+        "cappellaCustomEmojiImages": [
+          {
+            "id": "emoji",
+            "name": "emoji.png",
+            "url": "blob:emoji"
+          }
+        ],
+        "cappellaCustomAvatarImages": [
+          {
+            "id": "avatar",
+            "name": "avatar.png",
+            "url": "blob:avatar"
+          }
+        ]
+      },
+      "result": null
+    },
+    "canvasMixed": {
+      "sources": {
+        "monetBackground": "uploaded-global",
+        "nomandBackground": "none",
+        "portrait": "custom",
+        "emojis": "custom",
+        "avatars": "custom"
+      },
+      "assets": {
+        "monetBackgroundImage": {
+          "id": "background",
+          "name": "background.png",
+          "url": "blob:bg"
+        },
+        "monetPortraitImage": {
+          "id": "portrait",
+          "name": "portrait.png",
+          "url": "blob:portrait"
+        },
+        "cappellaCustomEmojiImages": [
+          {
+            "id": "emoji",
+            "name": "emoji.png",
+            "url": "blob:emoji"
+          }
+        ],
+        "cappellaCustomAvatarImages": [
+          {
+            "id": "avatar",
+            "name": "avatar.png",
+            "url": "blob:avatar"
+          }
+        ]
+      },
+      "result": {
+        "css": "/* Folia OBS custom assets. Paste into OBS Browser Source -> Custom CSS. */\nbody { background-color: rgba(0, 0, 0, 0); margin: 0; overflow: hidden; }\n:root {\n  --folia-obs-custom-bg: url(\"data:image/jpeg;base64,Y2FudmFzOmJsb2I6Ymc6MTI4MHg2NDA6aW1hZ2UvanBlZzowLjgy\");\n  --folia-obs-custom-portrait: url(\"data:image/png;base64,Y2FudmFzOmJsb2I6cG9ydHJhaXQ6NjQweDM1NjppbWFnZS9wbmc6\");\n  --folia-obs-cappella-emojis: \"W3siaWQiOiJlbW9qaSIsIm5hbWUiOiJlbW9qaS5wbmciLCJ1cmwiOiJkYXRhOmltYWdlL3BuZztiYXNlNjQsWTJGdWRtRnpPbUpzYjJJNlpXMXZhbWs2TVRJNGVEZzFPbWx0WVdkbEwzQnVaem89In1d\";\n  --folia-obs-cappella-avatars: \"W3siaWQiOiJhdmF0YXIiLCJuYW1lIjoiYXZhdGFyLnBuZyIsInVybCI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxZMkZ1ZG1Gek9tSnNiMkk2WVhaaGRHRnlPakkxTm5neE56RTZhVzFoWjJVdmNHNW5PZz09In1d\";\n}\n",
+        "cssLength": 766,
+        "cssSha256": "f8de6f080b9f7fa12651cf2acc7ee19a0a7ca2bfe80f3284878ee67ce771f75b",
+        "degradedGifCount": 0
+      }
+    },
+    "rawGif": {
+      "sources": {
+        "monetBackground": "uploaded-global",
+        "nomandBackground": "none",
+        "portrait": "custom",
+        "emojis": "custom",
+        "avatars": "custom"
+      },
+      "assets": {
+        "monetBackgroundImage": {
+          "id": "background",
+          "name": "background.png",
+          "url": "blob:bg"
+        },
+        "monetPortraitImage": {
+          "id": "portrait-gif",
+          "name": "portrait-gif.png",
+          "url": "blob:gif-portrait"
+        },
+        "cappellaCustomEmojiImages": [
+          {
+            "id": "emoji-gif",
+            "name": "emoji-gif.png",
+            "url": "blob:gif-emoji"
+          }
+        ],
+        "cappellaCustomAvatarImages": [
+          {
+            "id": "avatar-gif",
+            "name": "avatar-gif.png",
+            "url": "blob:gif-avatar"
+          }
+        ]
+      },
+      "result": {
+        "css": "/* Folia OBS custom assets. Paste into OBS Browser Source -> Custom CSS. */\nbody { background-color: rgba(0, 0, 0, 0); margin: 0; overflow: hidden; }\n:root {\n  --folia-obs-custom-bg: url(\"data:image/jpeg;base64,Y2FudmFzOmJsb2I6Ymc6MTI4MHg2NDA6aW1hZ2UvanBlZzowLjgy\");\n  --folia-obs-custom-portrait: url(\"data:image/gif;base64,dGlueS1naWYtYnl0ZXM=\");\n  --folia-obs-cappella-emojis: \"W3siaWQiOiJlbW9qaS1naWYiLCJuYW1lIjoiZW1vamktZ2lmLnBuZyIsInVybCI6ImRhdGE6aW1hZ2UvZ2lmO2Jhc2U2NCxkR2x1ZVMxbmFXWXRZbmwwWlhNPSJ9XQ==\";\n  --folia-obs-cappella-avatars: \"W3siaWQiOiJhdmF0YXItZ2lmIiwibmFtZSI6ImF2YXRhci1naWYucG5nIiwidXJsIjoiZGF0YTppbWFnZS9naWY7YmFzZTY0LGRHbHVlUzFuYVdZdFlubDBaWE09In1d\";\n}\n",
+        "cssLength": 678,
+        "cssSha256": "c484a51c48f2b7e37b0aae63675b723ac36c08b520cff74ec65a2e54cc94ec5a",
+        "degradedGifCount": 0
+      }
+    },
+    "downgrade": {
+      "sources": {
+        "monetBackground": "uploaded-global",
+        "nomandBackground": "none",
+        "portrait": "custom",
+        "emojis": "custom",
+        "avatars": "custom"
+      },
+      "assets": {
+        "monetBackgroundImage": null,
+        "monetPortraitImage": null,
+        "cappellaCustomEmojiImages": [],
+        "cappellaCustomAvatarImages": [
+          {
+            "id": "big-avatar-0",
+            "name": "big-avatar-0.png",
+            "url": "blob:big-avatar-0"
+          },
+          {
+            "id": "big-avatar-1",
+            "name": "big-avatar-1.png",
+            "url": "blob:big-avatar-1"
+          },
+          {
+            "id": "big-avatar-2",
+            "name": "big-avatar-2.png",
+            "url": "blob:big-avatar-2"
+          },
+          {
+            "id": "big-avatar-3",
+            "name": "big-avatar-3.png",
+            "url": "blob:big-avatar-3"
+          }
+        ]
+      },
+      "result": {
+        "css": null,
+        "cssLength": 13867448,
+        "cssSha256": "4719e9cb3a627d8dc6c9d6da65fb4bc8fbca83abcf611079383df8f291df2cfa",
+        "degradedGifCount": 2
+      }
+    }
+  }
+}

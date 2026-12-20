@@ -1,0 +1,1729 @@
+{
+ "plans": [
+  {
+   "count": 3,
+   "anchorX": 512,
+   "anchorY": null,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 512,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 48,
+    "orderLength": 48,
+    "firstSlots": [
+     {
+      "key": "0,-1,2",
+      "x": 272,
+      "y": -680
+     },
+     {
+      "key": "0,-1,1",
+      "x": 0,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,3",
+      "x": 0,
+      "y": -680
+     },
+     {
+      "key": "0,-1,11",
+      "x": 272,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     },
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 3,
+   "anchorX": 512,
+   "anchorY": null,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 512,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 40,
+    "orderLength": 40,
+    "firstSlots": [
+     {
+      "key": "0,-1,1",
+      "x": 0,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,3",
+      "x": 0,
+      "y": -680
+     },
+     {
+      "key": "0,-1,11",
+      "x": 272,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     },
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,6",
+      "x": 0,
+      "y": -408
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 3,
+   "anchorX": null,
+   "anchorY": 640,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": 640
+    },
+    "axis": "y",
+    "capacity": 48,
+    "orderLength": 48,
+    "firstSlots": [
+     {
+      "key": "0,0,7",
+      "x": 816,
+      "y": 544
+     },
+     {
+      "key": "0,0,9",
+      "x": 816,
+      "y": 816
+     },
+     {
+      "key": "0,0,6",
+      "x": 544,
+      "y": 544
+     },
+     {
+      "key": "0,0,1",
+      "x": 408,
+      "y": 0
+     },
+     {
+      "key": "0,0,4",
+      "x": 1224,
+      "y": 272
+     },
+     {
+      "key": "0,0,10",
+      "x": 1088,
+      "y": 816
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 3,
+   "anchorX": null,
+   "anchorY": 640,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": 640
+    },
+    "axis": "y",
+    "capacity": 40,
+    "orderLength": 40,
+    "firstSlots": [
+     {
+      "key": "0,0,7",
+      "x": 816,
+      "y": 544
+     },
+     {
+      "key": "0,0,9",
+      "x": 816,
+      "y": 816
+     },
+     {
+      "key": "0,0,6",
+      "x": 544,
+      "y": 544
+     },
+     {
+      "key": "0,0,1",
+      "x": 408,
+      "y": 0
+     },
+     {
+      "key": "0,0,4",
+      "x": 1224,
+      "y": 272
+     },
+     {
+      "key": "0,0,10",
+      "x": 1088,
+      "y": 816
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 3,
+   "anchorX": null,
+   "anchorY": null,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 48,
+    "orderLength": 48,
+    "firstSlots": [
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,0",
+      "x": 816,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,9",
+      "x": 816,
+      "y": -272
+     },
+     {
+      "key": "0,-1,4",
+      "x": 1088,
+      "y": -544
+     },
+     {
+      "key": "0,-1,2",
+      "x": 272,
+      "y": -680
+     },
+     {
+      "key": "0,-1,8",
+      "x": 1088,
+      "y": -272
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 3,
+   "anchorX": null,
+   "anchorY": null,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 40,
+    "orderLength": 40,
+    "firstSlots": [
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,0",
+      "x": 816,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,9",
+      "x": 816,
+      "y": -272
+     },
+     {
+      "key": "0,-1,4",
+      "x": 1088,
+      "y": -544
+     },
+     {
+      "key": "0,-1,8",
+      "x": 1088,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 20,
+   "anchorX": 512,
+   "anchorY": null,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 512,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 72,
+    "orderLength": 72,
+    "firstSlots": [
+     {
+      "key": "0,-1,2",
+      "x": 272,
+      "y": -680
+     },
+     {
+      "key": "0,-1,1",
+      "x": 0,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,3",
+      "x": 0,
+      "y": -680
+     },
+     {
+      "key": "0,-1,11",
+      "x": 272,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     },
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 20,
+   "anchorX": 512,
+   "anchorY": null,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 512,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 60,
+    "orderLength": 60,
+    "firstSlots": [
+     {
+      "key": "0,-1,1",
+      "x": 0,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,3",
+      "x": 0,
+      "y": -680
+     },
+     {
+      "key": "0,-1,11",
+      "x": 272,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     },
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,6",
+      "x": 0,
+      "y": -408
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 20,
+   "anchorX": null,
+   "anchorY": 640,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": 640
+    },
+    "axis": "y",
+    "capacity": 48,
+    "orderLength": 48,
+    "firstSlots": [
+     {
+      "key": "0,0,7",
+      "x": 816,
+      "y": 544
+     },
+     {
+      "key": "0,0,9",
+      "x": 816,
+      "y": 816
+     },
+     {
+      "key": "0,0,6",
+      "x": 544,
+      "y": 544
+     },
+     {
+      "key": "0,0,1",
+      "x": 408,
+      "y": 0
+     },
+     {
+      "key": "0,0,4",
+      "x": 1224,
+      "y": 272
+     },
+     {
+      "key": "0,0,10",
+      "x": 1088,
+      "y": 816
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 20,
+   "anchorX": null,
+   "anchorY": 640,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": 640
+    },
+    "axis": "y",
+    "capacity": 40,
+    "orderLength": 40,
+    "firstSlots": [
+     {
+      "key": "0,0,7",
+      "x": 816,
+      "y": 544
+     },
+     {
+      "key": "0,0,9",
+      "x": 816,
+      "y": 816
+     },
+     {
+      "key": "0,0,6",
+      "x": 544,
+      "y": 544
+     },
+     {
+      "key": "0,0,1",
+      "x": 408,
+      "y": 0
+     },
+     {
+      "key": "0,0,4",
+      "x": 1224,
+      "y": 272
+     },
+     {
+      "key": "0,0,10",
+      "x": 1088,
+      "y": 816
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 20,
+   "anchorX": null,
+   "anchorY": null,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 48,
+    "orderLength": 48,
+    "firstSlots": [
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,0",
+      "x": 816,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,9",
+      "x": 816,
+      "y": -272
+     },
+     {
+      "key": "0,-1,4",
+      "x": 1088,
+      "y": -544
+     },
+     {
+      "key": "0,-1,2",
+      "x": 272,
+      "y": -680
+     },
+     {
+      "key": "0,-1,8",
+      "x": 1088,
+      "y": -272
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 20,
+   "anchorX": null,
+   "anchorY": null,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 40,
+    "orderLength": 40,
+    "firstSlots": [
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,0",
+      "x": 816,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,9",
+      "x": 816,
+      "y": -272
+     },
+     {
+      "key": "0,-1,4",
+      "x": 1088,
+      "y": -544
+     },
+     {
+      "key": "0,-1,8",
+      "x": 1088,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 80,
+   "anchorX": 512,
+   "anchorY": null,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 512,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 108,
+    "orderLength": 108,
+    "firstSlots": [
+     {
+      "key": "0,-1,2",
+      "x": 272,
+      "y": -680
+     },
+     {
+      "key": "0,-1,1",
+      "x": 0,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,3",
+      "x": 0,
+      "y": -680
+     },
+     {
+      "key": "0,-1,11",
+      "x": 272,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     },
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 80,
+   "anchorX": 512,
+   "anchorY": null,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 512,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 90,
+    "orderLength": 90,
+    "firstSlots": [
+     {
+      "key": "0,-1,1",
+      "x": 0,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,3",
+      "x": 0,
+      "y": -680
+     },
+     {
+      "key": "0,-1,11",
+      "x": 272,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     },
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,6",
+      "x": 0,
+      "y": -408
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 80,
+   "anchorX": null,
+   "anchorY": 640,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": 640
+    },
+    "axis": "y",
+    "capacity": 108,
+    "orderLength": 108,
+    "firstSlots": [
+     {
+      "key": "0,0,7",
+      "x": 816,
+      "y": 544
+     },
+     {
+      "key": "0,0,9",
+      "x": 816,
+      "y": 816
+     },
+     {
+      "key": "0,0,6",
+      "x": 544,
+      "y": 544
+     },
+     {
+      "key": "0,0,1",
+      "x": 408,
+      "y": 0
+     },
+     {
+      "key": "0,0,4",
+      "x": 1224,
+      "y": 272
+     },
+     {
+      "key": "0,0,10",
+      "x": 1088,
+      "y": 816
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 80,
+   "anchorX": null,
+   "anchorY": 640,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": 640
+    },
+    "axis": "y",
+    "capacity": 90,
+    "orderLength": 90,
+    "firstSlots": [
+     {
+      "key": "0,0,7",
+      "x": 816,
+      "y": 544
+     },
+     {
+      "key": "0,0,9",
+      "x": 816,
+      "y": 816
+     },
+     {
+      "key": "0,0,6",
+      "x": 544,
+      "y": 544
+     },
+     {
+      "key": "0,0,1",
+      "x": 408,
+      "y": 0
+     },
+     {
+      "key": "0,0,4",
+      "x": 1224,
+      "y": 272
+     },
+     {
+      "key": "0,0,10",
+      "x": 1088,
+      "y": 816
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 80,
+   "anchorX": null,
+   "anchorY": null,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 108,
+    "orderLength": 108,
+    "firstSlots": [
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,0",
+      "x": 816,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,9",
+      "x": 816,
+      "y": -272
+     },
+     {
+      "key": "0,-1,4",
+      "x": 1088,
+      "y": -544
+     },
+     {
+      "key": "0,-1,2",
+      "x": 272,
+      "y": -680
+     },
+     {
+      "key": "0,-1,8",
+      "x": 1088,
+      "y": -272
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 80,
+   "anchorX": null,
+   "anchorY": null,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 90,
+    "orderLength": 90,
+    "firstSlots": [
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,0",
+      "x": 816,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,9",
+      "x": 816,
+      "y": -272
+     },
+     {
+      "key": "0,-1,4",
+      "x": 1088,
+      "y": -544
+     },
+     {
+      "key": "0,-1,8",
+      "x": 1088,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 300,
+   "anchorX": 512,
+   "anchorY": null,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 512,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 360,
+    "orderLength": 360,
+    "firstSlots": [
+     {
+      "key": "0,-1,2",
+      "x": 272,
+      "y": -680
+     },
+     {
+      "key": "0,-1,1",
+      "x": 0,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,3",
+      "x": 0,
+      "y": -680
+     },
+     {
+      "key": "0,-1,11",
+      "x": 272,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     },
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 300,
+   "anchorX": 512,
+   "anchorY": null,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 512,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 350,
+    "orderLength": 350,
+    "firstSlots": [
+     {
+      "key": "0,-1,1",
+      "x": 0,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,3",
+      "x": 0,
+      "y": -680
+     },
+     {
+      "key": "0,-1,11",
+      "x": 272,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     },
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,6",
+      "x": 0,
+      "y": -408
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 300,
+   "anchorX": null,
+   "anchorY": 640,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": 640
+    },
+    "axis": "y",
+    "capacity": 360,
+    "orderLength": 360,
+    "firstSlots": [
+     {
+      "key": "0,0,7",
+      "x": 816,
+      "y": 544
+     },
+     {
+      "key": "0,0,9",
+      "x": 816,
+      "y": 816
+     },
+     {
+      "key": "0,0,6",
+      "x": 544,
+      "y": 544
+     },
+     {
+      "key": "0,0,1",
+      "x": 408,
+      "y": 0
+     },
+     {
+      "key": "0,0,4",
+      "x": 1224,
+      "y": 272
+     },
+     {
+      "key": "0,0,10",
+      "x": 1088,
+      "y": 816
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 300,
+   "anchorX": null,
+   "anchorY": 640,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": 640
+    },
+    "axis": "y",
+    "capacity": 350,
+    "orderLength": 350,
+    "firstSlots": [
+     {
+      "key": "0,0,7",
+      "x": 816,
+      "y": 544
+     },
+     {
+      "key": "0,0,9",
+      "x": 816,
+      "y": 816
+     },
+     {
+      "key": "0,0,6",
+      "x": 544,
+      "y": 544
+     },
+     {
+      "key": "0,0,1",
+      "x": 408,
+      "y": 0
+     },
+     {
+      "key": "0,0,4",
+      "x": 1224,
+      "y": 272
+     },
+     {
+      "key": "0,0,10",
+      "x": 1088,
+      "y": 816
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 300,
+   "anchorX": null,
+   "anchorY": null,
+   "reservedPerBlock": 0,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 360,
+    "orderLength": 360,
+    "firstSlots": [
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,0",
+      "x": 816,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,9",
+      "x": 816,
+      "y": -272
+     },
+     {
+      "key": "0,-1,4",
+      "x": 1088,
+      "y": -544
+     },
+     {
+      "key": "0,-1,2",
+      "x": 272,
+      "y": -680
+     },
+     {
+      "key": "0,-1,8",
+      "x": 1088,
+      "y": -272
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  },
+  {
+   "count": 300,
+   "anchorX": null,
+   "anchorY": null,
+   "reservedPerBlock": 2,
+   "result": {
+    "origin": {
+     "x": 1000,
+     "y": -500
+    },
+    "axis": "x",
+    "capacity": 350,
+    "orderLength": 350,
+    "firstSlots": [
+     {
+      "key": "0,-1,5",
+      "x": 816,
+      "y": -544
+     },
+     {
+      "key": "0,-1,0",
+      "x": 816,
+      "y": -1088
+     },
+     {
+      "key": "0,-1,9",
+      "x": 816,
+      "y": -272
+     },
+     {
+      "key": "0,-1,4",
+      "x": 1088,
+      "y": -544
+     },
+     {
+      "key": "0,-1,8",
+      "x": 1088,
+      "y": -272
+     },
+     {
+      "key": "0,-1,10",
+      "x": 544,
+      "y": -272
+     }
+    ],
+    "rankOfFirst": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "rankOfAbsent": null
+   }
+  }
+ ],
+ "reuse": [
+  {
+   "label": "same",
+   "anchorX": 512,
+   "count": 80,
+   "reservedPerBlock": 0,
+   "result": true
+  },
+  {
+   "label": "fewer",
+   "anchorX": 512,
+   "count": 40,
+   "reservedPerBlock": 0,
+   "result": true
+  },
+  {
+   "label": "more",
+   "anchorX": 512,
+   "count": 5000,
+   "reservedPerBlock": 0,
+   "result": false
+  },
+  {
+   "label": "moved",
+   "anchorX": 1024,
+   "count": 80,
+   "reservedPerBlock": 0,
+   "result": false
+  },
+  {
+   "label": "windows",
+   "anchorX": 512,
+   "count": 80,
+   "reservedPerBlock": 1,
+   "result": false
+  },
+  {
+   "label": "row-anchor",
+   "anchorX": null,
+   "anchorY": 640,
+   "count": 80,
+   "reservedPerBlock": 0,
+   "result": false
+  },
+  {
+   "label": "null-prev",
+   "anchorX": 512,
+   "count": 80,
+   "reservedPerBlock": 0,
+   "result": false
+  }
+ ],
+ "cameraRange": [
+  {
+   "itemCount": 5,
+   "result": {
+    "minX": -114.31578947368416,
+    "maxX": 1138.3157894736842,
+    "minY": -621.6842105263158,
+    "maxY": -474.31578947368416,
+    "lockedX": true,
+    "lockedY": false
+   }
+  },
+  {
+   "itemCount": 20,
+   "result": {
+    "minX": -231.26315789473688,
+    "maxX": 1138.3157894736842,
+    "minY": -621.6842105263158,
+    "maxY": 341.68421052631584,
+    "lockedX": false,
+    "lockedY": false
+   }
+  },
+  {
+   "itemCount": 200,
+   "result": {
+    "minX": -1047.2631578947369,
+    "maxX": 2671.2631578947367,
+    "minY": -621.6842105263158,
+    "maxY": 613.6842105263158,
+    "lockedX": false,
+    "lockedY": false
+   }
+  }
+ ],
+ "rubberBand": [
+  {
+   "value": -100,
+   "min": 0,
+   "max": 500,
+   "result": -35
+  },
+  {
+   "value": 250,
+   "min": 0,
+   "max": 500,
+   "result": 250
+  },
+  {
+   "value": 700,
+   "min": 0,
+   "max": 500,
+   "result": 570
+  },
+  {
+   "value": 0,
+   "min": 0,
+   "max": 500,
+   "result": 0
+  }
+ ],
+ "crumbs": [
+  {
+   "input": {
+    "rootLabel": "Library",
+    "depth": 0,
+    "layerKey": "x",
+    "currentLabel": "Home",
+    "expanded": false
+   },
+   "result": [
+    {
+     "kind": "root",
+     "label": "Library",
+     "depth": 0
+    },
+    {
+     "kind": "current",
+     "label": "Home",
+     "closesPanel": false
+    }
+   ]
+  },
+  {
+   "input": {
+    "rootLabel": "Library",
+    "depth": 1,
+    "trail": [
+     {
+      "key": "a",
+      "name": "Alpha"
+     }
+    ],
+    "layerKey": "a",
+    "currentLabel": "Alpha",
+    "expanded": false
+   },
+   "result": [
+    {
+     "kind": "root",
+     "label": "Library",
+     "depth": 0
+    },
+    {
+     "kind": "current",
+     "label": "Alpha",
+     "closesPanel": false
+    }
+   ]
+  },
+  {
+   "input": {
+    "rootLabel": "Library",
+    "depth": 3,
+    "trail": [
+     {
+      "key": "a",
+      "name": "Alpha"
+     },
+     {
+      "key": "b",
+      "name": "Beta"
+     },
+     {
+      "key": "c",
+      "name": "Gamma"
+     }
+    ],
+    "layerKey": "c",
+    "currentLabel": "Gamma",
+    "expanded": false
+   },
+   "result": [
+    {
+     "kind": "root",
+     "label": "Library",
+     "depth": 0
+    },
+    {
+     "kind": "more",
+     "hidden": [
+      {
+       "label": "Alpha",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "kind": "layer",
+     "label": "Beta",
+     "depth": 2
+    },
+    {
+     "kind": "current",
+     "label": "Gamma",
+     "closesPanel": false
+    }
+   ]
+  },
+  {
+   "input": {
+    "rootLabel": "Library",
+    "depth": 3,
+    "trail": [
+     {
+      "key": "a",
+      "name": "Alpha"
+     },
+     {
+      "key": "b",
+      "name": "Beta"
+     },
+     {
+      "key": "c",
+      "name": "Gamma"
+     }
+    ],
+    "layerKey": "c",
+    "currentLabel": "Gamma",
+    "expanded": true
+   },
+   "result": [
+    {
+     "kind": "root",
+     "label": "Library",
+     "depth": 0
+    },
+    {
+     "kind": "layer",
+     "label": "Alpha",
+     "depth": 1
+    },
+    {
+     "kind": "layer",
+     "label": "Beta",
+     "depth": 2
+    },
+    {
+     "kind": "current",
+     "label": "Gamma",
+     "closesPanel": false
+    }
+   ]
+  },
+  {
+   "input": {
+    "rootLabel": "Library",
+    "depth": 3,
+    "trail": [
+     {
+      "key": "a",
+      "name": "Alpha"
+     },
+     {
+      "key": "b",
+      "name": "Beta"
+     },
+     {
+      "key": "c",
+      "name": "Gamma"
+     }
+    ],
+    "layerKey": "c",
+    "currentLabel": "Gamma",
+    "panelLabel": "List",
+    "expanded": false
+   },
+   "result": [
+    {
+     "kind": "root",
+     "label": "Library",
+     "depth": 0
+    },
+    {
+     "kind": "more",
+     "hidden": [
+      {
+       "label": "Alpha",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "kind": "layer",
+     "label": "Beta",
+     "depth": 2
+    },
+    {
+     "kind": "current",
+     "label": "Gamma",
+     "closesPanel": true
+    },
+    {
+     "kind": "panel",
+     "label": "List"
+    }
+   ]
+  },
+  {
+   "input": {
+    "rootLabel": "Library",
+    "depth": 3,
+    "trail": [
+     {
+      "key": "a",
+      "name": "Alpha"
+     },
+     {
+      "key": "b",
+      "name": "Beta"
+     },
+     {
+      "key": "c",
+      "name": "Gamma"
+     }
+    ],
+    "layerKey": "stale",
+    "currentLabel": "Gamma",
+    "expanded": false
+   },
+   "result": [
+    {
+     "kind": "root",
+     "label": "Library",
+     "depth": 0
+    },
+    {
+     "kind": "more",
+     "hidden": []
+    },
+    {
+     "kind": "current",
+     "label": "Gamma",
+     "closesPanel": false
+    }
+   ]
+  },
+  {
+   "input": {
+    "rootLabel": "Library",
+    "depth": 2,
+    "trail": [
+     {
+      "key": "a",
+      "name": "Alpha"
+     }
+    ],
+    "layerKey": "a",
+    "currentLabel": "Alpha",
+    "expanded": false
+   },
+   "result": [
+    {
+     "kind": "root",
+     "label": "Library",
+     "depth": 0
+    },
+    {
+     "kind": "more",
+     "hidden": []
+    },
+    {
+     "kind": "current",
+     "label": "Alpha",
+     "closesPanel": false
+    }
+   ]
+  }
+ ]
+}

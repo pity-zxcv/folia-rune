@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "label": "unknown",
+      "status": "unknown-source",
+      "len": null,
+      "data": []
+    },
+    {
+      "label": "middle",
+      "status": "ok",
+      "len": 3,
+      "data": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "tailClip",
+      "status": "ok",
+      "len": 2,
+      "data": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "zero",
+      "status": "ok",
+      "len": 0,
+      "data": []
+    },
+    {
+      "label": "negative",
+      "status": "failed",
+      "len": null,
+      "data": []
+    },
+    {
+      "label": "fraction",
+      "status": "failed",
+      "len": null,
+      "data": []
+    },
+    {
+      "label": "hasBefore",
+      "out": true
+    },
+    {
+      "label": "hasAfter",
+      "out": false
+    },
+    {
+      "label": "keyShape",
+      "out": "49e074901b97dd53624c043187e1c5be"
+    },
+    {
+      "label": "sentCount",
+      "out": 6
+    }
+  ]
+}

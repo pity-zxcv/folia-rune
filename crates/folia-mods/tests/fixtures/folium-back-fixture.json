@@ -1,0 +1,94 @@
+{
+  "rows": [
+    {
+      "label": "playerPanel",
+      "input": {
+        "view": "player",
+        "panel": true
+      },
+      "result": true,
+      "calls": [],
+      "panel": false,
+      "homeTab": null
+    },
+    {
+      "label": "playerNoPanel",
+      "input": {
+        "view": "player",
+        "panel": false
+      },
+      "result": true,
+      "calls": [
+        "player"
+      ],
+      "panel": false,
+      "homeTab": null
+    },
+    {
+      "label": "lattice",
+      "input": {
+        "view": "lattice"
+      },
+      "result": true,
+      "calls": [
+        "wall"
+      ],
+      "panel": false,
+      "homeTab": null
+    },
+    {
+      "label": "homeTab",
+      "input": {
+        "homeTab": "tab"
+      },
+      "result": true,
+      "calls": [],
+      "panel": false,
+      "homeTab": null
+    },
+    {
+      "label": "collection",
+      "input": {
+        "collection": true
+      },
+      "result": true,
+      "calls": [
+        "collection"
+      ],
+      "panel": false,
+      "homeTab": null
+    },
+    {
+      "label": "search",
+      "input": {
+        "search": true
+      },
+      "result": true,
+      "calls": [
+        "search"
+      ],
+      "panel": false,
+      "homeTab": null
+    },
+    {
+      "label": "nothing",
+      "input": {},
+      "result": false,
+      "calls": [],
+      "panel": false,
+      "homeTab": null
+    },
+    {
+      "label": "priorityHomeOverCollection",
+      "input": {
+        "homeTab": "tab",
+        "collection": true,
+        "search": true
+      },
+      "result": true,
+      "calls": [],
+      "panel": false,
+      "homeTab": null
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "empty": {
+    "runningMs": null,
+    "failures": 0,
+    "failurePlaces": 0,
+    "main": null,
+    "slowStart": false,
+    "slowRunning": false,
+    "slowMain": false
+  },
+  "started": {
+    "start": {
+      "state": "started",
+      "ms": 1499
+    },
+    "runningMs": 239.9,
+    "failures": 5,
+    "failurePlaces": 2,
+    "main": {
+      "totalMs": 100,
+      "longestMs": 100
+    },
+    "slowStart": false,
+    "slowRunning": false,
+    "slowMain": false
+  },
+  "slowAll": {
+    "start": {
+      "state": "started",
+      "ms": 1500
+    },
+    "runningMs": 240,
+    "failures": 0,
+    "failurePlaces": 0,
+    "main": {
+      "totalMs": 20,
+      "longestMs": 100
+    },
+    "slowStart": true,
+    "slowRunning": true,
+    "slowMain": true
+  },
+  "startingLate": {
+    "start": {
+      "state": "starting",
+      "late": true
+    },
+    "runningMs": null,
+    "failures": 0,
+    "failurePlaces": 0,
+    "main": null,
+    "slowStart": true,
+    "slowRunning": false,
+    "slowMain": false
+  },
+  "startingNotLate": {
+    "start": {
+      "state": "starting",
+      "late": false
+    },
+    "runningMs": null,
+    "failures": 0,
+    "failurePlaces": 0,
+    "main": null,
+    "slowStart": false,
+    "slowRunning": false,
+    "slowMain": false
+  },
+  "nullStats": {
+    "start": {
+      "state": "started",
+      "ms": 11
+    },
+    "runningMs": null,
+    "failures": 0,
+    "failurePlaces": 1,
+    "main": null,
+    "slowStart": false,
+    "slowRunning": false,
+    "slowMain": false
+  },
+  "slow": {
+    "started": false,
+    "slowAll": true,
+    "empty": false,
+    "nullCost": false
+  }
+}

@@ -1,0 +1,29 @@
+[package]
+name = "folia-mods-runtime"
+description = "QuickJS runtime and host boundary for trusted Folium mods"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+folia-mods = { path = "../folia-mods" }
+rquickjs = { workspace = true, features = ["loader"] }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+url.workspace = true
+base64.workspace = true
+reqwest = { workspace = true, features = ["cookies"] }
+rustls.workspace = true
+keyring.workspace = true
+
+folia-os-seal = { path = "../folia-os-seal" }
+reqwest_cookie_store = { version = "0.10.0", features = ["serde"] }
+cookie_store = { version = "0.22.1", features = ["serde"] }
+
+
+[lints]
+workspace = true

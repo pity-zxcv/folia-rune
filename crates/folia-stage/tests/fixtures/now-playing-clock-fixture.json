@@ -1,0 +1,250 @@
+{
+  "clamp": [
+    {
+      "input": [
+        -1,
+        0
+      ],
+      "output": 0
+    },
+    {
+      "input": [
+        2,
+        0
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        2,
+        10
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        12,
+        10
+      ],
+      "output": 10
+    },
+    {
+      "input": [
+        null,
+        10
+      ],
+      "output": null
+    },
+    {
+      "input": [
+        null,
+        10
+      ],
+      "output": 10
+    },
+    {
+      "input": [
+        5,
+        -1
+      ],
+      "output": 5
+    }
+  ],
+  "anchors": [
+    {
+      "input": {
+        "progressMs": 1000,
+        "rttMs": 200,
+        "paused": false,
+        "durationSec": 10
+      },
+      "output": 1.1
+    },
+    {
+      "input": {
+        "progressMs": 1000,
+        "rttMs": 200,
+        "paused": true,
+        "durationSec": 10
+      },
+      "output": 1
+    },
+    {
+      "input": {
+        "progressMs": -5,
+        "rttMs": -10,
+        "paused": false,
+        "durationSec": 10
+      },
+      "output": 0
+    },
+    {
+      "input": {
+        "progressMs": 12000,
+        "rttMs": 400,
+        "paused": false,
+        "durationSec": 10
+      },
+      "output": 10
+    },
+    {
+      "input": {
+        "progressMs": 12000,
+        "rttMs": 0,
+        "paused": false,
+        "durationSec": 0
+      },
+      "output": 12
+    }
+  ],
+  "progress": [
+    {
+      "input": 0,
+      "output": 0
+    },
+    {
+      "input": 12.9,
+      "output": 12
+    },
+    {
+      "input": "1500",
+      "output": 1500
+    },
+    {
+      "input": "-2",
+      "output": 0
+    },
+    {
+      "input": null,
+      "output": null
+    },
+    {
+      "input": null,
+      "output": null
+    },
+    {
+      "input": "bad",
+      "output": null
+    },
+    {
+      "input": null,
+      "output": 0
+    },
+    {
+      "input": {
+        "undefined": true
+      },
+      "output": null
+    }
+  ],
+  "corrections": [
+    {
+      "input": [
+        1,
+        1.19
+      ],
+      "output": false
+    },
+    {
+      "input": [
+        1,
+        1.2
+      ],
+      "output": false
+    },
+    {
+      "input": [
+        1,
+        1.21
+      ],
+      "output": true
+    },
+    {
+      "input": [
+        1,
+        0.81
+      ],
+      "output": false
+    },
+    {
+      "input": [
+        1,
+        0.8
+      ],
+      "output": false
+    },
+    {
+      "input": [
+        -1,
+        2
+      ],
+      "output": true
+    }
+  ],
+  "keys": [
+    {
+      "input": [
+        null,
+        null
+      ],
+      "output": null
+    },
+    {
+      "input": [
+        {
+          "id": "id",
+          "title": "Song",
+          "artist": "Artist",
+          "album": "Album",
+          "coverUrl": "cover",
+          "durationMs": 1000
+        },
+        null
+      ],
+      "output": "{\"track\":{\"id\":\"id\",\"title\":\"Song\",\"artist\":\"Artist\",\"album\":\"Album\",\"coverUrl\":\"cover\",\"durationMs\":1000},\"lyric\":null}"
+    },
+    {
+      "input": [
+        null,
+        {
+          "source": "test",
+          "title": "Lyric song",
+          "artist": "Lyric artist",
+          "durationMs": 2000,
+          "hasLyric": true,
+          "hasTranslatedLyric": true,
+          "hasKaraokeLyric": false,
+          "lrc": "[00:01.00]a",
+          "translatedLyric": "[00:01.00]b",
+          "karaokeLyric": ""
+        }
+      ],
+      "output": "{\"track\":null,\"lyric\":{\"source\":\"test\",\"title\":\"Lyric song\",\"artist\":\"Lyric artist\",\"durationMs\":2000,\"hasLyric\":true,\"hasTranslatedLyric\":true,\"hasKaraokeLyric\":false,\"lrc\":\"[00:01.00]a\",\"translatedLyric\":\"[00:01.00]b\",\"karaokeLyric\":\"\"}}"
+    },
+    {
+      "input": [
+        {
+          "id": "id",
+          "title": "Song",
+          "artist": "Artist",
+          "album": "Album",
+          "coverUrl": "cover",
+          "durationMs": 1000
+        },
+        {
+          "source": "test",
+          "title": "Lyric song",
+          "artist": "Lyric artist",
+          "durationMs": 2000,
+          "hasLyric": true,
+          "hasTranslatedLyric": true,
+          "hasKaraokeLyric": false,
+          "lrc": "[00:01.00]a",
+          "translatedLyric": "[00:01.00]b",
+          "karaokeLyric": ""
+        }
+      ],
+      "output": "{\"track\":{\"id\":\"id\",\"title\":\"Song\",\"artist\":\"Artist\",\"album\":\"Album\",\"coverUrl\":\"cover\",\"durationMs\":1000},\"lyric\":{\"source\":\"test\",\"title\":\"Lyric song\",\"artist\":\"Lyric artist\",\"durationMs\":2000,\"hasLyric\":true,\"hasTranslatedLyric\":true,\"hasKaraokeLyric\":false,\"lrc\":\"[00:01.00]a\",\"translatedLyric\":\"[00:01.00]b\",\"karaokeLyric\":\"\"}}"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "shifted",
+    "content": "[00:00.00]4分贝分享网 www.4FB.Cn\r\n[ti:Sold Out]\r\n[00:00.00]Sold Out - Hawk Nelson/Jonathan Steingard\r\n[00:00.13]   \r\n[00:00.13]Lyrics by：Jon Steingard\r\n[00:00.40]   \r\n[00:00.40]Hoo hoo hoo hey\r\n[00:16.23]   \r\n[00:16.23]I ain't like no one you met before\r\n[00:20.08]我和你之前遇见的所有人都不一样\r\n[00:20.08]I'm running for the front\r\n[00:21.61]我会奋勇向前 全力奔跑\r\n[00:21.61]When they're all running for the door\r\n[00:23.84]当人们都冲向那道门的时候\r\n[00:23.84]And I won't sit down won't back out\r\n[00:26.21]我不会坐以待毙 也不会退出\r\n[00:26.21]You can't ever shut me up\r\n[00:28.05]你永远不能对我指手划脚\r\n[00:28.05]",
+    "out": [
+      "translation-shifted-to-end-time"
+    ]
+  },
+  {
+    "name": "ordinary",
+    "content": "[00:10.00]I ain't like no one you met before\n[00:10.00]我和你之前遇见的所有人都不一样\n[00:14.00]I'm running for the front\n[00:14.00]我会奋勇向前 全力奔跑\n[00:16.00]When they're all running for the door\n[00:16.00]当人们都冲向那道门的时候\n[00:30.00]\n[00:30.00]And I won't sit down won't back out\n[00:33.00]You can't ever shut me up\n[00:33.00]你永远不能对我指手划脚",
+    "out": []
+  },
+  {
+    "name": "one-language",
+    "content": "[00:10.00]是否对你承诺了太多\n[00:13.00]\n[00:13.00]还是我原本给的就不够\n[00:17.00]\n[00:17.00]你始终有千万种理由\n[00:20.00]",
+    "out": []
+  },
+  {
+    "name": "krc-skipped",
+    "content": "[00:00.00]4分贝分享网 www.4FB.Cn\r\n[ti:Sold Out]\r\n[00:00.00]Sold Out - Hawk Nelson/Jonathan Steingard\r\n[00:00.13]   \r\n[00:00.13]Lyrics by：Jon Steingard\r\n[00:00.40]   \r\n[00:00.40]Hoo hoo hoo hey\r\n[00:16.23]   \r\n[00:16.23]I ain't like no one you met before\r\n[00:20.08]我和你之前遇见的所有人都不一样\r\n[00:20.08]I'm running for the front\r\n[00:21.61]我会奋勇向前 全力奔跑\r\n[00:21.61]When they're all running for the door\r\n[00:23.84]当人们都冲向那道门的时候\r\n[00:23.84]And I won't sit down won't back out\r\n[00:26.21]我不会坐以待毙 也不会退出\r\n[00:26.21]You can't ever shut me up\r\n[00:28.05]你永远不能对我指手划脚\r\n[00:28.05]",
+    "format": "krc",
+    "out": []
+  },
+  {
+    "name": "undefined",
+    "out": []
+  },
+  {
+    "name": "empty",
+    "content": "",
+    "out": []
+  }
+]

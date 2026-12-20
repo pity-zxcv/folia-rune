@@ -1,0 +1,220 @@
+{
+  "constants": {
+    "perCall": 200,
+    "callTimeoutMs": 10000,
+    "totalTimeoutMs": 60000
+  },
+  "queries": {
+    "legacy": {
+      "sourceId": "origin",
+      "id": "media-id",
+      "title": "Title",
+      "artists": [
+        "Artist"
+      ],
+      "album": "Album",
+      "durationMs": 1234,
+      "coverUrl": "cover"
+    },
+    "explicit": {
+      "sourceId": "origin",
+      "id": "other-id",
+      "publicId": "public-id",
+      "title": "Title",
+      "artists": [
+        "Artist"
+      ],
+      "album": "Album",
+      "durationMs": 1234,
+      "coverUrl": "cover"
+    },
+    "emptyPublicId": null,
+    "cloud": null,
+    "itemKind": null,
+    "local": null,
+    "sparse": {
+      "sourceId": "origin",
+      "id": "same",
+      "title": "",
+      "artists": [
+        "Yes"
+      ]
+    }
+  },
+  "sourceStates": {
+    "missing": {
+      "sources": [],
+      "unavailable": "not-registered"
+    },
+    "off": {
+      "sources": [],
+      "unavailable": "switched-off"
+    },
+    "noCallback": {
+      "sources": [],
+      "unavailable": "unsupported"
+    },
+    "notConfigured": {
+      "sources": [],
+      "unavailable": "not-configured"
+    },
+    "emptySources": {
+      "sources": [],
+      "unavailable": "unsupported"
+    },
+    "ready": {
+      "sources": [
+        "origin",
+        "other"
+      ]
+    }
+  },
+  "targets": [
+    {
+      "sourceId": "notConfigured",
+      "unavailable": "not-configured"
+    }
+  ],
+  "targetsOn": [
+    {
+      "sourceId": "yes"
+    },
+    {
+      "sourceId": "notConfigured",
+      "unavailable": "not-configured"
+    }
+  ],
+  "resolveBasic": {
+    "result": {
+      "songs": [
+        {
+          "id": "accepted",
+          "name": "Title",
+          "providerId": "origin",
+          "artists": [
+            {
+              "name": "Artist"
+            }
+          ],
+          "album": {
+            "name": "Album",
+            "coverUrl": "cover"
+          },
+          "durationMs": 1234,
+          "sourceRef": {
+            "kind": "online",
+            "providerId": "target",
+            "mediaId": "accepted-media"
+          }
+        },
+        null,
+        {
+          "id": "accepted",
+          "name": "Title",
+          "providerId": "origin",
+          "artists": [
+            {
+              "name": "Artist"
+            }
+          ],
+          "album": {
+            "name": "Album",
+            "coverUrl": "cover"
+          },
+          "durationMs": 1234,
+          "sourceRef": {
+            "kind": "online",
+            "providerId": "target",
+            "mediaId": "accepted-media"
+          }
+        },
+        null,
+        null,
+        null
+      ],
+      "asked": 3,
+      "failed": 0
+    },
+    "calls": [
+      [
+        {
+          "sourceId": "origin",
+          "id": "one",
+          "title": "Title",
+          "artists": [
+            "Artist"
+          ],
+          "album": "Album",
+          "durationMs": 1234,
+          "coverUrl": "cover"
+        },
+        {
+          "sourceId": "origin",
+          "id": "two",
+          "title": "Title",
+          "artists": [
+            "Artist"
+          ],
+          "album": "Album",
+          "durationMs": 1234,
+          "coverUrl": "cover"
+        }
+      ],
+      [
+        {
+          "sourceId": "origin",
+          "id": "three",
+          "title": "Title",
+          "artists": [
+            "Artist"
+          ],
+          "album": "Album",
+          "durationMs": 1234,
+          "coverUrl": "cover"
+        }
+      ]
+    ]
+  },
+  "resolveThrow": {
+    "songs": [
+      null,
+      null,
+      null
+    ],
+    "asked": 3,
+    "failed": 3
+  },
+  "resolveTimeout": {
+    "songs": [
+      null,
+      null,
+      null
+    ],
+    "asked": 3,
+    "failed": 3
+  },
+  "resolveMalformed": {
+    "songs": [
+      null
+    ],
+    "asked": 1,
+    "failed": 0
+  },
+  "resolveUnavailable": {
+    "songs": [
+      null
+    ],
+    "unavailable": "not-registered",
+    "asked": 0,
+    "failed": 0
+  },
+  "resolveTotalDeadline": {
+    "songs": [
+      null,
+      null,
+      null
+    ],
+    "asked": 3,
+    "failed": 2
+  }
+}

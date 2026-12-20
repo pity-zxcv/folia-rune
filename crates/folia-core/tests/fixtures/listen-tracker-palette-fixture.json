@@ -1,0 +1,107 @@
+{
+  "skipped": {
+    "progress": [
+      {
+        "restarted": false
+      },
+      {
+        "restarted": false
+      },
+      {
+        "restarted": false
+      },
+      {
+        "restarted": false
+      },
+      {
+        "restarted": false
+      }
+    ],
+    "listened": 3,
+    "settle": null
+  },
+  "earned": {
+    "listened": 31,
+    "settle": {
+      "mediaId": "m1",
+      "songKey": "song",
+      "playedSeconds": 31,
+      "totalSeconds": 31
+    },
+    "settleAgain": null
+  },
+  "fraud": {
+    "listened": 38,
+    "settle": null
+  },
+  "restart": {
+    "jump": {
+      "restarted": false
+    },
+    "rewind": {
+      "restarted": true
+    },
+    "settle": {
+      "mediaId": "m-restart",
+      "songKey": "restart",
+      "playedSeconds": 31,
+      "totalSeconds": 100
+    }
+  },
+  "palette": {
+    "normalized": [
+      {
+        "input": " #ABC ",
+        "output": "#aabbcc"
+      },
+      {
+        "input": "#abcdef",
+        "output": "#abcdef"
+      },
+      {
+        "input": "red",
+        "output": null
+      },
+      {
+        "input": "",
+        "output": null
+      },
+      {
+        "input": "#12345",
+        "output": null
+      },
+      {
+        "input": "#123456",
+        "output": "#123456"
+      },
+      {
+        "input": "#ABCDEF",
+        "output": "#abcdef"
+      }
+    ],
+    "themeColors": [
+      "#ABC",
+      "#112233",
+      "bad",
+      "#abcdef",
+      "#000000",
+      "#112233",
+      "#456",
+      "#ffffff"
+    ],
+    "recommended": [
+      "#aabbcc",
+      "#999999",
+      "#112233",
+      "#010203",
+      "#111111",
+      "#222222",
+      "#333333",
+      "#444444",
+      "#555555",
+      "#666666",
+      "#777777",
+      "#888888"
+    ]
+  }
+}

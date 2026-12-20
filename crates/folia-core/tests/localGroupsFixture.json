@@ -1,0 +1,268 @@
+{
+  "basic": {
+    "folders": [
+      {
+        "id": "folder-__all-songs__",
+        "name": "All Songs",
+        "type": "folder",
+        "isVirtual": true,
+        "trackCount": 3,
+        "description": "Folder",
+        "songIds": [
+          "a",
+          "b",
+          "c"
+        ],
+        "coverUrl": "cover://cov-c"
+      },
+      {
+        "id": "folder-alpha",
+        "name": "alpha",
+        "type": "folder",
+        "isVirtual": false,
+        "trackCount": 2,
+        "description": "Folder",
+        "songIds": [
+          "b",
+          "c"
+        ],
+        "coverUrl": "cover://cov-c"
+      },
+      {
+        "id": "folder-Zeta",
+        "name": "Zeta",
+        "type": "folder",
+        "isVirtual": false,
+        "trackCount": 1,
+        "description": "Folder",
+        "songIds": [
+          "a"
+        ],
+        "coverUrl": "cover://cov-a"
+      }
+    ],
+    "albums": [
+      {
+        "id": "album-Album X",
+        "name": "Album X",
+        "type": "album",
+        "isVirtual": false,
+        "trackCount": 2,
+        "description": "One, Two",
+        "songIds": [
+          "a",
+          "b"
+        ],
+        "coverUrl": "cover://cov-a"
+      },
+      {
+        "id": "album-Unknown Album",
+        "name": "Unknown Album",
+        "type": "album",
+        "isVirtual": false,
+        "trackCount": 1,
+        "description": "Unknown Artist",
+        "songIds": [
+          "c"
+        ],
+        "coverUrl": "cover://cov-c"
+      }
+    ],
+    "artists": [
+      {
+        "id": "artist-One",
+        "name": "One",
+        "type": "artist",
+        "isVirtual": false,
+        "trackCount": 1,
+        "description": "Artists",
+        "songIds": [
+          "b"
+        ],
+        "coverUrl": null
+      },
+      {
+        "id": "artist-One, Two",
+        "name": "One, Two",
+        "type": "artist",
+        "isVirtual": false,
+        "trackCount": 1,
+        "description": "Artists",
+        "songIds": [
+          "a"
+        ],
+        "coverUrl": "cover://cov-a"
+      },
+      {
+        "id": "artist-Unknown Artist",
+        "name": "Unknown Artist",
+        "type": "artist",
+        "isVirtual": false,
+        "trackCount": 1,
+        "description": "Artists",
+        "songIds": [
+          "c"
+        ],
+        "coverUrl": "cover://cov-c"
+      }
+    ]
+  },
+  "albumOrder": {
+    "folders": [
+      {
+        "id": "folder-__all-songs__",
+        "name": "All Songs",
+        "type": "folder",
+        "isVirtual": true,
+        "trackCount": 5,
+        "description": "Folder",
+        "songIds": [
+          "d2t1",
+          "t1",
+          "t2",
+          "unnum",
+          "unnum2"
+        ],
+        "coverUrl": null
+      },
+      {
+        "id": "folder-F",
+        "name": "F",
+        "type": "folder",
+        "isVirtual": false,
+        "trackCount": 5,
+        "description": "Folder",
+        "songIds": [
+          "d2t1",
+          "t1",
+          "t2",
+          "unnum",
+          "unnum2"
+        ],
+        "coverUrl": null
+      }
+    ],
+    "albums": [
+      {
+        "id": "album-Al",
+        "name": "Al",
+        "type": "album",
+        "isVirtual": false,
+        "trackCount": 5,
+        "description": "Unknown Artist",
+        "songIds": [
+          "t1",
+          "t2",
+          "d2t1",
+          "unnum2",
+          "unnum"
+        ],
+        "coverUrl": null
+      }
+    ],
+    "artists": [
+      {
+        "id": "artist-Unknown Artist",
+        "name": "Unknown Artist",
+        "type": "artist",
+        "isVirtual": false,
+        "trackCount": 5,
+        "description": "Artists",
+        "songIds": [
+          "t2",
+          "t1",
+          "d2t1",
+          "unnum",
+          "unnum2"
+        ],
+        "coverUrl": null
+      }
+    ]
+  },
+  "nameSort": {
+    "folders": [
+      {
+        "id": "folder-__all-songs__",
+        "name": "All Songs",
+        "type": "folder",
+        "isVirtual": true,
+        "trackCount": 3,
+        "description": "Folder",
+        "songIds": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "coverUrl": null
+      },
+      {
+        "id": "folder-album 1",
+        "name": "album 1",
+        "type": "folder",
+        "isVirtual": false,
+        "trackCount": 1,
+        "description": "Folder",
+        "songIds": [
+          "x3"
+        ],
+        "coverUrl": null
+      },
+      {
+        "id": "folder-Album 10",
+        "name": "Album 10",
+        "type": "folder",
+        "isVirtual": false,
+        "trackCount": 1,
+        "description": "Folder",
+        "songIds": [
+          "x1"
+        ],
+        "coverUrl": null
+      },
+      {
+        "id": "folder-Album 2",
+        "name": "Album 2",
+        "type": "folder",
+        "isVirtual": false,
+        "trackCount": 1,
+        "description": "Folder",
+        "songIds": [
+          "x2"
+        ],
+        "coverUrl": null
+      }
+    ],
+    "albums": [
+      {
+        "id": "album-A",
+        "name": "A",
+        "type": "album",
+        "isVirtual": false,
+        "trackCount": 3,
+        "description": "Unknown Artist",
+        "songIds": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "coverUrl": null
+      }
+    ],
+    "artists": [
+      {
+        "id": "artist-Unknown Artist",
+        "name": "Unknown Artist",
+        "type": "artist",
+        "isVirtual": false,
+        "trackCount": 3,
+        "description": "Artists",
+        "songIds": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "coverUrl": null
+      }
+    ]
+  }
+}

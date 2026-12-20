@@ -1,0 +1,837 @@
+[
+  {
+    "name": "empty",
+    "input": {
+      "lines": [],
+      "metadata": {}
+    },
+    "out": {
+      "lines": [],
+      "isWordByWord": false
+    }
+  },
+  {
+    "name": "metadata-agents",
+    "input": {
+      "lines": [],
+      "metadata": {
+        "timingMode": "Word",
+        "agents": {
+          "a1": {
+            "id": "",
+            "name": "Alice",
+            "type": "person"
+          },
+          "a2": {
+            "id": "a2"
+          }
+        }
+      }
+    },
+    "out": {
+      "lines": [],
+      "isWordByWord": true,
+      "ttml": {
+        "timingMode": "Word",
+        "agents": {
+          "a1": {
+            "id": "a1",
+            "name": "Alice",
+            "type": "person"
+          },
+          "a2": {
+            "id": "a2"
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "western-merge",
+    "input": {
+      "lines": [
+        {
+          "startTime": 1000,
+          "endTime": 3000,
+          "text": "hello world",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1000,
+              "endTime": 1400,
+              "endsWithSpace": true
+            },
+            {
+              "text": "world",
+              "startTime": 1400,
+              "endTime": 2500
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "timingMode": "Word"
+      }
+    },
+    "out": {
+      "lines": [
+        {
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1,
+              "endTime": 1.4,
+              "syllables": [
+                {
+                  "text": "hello",
+                  "startTime": 1,
+                  "endTime": 1.4,
+                  "endsWithSpace": true
+                }
+              ]
+            },
+            {
+              "text": "world",
+              "startTime": 1.4,
+              "endTime": 2.5,
+              "syllables": [
+                {
+                  "text": "world",
+                  "startTime": 1.4,
+                  "endTime": 2.5
+                }
+              ]
+            }
+          ],
+          "startTime": 1,
+          "endTime": 3,
+          "fullText": "hello world"
+        }
+      ],
+      "isWordByWord": true,
+      "ttml": {
+        "timingMode": "Word"
+      }
+    }
+  },
+  {
+    "name": "line-estimate",
+    "input": {
+      "lines": [
+        {
+          "startTime": 1000,
+          "endTime": 5000,
+          "text": "hello brave world",
+          "words": [
+            {
+              "text": "hello brave world",
+              "startTime": 1000,
+              "endTime": 5000
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "timingMode": "Line"
+      }
+    },
+    "out": {
+      "lines": [
+        {
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1,
+              "endTime": 2.2
+            },
+            {
+              "text": "brave",
+              "startTime": 2.2,
+              "endTime": 3.4000000000000004
+            },
+            {
+              "text": "world",
+              "startTime": 3.4000000000000004,
+              "endTime": 4.6000000000000005
+            }
+          ],
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "hello brave world"
+        }
+      ],
+      "isWordByWord": false,
+      "ttml": {
+        "timingMode": "Line"
+      }
+    }
+  },
+  {
+    "name": "line-ruby-keeps-syllable",
+    "input": {
+      "lines": [
+        {
+          "startTime": 1000,
+          "endTime": 5000,
+          "text": "漢字",
+          "words": [
+            {
+              "text": "漢字",
+              "startTime": 1000,
+              "endTime": 5000,
+              "ruby": [
+                {
+                  "text": "かんじ",
+                  "startTime": 1100,
+                  "endTime": 1200
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "timingMode": "Line"
+      }
+    },
+    "out": {
+      "lines": [
+        {
+          "words": [
+            {
+              "text": "漢字",
+              "startTime": 1,
+              "endTime": 5,
+              "syllables": [
+                {
+                  "text": "漢字",
+                  "startTime": 1,
+                  "endTime": 5,
+                  "ruby": [
+                    {
+                      "text": "かんじ",
+                      "startTime": 1.1,
+                      "endTime": 1.2
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "漢字"
+        }
+      ],
+      "isWordByWord": false,
+      "ttml": {
+        "timingMode": "Line"
+      }
+    }
+  },
+  {
+    "name": "line-emptybeat-keeps-syllable",
+    "input": {
+      "lines": [
+        {
+          "startTime": 1000,
+          "endTime": 5000,
+          "text": "beat",
+          "words": [
+            {
+              "text": "beat",
+              "startTime": 1000,
+              "endTime": 5000,
+              "emptyBeat": 2,
+              "obscene": true,
+              "endsWithSpace": true
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "timingMode": "Line"
+      }
+    },
+    "out": {
+      "lines": [
+        {
+          "words": [
+            {
+              "text": "beat",
+              "startTime": 1,
+              "endTime": 5,
+              "syllables": [
+                {
+                  "text": "beat",
+                  "startTime": 1,
+                  "endTime": 5,
+                  "endsWithSpace": true,
+                  "obscene": true,
+                  "emptyBeat": 2
+                }
+              ]
+            }
+          ],
+          "startTime": 1,
+          "endTime": 5,
+          "fullText": "beat"
+        }
+      ],
+      "isWordByWord": false,
+      "ttml": {
+        "timingMode": "Line"
+      }
+    }
+  },
+  {
+    "name": "alternates-background-chorus",
+    "input": {
+      "lines": [
+        {
+          "startTime": 1000,
+          "endTime": 3000,
+          "text": "hello world",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1000,
+              "endTime": 1400,
+              "endsWithSpace": true
+            },
+            {
+              "text": "world",
+              "startTime": 1400,
+              "endTime": 2500
+            }
+          ],
+          "id": "l1",
+          "agentId": "a1",
+          "songPart": " Chorus ",
+          "blockIndex": 2,
+          "translations": [
+            {
+              "text": ""
+            },
+            {
+              "text": "こんにちは",
+              "language": "ja",
+              "words": [
+                {
+                  "text": "こん",
+                  "startTime": 1000,
+                  "endTime": 1500
+                }
+              ]
+            }
+          ],
+          "romanizations": [
+            {
+              "text": "konnichiwa"
+            }
+          ],
+          "backgroundVocal": {
+            "text": "back",
+            "startTime": 1200,
+            "endTime": 2000,
+            "words": [
+              {
+                "text": "back",
+                "startTime": 1200,
+                "endTime": 2000
+              }
+            ],
+            "translations": [
+              {
+                "text": "後ろ"
+              }
+            ],
+            "romanizations": [
+              {
+                "text": "ushiro"
+              }
+            ]
+          }
+        }
+      ],
+      "metadata": {
+        "timingMode": "Word"
+      }
+    },
+    "out": {
+      "lines": [
+        {
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1,
+              "endTime": 1.4,
+              "syllables": [
+                {
+                  "text": "hello",
+                  "startTime": 1,
+                  "endTime": 1.4,
+                  "endsWithSpace": true
+                }
+              ]
+            },
+            {
+              "text": "world",
+              "startTime": 1.4,
+              "endTime": 2.5,
+              "syllables": [
+                {
+                  "text": "world",
+                  "startTime": 1.4,
+                  "endTime": 2.5
+                }
+              ]
+            }
+          ],
+          "startTime": 1,
+          "endTime": 3,
+          "fullText": "hello world",
+          "translation": "こんにちは",
+          "id": "l1",
+          "agentId": "a1",
+          "songPart": " Chorus ",
+          "isChorus": true,
+          "chorusOrigin": "source",
+          "blockIndex": 2,
+          "romanization": "konnichiwa",
+          "alternateTexts": [
+            {
+              "role": "translation",
+              "language": "ja",
+              "text": "こんにちは",
+              "syllables": [
+                {
+                  "text": "こん",
+                  "startTime": 1,
+                  "endTime": 1.5
+                }
+              ]
+            },
+            {
+              "role": "romanization",
+              "text": "konnichiwa"
+            }
+          ],
+          "backgroundVocal": {
+            "text": "back",
+            "startTime": 1.2,
+            "endTime": 2,
+            "words": [
+              {
+                "text": "back",
+                "startTime": 1.2,
+                "endTime": 2,
+                "syllables": [
+                  {
+                    "text": "back",
+                    "startTime": 1.2,
+                    "endTime": 2
+                  }
+                ]
+              }
+            ],
+            "translation": "後ろ",
+            "romanization": "ushiro",
+            "alternateTexts": [
+              {
+                "role": "translation",
+                "text": "後ろ"
+              },
+              {
+                "role": "romanization",
+                "text": "ushiro"
+              }
+            ]
+          },
+          "backgroundVocals": [
+            {
+              "text": "back",
+              "startTime": 1.2,
+              "endTime": 2,
+              "words": [
+                {
+                  "text": "back",
+                  "startTime": 1.2,
+                  "endTime": 2,
+                  "syllables": [
+                    {
+                      "text": "back",
+                      "startTime": 1.2,
+                      "endTime": 2
+                    }
+                  ]
+                }
+              ],
+              "translation": "後ろ",
+              "romanization": "ushiro",
+              "alternateTexts": [
+                {
+                  "role": "translation",
+                  "text": "後ろ"
+                },
+                {
+                  "role": "romanization",
+                  "text": "ushiro"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "isWordByWord": true,
+      "ttml": {
+        "timingMode": "Word"
+      }
+    }
+  },
+  {
+    "name": "overlap-folds",
+    "input": {
+      "lines": [
+        {
+          "startTime": 1000,
+          "endTime": 3000,
+          "text": "hello world",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1000,
+              "endTime": 1400,
+              "endsWithSpace": true
+            },
+            {
+              "text": "world",
+              "startTime": 1400,
+              "endTime": 2500
+            }
+          ],
+          "agentId": "a1",
+          "blockIndex": 1
+        },
+        {
+          "startTime": 1500,
+          "endTime": 2500,
+          "text": "harmony",
+          "words": [
+            {
+              "text": "harmony",
+              "startTime": 1500,
+              "endTime": 2500
+            }
+          ],
+          "agentId": "a2",
+          "blockIndex": 1,
+          "translation": "和声"
+        },
+        {
+          "startTime": 1500,
+          "endTime": 2500,
+          "text": "other block",
+          "words": [
+            {
+              "text": "other block",
+              "startTime": 1500,
+              "endTime": 2500
+            }
+          ],
+          "agentId": "a2",
+          "blockIndex": 2
+        }
+      ],
+      "metadata": {
+        "timingMode": "Word"
+      }
+    },
+    "out": {
+      "lines": [
+        {
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1,
+              "endTime": 1.4,
+              "syllables": [
+                {
+                  "text": "hello",
+                  "startTime": 1,
+                  "endTime": 1.4,
+                  "endsWithSpace": true
+                }
+              ]
+            },
+            {
+              "text": "world",
+              "startTime": 1.4,
+              "endTime": 2.5,
+              "syllables": [
+                {
+                  "text": "world",
+                  "startTime": 1.4,
+                  "endTime": 2.5
+                }
+              ]
+            }
+          ],
+          "startTime": 1,
+          "endTime": 3,
+          "fullText": "hello world",
+          "agentId": "a1",
+          "blockIndex": 1,
+          "backgroundVocals": [
+            {
+              "text": "harmony",
+              "startTime": 1.5,
+              "endTime": 2.5,
+              "words": [
+                {
+                  "text": "harmony",
+                  "startTime": 1.5,
+                  "endTime": 2.5,
+                  "syllables": [
+                    {
+                      "text": "harmony",
+                      "startTime": 1.5,
+                      "endTime": 2.5
+                    }
+                  ]
+                }
+              ],
+              "agentId": "a2"
+            }
+          ],
+          "backgroundVocal": {
+            "text": "harmony",
+            "startTime": 1.5,
+            "endTime": 2.5,
+            "words": [
+              {
+                "text": "harmony",
+                "startTime": 1.5,
+                "endTime": 2.5,
+                "syllables": [
+                  {
+                    "text": "harmony",
+                    "startTime": 1.5,
+                    "endTime": 2.5
+                  }
+                ]
+              }
+            ],
+            "agentId": "a2"
+          }
+        },
+        {
+          "words": [
+            {
+              "text": "other",
+              "startTime": 1.5,
+              "endTime": 1.9500000000000002
+            },
+            {
+              "text": "block",
+              "startTime": 1.9500000000000002,
+              "endTime": 2.4000000000000004
+            }
+          ],
+          "startTime": 1.5,
+          "endTime": 2.5,
+          "fullText": "other block",
+          "agentId": "a2",
+          "blockIndex": 2
+        }
+      ],
+      "isWordByWord": true,
+      "ttml": {
+        "timingMode": "Word"
+      }
+    }
+  },
+  {
+    "name": "overlap-carries-existing-vocals",
+    "input": {
+      "lines": [
+        {
+          "startTime": 1000,
+          "endTime": 3000,
+          "text": "hello world",
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1000,
+              "endTime": 1400,
+              "endsWithSpace": true
+            },
+            {
+              "text": "world",
+              "startTime": 1400,
+              "endTime": 2500
+            }
+          ],
+          "agentId": "a1",
+          "backgroundVocal": {
+            "text": "mainback",
+            "startTime": 1000,
+            "endTime": 1200,
+            "words": []
+          }
+        },
+        {
+          "startTime": 1500,
+          "endTime": 2500,
+          "text": "harmony",
+          "words": [
+            {
+              "text": "harmony",
+              "startTime": 1500,
+              "endTime": 2500
+            }
+          ],
+          "agentId": "a2",
+          "backgroundVocal": {
+            "text": "nested",
+            "startTime": 1500,
+            "endTime": 1600,
+            "words": []
+          }
+        }
+      ],
+      "metadata": {
+        "timingMode": "Word"
+      }
+    },
+    "out": {
+      "lines": [
+        {
+          "words": [
+            {
+              "text": "hello",
+              "startTime": 1,
+              "endTime": 1.4,
+              "syllables": [
+                {
+                  "text": "hello",
+                  "startTime": 1,
+                  "endTime": 1.4,
+                  "endsWithSpace": true
+                }
+              ]
+            },
+            {
+              "text": "world",
+              "startTime": 1.4,
+              "endTime": 2.5,
+              "syllables": [
+                {
+                  "text": "world",
+                  "startTime": 1.4,
+                  "endTime": 2.5
+                }
+              ]
+            }
+          ],
+          "startTime": 1,
+          "endTime": 3,
+          "fullText": "hello world",
+          "agentId": "a1",
+          "backgroundVocal": {
+            "text": "mainback",
+            "startTime": 1,
+            "endTime": 1.2,
+            "words": [
+              {
+                "text": "mainback",
+                "startTime": 1,
+                "endTime": 1.18
+              }
+            ]
+          },
+          "backgroundVocals": [
+            {
+              "text": "mainback",
+              "startTime": 1,
+              "endTime": 1.2,
+              "words": [
+                {
+                  "text": "mainback",
+                  "startTime": 1,
+                  "endTime": 1.18
+                }
+              ]
+            },
+            {
+              "text": "harmony",
+              "startTime": 1.5,
+              "endTime": 2.5,
+              "words": [
+                {
+                  "text": "harmony",
+                  "startTime": 1.5,
+                  "endTime": 2.5,
+                  "syllables": [
+                    {
+                      "text": "harmony",
+                      "startTime": 1.5,
+                      "endTime": 2.5
+                    }
+                  ]
+                }
+              ],
+              "agentId": "a2"
+            },
+            {
+              "text": "nested",
+              "startTime": 1.5,
+              "endTime": 1.6,
+              "words": [
+                {
+                  "text": "nested",
+                  "startTime": 1.5,
+                  "endTime": 1.59
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "isWordByWord": true,
+      "ttml": {
+        "timingMode": "Word"
+      }
+    }
+  },
+  {
+    "name": "blank-fallback-and-negative-times",
+    "input": {
+      "lines": [
+        {
+          "startTime": -500,
+          "endTime": 1000,
+          "text": "   ",
+          "words": []
+        }
+      ],
+      "metadata": {
+        "timingMode": "Line"
+      }
+    },
+    "out": {
+      "lines": [
+        {
+          "words": [],
+          "startTime": 0,
+          "endTime": 1,
+          "fullText": "   "
+        }
+      ],
+      "isWordByWord": false,
+      "ttml": {
+        "timingMode": "Line"
+      }
+    }
+  }
+]

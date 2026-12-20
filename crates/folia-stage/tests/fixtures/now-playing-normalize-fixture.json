@@ -1,0 +1,255 @@
+{
+  "tracks": [
+    {
+      "input": null,
+      "output": null
+    },
+    {
+      "input": {},
+      "output": null
+    },
+    {
+      "input": {
+        "duration": 0
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "title": "  Song  ",
+        "author": " Artist ",
+        "album": " Album ",
+        "cover": " cover ",
+        "duration": 170,
+        "id": 42
+      },
+      "output": {
+        "id": "42",
+        "title": "Song",
+        "artist": "Artist",
+        "album": "Album",
+        "coverUrl": "cover",
+        "durationMs": 170000
+      }
+    },
+    {
+      "input": {
+        "title": "",
+        "author": "",
+        "album": "",
+        "cover": "",
+        "id": null
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "title": "Song",
+        "duration": 12345
+      },
+      "output": {
+        "id": null,
+        "title": "Song",
+        "artist": "Now Playing",
+        "album": "",
+        "coverUrl": null,
+        "durationMs": 12345
+      }
+    },
+    {
+      "input": {
+        "title": "Song",
+        "duration": "170.5"
+      },
+      "output": {
+        "id": null,
+        "title": "Song",
+        "artist": "Now Playing",
+        "album": "",
+        "coverUrl": null,
+        "durationMs": 170500
+      }
+    },
+    {
+      "input": {
+        "title": "Song",
+        "duration": "bad",
+        "id": "abc"
+      },
+      "output": {
+        "id": "abc",
+        "title": "Song",
+        "artist": "Now Playing",
+        "album": "",
+        "coverUrl": null,
+        "durationMs": null
+      }
+    },
+    {
+      "input": {
+        "title": "   ",
+        "author": "\t",
+        "album": "\n",
+        "cover": "  ",
+        "duration": -1
+      },
+      "output": null
+    }
+  ],
+  "lyrics": [
+    {
+      "input": null,
+      "output": null
+    },
+    {
+      "input": {},
+      "output": null
+    },
+    {
+      "input": {
+        "hasLyric": false,
+        "hasKaraokeLyric": false
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "source": " NetEaseCloudMusic ",
+        "title": " Song ",
+        "author": " Artist ",
+        "duration": 170,
+        "hasLyric": true,
+        "lrc": " [00:01.00]line ",
+        "translatedLyric": "",
+        "karaokeLyric": ""
+      },
+      "output": {
+        "source": "neteasecloudmusic",
+        "title": "Song",
+        "artist": "Artist",
+        "durationMs": 170000,
+        "hasLyric": true,
+        "hasTranslatedLyric": false,
+        "hasKaraokeLyric": false,
+        "lrc": " [00:01.00]line ",
+        "translatedLyric": null,
+        "karaokeLyric": null
+      }
+    },
+    {
+      "input": {
+        "hasLyric": false,
+        "lrc": "   "
+      },
+      "output": null
+    },
+    {
+      "input": {
+        "hasLyric": true,
+        "lrc": ""
+      },
+      "output": {
+        "source": null,
+        "title": "",
+        "artist": "",
+        "durationMs": null,
+        "hasLyric": true,
+        "hasTranslatedLyric": false,
+        "hasKaraokeLyric": false,
+        "lrc": null,
+        "translatedLyric": null,
+        "karaokeLyric": null
+      }
+    },
+    {
+      "input": {
+        "hasTranslatedLyric": false,
+        "translatedLyric": " [00:01.00]translated "
+      },
+      "output": {
+        "source": null,
+        "title": "",
+        "artist": "",
+        "durationMs": null,
+        "hasLyric": false,
+        "hasTranslatedLyric": true,
+        "hasKaraokeLyric": false,
+        "lrc": null,
+        "translatedLyric": " [00:01.00]translated ",
+        "karaokeLyric": null
+      }
+    },
+    {
+      "input": {
+        "hasKaraokeLyric": true,
+        "karaokeLyric": "<?xml version=\"1.0\"?><Lyric_1 LyricContent=\"[00:01.00]a&#10;&quot;x&quot;&amp;y\"/>"
+      },
+      "output": {
+        "source": null,
+        "title": "",
+        "artist": "",
+        "durationMs": null,
+        "hasLyric": false,
+        "hasTranslatedLyric": false,
+        "hasKaraokeLyric": true,
+        "lrc": null,
+        "translatedLyric": null,
+        "karaokeLyric": "[00:01.00]a\n\"x\"&y"
+      }
+    },
+    {
+      "input": {
+        "hasKaraokeLyric": false,
+        "karaokeLyric": "<Lyric_1 LyricContent=\"[00:01.00]a&#x0D;&#x0A;next\"/>"
+      },
+      "output": {
+        "source": null,
+        "title": "",
+        "artist": "",
+        "durationMs": null,
+        "hasLyric": false,
+        "hasTranslatedLyric": false,
+        "hasKaraokeLyric": true,
+        "lrc": null,
+        "translatedLyric": null,
+        "karaokeLyric": "[00:01.00]a\nnext"
+      }
+    },
+    {
+      "input": {
+        "duration": "170.5",
+        "lrc": "[00:01.00]line"
+      },
+      "output": {
+        "source": null,
+        "title": "",
+        "artist": "",
+        "durationMs": 170500,
+        "hasLyric": true,
+        "hasTranslatedLyric": false,
+        "hasKaraokeLyric": false,
+        "lrc": "[00:01.00]line",
+        "translatedLyric": null,
+        "karaokeLyric": null
+      }
+    },
+    {
+      "input": {
+        "duration": 12345,
+        "lrc": "[00:01.00]line"
+      },
+      "output": {
+        "source": null,
+        "title": "",
+        "artist": "",
+        "durationMs": 12345,
+        "hasLyric": true,
+        "hasTranslatedLyric": false,
+        "hasKaraokeLyric": false,
+        "lrc": "[00:01.00]line",
+        "translatedLyric": null,
+        "karaokeLyric": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "ids": [
+    "amll",
+    "qq",
+    "kugou",
+    "spotify",
+    "appleMusic"
+  ],
+  "orders": {
+    "default": [
+      "qq",
+      "amll",
+      "kugou",
+      "spotify",
+      "appleMusic"
+    ],
+    "kugou": [
+      "kugou",
+      "amll",
+      "qq",
+      "spotify",
+      "appleMusic"
+    ],
+    "amll": [
+      "amll",
+      "qq",
+      "kugou",
+      "spotify",
+      "appleMusic"
+    ],
+    "spotify": [
+      "spotify",
+      "amll",
+      "qq",
+      "kugou",
+      "appleMusic"
+    ],
+    "folium.mod.lyrics": [
+      "folium.mod.lyrics",
+      "amll",
+      "qq",
+      "kugou",
+      "spotify",
+      "appleMusic"
+    ],
+    "netease": [
+      "netease",
+      "amll",
+      "qq",
+      "kugou",
+      "spotify",
+      "appleMusic"
+    ]
+  },
+  "migrations": [
+    {
+      "versioned": null,
+      "legacy": null,
+      "out": "qq"
+    },
+    {
+      "versioned": null,
+      "legacy": "netease",
+      "out": "qq"
+    },
+    {
+      "versioned": null,
+      "legacy": "invalid",
+      "out": "qq"
+    },
+    {
+      "versioned": "",
+      "legacy": "kugou",
+      "out": "qq"
+    },
+    {
+      "versioned": 42,
+      "legacy": "kugou",
+      "out": "qq"
+    },
+    {
+      "versioned": "folium.mod.lyrics",
+      "legacy": "kugou",
+      "out": "folium.mod.lyrics"
+    },
+    {
+      "versioned": "netease",
+      "legacy": "qq",
+      "out": "netease"
+    },
+    {
+      "versioned": null,
+      "legacy": "amll",
+      "out": "amll"
+    },
+    {
+      "versioned": null,
+      "legacy": "qq",
+      "out": "qq"
+    },
+    {
+      "versioned": null,
+      "legacy": "kugou",
+      "out": "kugou"
+    }
+  ]
+}

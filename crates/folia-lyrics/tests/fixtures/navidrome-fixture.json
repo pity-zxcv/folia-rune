@@ -1,0 +1,1926 @@
+{
+  "enhanced": [
+    {
+      "input": null,
+      "out": false
+    },
+    {
+      "input": {},
+      "out": false
+    },
+    {
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 100,
+        "displayTitle": "Title",
+        "displayArtist": "Artist",
+        "agents": [
+          {
+            "id": "a1",
+            "role": "main"
+          },
+          {
+            "id": "a2",
+            "role": "other"
+          }
+        ],
+        "line": [
+          {
+            "start": 1000,
+            "value": "君の名は"
+          },
+          {
+            "start": 1000,
+            "value": "kimi no namae"
+          },
+          {
+            "start": 1000,
+            "value": "你的名字"
+          },
+          {
+            "start": 3000,
+            "value": "hello world"
+          }
+        ],
+        "cueLine": [
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a2",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "start": 3000,
+            "value": "hello world",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 3000,
+                "end": 3400,
+                "value": "hello "
+              },
+              {
+                "start": 3400,
+                "end": 3900,
+                "value": "world"
+              }
+            ]
+          }
+        ]
+      },
+      "out": true
+    },
+    {
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 0,
+        "displayTitle": "LineTitle",
+        "line": [
+          {
+            "start": 1000,
+            "value": " alpha "
+          },
+          {
+            "start": 4000,
+            "value": "beta"
+          },
+          {
+            "start": 4000,
+            "value": "duplicate"
+          },
+          {
+            "start": 9000,
+            "value": "last"
+          }
+        ]
+      },
+      "out": false
+    },
+    {
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "line": [
+          {
+            "start": 0,
+            "value": "<00:01.00>a<00:02.00>b"
+          }
+        ]
+      },
+      "out": true
+    },
+    {
+      "input": {
+        "kind": "main",
+        "synced": false,
+        "line": [
+          {
+            "start": 1000,
+            "value": "alpha"
+          }
+        ]
+      },
+      "out": false
+    }
+  ],
+  "collection": [
+    {
+      "input": [
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 100,
+          "displayTitle": "Title",
+          "displayArtist": "Artist",
+          "agents": [
+            {
+              "id": "a1",
+              "role": "main"
+            },
+            {
+              "id": "a2",
+              "role": "other"
+            }
+          ],
+          "line": [
+            {
+              "start": 1000,
+              "value": "君の名は"
+            },
+            {
+              "start": 1000,
+              "value": "kimi no namae"
+            },
+            {
+              "start": 1000,
+              "value": "你的名字"
+            },
+            {
+              "start": 3000,
+              "value": "hello world"
+            }
+          ],
+          "cueLine": [
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a2",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "start": 3000,
+              "value": "hello world",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 3000,
+                  "end": 3400,
+                  "value": "hello "
+                },
+                {
+                  "start": 3400,
+                  "end": 3900,
+                  "value": "world"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "out": true
+    },
+    {
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 100,
+        "displayTitle": "Title",
+        "displayArtist": "Artist",
+        "agents": [
+          {
+            "id": "a1",
+            "role": "main"
+          },
+          {
+            "id": "a2",
+            "role": "other"
+          }
+        ],
+        "line": [
+          {
+            "start": 1000,
+            "value": "君の名は"
+          },
+          {
+            "start": 1000,
+            "value": "kimi no namae"
+          },
+          {
+            "start": 1000,
+            "value": "你的名字"
+          },
+          {
+            "start": 3000,
+            "value": "hello world"
+          }
+        ],
+        "cueLine": [
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a2",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "start": 3000,
+            "value": "hello world",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 3000,
+                "end": 3400,
+                "value": "hello "
+              },
+              {
+                "start": 3400,
+                "end": 3900,
+                "value": "world"
+              }
+            ]
+          }
+        ]
+      },
+      "out": false
+    },
+    {
+      "input": [
+        {
+          "start": 1000,
+          "value": "君の名は"
+        },
+        {
+          "start": 1000,
+          "value": "kimi no namae"
+        },
+        {
+          "start": 1000,
+          "value": "你的名字"
+        },
+        {
+          "start": 3000,
+          "value": "hello world"
+        }
+      ],
+      "out": false
+    },
+    {
+      "input": [
+        [
+          {
+            "start": 1000,
+            "value": "君の名は"
+          },
+          {
+            "start": 1000,
+            "value": "kimi no namae"
+          },
+          {
+            "start": 1000,
+            "value": "你的名字"
+          },
+          {
+            "start": 3000,
+            "value": "hello world"
+          }
+        ]
+      ],
+      "out": false
+    },
+    {
+      "input": [],
+      "out": true
+    }
+  ],
+  "select": [
+    {
+      "items": [
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 100,
+          "displayTitle": "Title",
+          "displayArtist": "Artist",
+          "agents": [
+            {
+              "id": "a1",
+              "role": "main"
+            },
+            {
+              "id": "a2",
+              "role": "other"
+            }
+          ],
+          "line": [
+            {
+              "start": 1000,
+              "value": "君の名は"
+            },
+            {
+              "start": 1000,
+              "value": "kimi no namae"
+            },
+            {
+              "start": 1000,
+              "value": "你的名字"
+            },
+            {
+              "start": 3000,
+              "value": "hello world"
+            }
+          ],
+          "cueLine": [
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a2",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "start": 3000,
+              "value": "hello world",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 3000,
+                  "end": 3400,
+                  "value": "hello "
+                },
+                {
+                  "start": 3400,
+                  "end": 3900,
+                  "value": "world"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 0,
+          "displayTitle": "LineTitle",
+          "line": [
+            {
+              "start": 1000,
+              "value": " alpha "
+            },
+            {
+              "start": 4000,
+              "value": "beta"
+            },
+            {
+              "start": 4000,
+              "value": "duplicate"
+            },
+            {
+              "start": 9000,
+              "value": "last"
+            }
+          ]
+        },
+        {
+          "kind": "translation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "trans one"
+            },
+            {
+              "start": 4000,
+              "value": "trans two"
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "pron one"
+            }
+          ]
+        }
+      ],
+      "kind": "main",
+      "out": {
+        "kind": "main",
+        "synced": true,
+        "offset": 100,
+        "displayTitle": "Title",
+        "displayArtist": "Artist",
+        "agents": [
+          {
+            "id": "a1",
+            "role": "main"
+          },
+          {
+            "id": "a2",
+            "role": "other"
+          }
+        ],
+        "line": [
+          {
+            "start": 1000,
+            "value": "君の名は"
+          },
+          {
+            "start": 1000,
+            "value": "kimi no namae"
+          },
+          {
+            "start": 1000,
+            "value": "你的名字"
+          },
+          {
+            "start": 3000,
+            "value": "hello world"
+          }
+        ],
+        "cueLine": [
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a2",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "start": 3000,
+            "value": "hello world",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 3000,
+                "end": 3400,
+                "value": "hello "
+              },
+              {
+                "start": 3400,
+                "end": 3900,
+                "value": "world"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "items": [
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 100,
+          "displayTitle": "Title",
+          "displayArtist": "Artist",
+          "agents": [
+            {
+              "id": "a1",
+              "role": "main"
+            },
+            {
+              "id": "a2",
+              "role": "other"
+            }
+          ],
+          "line": [
+            {
+              "start": 1000,
+              "value": "君の名は"
+            },
+            {
+              "start": 1000,
+              "value": "kimi no namae"
+            },
+            {
+              "start": 1000,
+              "value": "你的名字"
+            },
+            {
+              "start": 3000,
+              "value": "hello world"
+            }
+          ],
+          "cueLine": [
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a2",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "start": 3000,
+              "value": "hello world",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 3000,
+                  "end": 3400,
+                  "value": "hello "
+                },
+                {
+                  "start": 3400,
+                  "end": 3900,
+                  "value": "world"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 0,
+          "displayTitle": "LineTitle",
+          "line": [
+            {
+              "start": 1000,
+              "value": " alpha "
+            },
+            {
+              "start": 4000,
+              "value": "beta"
+            },
+            {
+              "start": 4000,
+              "value": "duplicate"
+            },
+            {
+              "start": 9000,
+              "value": "last"
+            }
+          ]
+        },
+        {
+          "kind": "translation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "trans one"
+            },
+            {
+              "start": 4000,
+              "value": "trans two"
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "pron one"
+            }
+          ]
+        }
+      ],
+      "kind": "translation",
+      "out": {
+        "kind": "translation",
+        "synced": true,
+        "line": [
+          {
+            "start": 1000,
+            "value": "trans one"
+          },
+          {
+            "start": 4000,
+            "value": "trans two"
+          }
+        ]
+      }
+    },
+    {
+      "items": [
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 100,
+          "displayTitle": "Title",
+          "displayArtist": "Artist",
+          "agents": [
+            {
+              "id": "a1",
+              "role": "main"
+            },
+            {
+              "id": "a2",
+              "role": "other"
+            }
+          ],
+          "line": [
+            {
+              "start": 1000,
+              "value": "君の名は"
+            },
+            {
+              "start": 1000,
+              "value": "kimi no namae"
+            },
+            {
+              "start": 1000,
+              "value": "你的名字"
+            },
+            {
+              "start": 3000,
+              "value": "hello world"
+            }
+          ],
+          "cueLine": [
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a2",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "start": 3000,
+              "value": "hello world",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 3000,
+                  "end": 3400,
+                  "value": "hello "
+                },
+                {
+                  "start": 3400,
+                  "end": 3900,
+                  "value": "world"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 0,
+          "displayTitle": "LineTitle",
+          "line": [
+            {
+              "start": 1000,
+              "value": " alpha "
+            },
+            {
+              "start": 4000,
+              "value": "beta"
+            },
+            {
+              "start": 4000,
+              "value": "duplicate"
+            },
+            {
+              "start": 9000,
+              "value": "last"
+            }
+          ]
+        },
+        {
+          "kind": "translation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "trans one"
+            },
+            {
+              "start": 4000,
+              "value": "trans two"
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "pron one"
+            }
+          ]
+        }
+      ],
+      "kind": "pronunciation",
+      "out": {
+        "kind": "pronunciation",
+        "synced": true,
+        "line": [
+          {
+            "start": 1000,
+            "value": "pron one"
+          }
+        ]
+      }
+    },
+    {
+      "items": [
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 0,
+          "displayTitle": "LineTitle",
+          "line": [
+            {
+              "start": 1000,
+              "value": " alpha "
+            },
+            {
+              "start": 4000,
+              "value": "beta"
+            },
+            {
+              "start": 4000,
+              "value": "duplicate"
+            },
+            {
+              "start": 9000,
+              "value": "last"
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "synced": true,
+          "line": [
+            {
+              "start": 0,
+              "value": "<00:01.00>a<00:02.00>b"
+            }
+          ]
+        }
+      ],
+      "kind": "main",
+      "out": {
+        "kind": "main",
+        "synced": true,
+        "line": [
+          {
+            "start": 0,
+            "value": "<00:01.00>a<00:02.00>b"
+          }
+        ]
+      }
+    },
+    {
+      "items": [
+        {
+          "kind": "main",
+          "synced": false,
+          "line": [
+            {
+              "start": 1000,
+              "value": "alpha"
+            }
+          ]
+        }
+      ],
+      "kind": "main",
+      "out": {
+        "kind": "main",
+        "synced": false,
+        "line": [
+          {
+            "start": 1000,
+            "value": "alpha"
+          }
+        ]
+      }
+    },
+    {
+      "items": null,
+      "kind": "main",
+      "out": null
+    }
+  ],
+  "parse": [
+    {
+      "name": "cue",
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 100,
+        "displayTitle": "Title",
+        "displayArtist": "Artist",
+        "agents": [
+          {
+            "id": "a1",
+            "role": "main"
+          },
+          {
+            "id": "a2",
+            "role": "other"
+          }
+        ],
+        "line": [
+          {
+            "start": 1000,
+            "value": "君の名は"
+          },
+          {
+            "start": 1000,
+            "value": "kimi no namae"
+          },
+          {
+            "start": 1000,
+            "value": "你的名字"
+          },
+          {
+            "start": 3000,
+            "value": "hello world"
+          }
+        ],
+        "cueLine": [
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a2",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "start": 3000,
+            "value": "hello world",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 3000,
+                "end": 3400,
+                "value": "hello "
+              },
+              {
+                "start": 3400,
+                "end": 3900,
+                "value": "world"
+              }
+            ]
+          }
+        ]
+      },
+      "options": {},
+      "out": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "君の",
+                "startTime": 1.1,
+                "endTime": 1.6
+              },
+              {
+                "text": "名は",
+                "startTime": 1.6,
+                "endTime": 2.6
+              }
+            ],
+            "startTime": 1.1,
+            "endTime": 2.6,
+            "fullText": "君の名は",
+            "translation": "你的名字",
+            "romanization": "kimi no namae",
+            "renderHints": {
+              "rawDuration": 1.5,
+              "timingClass": "normal",
+              "renderEndTime": 2.93,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "hello ",
+                "startTime": 3.1,
+                "endTime": 3.5
+              },
+              {
+                "text": "world",
+                "startTime": 3.5,
+                "endTime": 4
+              }
+            ],
+            "startTime": 3.1,
+            "endTime": 4,
+            "fullText": "hello world",
+            "renderHints": {
+              "rawDuration": 0.8999999999999999,
+              "timingClass": "normal",
+              "renderEndTime": 4.239999999999999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "Title",
+        "artist": "Artist"
+      }
+    },
+    {
+      "name": "cue-no-interludes",
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 100,
+        "displayTitle": "Title",
+        "displayArtist": "Artist",
+        "agents": [
+          {
+            "id": "a1",
+            "role": "main"
+          },
+          {
+            "id": "a2",
+            "role": "other"
+          }
+        ],
+        "line": [
+          {
+            "start": 1000,
+            "value": "君の名は"
+          },
+          {
+            "start": 1000,
+            "value": "kimi no namae"
+          },
+          {
+            "start": 1000,
+            "value": "你的名字"
+          },
+          {
+            "start": 3000,
+            "value": "hello world"
+          }
+        ],
+        "cueLine": [
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a2",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 0,
+            "start": 1000,
+            "end": 2500,
+            "value": "君の名は",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 1000,
+                "end": 1500,
+                "value": "君の"
+              },
+              {
+                "start": 1500,
+                "value": "名は"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "start": 3000,
+            "value": "hello world",
+            "agentId": "a1",
+            "cue": [
+              {
+                "start": 3000,
+                "end": 3400,
+                "value": "hello "
+              },
+              {
+                "start": 3400,
+                "end": 3900,
+                "value": "world"
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "includeInterludes": false
+      },
+      "out": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "君の",
+                "startTime": 1.1,
+                "endTime": 1.6
+              },
+              {
+                "text": "名は",
+                "startTime": 1.6,
+                "endTime": 2.6
+              }
+            ],
+            "startTime": 1.1,
+            "endTime": 2.6,
+            "fullText": "君の名は",
+            "translation": "你的名字",
+            "romanization": "kimi no namae",
+            "renderHints": {
+              "rawDuration": 1.5,
+              "timingClass": "normal",
+              "renderEndTime": 2.93,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "hello ",
+                "startTime": 3.1,
+                "endTime": 3.5
+              },
+              {
+                "text": "world",
+                "startTime": 3.5,
+                "endTime": 4
+              }
+            ],
+            "startTime": 3.1,
+            "endTime": 4,
+            "fullText": "hello world",
+            "renderHints": {
+              "rawDuration": 0.8999999999999999,
+              "timingClass": "normal",
+              "renderEndTime": 4.239999999999999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "Title",
+        "artist": "Artist"
+      }
+    },
+    {
+      "name": "line-duplicate-timestamps",
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 0,
+        "displayTitle": "LineTitle",
+        "line": [
+          {
+            "start": 1000,
+            "value": " alpha "
+          },
+          {
+            "start": 4000,
+            "value": "beta"
+          },
+          {
+            "start": 4000,
+            "value": "duplicate"
+          },
+          {
+            "start": 9000,
+            "value": "last"
+          }
+        ]
+      },
+      "options": {},
+      "out": null
+    },
+    {
+      "name": "line",
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 0,
+        "displayTitle": "ValidLineTitle",
+        "line": [
+          {
+            "start": 1000,
+            "value": " alpha "
+          },
+          {
+            "start": 4000,
+            "value": "beta"
+          },
+          {
+            "start": 9000,
+            "value": "last"
+          }
+        ]
+      },
+      "options": {},
+      "out": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "alpha",
+                "startTime": 1,
+                "endTime": 3.7
+              }
+            ],
+            "startTime": 1,
+            "endTime": 4,
+            "fullText": "alpha",
+            "renderHints": {
+              "rawDuration": 3,
+              "timingClass": "normal",
+              "renderEndTime": 4.08,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "beta",
+                "startTime": 4,
+                "endTime": 8.5
+              }
+            ],
+            "startTime": 4,
+            "endTime": 9,
+            "fullText": "beta",
+            "renderHints": {
+              "rawDuration": 5,
+              "timingClass": "normal",
+              "renderEndTime": 9,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "last",
+                "startTime": 9,
+                "endTime": 13.5
+              }
+            ],
+            "startTime": 9,
+            "endTime": 14,
+            "fullText": "last",
+            "renderHints": {
+              "rawDuration": 5,
+              "timingClass": "normal",
+              "renderEndTime": 14,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "ValidLineTitle"
+      }
+    },
+    {
+      "name": "line-no-interludes",
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 0,
+        "displayTitle": "ValidLineTitle",
+        "line": [
+          {
+            "start": 1000,
+            "value": " alpha "
+          },
+          {
+            "start": 4000,
+            "value": "beta"
+          },
+          {
+            "start": 9000,
+            "value": "last"
+          }
+        ]
+      },
+      "options": {
+        "includeInterludes": false
+      },
+      "out": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "alpha",
+                "startTime": 1,
+                "endTime": 3.7
+              }
+            ],
+            "startTime": 1,
+            "endTime": 4,
+            "fullText": "alpha",
+            "renderHints": {
+              "rawDuration": 3,
+              "timingClass": "normal",
+              "renderEndTime": 4.08,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "beta",
+                "startTime": 4,
+                "endTime": 8.5
+              }
+            ],
+            "startTime": 4,
+            "endTime": 9,
+            "fullText": "beta",
+            "renderHints": {
+              "rawDuration": 5,
+              "timingClass": "normal",
+              "renderEndTime": 9,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "last",
+                "startTime": 9,
+                "endTime": 13.5
+              }
+            ],
+            "startTime": 9,
+            "endTime": 14,
+            "fullText": "last",
+            "renderHints": {
+              "rawDuration": 5,
+              "timingClass": "normal",
+              "renderEndTime": 14,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "ValidLineTitle"
+      }
+    },
+    {
+      "name": "line-no-interludes",
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "offset": 0,
+        "displayTitle": "LineTitle",
+        "line": [
+          {
+            "start": 1000,
+            "value": " alpha "
+          },
+          {
+            "start": 4000,
+            "value": "beta"
+          },
+          {
+            "start": 4000,
+            "value": "duplicate"
+          },
+          {
+            "start": 9000,
+            "value": "last"
+          }
+        ]
+      },
+      "options": {
+        "includeInterludes": false
+      },
+      "out": null
+    },
+    {
+      "name": "unsynced",
+      "input": {
+        "kind": "main",
+        "synced": false,
+        "line": [
+          {
+            "start": 1000,
+            "value": "alpha"
+          }
+        ]
+      },
+      "options": {},
+      "out": null
+    },
+    {
+      "name": "enhanced-line",
+      "input": {
+        "kind": "main",
+        "synced": true,
+        "line": [
+          {
+            "start": 0,
+            "value": "<00:01.00>a<00:02.00>b"
+          }
+        ]
+      },
+      "options": {},
+      "out": null
+    }
+  ],
+  "parseCollection": [
+    {
+      "name": "collection",
+      "input": [
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 100,
+          "displayTitle": "Title",
+          "displayArtist": "Artist",
+          "agents": [
+            {
+              "id": "a1",
+              "role": "main"
+            },
+            {
+              "id": "a2",
+              "role": "other"
+            }
+          ],
+          "line": [
+            {
+              "start": 1000,
+              "value": "君の名は"
+            },
+            {
+              "start": 1000,
+              "value": "kimi no namae"
+            },
+            {
+              "start": 1000,
+              "value": "你的名字"
+            },
+            {
+              "start": 3000,
+              "value": "hello world"
+            }
+          ],
+          "cueLine": [
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a2",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 0,
+              "start": 1000,
+              "end": 2500,
+              "value": "君の名は",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 1000,
+                  "end": 1500,
+                  "value": "君の"
+                },
+                {
+                  "start": 1500,
+                  "value": "名は"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "start": 3000,
+              "value": "hello world",
+              "agentId": "a1",
+              "cue": [
+                {
+                  "start": 3000,
+                  "end": 3400,
+                  "value": "hello "
+                },
+                {
+                  "start": 3400,
+                  "end": 3900,
+                  "value": "world"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 0,
+          "displayTitle": "LineTitle",
+          "line": [
+            {
+              "start": 1000,
+              "value": " alpha "
+            },
+            {
+              "start": 4000,
+              "value": "beta"
+            },
+            {
+              "start": 4000,
+              "value": "duplicate"
+            },
+            {
+              "start": 9000,
+              "value": "last"
+            }
+          ]
+        },
+        {
+          "kind": "translation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "trans one"
+            },
+            {
+              "start": 4000,
+              "value": "trans two"
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "pron one"
+            }
+          ]
+        }
+      ],
+      "options": {
+        "includeInterludes": false
+      },
+      "out": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "君の",
+                "startTime": 1.1,
+                "endTime": 1.6
+              },
+              {
+                "text": "名は",
+                "startTime": 1.6,
+                "endTime": 2.6
+              }
+            ],
+            "startTime": 1.1,
+            "endTime": 2.6,
+            "fullText": "君の名は",
+            "translation": "trans one",
+            "romanization": "pron one",
+            "renderHints": {
+              "rawDuration": 1.5,
+              "timingClass": "normal",
+              "renderEndTime": 2.93,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          },
+          {
+            "words": [
+              {
+                "text": "hello ",
+                "startTime": 3.1,
+                "endTime": 3.5
+              },
+              {
+                "text": "world",
+                "startTime": 3.5,
+                "endTime": 4
+              }
+            ],
+            "startTime": 3.1,
+            "endTime": 4,
+            "fullText": "hello world",
+            "translation": "trans two",
+            "renderHints": {
+              "rawDuration": 0.8999999999999999,
+              "timingClass": "normal",
+              "renderEndTime": 4.239999999999999,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "Title",
+        "artist": "Artist"
+      }
+    },
+    {
+      "name": "line-collection",
+      "input": [
+        {
+          "kind": "main",
+          "synced": true,
+          "offset": 0,
+          "displayTitle": "ValidLineTitle",
+          "line": [
+            {
+              "start": 1000,
+              "value": " alpha "
+            },
+            {
+              "start": 4000,
+              "value": "beta"
+            },
+            {
+              "start": 9000,
+              "value": "last"
+            }
+          ]
+        },
+        {
+          "kind": "translation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "trans one"
+            },
+            {
+              "start": 4000,
+              "value": "trans two"
+            }
+          ]
+        },
+        {
+          "kind": "pronunciation",
+          "synced": true,
+          "line": [
+            {
+              "start": 1000,
+              "value": "pron one"
+            }
+          ]
+        }
+      ],
+      "options": {
+        "includeInterludes": false
+      },
+      "out": {
+        "lines": [
+          {
+            "words": [
+              {
+                "text": "alpha",
+                "startTime": 1,
+                "endTime": 3.7
+              }
+            ],
+            "startTime": 1,
+            "endTime": 4,
+            "fullText": "alpha",
+            "renderHints": {
+              "rawDuration": 3,
+              "timingClass": "normal",
+              "renderEndTime": 4.08,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            },
+            "translation": "trans one",
+            "romanization": "pron one"
+          },
+          {
+            "words": [
+              {
+                "text": "beta",
+                "startTime": 4,
+                "endTime": 8.5
+              }
+            ],
+            "startTime": 4,
+            "endTime": 9,
+            "fullText": "beta",
+            "renderHints": {
+              "rawDuration": 5,
+              "timingClass": "normal",
+              "renderEndTime": 9,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            },
+            "translation": "trans two"
+          },
+          {
+            "words": [
+              {
+                "text": "last",
+                "startTime": 9,
+                "endTime": 13.5
+              }
+            ],
+            "startTime": 9,
+            "endTime": 14,
+            "fullText": "last",
+            "renderHints": {
+              "rawDuration": 5,
+              "timingClass": "normal",
+              "renderEndTime": 14,
+              "lineTransitionMode": "normal",
+              "wordRevealMode": "normal"
+            }
+          }
+        ],
+        "title": "ValidLineTitle"
+      }
+    },
+    {
+      "name": "empty",
+      "input": [],
+      "options": {},
+      "out": null
+    }
+  ]
+}

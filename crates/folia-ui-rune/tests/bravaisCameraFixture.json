@@ -1,0 +1,418 @@
+{
+  "view": {
+    "width": 1440,
+    "height": 900,
+    "scale": 0.76
+  },
+  "cases": [
+    {
+      "name": "plain-open-tilted",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": -10,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -1427.5321382509733,
+        "right": 1433.5290778514177,
+        "top": -781.8913202970039,
+        "bottom": 713.3459870074262
+      }
+    },
+    {
+      "name": "no-tilt",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": 0,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -1342.1052631578948,
+        "right": 1342.1052631578948,
+        "top": -592.1052631578947,
+        "bottom": 592.1052631578947
+      }
+    },
+    {
+      "name": "no-seam",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": -10,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": false,
+      "overscan": 0,
+      "bounds": {
+        "left": -1032.7952961457102,
+        "right": 1038.7922357461546,
+        "top": -781.8913202970039,
+        "bottom": 713.3459870074262
+      }
+    },
+    {
+      "name": "overscanned",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": -10,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 420,
+      "bounds": {
+        "left": -1847.5321382509733,
+        "right": 1853.5290778514177,
+        "top": -1201.8913202970039,
+        "bottom": 1133.3459870074262
+      }
+    },
+    {
+      "name": "far-seam-tilted",
+      "patch": {
+        "center": {
+          "x": 4000,
+          "y": -1500
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": -10,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": 2508.7004039976364,
+        "right": 5369.761620100027,
+        "top": -1553.0259429844937,
+        "bottom": -57.78863568006352
+      }
+    },
+    {
+      "name": "lifted",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": -10,
+        "tiltLiftY": 120
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -1427.5321382509733,
+        "right": 1433.5290778514177,
+        "top": -939.7860571391092,
+        "bottom": 555.4512501653209
+      }
+    },
+    {
+      "name": "tilt-positive",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": -4,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -1380.619916988031,
+        "right": 1381.5814760959952,
+        "top": -670.5157299661972,
+        "bottom": 642.9802798040424
+      }
+    },
+    {
+      "name": "other-center",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": -10,
+        "tiltLiftY": 0
+      },
+      "centerArg": {
+        "x": 800,
+        "y": 300
+      },
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -640.7254053719505,
+        "right": 2220.3358107304407,
+        "top": -331.0915870599328,
+        "bottom": 1164.1457202444972
+      }
+    },
+    {
+      "name": "poster-tilt",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 620,
+        "contentWidth": 620,
+        "tiltDeg": -10,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -1845.386402043017,
+        "right": 1857.7800772172686,
+        "top": -818.4488313847787,
+        "bottom": 676.7884759196513
+      }
+    },
+    {
+      "name": "no-anchor",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": null,
+        "anchorY": null,
+        "openWidth": 300,
+        "contentWidth": 300,
+        "tiltDeg": -10,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -1342.1052631578948,
+        "right": 1342.1052631578948,
+        "top": -592.1052631578947,
+        "bottom": 592.1052631578947
+      }
+    },
+    {
+      "name": "hidden",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": 0,
+        "anchorY": null,
+        "openWidth": 0,
+        "contentWidth": 300,
+        "tiltDeg": -10,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -1035.7937659459321,
+        "right": 1035.7937659459321,
+        "top": -747.618653652215,
+        "bottom": 747.618653652215
+      }
+    },
+    {
+      "name": "row-seam",
+      "patch": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorX": null,
+        "anchorY": 272,
+        "openWidth": 212,
+        "contentWidth": 212,
+        "tiltDeg": 0,
+        "tiltLiftY": 0
+      },
+      "centerArg": null,
+      "seam": true,
+      "overscan": 0,
+      "bounds": {
+        "left": -947.3684210526316,
+        "right": 947.3684210526316,
+        "top": -871.0526315789474,
+        "bottom": 871.0526315789474
+      }
+    }
+  ],
+  "recull": [
+    {
+      "name": "inside",
+      "visible": {
+        "left": -500,
+        "right": 500,
+        "top": -400,
+        "bottom": 400
+      },
+      "culled": {
+        "left": -1000,
+        "right": 1000,
+        "top": -800,
+        "bottom": 800
+      },
+      "result": false,
+      "nullResult": true
+    },
+    {
+      "name": "past-left",
+      "visible": {
+        "left": -1300,
+        "right": 500,
+        "top": -400,
+        "bottom": 400
+      },
+      "culled": {
+        "left": -1000,
+        "right": 1000,
+        "top": -800,
+        "bottom": 800
+      },
+      "result": true,
+      "nullResult": true
+    },
+    {
+      "name": "past-right",
+      "visible": {
+        "left": -500,
+        "right": 1300,
+        "top": -400,
+        "bottom": 400
+      },
+      "culled": {
+        "left": -1000,
+        "right": 1000,
+        "top": -800,
+        "bottom": 800
+      },
+      "result": true,
+      "nullResult": true
+    },
+    {
+      "name": "past-top",
+      "visible": {
+        "left": -500,
+        "right": 500,
+        "top": -1100,
+        "bottom": 400
+      },
+      "culled": {
+        "left": -1000,
+        "right": 1000,
+        "top": -800,
+        "bottom": 800
+      },
+      "result": true,
+      "nullResult": true
+    },
+    {
+      "name": "past-bottom",
+      "visible": {
+        "left": -500,
+        "right": 500,
+        "top": -400,
+        "bottom": 1100
+      },
+      "culled": {
+        "left": -1000,
+        "right": 1000,
+        "top": -800,
+        "bottom": 800
+      },
+      "result": true,
+      "nullResult": true
+    },
+    {
+      "name": "exactly-padding",
+      "visible": {
+        "left": -1260,
+        "right": 1260,
+        "top": -1060,
+        "bottom": 1060
+      },
+      "culled": {
+        "left": -1000,
+        "right": 1000,
+        "top": -800,
+        "bottom": 800
+      },
+      "result": false,
+      "nullResult": true
+    }
+  ],
+  "flipRanges": {
+    "viewport": {
+      "left": -1032.7952961457102,
+      "right": 1038.7922357461546,
+      "top": -781.8913202970039,
+      "bottom": 713.3459870074262
+    },
+    "visible": {
+      "left": -1587.5321382509733,
+      "right": 1593.5290778514177,
+      "top": -941.8913202970039,
+      "bottom": 873.3459870074262
+    }
+  }
+}

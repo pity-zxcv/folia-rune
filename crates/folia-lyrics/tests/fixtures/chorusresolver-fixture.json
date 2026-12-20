@@ -1,0 +1,915 @@
+[
+  {
+    "name": "none",
+    "providerResult": {
+      "lyrics": null
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": null
+      },
+      "mode": "none"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "existing-source",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha",
+            "isChorus": true,
+            "chorusOrigin": "source",
+            "chorusEffect": "bars"
+          }
+        ]
+      }
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusOrigin": "source",
+              "chorusEffect": "bars"
+            }
+          ]
+        }
+      },
+      "mode": "existing"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "existing-unrecorded",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha",
+            "isChorus": true,
+            "chorusEffect": "bars"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          }
+        ]
+      }
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta"
+            }
+          ]
+        }
+      },
+      "mode": "existing"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "native-provider",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "beta"
+          }
+        ],
+        "title": "T"
+      },
+      "chorusRanges": [
+        {
+          "startTime": 0.5,
+          "endTime": 2.1,
+          "extra": "drop-me"
+        }
+      ]
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 2,
+              "endTime": 3,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 3,
+              "endTime": 4,
+              "fullText": "beta"
+            }
+          ],
+          "title": "T",
+          "sourceChorusRanges": [
+            {
+              "startTime": 0.5,
+              "endTime": 2.1
+            }
+          ]
+        },
+        "chorusRanges": [
+          {
+            "startTime": 0.5,
+            "endTime": 2.1,
+            "extra": "drop-me"
+          }
+        ]
+      },
+      "mode": "native"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "native-fetch",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "beta"
+          }
+        ],
+        "title": "T"
+      }
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 2,
+              "endTime": 3,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 3,
+              "endTime": 4,
+              "fullText": "beta"
+            }
+          ],
+          "title": "T",
+          "sourceChorusRanges": [
+            {
+              "startTime": 0.5,
+              "endTime": 2.1
+            }
+          ]
+        },
+        "chorusRanges": [
+          {
+            "startTime": 0.5,
+            "endTime": 2.1,
+            "extra": "drop-me"
+          }
+        ]
+      },
+      "mode": "native"
+    },
+    "fetchMode": "success",
+    "fetchRanges": [
+      {
+        "startTime": 0.5,
+        "endTime": 2.1,
+        "extra": "drop-me"
+      }
+    ]
+  },
+  {
+    "name": "guessed-over-native",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha",
+            "isChorus": true,
+            "chorusEffect": "bars"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "beta"
+          }
+        ]
+      },
+      "chorusRanges": [
+        {
+          "startTime": 0.5,
+          "endTime": 2.1,
+          "extra": "drop-me"
+        }
+      ]
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 2,
+              "endTime": 3,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "source"
+            },
+            {
+              "words": [],
+              "startTime": 3,
+              "endTime": 4,
+              "fullText": "beta"
+            }
+          ],
+          "sourceChorusRanges": [
+            {
+              "startTime": 0.5,
+              "endTime": 2.1
+            }
+          ]
+        },
+        "chorusRanges": [
+          {
+            "startTime": 0.5,
+            "endTime": 2.1,
+            "extra": "drop-me"
+          }
+        ]
+      },
+      "mode": "native"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "native-reaches-none",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 10,
+            "endTime": 11,
+            "fullText": "alpha",
+            "isChorus": true,
+            "chorusEffect": "bars"
+          },
+          {
+            "words": [],
+            "startTime": 11,
+            "endTime": 12,
+            "fullText": "beta"
+          }
+        ]
+      },
+      "chorusRanges": [
+        {
+          "startTime": 0.5,
+          "endTime": 2.1,
+          "extra": "drop-me"
+        }
+      ]
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 10,
+              "endTime": 11,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 11,
+              "endTime": 12,
+              "fullText": "beta"
+            }
+          ]
+        },
+        "chorusRanges": [
+          {
+            "startTime": 0.5,
+            "endTime": 2.1,
+            "extra": "drop-me"
+          }
+        ]
+      },
+      "mode": "existing"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "fetch-failure-text",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "beta"
+          }
+        ],
+        "title": "T"
+      },
+      "mainText": "[00:00.00]alpha\n[00:01.00]alpha"
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta"
+            },
+            {
+              "words": [],
+              "startTime": 2,
+              "endTime": 3,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 3,
+              "endTime": 4,
+              "fullText": "beta"
+            }
+          ],
+          "title": "T"
+        },
+        "mainText": "[00:00.00]alpha\n[00:01.00]alpha",
+        "chorusRanges": []
+      },
+      "mode": "text"
+    },
+    "fetchMode": "failure",
+    "fetchRanges": null
+  },
+  {
+    "name": "main-text",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "beta"
+          }
+        ],
+        "title": "T"
+      },
+      "mainText": "[00:00.00]alpha\n[00:01.00]alpha"
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta"
+            },
+            {
+              "words": [],
+              "startTime": 2,
+              "endTime": 3,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 3,
+              "endTime": 4,
+              "fullText": "beta"
+            }
+          ],
+          "title": "T"
+        },
+        "mainText": "[00:00.00]alpha\n[00:01.00]alpha",
+        "chorusRanges": []
+      },
+      "mode": "text"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "word-text",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "beta"
+          }
+        ],
+        "title": "T"
+      },
+      "mainText": "   ",
+      "wordByWordText": "[00:00.00]beta\n[00:01.00]beta"
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 2,
+              "endTime": 3,
+              "fullText": "alpha"
+            },
+            {
+              "words": [],
+              "startTime": 3,
+              "endTime": 4,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            }
+          ],
+          "title": "T"
+        },
+        "mainText": "   ",
+        "wordByWordText": "[00:00.00]beta\n[00:01.00]beta",
+        "chorusRanges": []
+      },
+      "mode": "text"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "line-text",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "beta"
+          }
+        ],
+        "title": "T"
+      }
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "beams",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 2,
+              "endTime": 3,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 3,
+              "endTime": 4,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "beams",
+              "chorusOrigin": "text"
+            }
+          ],
+          "title": "T"
+        },
+        "chorusRanges": []
+      },
+      "mode": "text"
+    },
+    "fetchMode": null,
+    "fetchRanges": null
+  },
+  {
+    "name": "empty-fetch-line-text",
+    "providerResult": {
+      "lyrics": {
+        "lines": [
+          {
+            "words": [],
+            "startTime": 0,
+            "endTime": 1,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 1,
+            "endTime": 2,
+            "fullText": "beta"
+          },
+          {
+            "words": [],
+            "startTime": 2,
+            "endTime": 3,
+            "fullText": "alpha"
+          },
+          {
+            "words": [],
+            "startTime": 3,
+            "endTime": 4,
+            "fullText": "beta"
+          }
+        ],
+        "title": "T"
+      }
+    },
+    "options": {
+      "providerId": "netease",
+      "songId": "song1"
+    },
+    "out": {
+      "result": {
+        "lyrics": {
+          "lines": [
+            {
+              "words": [],
+              "startTime": 0,
+              "endTime": 1,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 1,
+              "endTime": 2,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "beams",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 2,
+              "endTime": 3,
+              "fullText": "alpha",
+              "isChorus": true,
+              "chorusEffect": "bars",
+              "chorusOrigin": "text"
+            },
+            {
+              "words": [],
+              "startTime": 3,
+              "endTime": 4,
+              "fullText": "beta",
+              "isChorus": true,
+              "chorusEffect": "beams",
+              "chorusOrigin": "text"
+            }
+          ],
+          "title": "T"
+        },
+        "chorusRanges": []
+      },
+      "mode": "text"
+    },
+    "fetchMode": "success",
+    "fetchRanges": []
+  }
+]

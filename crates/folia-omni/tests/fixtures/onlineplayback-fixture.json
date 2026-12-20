@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "label": "merge",
+      "out": {
+        "id": 1,
+        "name": "Song",
+        "replayGain": {
+          "trackGain": -7,
+          "albumGain": -5,
+          "peak": 0.8,
+          "trackPeak": 0.9
+        }
+      }
+    },
+    {
+      "label": "undefined",
+      "out": {
+        "id": 1,
+        "name": "Song",
+        "replayGain": {
+          "trackGain": -3,
+          "albumGain": -5,
+          "peak": 0.8
+        }
+      },
+      "sameObject": true
+    }
+  ]
+}

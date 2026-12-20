@@ -1,0 +1,131 @@
+{
+  "pure": {
+    "config": {
+      "serverUrl": "https://x",
+      "username": "u",
+      "passwordHash": "pw"
+    },
+    "same": [
+      true,
+      true,
+      false
+    ]
+  },
+  "applyCases": [
+    {
+      "name": "fresh",
+      "result": "applied",
+      "events": [
+        [
+          "fetch"
+        ],
+        [
+          "remove",
+          "navidrome_server_profile"
+        ],
+        [
+          "set",
+          "navidrome_config",
+          "{\"serverUrl\":\"https://preset\",\"username\":\"user\",\"passwordHash\":\"pass\"}"
+        ],
+        [
+          "set",
+          "navidrome_config_origin",
+          "server"
+        ],
+        [
+          "remove",
+          "navidrome_server_preset_dismissed"
+        ]
+      ],
+      "storage": [
+        [
+          "navidrome_config",
+          "{\"serverUrl\":\"https://preset\",\"username\":\"user\",\"passwordHash\":\"pass\"}"
+        ],
+        [
+          "navidrome_config_origin",
+          "server"
+        ]
+      ]
+    },
+    {
+      "name": "manual",
+      "result": "skipped",
+      "events": [],
+      "storage": [
+        [
+          "navidrome_config",
+          "{\"serverUrl\":\"https://preset\",\"username\":\"user\",\"passwordHash\":\"pass\"}"
+        ]
+      ]
+    },
+    {
+      "name": "server-same",
+      "result": "skipped",
+      "events": [
+        [
+          "fetch"
+        ]
+      ],
+      "storage": [
+        [
+          "navidrome_config",
+          "{\"serverUrl\":\"https://preset\",\"username\":\"user\",\"passwordHash\":\"pass\"}"
+        ],
+        [
+          "navidrome_config_origin",
+          "server"
+        ]
+      ]
+    },
+    {
+      "name": "server-different",
+      "result": "updated",
+      "events": [
+        [
+          "fetch"
+        ],
+        [
+          "remove",
+          "navidrome_server_profile"
+        ],
+        [
+          "set",
+          "navidrome_config",
+          "{\"serverUrl\":\"https://preset\",\"username\":\"user\",\"passwordHash\":\"pass\"}"
+        ],
+        [
+          "set",
+          "navidrome_config_origin",
+          "server"
+        ],
+        [
+          "remove",
+          "navidrome_server_preset_dismissed"
+        ]
+      ],
+      "storage": [
+        [
+          "navidrome_config",
+          "{\"serverUrl\":\"https://preset\",\"username\":\"user\",\"passwordHash\":\"pass\"}"
+        ],
+        [
+          "navidrome_config_origin",
+          "server"
+        ]
+      ]
+    },
+    {
+      "name": "dismissed",
+      "result": "skipped",
+      "events": [],
+      "storage": [
+        [
+          "navidrome_server_preset_dismissed",
+          "true"
+        ]
+      ]
+    }
+  ]
+}

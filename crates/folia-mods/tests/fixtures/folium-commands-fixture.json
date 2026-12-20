@@ -1,0 +1,40 @@
+{
+  "summaries": [
+    {
+      "summary": null,
+      "warnings": []
+    },
+    {
+      "summary": null,
+      "warnings": []
+    },
+    {
+      "summary": "txt",
+      "warnings": []
+    },
+    {
+      "summary": "out",
+      "warnings": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "summary": "msg",
+      "warnings": []
+    },
+    {
+      "summary": "{\"x\":1}",
+      "warnings": []
+    },
+    {
+      "summary": "{\"long\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "warnings": []
+    }
+  ],
+  "merged": {
+    "n": 3,
+    "t": "x"
+  },
+  "consoleWarnings": []
+}

@@ -1,0 +1,84 @@
+{
+  "statuses": [
+    {
+      "playerState": "IDLE",
+      "stage": false,
+      "out": "Paused"
+    },
+    {
+      "playerState": "IDLE",
+      "stage": true,
+      "out": "Stopped"
+    },
+    {
+      "playerState": "PLAYING",
+      "stage": false,
+      "out": "Playing"
+    },
+    {
+      "playerState": "PLAYING",
+      "stage": true,
+      "out": "Stopped"
+    },
+    {
+      "playerState": "PAUSED",
+      "stage": false,
+      "out": "Paused"
+    },
+    {
+      "playerState": "PAUSED",
+      "stage": true,
+      "out": "Stopped"
+    }
+  ],
+  "artRows": [
+    {
+      "label": "jpeg",
+      "out": {
+        "kind": "bytes",
+        "bytes": [
+          1,
+          2,
+          3
+        ],
+        "mimeType": "image/jpeg"
+      }
+    },
+    {
+      "label": "png",
+      "out": {
+        "kind": "bytes",
+        "bytes": [
+          1
+        ],
+        "mimeType": "image/png"
+      }
+    },
+    {
+      "label": "badtype",
+      "out": null
+    },
+    {
+      "label": "empty",
+      "out": null
+    },
+    {
+      "label": "httpFallback",
+      "out": {
+        "kind": "url",
+        "url": "https://x/c.jpg"
+      }
+    },
+    {
+      "label": "notHttpFallback",
+      "out": null
+    },
+    {
+      "label": "fail",
+      "out": {
+        "kind": "url",
+        "url": "https://x/c.jpg"
+      }
+    }
+  ]
+}

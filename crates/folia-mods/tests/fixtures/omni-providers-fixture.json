@@ -1,0 +1,154 @@
+{
+  "invalid": "omni.providers.register: implement at least one of search / getAudioUrl / getLyrics",
+  "handleId": "fixturemod:test",
+  "providerId": "folium.fixturemod.test",
+  "names": {
+    "displayName": "Display",
+    "shortName": "Short"
+  },
+  "capabilities": {
+    "search": true,
+    "playback": true,
+    "lyrics": true,
+    "auth": false,
+    "userLibrary": false,
+    "playlists": false,
+    "albums": false,
+    "artists": false,
+    "recommendations": false,
+    "mutations": false,
+    "wordByWordLyrics": true,
+    "songDetail": true
+  },
+  "normalizeDto": {
+    "id": "s",
+    "name": "Song",
+    "artists": [
+      {
+        "id": "s#artist0",
+        "name": "A"
+      },
+      {
+        "id": "s#artist1",
+        "name": "B"
+      }
+    ],
+    "album": {
+      "id": "s#album",
+      "name": "Album",
+      "coverUrl": "cover"
+    },
+    "durationMs": 123,
+    "sourceRef": {
+      "kind": "online",
+      "providerId": "folium.fixturemod.test",
+      "mediaId": "s"
+    }
+  },
+  "normalizeAlready": {
+    "id": "s",
+    "sourceRef": {
+      "kind": "online",
+      "providerId": "folium.fixturemod.test",
+      "mediaId": "s"
+    }
+  },
+  "search": {
+    "items": [
+      {
+        "id": "s",
+        "name": "Song",
+        "artists": [
+          {
+            "id": "s#artist0",
+            "name": "A"
+          },
+          {
+            "id": "s#artist1",
+            "name": "B"
+          }
+        ],
+        "album": {
+          "id": "s#album",
+          "name": "Album",
+          "coverUrl": "cover"
+        },
+        "durationMs": 123,
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "folium.fixturemod.test",
+          "mediaId": "s"
+        }
+      },
+      {
+        "id": "",
+        "name": "bad",
+        "artists": [],
+        "album": {
+          "id": "#album",
+          "name": ""
+        },
+        "durationMs": 0,
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "folium.fixturemod.test",
+          "mediaId": ""
+        }
+      },
+      {
+        "id": "x",
+        "name": "X",
+        "artists": [],
+        "album": {
+          "id": "x#album",
+          "name": ""
+        },
+        "durationMs": 0,
+        "sourceRef": {
+          "kind": "online",
+          "providerId": "folium.fixturemod.test",
+          "mediaId": "x"
+        }
+      }
+    ],
+    "hasMore": true,
+    "total": 9,
+    "nextOffset": 23
+  },
+  "detail": {
+    "id": "s",
+    "name": "Song",
+    "artists": [
+      {
+        "id": "s#artist0",
+        "name": "A"
+      },
+      {
+        "id": "s#artist1",
+        "name": "B"
+      }
+    ],
+    "album": {
+      "id": "s#album",
+      "name": "Album",
+      "coverUrl": "cover"
+    },
+    "durationMs": 123,
+    "sourceRef": {
+      "kind": "online",
+      "providerId": "folium.fixturemod.test",
+      "mediaId": "s"
+    }
+  },
+  "audioUltra": {
+    "url": "https://x/high",
+    "fetchedAt": 1700000000000,
+    "expiresAt": 5,
+    "quality": "ultra"
+  },
+  "lyrics": {
+    "lyrics": null,
+    "isPureMusic": false
+  },
+  "afterUnregister": null
+}

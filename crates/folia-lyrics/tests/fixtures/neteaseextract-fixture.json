@@ -1,0 +1,210 @@
+{
+  "sources": [
+    {
+      "input": null,
+      "out": {
+        "mainLrc": null,
+        "yrcLrc": null,
+        "transLrc": null,
+        "romanizationLrc": null,
+        "isPureMusic": false
+      }
+    },
+    {
+      "input": {},
+      "out": {
+        "mainLrc": null,
+        "yrcLrc": null,
+        "transLrc": null,
+        "romanizationLrc": null,
+        "isPureMusic": false
+      }
+    },
+    {
+      "input": {
+        "lrc": {
+          "lyric": "main"
+        },
+        "yrc": {
+          "lyric": "yrc"
+        },
+        "ytlrc": {
+          "lyric": "yt"
+        },
+        "yromalrc": {
+          "lyric": "yroma"
+        },
+        "tlyric": {
+          "lyric": "trans"
+        },
+        "romalrc": {
+          "lyric": "roma"
+        }
+      },
+      "out": {
+        "mainLrc": "main",
+        "yrcLrc": "yrc",
+        "transLrc": "yt",
+        "romanizationLrc": "yroma",
+        "isPureMusic": false
+      }
+    },
+    {
+      "input": {
+        "lrc": {
+          "lyric": "main",
+          "yrc": {
+            "lyric": "nested-yrc"
+          },
+          "ytlrc": {
+            "lyric": "nested-yt"
+          },
+          "yromalrc": {
+            "lyric": "nested-yroma"
+          },
+          "romalrc": {
+            "lyric": "nested-roma"
+          }
+        },
+        "tlyric": {
+          "lyric": "trans"
+        }
+      },
+      "out": {
+        "mainLrc": "main",
+        "yrcLrc": "nested-yrc",
+        "transLrc": "nested-yt",
+        "romanizationLrc": "nested-yroma",
+        "isPureMusic": false
+      }
+    },
+    {
+      "input": {
+        "lrc": {
+          "lyric": "纯音乐，请欣赏"
+        }
+      },
+      "out": {
+        "mainLrc": "纯音乐，请欣赏",
+        "yrcLrc": null,
+        "transLrc": null,
+        "romanizationLrc": null,
+        "isPureMusic": true
+      }
+    },
+    {
+      "input": {
+        "pureMusic": true,
+        "lrc": {
+          "lyric": "main"
+        }
+      },
+      "out": {
+        "mainLrc": "main",
+        "yrcLrc": null,
+        "transLrc": null,
+        "romanizationLrc": null,
+        "isPureMusic": true
+      }
+    },
+    {
+      "input": {
+        "lrc": {
+          "lyric": "main",
+          "pureMusic": true
+        }
+      },
+      "out": {
+        "mainLrc": "main",
+        "yrcLrc": null,
+        "transLrc": null,
+        "romanizationLrc": null,
+        "isPureMusic": true
+      }
+    }
+  ],
+  "chorus": [
+    {
+      "input": null,
+      "out": []
+    },
+    {
+      "input": {},
+      "out": []
+    },
+    {
+      "input": {
+        "code": 500,
+        "chorus": [
+          {
+            "startTime": 1,
+            "endTime": 2
+          }
+        ]
+      },
+      "out": []
+    },
+    {
+      "input": {
+        "code": 200
+      },
+      "out": []
+    },
+    {
+      "input": {
+        "code": 200,
+        "chorus": []
+      },
+      "out": []
+    },
+    {
+      "input": {
+        "code": 200,
+        "chorus": [
+          {
+            "startTime": 1000,
+            "endTime": 3000
+          },
+          {
+            "startTime": 5000,
+            "endTime": 4000
+          },
+          {
+            "endTime": 1000
+          },
+          {
+            "startTime": "__NaN__",
+            "endTime": 2
+          }
+        ]
+      },
+      "out": [
+        {
+          "startTime": 1,
+          "endTime": 3
+        },
+        {
+          "startTime": 0,
+          "endTime": 1
+        }
+      ]
+    },
+    {
+      "input": {
+        "code": 200,
+        "data": [
+          {
+            "startTime": 0,
+            "endTime": 1000
+          }
+        ]
+      },
+      "out": [
+        {
+          "startTime": 0,
+          "endTime": 1
+        }
+      ]
+    }
+  ]
+}

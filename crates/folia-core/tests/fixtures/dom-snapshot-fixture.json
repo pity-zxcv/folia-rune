@@ -1,0 +1,53 @@
+{
+  "result": {
+    "#old": {
+      "left": 50,
+      "top": 51,
+      "width": 52,
+      "height": 53
+    },
+    "#c": {
+      "left": 60,
+      "top": 61,
+      "width": 62,
+      "height": 63
+    },
+    "#a": {
+      "left": 10,
+      "top": 11,
+      "width": 12,
+      "height": 13
+    },
+    "#b": {
+      "left": 20,
+      "top": 21,
+      "width": 22,
+      "height": 23
+    }
+  },
+  "calls": [
+    "#a",
+    "#b",
+    "#c"
+  ],
+  "previousAfter": {
+    "#old": {
+      "left": 50,
+      "top": 51,
+      "width": 52,
+      "height": 53
+    },
+    "#c": {
+      "left": 60,
+      "top": 61,
+      "width": 62,
+      "height": 63
+    },
+    "#a": {
+      "left": 1,
+      "top": 2,
+      "width": 3,
+      "height": 4
+    }
+  }
+}

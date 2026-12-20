@@ -1,0 +1,90 @@
+{
+  "badTarget": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "tunings.register: \"none\" is not a mode with Folium tunables"
+    }
+  },
+  "first": {
+    "value": {
+      "id": "m:one"
+    },
+    "error": null
+  },
+  "firstStored": [
+    {
+      "key": "speed",
+      "type": "number",
+      "label": {},
+      "defaultValue": 1.4,
+      "min": 0.8,
+      "max": 2
+    },
+    {
+      "key": "size",
+      "type": "number",
+      "label": {},
+      "defaultValue": 4,
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "issues1": [
+    [
+      "m",
+      "tuning m:one",
+      "\"other\" is not a numeric tunable of mode"
+    ],
+    [
+      "m",
+      "tuning m:one",
+      "\"speedText\" is not a numeric tunable of mode"
+    ]
+  ],
+  "conflict": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "tunings.register: no usable tunable keys for \"mode\""
+    }
+  },
+  "issues2": [
+    [
+      "m",
+      "tuning m:one",
+      "\"other\" is not a numeric tunable of mode"
+    ],
+    [
+      "m",
+      "tuning m:one",
+      "\"speedText\" is not a numeric tunable of mode"
+    ],
+    [
+      "n",
+      "tuning n:two",
+      "\"mode.speed\" is already tuned by m:one"
+    ],
+    [
+      "n",
+      "tuning n:two",
+      "\"mode.size\" is already tuned by m:one"
+    ]
+  ],
+  "noUsable": {
+    "value": null,
+    "error": {
+      "name": "Error",
+      "message": "tunings.register: no usable tunable keys for \"mode\""
+    }
+  },
+  "initialMerged": {
+    "speed": 1.4,
+    "size": 4
+  },
+  "merged": {
+    "speed": 1.4,
+    "size": 4
+  },
+  "afterRemove": {}
+}

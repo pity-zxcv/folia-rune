@@ -1,0 +1,50 @@
+[
+  {
+    "input": "漢字",
+    "out": true
+  },
+  {
+    "input": "かな",
+    "out": true
+  },
+  {
+    "input": "カナ",
+    "out": true
+  },
+  {
+    "input": "ー",
+    "out": false
+  },
+  {
+    "input": "ABC",
+    "out": false
+  },
+  {
+    "input": "한",
+    "out": false
+  },
+  {
+    "input": "",
+    "out": false
+  },
+  {
+    "input": "漢ABCかな",
+    "out": true
+  },
+  {
+    "input": "ß",
+    "out": false
+  },
+  {
+    "input": "々",
+    "out": true
+  },
+  {
+    "input": "〇",
+    "out": true
+  },
+  {
+    "input": "中",
+    "out": true
+  }
+]

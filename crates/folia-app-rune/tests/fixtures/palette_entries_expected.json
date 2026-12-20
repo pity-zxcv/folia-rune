@@ -1,0 +1,326 @@
+[
+ {
+  "id": "playback-volume",
+  "triggers": [
+   "声音",
+   "音量",
+   "vol",
+   "volume",
+   "yinliang",
+   "yinliangtiao"
+  ],
+  "titleWords": [],
+  "initials": [
+   "yl",
+   "ylt"
+  ],
+  "haystack": "volume | adjust playback volume | yinliangtiao | tiaozhengbofangyinliang",
+  "fuzzyTargets": [
+   "volume",
+   "yinliangtiao",
+   "声音",
+   "音量",
+   "vol",
+   "yinliang"
+  ],
+  "primaryTerm": "volume"
+ },
+ {
+  "id": "playback-next",
+  "triggers": [
+   "下一首",
+   "next",
+   "skip",
+   "xiayishou",
+   "next track"
+  ],
+  "titleWords": [
+   "track"
+  ],
+  "initials": [
+   "xys"
+  ],
+  "haystack": "next track | play the next track | xiayishou | bofangxiayishou",
+  "fuzzyTargets": [
+   "next track",
+   "xiayishou",
+   "下一首",
+   "next",
+   "skip",
+   "track"
+  ],
+  "primaryTerm": "next track"
+ },
+ {
+  "id": "playback-prev",
+  "triggers": [
+   "上一首",
+   "prev",
+   "previous",
+   "shangyishou",
+   "previous track"
+  ],
+  "titleWords": [
+   "track"
+  ],
+  "initials": [
+   "sys"
+  ],
+  "haystack": "previous track | play the previous track | shangyishou | bofangshangyishou",
+  "fuzzyTargets": [
+   "previous track",
+   "shangyishou",
+   "上一首",
+   "prev",
+   "previous",
+   "track"
+  ],
+  "primaryTerm": "previous track"
+ },
+ {
+  "id": "playback-shuffle",
+  "triggers": [
+   "随机播放",
+   "shuffle",
+   "suijibofang",
+   "daluanduilie",
+   "shuffle queue"
+  ],
+  "titleWords": [
+   "queue"
+  ],
+  "initials": [
+   "dldl",
+   "sjbf"
+  ],
+  "haystack": "shuffle queue | shuffle current play queue | daluanduilie | daluandangqianbofangduilie",
+  "fuzzyTargets": [
+   "shuffle queue",
+   "daluanduilie",
+   "随机播放",
+   "shuffle",
+   "suijibofang",
+   "queue"
+  ],
+  "primaryTerm": "shuffle queue"
+ },
+ {
+  "id": "playback-loop",
+  "triggers": [
+   "循环",
+   "loop",
+   "repeat",
+   "xunhuan",
+   "toggle loop",
+   "qiehuanxunhuan"
+  ],
+  "titleWords": [
+   "toggle"
+  ],
+  "initials": [
+   "xh",
+   "qhxh"
+  ],
+  "haystack": "toggle loop | change loop mode | qiehuanxunhuan | qiehuanxunhuanmoshi",
+  "fuzzyTargets": [
+   "toggle loop",
+   "qiehuanxunhuan",
+   "循环",
+   "loop",
+   "repeat",
+   "xunhuan",
+   "toggle"
+  ],
+  "primaryTerm": "toggle loop"
+ },
+ {
+  "id": "sleep-timer",
+  "triggers": [
+   "定时关闭",
+   "睡眠定时",
+   "sleep",
+   "timer",
+   "sleep timer",
+   "dingshiguanbi",
+   "shuimiandingshi"
+  ],
+  "titleWords": [],
+  "initials": [
+   "dsgb",
+   "smds"
+  ],
+  "haystack": "sleep timer | pause playback after a chosen duration, or close the desktop app | shuimiandingshi | zhidingshichanghouzantingbofangzhuomianduanjiangguanbiyingyong",
+  "fuzzyTargets": [
+   "sleep timer",
+   "shuimiandingshi",
+   "定时关闭",
+   "睡眠定时",
+   "sleep",
+   "timer",
+   "dingshiguanbi"
+  ],
+  "primaryTerm": "sleep timer"
+ },
+ {
+  "id": "playback-clear-queue",
+  "triggers": [
+   "清空队列",
+   "clear queue",
+   "empty queue",
+   "clear playlist",
+   "qingkongduilie"
+  ],
+  "titleWords": [
+   "clear",
+   "queue"
+  ],
+  "initials": [
+   "qkdl"
+  ],
+  "haystack": "clear queue | remove all songs from the current play queue | qingkongduilie | yichudangqianbofangduiliezhongdesuoyougequ",
+  "fuzzyTargets": [
+   "clear queue",
+   "qingkongduilie",
+   "清空队列",
+   "empty queue",
+   "clear playlist",
+   "clear",
+   "queue"
+  ],
+  "primaryTerm": "clear queue"
+ },
+ {
+  "id": "settings-options",
+  "triggers": [
+   "设置",
+   "选项",
+   "shezhi",
+   "options",
+   "settings",
+   "xuanxiang",
+   "open options",
+   "dakaixuanxiang"
+  ],
+  "titleWords": [
+   "open"
+  ],
+  "initials": [
+   "sz",
+   "xx",
+   "dkxx"
+  ],
+  "haystack": "open options | open the options center | dakaixuanxiang | dakaishezhizhongxin",
+  "fuzzyTargets": [
+   "open options",
+   "dakaixuanxiang",
+   "设置",
+   "选项",
+   "shezhi",
+   "options",
+   "settings",
+   "xuanxiang",
+   "open"
+  ],
+  "primaryTerm": "open options"
+ },
+ {
+  "id": "settings-appearance",
+  "triggers": [
+   "外观",
+   "视觉",
+   "shijue",
+   "waiguan",
+   "appearance",
+   "waiguanshezhi",
+   "visual settings",
+   "appearance settings"
+  ],
+  "titleWords": [
+   "settings"
+  ],
+  "initials": [
+   "sj",
+   "wg",
+   "wgsz"
+  ],
+  "haystack": "appearance settings | open visual and appearance settings | waiguanshezhi | dakaishijuehewaiguanshezhi",
+  "fuzzyTargets": [
+   "appearance settings",
+   "waiguanshezhi",
+   "外观",
+   "视觉",
+   "shijue",
+   "waiguan",
+   "appearance",
+   "visual settings",
+   "settings"
+  ],
+  "primaryTerm": "appearance settings"
+ },
+ {
+  "id": "queue",
+  "triggers": [
+   "队列",
+   "queue",
+   "duilie"
+  ],
+  "titleWords": [],
+  "initials": [
+   "dl"
+  ],
+  "haystack": "queue | search the queue; use @ for metadata and -- for batch actions | duilie | sousuoduilieshiyongshaixuanyuanshujushiyongpiliangcaozuo",
+  "fuzzyTargets": [
+   "queue",
+   "duilie",
+   "队列"
+  ],
+  "primaryTerm": "queue"
+ },
+ {
+  "id": "panel-queue",
+  "triggers": [
+   "panel queue",
+   "panel: queue",
+   "mianbanduilie"
+  ],
+  "titleWords": [
+   "panel",
+   "queue"
+  ],
+  "initials": [
+   "mbdl"
+  ],
+  "haystack": "panel: queue | open the queue panel tab | mianbanduilie | dakaiduiliemianban",
+  "fuzzyTargets": [
+   "panel: queue",
+   "mianbanduilie",
+   "panel queue",
+   "panel",
+   "queue"
+  ],
+  "primaryTerm": "panel: queue"
+ },
+ {
+  "id": "browser-fullscreen",
+  "triggers": [
+   "全屏",
+   "f11",
+   "quanping",
+   "fullscreen",
+   "full screen"
+  ],
+  "titleWords": [],
+  "initials": [
+   "qp"
+  ],
+  "haystack": "fullscreen | toggle browser fullscreen | quanping | qiehuanliulanqiquanping",
+  "fuzzyTargets": [
+   "fullscreen",
+   "quanping",
+   "全屏",
+   "f11",
+   "full screen"
+  ],
+  "primaryTerm": "fullscreen"
+ }
+]

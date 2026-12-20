@@ -1,0 +1,170 @@
+[
+  {
+    "volumeInput": 0,
+    "mutedFalse": {
+      "mpvPath": "  C:/mpv/mpv.exe  ",
+      "audioDevice": "auto",
+      "exclusive": true,
+      "dsdMode": "dop",
+      "softwareVolume": true,
+      "volume": 0,
+      "muted": false
+    },
+    "mutedTrue": {
+      "mpvPath": null,
+      "audioDevice": "device",
+      "exclusive": false,
+      "dsdMode": "pcm",
+      "softwareVolume": false,
+      "volume": 0,
+      "muted": true
+    }
+  },
+  {
+    "volumeInput": 0.125,
+    "mutedFalse": {
+      "mpvPath": "  C:/mpv/mpv.exe  ",
+      "audioDevice": "auto",
+      "exclusive": true,
+      "dsdMode": "dop",
+      "softwareVolume": true,
+      "volume": 50,
+      "muted": false
+    },
+    "mutedTrue": {
+      "mpvPath": null,
+      "audioDevice": "device",
+      "exclusive": false,
+      "dsdMode": "pcm",
+      "softwareVolume": false,
+      "volume": 50,
+      "muted": true
+    }
+  },
+  {
+    "volumeInput": 0.5,
+    "mutedFalse": {
+      "mpvPath": "  C:/mpv/mpv.exe  ",
+      "audioDevice": "auto",
+      "exclusive": true,
+      "dsdMode": "dop",
+      "softwareVolume": true,
+      "volume": 79.37005259840998,
+      "muted": false
+    },
+    "mutedTrue": {
+      "mpvPath": null,
+      "audioDevice": "device",
+      "exclusive": false,
+      "dsdMode": "pcm",
+      "softwareVolume": false,
+      "volume": 79.37005259840998,
+      "muted": true
+    }
+  },
+  {
+    "volumeInput": 1,
+    "mutedFalse": {
+      "mpvPath": "  C:/mpv/mpv.exe  ",
+      "audioDevice": "auto",
+      "exclusive": true,
+      "dsdMode": "dop",
+      "softwareVolume": true,
+      "volume": 100,
+      "muted": false
+    },
+    "mutedTrue": {
+      "mpvPath": null,
+      "audioDevice": "device",
+      "exclusive": false,
+      "dsdMode": "pcm",
+      "softwareVolume": false,
+      "volume": 100,
+      "muted": true
+    }
+  },
+  {
+    "volumeInput": -0.5,
+    "mutedFalse": {
+      "mpvPath": "  C:/mpv/mpv.exe  ",
+      "audioDevice": "auto",
+      "exclusive": true,
+      "dsdMode": "dop",
+      "softwareVolume": true,
+      "volume": 0,
+      "muted": false
+    },
+    "mutedTrue": {
+      "mpvPath": null,
+      "audioDevice": "device",
+      "exclusive": false,
+      "dsdMode": "pcm",
+      "softwareVolume": false,
+      "volume": 0,
+      "muted": true
+    }
+  },
+  {
+    "volumeInput": 1.2,
+    "mutedFalse": {
+      "mpvPath": "  C:/mpv/mpv.exe  ",
+      "audioDevice": "auto",
+      "exclusive": true,
+      "dsdMode": "dop",
+      "softwareVolume": true,
+      "volume": 100,
+      "muted": false
+    },
+    "mutedTrue": {
+      "mpvPath": null,
+      "audioDevice": "device",
+      "exclusive": false,
+      "dsdMode": "pcm",
+      "softwareVolume": false,
+      "volume": 100,
+      "muted": true
+    }
+  },
+  {
+    "volumeInput": "NaN",
+    "mutedFalse": {
+      "mpvPath": "  C:/mpv/mpv.exe  ",
+      "audioDevice": "auto",
+      "exclusive": true,
+      "dsdMode": "dop",
+      "softwareVolume": true,
+      "volume": 0,
+      "muted": false
+    },
+    "mutedTrue": {
+      "mpvPath": null,
+      "audioDevice": "device",
+      "exclusive": false,
+      "dsdMode": "pcm",
+      "softwareVolume": false,
+      "volume": 0,
+      "muted": true
+    }
+  },
+  {
+    "volumeInput": "Infinity",
+    "mutedFalse": {
+      "mpvPath": "  C:/mpv/mpv.exe  ",
+      "audioDevice": "auto",
+      "exclusive": true,
+      "dsdMode": "dop",
+      "softwareVolume": true,
+      "volume": 0,
+      "muted": false
+    },
+    "mutedTrue": {
+      "mpvPath": null,
+      "audioDevice": "device",
+      "exclusive": false,
+      "dsdMode": "pcm",
+      "softwareVolume": false,
+      "volume": 0,
+      "muted": true
+    }
+  }
+]

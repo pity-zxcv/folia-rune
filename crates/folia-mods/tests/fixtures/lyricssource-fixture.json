@@ -1,0 +1,240 @@
+{
+  "formats": [
+    [
+      "lrc",
+      "enhanced-lrc",
+      "yrc",
+      "qrc",
+      "krc",
+      "ttml",
+      "vtt",
+      "awlrc"
+    ],
+    [
+      "lrc",
+      "enhanced-lrc",
+      "yrc",
+      "qrc",
+      "krc",
+      "ttml",
+      "vtt",
+      "awlrc",
+      "folia"
+    ],
+    1048576,
+    64
+  ],
+  "normalize": [
+    {
+      "reason": "not an object"
+    },
+    {
+      "reason": "format must be one of lrc, enhanced-lrc, yrc, qrc, krc, ttml, vtt, awlrc"
+    },
+    {
+      "reason": "text must be a non-empty string"
+    },
+    {
+      "reason": "translationText must be a string"
+    },
+    {
+      "track": {
+        "format": "lrc",
+        "text": "x",
+        "romanizationText": "r"
+      }
+    },
+    {
+      "reason": "romanizationFormat must be lrc or krc"
+    },
+    {
+      "track": {
+        "format": "folia",
+        "text": "x",
+        "translationText": "t",
+        "translationFormat": "krc",
+        "romanizationText": "r"
+      }
+    }
+  ],
+  "legacy": [
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 1,
+            "endTime": 3.5,
+            "fullText": "第一句",
+            "translation": "one",
+            "romanization": null,
+            "isChorus": null
+          },
+          {
+            "startTime": 3.5,
+            "endTime": 8.5,
+            "fullText": "第二句",
+            "translation": "two",
+            "romanization": null,
+            "isChorus": null
+          }
+        ],
+        "isWordByWord": false
+      },
+      "mainText": "[00:01.00]第一句\n[00:03.50]第二句",
+      "wordByWordText": null,
+      "translationText": "[00:01.00]one\n[00:03.50]two",
+      "romanizationText": null,
+      "isPureMusic": false,
+      "chorusRanges": null
+    },
+    {
+      "lyrics": null,
+      "mainText": null,
+      "wordByWordText": null,
+      "translationText": null,
+      "romanizationText": null,
+      "isPureMusic": false,
+      "chorusRanges": null
+    }
+  ],
+  "folium1": [
+    {
+      "lyrics": null,
+      "mainText": null,
+      "wordByWordText": null,
+      "translationText": null,
+      "romanizationText": null,
+      "isPureMusic": false,
+      "chorusRanges": null
+    },
+    {
+      "lyrics": null,
+      "mainText": null,
+      "wordByWordText": null,
+      "translationText": null,
+      "romanizationText": null,
+      "isPureMusic": true,
+      "chorusRanges": null
+    },
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 1,
+            "endTime": 3.5,
+            "fullText": "第一句",
+            "translation": "one",
+            "romanization": null,
+            "isChorus": null
+          },
+          {
+            "startTime": 3.5,
+            "endTime": 8.5,
+            "fullText": "第二句",
+            "translation": "two",
+            "romanization": null,
+            "isChorus": null
+          }
+        ],
+        "isWordByWord": false
+      },
+      "mainText": "[00:01.00]第一句\n[00:03.50]第二句",
+      "wordByWordText": null,
+      "translationText": "[00:01.00]one\n[00:03.50]two",
+      "romanizationText": null,
+      "isPureMusic": false,
+      "chorusRanges": [
+        {
+          "startTime": 0.5,
+          "endTime": 2
+        }
+      ]
+    },
+    {
+      "lyrics": null,
+      "mainText": null,
+      "wordByWordText": null,
+      "translationText": null,
+      "romanizationText": null,
+      "isPureMusic": false,
+      "chorusRanges": null
+    }
+  ],
+  "source": [
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 0,
+            "endTime": 2,
+            "fullText": "主歌",
+            "translation": "verse",
+            "romanization": null,
+            "isChorus": null
+          },
+          {
+            "startTime": 2,
+            "endTime": 4,
+            "fullText": "副歌",
+            "translation": "chorus",
+            "romanization": null,
+            "isChorus": true
+          },
+          {
+            "startTime": 4,
+            "endTime": 6,
+            "fullText": "副歌",
+            "translation": "chorus",
+            "romanization": null,
+            "isChorus": true
+          }
+        ],
+        "isWordByWord": true
+      },
+      "mainText": null,
+      "wordByWordText": "[0,2000]主(0,1000)歌(1000,1000)\n[2000,2000]副(2000,1000)歌(3000,1000)\n[4000,2000]副(4000,1000)歌(5000,1000)",
+      "translationText": "[00:00.00]verse\n[00:02.00]chorus\n[00:04.00]chorus",
+      "romanizationText": null,
+      "isPureMusic": false,
+      "chorusRanges": null
+    },
+    {
+      "lyrics": {
+        "lines": [
+          {
+            "startTime": 1,
+            "endTime": 3.5,
+            "fullText": "第一句",
+            "translation": "one",
+            "romanization": null,
+            "isChorus": null
+          },
+          {
+            "startTime": 3.5,
+            "endTime": 8.5,
+            "fullText": "第二句",
+            "translation": "two",
+            "romanization": null,
+            "isChorus": null
+          }
+        ],
+        "isWordByWord": false
+      },
+      "mainText": "[00:01.00]第一句\n[00:03.50]第二句",
+      "wordByWordText": null,
+      "translationText": "[00:01.00]one\n[00:03.50]two",
+      "romanizationText": null,
+      "isPureMusic": true,
+      "chorusRanges": null
+    },
+    {
+      "lyrics": null,
+      "mainText": null,
+      "wordByWordText": null,
+      "translationText": null,
+      "romanizationText": null,
+      "isPureMusic": false,
+      "chorusRanges": null
+    }
+  ]
+}

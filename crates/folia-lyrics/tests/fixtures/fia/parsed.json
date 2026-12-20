@@ -1,0 +1,111 @@
+{
+ "lines": [
+  {
+   "fullText": "first line",
+   "startTime": 0,
+   "endTime": 4,
+   "words": [
+    {
+     "text": "first ",
+     "startTime": 0,
+     "endTime": 2
+    },
+    {
+     "text": "line",
+     "startTime": 2,
+     "endTime": 4
+    }
+   ],
+   "renderHints": {
+    "rawDuration": 4,
+    "timingClass": "normal",
+    "renderEndTime": 4.38,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  },
+  {
+   "fullText": "second line",
+   "startTime": 5,
+   "endTime": 9,
+   "words": [
+    {
+     "text": "second ",
+     "startTime": 5,
+     "endTime": 7,
+     "syllables": [
+      {
+       "text": "sec",
+       "startTime": 5,
+       "endTime": 6
+      },
+      {
+       "text": "ond ",
+       "startTime": 6,
+       "endTime": 7
+      }
+     ]
+    },
+    {
+     "text": "line",
+     "startTime": 7,
+     "endTime": 9
+    }
+   ],
+   "agent": "v1",
+   "songPart": "verse",
+   "translation": "二行目",
+   "romanization": "second line",
+   "wordSegments": [
+    "second ",
+    "line"
+   ],
+   "alternateTexts": [
+    {
+     "text": "alt",
+     "role": "x-alternate"
+    }
+   ],
+   "backgroundVocal": {
+    "text": "(ooh)",
+    "startTime": 5.5,
+    "endTime": 8.5,
+    "words": [
+     {
+      "text": "ooh",
+      "startTime": 5.5,
+      "endTime": 8.5
+     }
+    ],
+    "translation": "woo"
+   },
+   "backgroundVocals": [
+    {
+     "text": "bg1",
+     "startTime": 6,
+     "endTime": 7,
+     "words": [
+      {
+       "text": "bg1",
+       "startTime": 6,
+       "endTime": 7
+      }
+     ]
+    }
+   ],
+   "renderHints": {
+    "rawDuration": 4,
+    "timingClass": "normal",
+    "renderEndTime": 9.38,
+    "lineTransitionMode": "normal",
+    "wordRevealMode": "normal"
+   }
+  }
+ ],
+ "title": "T",
+ "artist": "A",
+ "isWordByWord": true,
+ "duration": 10,
+ "offset": 0,
+ "source": "test"
+}

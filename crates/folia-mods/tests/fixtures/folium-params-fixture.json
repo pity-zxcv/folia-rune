@@ -1,0 +1,334 @@
+{
+  "reports": [
+    [
+      "mod",
+      "settings secret",
+      "a secret field is only allowed in settings sections"
+    ],
+    [
+      "mod",
+      "settings secret",
+      "a secret field is only allowed in settings sections"
+    ],
+    [
+      "mod",
+      "settings #7",
+      "not an object"
+    ],
+    [
+      "mod",
+      "settings #8",
+      "key must be a non-empty string"
+    ],
+    [
+      "mod",
+      "settings n",
+      "the key is used by an earlier field"
+    ],
+    [
+      "mod",
+      "settings bad",
+      "type must be one of number, text, boolean, select, color"
+    ],
+    [
+      "mod",
+      "settings nd",
+      "defaultValue must be a finite number"
+    ],
+    [
+      "mod",
+      "settings bd",
+      "defaultValue must be true or false"
+    ],
+    [
+      "mod",
+      "settings cd",
+      "defaultValue must be a #rrggbb color"
+    ],
+    [
+      "mod",
+      "settings empty",
+      "a select needs at least one option with a string value"
+    ],
+    [
+      "mod",
+      "settings secret",
+      "the key is used by an earlier field"
+    ],
+    [
+      "mod",
+      "settings #7",
+      "not an object"
+    ],
+    [
+      "mod",
+      "settings #8",
+      "key must be a non-empty string"
+    ],
+    [
+      "mod",
+      "settings n",
+      "the key is used by an earlier field"
+    ],
+    [
+      "mod",
+      "settings bad",
+      "type must be one of number, text, boolean, select, color, secret"
+    ],
+    [
+      "mod",
+      "settings nd",
+      "defaultValue must be a finite number"
+    ],
+    [
+      "mod",
+      "settings bd",
+      "defaultValue must be true or false"
+    ],
+    [
+      "mod",
+      "settings cd",
+      "defaultValue must be a #rrggbb color"
+    ],
+    [
+      "mod",
+      "settings empty",
+      "a select needs at least one option with a string value"
+    ]
+  ],
+  "sanitized": [
+    {
+      "key": "n",
+      "type": "number",
+      "label": {
+        "en": "N"
+      },
+      "description": [
+        "x"
+      ],
+      "group": {
+        "en": "G"
+      },
+      "defaultValue": 5,
+      "min": 2,
+      "max": 10,
+      "step": 0.5,
+      "placeholder": "p"
+    },
+    {
+      "key": "b",
+      "type": "boolean",
+      "label": {}
+    },
+    {
+      "key": "t",
+      "type": "text",
+      "label": {},
+      "defaultValue": "x"
+    },
+    {
+      "key": "c",
+      "type": "color",
+      "label": {},
+      "defaultValue": "#a1b2c3"
+    },
+    {
+      "key": "s",
+      "type": "select",
+      "label": {},
+      "defaultValue": "two",
+      "options": [
+        {
+          "value": "one",
+          "label": {
+            "en": "One"
+          }
+        },
+        {
+          "value": "two"
+        }
+      ]
+    }
+  ],
+  "secretSan": [
+    {
+      "key": "n",
+      "type": "number",
+      "label": {
+        "en": "N"
+      },
+      "description": [
+        "x"
+      ],
+      "group": {
+        "en": "G"
+      },
+      "defaultValue": 5,
+      "min": 2,
+      "max": 10,
+      "step": 0.5,
+      "placeholder": "p"
+    },
+    {
+      "key": "b",
+      "type": "boolean",
+      "label": {}
+    },
+    {
+      "key": "t",
+      "type": "text",
+      "label": {},
+      "defaultValue": "x"
+    },
+    {
+      "key": "c",
+      "type": "color",
+      "label": {},
+      "defaultValue": "#a1b2c3"
+    },
+    {
+      "key": "s",
+      "type": "select",
+      "label": {},
+      "defaultValue": "two",
+      "options": [
+        {
+          "value": "one",
+          "label": {
+            "en": "One"
+          }
+        },
+        {
+          "value": "two"
+        }
+      ]
+    },
+    {
+      "key": "secret",
+      "type": "secret",
+      "label": {}
+    }
+  ],
+  "defaults": [
+    [
+      "n",
+      5
+    ],
+    [
+      "b",
+      false
+    ],
+    [
+      "t",
+      "x"
+    ],
+    [
+      "c",
+      "#a1b2c3"
+    ],
+    [
+      "s",
+      "two"
+    ]
+  ],
+  "coerce": [
+    [
+      "n",
+      "valid",
+      10
+    ],
+    [
+      "n",
+      "invalid",
+      null
+    ],
+    [
+      "b",
+      "valid",
+      true
+    ],
+    [
+      "b",
+      "invalid",
+      null
+    ],
+    [
+      "t",
+      "valid",
+      "text"
+    ],
+    [
+      "t",
+      "invalid",
+      null
+    ],
+    [
+      "c",
+      "valid",
+      "#ffaa00"
+    ],
+    [
+      "c",
+      "invalid",
+      null
+    ],
+    [
+      "s",
+      "valid",
+      "one"
+    ],
+    [
+      "s",
+      "invalid",
+      null
+    ]
+  ],
+  "filtered": {
+    "n": 2,
+    "b": true,
+    "t": "ok",
+    "c": "#ff00aa",
+    "s": "one"
+  },
+  "merged": {
+    "n": 2,
+    "b": true,
+    "t": "ok",
+    "c": "#ff00aa",
+    "s": "two"
+  },
+  "steps": [
+    1,
+    2,
+    1,
+    0.01,
+    0.01,
+    0.01
+  ],
+  "formats": [
+    "-101",
+    "-10.3",
+    "-1.23",
+    "0.00",
+    "1.23",
+    "10.3",
+    "100.0",
+    "100"
+  ],
+  "selects": [
+    "one",
+    "two",
+    "two",
+    ""
+  ],
+  "label": [
+    "E",
+    "中",
+    "F",
+    "F"
+  ],
+  "secret": [
+    true,
+    false
+  ]
+}

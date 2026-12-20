@@ -1,0 +1,207 @@
+{
+  "rows": [
+    {
+      "label": "initial",
+      "state": {
+        "isOpen": false,
+        "providerId": null,
+        "requestId": 0,
+        "origin": null,
+        "landing": null,
+        "intent": null
+      }
+    },
+    {
+      "label": "openPlain",
+      "state": {
+        "isOpen": true,
+        "providerId": "a",
+        "requestId": 1,
+        "origin": null,
+        "landing": null,
+        "intent": null
+      }
+    },
+    {
+      "label": "openPressed",
+      "state": {
+        "isOpen": true,
+        "providerId": "b",
+        "requestId": 2,
+        "origin": {
+          "x": 25,
+          "y": 40,
+          "size": 30,
+          "providerId": "b"
+        },
+        "landing": null,
+        "intent": "setup"
+      }
+    },
+    {
+      "label": "closed",
+      "state": {
+        "isOpen": false,
+        "providerId": "b",
+        "requestId": 2,
+        "origin": {
+          "x": 25,
+          "y": 40,
+          "size": 30,
+          "providerId": "b"
+        },
+        "landing": null,
+        "intent": "setup"
+      }
+    },
+    {
+      "label": "unmountedBeforeMicrotask",
+      "state": {
+        "isOpen": true,
+        "providerId": "a",
+        "requestId": 3,
+        "origin": null,
+        "landing": null,
+        "intent": null
+      }
+    },
+    {
+      "label": "unmountedAfterMicrotask",
+      "state": {
+        "isOpen": false,
+        "providerId": "a",
+        "requestId": 3,
+        "origin": null,
+        "landing": null,
+        "intent": null
+      }
+    },
+    {
+      "label": "strictRemount",
+      "state": {
+        "isOpen": true,
+        "providerId": "a",
+        "requestId": 4,
+        "origin": null,
+        "landing": null,
+        "intent": null
+      }
+    },
+    {
+      "label": "strictFinalUnmount",
+      "state": {
+        "isOpen": false,
+        "providerId": "a",
+        "requestId": 4,
+        "origin": null,
+        "landing": null,
+        "intent": null
+      }
+    },
+    {
+      "label": "landing",
+      "state": {
+        "isOpen": false,
+        "providerId": "a",
+        "requestId": 4,
+        "origin": null,
+        "landing": "a",
+        "intent": null
+      }
+    },
+    {
+      "label": "landingCleared",
+      "state": {
+        "isOpen": false,
+        "providerId": "a",
+        "requestId": 4,
+        "origin": null,
+        "landing": null,
+        "intent": null
+      }
+    },
+    {
+      "label": "wheel",
+      "cases": [
+        {
+          "d": -40,
+          "prevented": false,
+          "scrollLeft": 0
+        },
+        {
+          "d": 40,
+          "prevented": true,
+          "scrollLeft": 40
+        },
+        {
+          "d": -40,
+          "prevented": true,
+          "scrollLeft": 0
+        },
+        {
+          "d": 40,
+          "prevented": false,
+          "scrollLeft": 200
+        },
+        {
+          "d": 0,
+          "dx": 40,
+          "prevented": false,
+          "scrollLeft": 100
+        }
+      ]
+    },
+    {
+      "label": "keys",
+      "cases": [
+        {
+          "key": "ArrowDown",
+          "prevented": true,
+          "active": "login-row-b",
+          "choices": []
+        },
+        {
+          "key": "ArrowDown",
+          "prevented": true,
+          "active": "login-row-b",
+          "choices": []
+        },
+        {
+          "key": "ArrowUp",
+          "prevented": true,
+          "active": "login-row-a",
+          "choices": []
+        },
+        {
+          "key": "End",
+          "prevented": true,
+          "active": "login-row-b",
+          "choices": []
+        },
+        {
+          "key": "Home",
+          "prevented": true,
+          "active": "login-row-a",
+          "choices": []
+        },
+        {
+          "key": "Enter",
+          "prevented": true,
+          "active": "login-row-a",
+          "choices": [
+            "a"
+          ]
+        },
+        {
+          "key": " ",
+          "prevented": true,
+          "active": "login-row-a",
+          "choices": [
+            "a",
+            "a"
+          ]
+        }
+      ]
+    }
+  ]
+}

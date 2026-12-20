@@ -1,0 +1,182 @@
+{
+  "names": [
+    {
+      "input": "  A　  B  ",
+      "normalized": "a b",
+      "cleaned": "A B"
+    },
+    {
+      "input": "İSTANBUL",
+      "normalized": "i̇stanbul",
+      "cleaned": "İSTANBUL"
+    },
+    {
+      "input": "ＡＢＣ／Ｘ",
+      "normalized": "abc/x",
+      "cleaned": "ABC/X"
+    },
+    {
+      "input": "",
+      "normalized": "",
+      "cleaned": null
+    },
+    {
+      "input": "   ",
+      "normalized": "",
+      "cleaned": null
+    }
+  ],
+  "split": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "emptySplit": [],
+  "song": {
+    "importedArtists": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "importedAlbum": "Album X",
+    "matchedArtists": [
+      "A",
+      "B",
+      "C"
+    ],
+    "relativeParent": "Album A",
+    "contextKey": "music\u0000album a\u0000album x",
+    "songContextKey": "music\u0000album a\u0000album x"
+  },
+  "changes": [
+    {
+      "input": {
+        "type": "appeared",
+        "relativePathComponents": [
+          "a.mp3"
+        ]
+      },
+      "error": false,
+      "relevant": true
+    },
+    {
+      "input": {
+        "type": "appeared",
+        "relativePathComponents": [
+          "x.tmp"
+        ]
+      },
+      "error": false,
+      "relevant": false
+    },
+    {
+      "input": {
+        "type": "appeared",
+        "relativePathComponents": [
+          ".hidden"
+        ]
+      },
+      "error": false,
+      "relevant": false
+    },
+    {
+      "input": {
+        "type": "appeared",
+        "relativePathComponents": [
+          "~temp.flac"
+        ]
+      },
+      "error": false,
+      "relevant": false
+    },
+    {
+      "input": {
+        "type": "appeared",
+        "relativePathComponents": [
+          "cover.JPG"
+        ]
+      },
+      "error": false,
+      "relevant": true
+    },
+    {
+      "input": {
+        "type": "appeared",
+        "relativePathComponents": [
+          "lyric.fia"
+        ]
+      },
+      "error": false,
+      "relevant": true
+    },
+    {
+      "input": {
+        "type": "unknown",
+        "relativePathComponents": [
+          "x.bin"
+        ]
+      },
+      "error": false,
+      "relevant": true
+    },
+    {
+      "input": {
+        "type": "errored",
+        "relativePathComponents": [
+          "a.mp3"
+        ]
+      },
+      "error": true,
+      "relevant": false
+    },
+    {
+      "input": {
+        "type": "disappeared",
+        "relativePathComponents": []
+      },
+      "error": false,
+      "relevant": true
+    },
+    {
+      "input": {
+        "type": "modified"
+      },
+      "error": false,
+      "relevant": true
+    },
+    {
+      "input": {
+        "type": "appeared",
+        "relativePathComponents": [
+          "noextension"
+        ]
+      },
+      "error": false,
+      "relevant": true
+    },
+    {
+      "input": {
+        "type": "appeared",
+        "relativePathComponents": [
+          "x.exe"
+        ]
+      },
+      "error": false,
+      "relevant": false
+    }
+  ],
+  "summary": {
+    "relevantCount": 7,
+    "errored": true
+  },
+  "equality": {
+    "same": true,
+    "changed": false,
+    "missingKey": true,
+    "array": true,
+    "arrayChanged": false
+  }
+}

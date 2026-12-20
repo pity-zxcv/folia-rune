@@ -1,0 +1,188 @@
+{
+  "qualityValid": {
+    "value": {
+      "ok": true,
+      "quality": {
+        "scale": 1,
+        "antialias": "auto"
+      }
+    },
+    "error": null
+  },
+  "qualityBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: scale must be one of 0.5, 0.75, 1, 1.5, 2"
+    }
+  },
+  "qualityBadAnti": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: antialias must be one of auto, on, off"
+    }
+  },
+  "tuning": {
+    "value": {
+      "ok": true,
+      "tuning": {
+        "gain": 2,
+        "free": 0,
+        "on": true,
+        "choice": "a"
+      },
+      "ignored": [
+        "unknown"
+      ]
+    },
+    "error": null
+  },
+  "tuningBadNumber": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: gain must be a finite number"
+    }
+  },
+  "tuningBadBool": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: on must be a boolean"
+    }
+  },
+  "tuningBadChoice": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: choice must be one of a, b"
+    }
+  },
+  "tuningBadMode": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: \"x\" is not a lyric animation mode"
+    }
+  },
+  "beat": {
+    "value": {
+      "ok": true,
+      "state": {
+        "effects": [
+          {
+            "id": "pulse",
+            "on": true,
+            "strength": 1,
+            "parts": {
+              "kick": 1,
+              "snare": 0
+            }
+          }
+        ]
+      },
+      "ignored": [
+        "pulse:other",
+        "other"
+      ]
+    },
+    "error": null
+  },
+  "beatBadShape": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: pulse must be { on?, strength?, parts? }"
+    }
+  },
+  "beatBadPart": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: pulse.parts.kick must be a finite number"
+    }
+  },
+  "intensityBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: the animation intensity must be one of calm, normal, chaotic"
+    }
+  },
+  "modeBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: \"x\" is not a lyric animation mode"
+    }
+  },
+  "backgroundBad": {
+    "value": null,
+    "error": {
+      "name": "TypeError",
+      "message": "invalid-arguments: \"x\" is not a background type"
+    }
+  },
+  "calls": [
+    [
+      "quality"
+    ],
+    [
+      "tuning",
+      {
+        "gain": 9,
+        "free": 2,
+        "on": false,
+        "choice": "b"
+      }
+    ],
+    [
+      "beat",
+      {
+        "pulse": {
+          "on": false,
+          "strength": 2,
+          "parts": {
+            "kick": 0,
+            "snare": 0.5
+          }
+        }
+      }
+    ]
+  ],
+  "throwWrite": {
+    "value": {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    "error": null
+  },
+  "afterThrow": {
+    "value": {
+      "ok": false,
+      "reason": "rate-limited"
+    },
+    "error": null
+  },
+  "noPermission": {
+    "name": "Error",
+    "message": "permission-denied:visualizer.renderQuality"
+  },
+  "exportContext": {
+    "name": "Error",
+    "message": "visualizer-unavailable-in-export-context"
+  },
+  "throwAdvanced": {
+    "name": "Error",
+    "message": "write failed"
+  },
+  "retryAdvanced": {
+    "ok": true,
+    "tuning": {
+      "gain": 2
+    },
+    "ignored": []
+  },
+  "recoveredWrites": 1
+}

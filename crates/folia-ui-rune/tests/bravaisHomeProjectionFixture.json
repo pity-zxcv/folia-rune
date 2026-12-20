@@ -1,0 +1,1086 @@
+{
+  "wallModeCases": [
+    {
+      "input": {
+        "section": "folders",
+        "visibilityMode": "browse",
+        "batch": false,
+        "query": "",
+        "finiteOnly": false
+      },
+      "output": {
+        "mode": "infinite",
+        "filterKey": "folders"
+      }
+    },
+    {
+      "input": {
+        "section": "folders",
+        "visibilityMode": "browse",
+        "batch": false,
+        "query": "   ",
+        "finiteOnly": true
+      },
+      "output": {
+        "mode": "finite",
+        "filterKey": "folders"
+      }
+    },
+    {
+      "input": {
+        "section": "folders",
+        "visibilityMode": "manage",
+        "batch": false,
+        "query": "",
+        "finiteOnly": false
+      },
+      "output": {
+        "mode": "infinite",
+        "filterKey": "folders|manage"
+      }
+    },
+    {
+      "input": {
+        "section": "folders",
+        "visibilityMode": "manage",
+        "batch": false,
+        "query": "",
+        "finiteOnly": true
+      },
+      "output": {
+        "mode": "finite",
+        "filterKey": "folders|manage"
+      }
+    },
+    {
+      "input": {
+        "section": "folders",
+        "visibilityMode": "manage",
+        "batch": false,
+        "query": " jazz ",
+        "finiteOnly": false
+      },
+      "output": {
+        "mode": "finite",
+        "filterKey": "folders|manage|filter|jazz"
+      }
+    },
+    {
+      "input": {
+        "section": "folders",
+        "visibilityMode": "manage-hidden-only",
+        "batch": false,
+        "query": "",
+        "finiteOnly": false
+      },
+      "output": {
+        "mode": "finite",
+        "filterKey": "folders|hidden-only"
+      }
+    },
+    {
+      "input": {
+        "section": "folders",
+        "visibilityMode": "manage-hidden-only",
+        "batch": false,
+        "query": "rock",
+        "finiteOnly": false
+      },
+      "output": {
+        "mode": "finite",
+        "filterKey": "folders|hidden-only|rock"
+      }
+    },
+    {
+      "input": {
+        "section": "folders",
+        "visibilityMode": "browse",
+        "batch": true,
+        "query": "",
+        "finiteOnly": false
+      },
+      "output": {
+        "mode": "finite",
+        "filterKey": "folders|batch|"
+      }
+    },
+    {
+      "input": {
+        "section": "albums",
+        "visibilityMode": "manage-hidden-only",
+        "batch": true,
+        "query": " ost ",
+        "finiteOnly": false
+      },
+      "output": {
+        "mode": "finite",
+        "filterKey": "albums|batch|ost"
+      }
+    },
+    {
+      "input": {
+        "section": "playlist",
+        "visibilityMode": "browse",
+        "batch": false,
+        "query": "ambient",
+        "finiteOnly": false
+      },
+      "output": {
+        "mode": "finite",
+        "filterKey": "playlist|browse|filter|ambient"
+      }
+    }
+  ],
+  "wallItemCases": [
+    {
+      "name": "online-browse",
+      "source": "online",
+      "visibilityMode": "browse",
+      "hiddenIds": [
+        "cloud-1"
+      ],
+      "selectedIds": null,
+      "items": [
+        {
+          "key": "card:playlist:liked-1",
+          "kind": "playlist",
+          "title": "我喜欢的音乐",
+          "subtitle": "user",
+          "badge": "歌单 · 200",
+          "trackCountLabel": "200 首",
+          "hideable": true,
+          "special": "liked"
+        },
+        {
+          "key": "card:cloud:cloud-1",
+          "kind": "playlist",
+          "title": "我的云盘",
+          "subtitle": "cloud",
+          "badge": "歌单 · 15",
+          "trackCountLabel": "15 首",
+          "hideable": true,
+          "special": "cloud"
+        },
+        {
+          "key": "card:radio:personal_fm",
+          "kind": "feed",
+          "title": "私人 FM",
+          "subtitle": "FM",
+          "badge": "feed",
+          "hideable": true,
+          "direct": true,
+          "special": "personal-fm"
+        },
+        {
+          "key": "card:radio:station-1",
+          "kind": "feed",
+          "title": "助眠电台",
+          "subtitle": "station",
+          "badge": "feed",
+          "hideable": true,
+          "direct": true,
+          "special": "fm-station"
+        },
+        {
+          "key": "card:daily_recommendations:daily_recommendations",
+          "kind": "feed",
+          "title": "每日推荐",
+          "subtitle": "daily",
+          "badge": "feed · 30",
+          "trackCountLabel": "30 首",
+          "hideable": true,
+          "special": "daily"
+        },
+        {
+          "key": "card:playlist:pl-normal",
+          "kind": "playlist",
+          "title": "普通歌单",
+          "subtitle": "alice",
+          "badge": "歌单 · 12",
+          "trackCountLabel": "12 首",
+          "hideable": true
+        },
+        {
+          "key": "card:album:alb-liked",
+          "kind": "album",
+          "title": "Liked Album",
+          "subtitle": "artist",
+          "badge": "专辑 · 8",
+          "trackCountLabel": "8 首"
+        }
+      ]
+    },
+    {
+      "name": "online-manage",
+      "source": "online",
+      "visibilityMode": "manage",
+      "hiddenIds": [
+        "cloud-1",
+        "pl-normal"
+      ],
+      "selectedIds": null,
+      "items": [
+        {
+          "key": "card:playlist:liked-1",
+          "kind": "playlist",
+          "title": "我喜欢的音乐",
+          "subtitle": "user",
+          "badge": "歌单 · 200",
+          "trackCountLabel": "200 首",
+          "hideable": true,
+          "special": "liked"
+        },
+        {
+          "key": "card:cloud:cloud-1",
+          "kind": "playlist",
+          "title": "我的云盘",
+          "subtitle": "cloud",
+          "badge": "歌单 · 15",
+          "trackCountLabel": "15 首",
+          "hideable": true,
+          "hidden": true,
+          "dimmed": true,
+          "special": "cloud"
+        },
+        {
+          "key": "card:radio:personal_fm",
+          "kind": "feed",
+          "title": "私人 FM",
+          "subtitle": "FM",
+          "badge": "feed",
+          "hideable": true,
+          "direct": true,
+          "special": "personal-fm"
+        },
+        {
+          "key": "card:radio:station-1",
+          "kind": "feed",
+          "title": "助眠电台",
+          "subtitle": "station",
+          "badge": "feed",
+          "hideable": true,
+          "direct": true,
+          "special": "fm-station"
+        },
+        {
+          "key": "card:daily_recommendations:daily_recommendations",
+          "kind": "feed",
+          "title": "每日推荐",
+          "subtitle": "daily",
+          "badge": "feed · 30",
+          "trackCountLabel": "30 首",
+          "hideable": true,
+          "special": "daily"
+        },
+        {
+          "key": "card:playlist:pl-normal",
+          "kind": "playlist",
+          "title": "普通歌单",
+          "subtitle": "alice",
+          "badge": "歌单 · 12",
+          "trackCountLabel": "12 首",
+          "hideable": true,
+          "hidden": true,
+          "dimmed": true
+        },
+        {
+          "key": "card:album:alb-liked",
+          "kind": "album",
+          "title": "Liked Album",
+          "subtitle": "artist",
+          "badge": "专辑 · 8",
+          "trackCountLabel": "8 首"
+        }
+      ]
+    },
+    {
+      "name": "local-batch",
+      "source": "local",
+      "visibilityMode": "browse",
+      "hiddenIds": [],
+      "selectedIds": [
+        "folder-__all-songs__",
+        "local-pl-1"
+      ],
+      "items": [
+        {
+          "key": "card:folder:folder-__all-songs__",
+          "kind": "folder",
+          "title": "全部歌曲",
+          "subtitle": "",
+          "badge": "文件夹 · 500",
+          "trackCountLabel": "500 首",
+          "selected": true,
+          "special": "all-songs"
+        },
+        {
+          "key": "card:playlist:local-fav",
+          "kind": "playlist",
+          "title": "我喜欢",
+          "subtitle": "",
+          "badge": "歌单 · 42",
+          "trackCountLabel": "42 首",
+          "hideable": true,
+          "dimmed": true,
+          "special": "local-favorites"
+        },
+        {
+          "key": "card:playlist:local-pl-1",
+          "kind": "playlist",
+          "title": "自建歌单",
+          "subtitle": "",
+          "badge": "歌单 · 10",
+          "trackCountLabel": "10 首",
+          "hideable": true,
+          "selected": true
+        },
+        {
+          "key": "card:album:unknown-alb",
+          "kind": "album",
+          "title": "未知专辑",
+          "subtitle": "",
+          "badge": "专辑 · 3",
+          "trackCountLabel": "3 首",
+          "dimmed": true
+        }
+      ]
+    },
+    {
+      "name": "navidrome-manage-hidden-only",
+      "source": "navidrome",
+      "visibilityMode": "manage-hidden-only",
+      "hiddenIds": [
+        "__navi_random__"
+      ],
+      "selectedIds": null,
+      "items": [
+        {
+          "key": "card:playlist:__navi_random__",
+          "kind": "playlist",
+          "title": "随机歌曲",
+          "subtitle": "",
+          "badge": "歌单 · 100",
+          "trackCountLabel": "100 首",
+          "hideable": true,
+          "hidden": true,
+          "dimmed": true,
+          "special": "navidrome-random"
+        },
+        {
+          "key": "card:playlist:__navi_favorites__",
+          "kind": "playlist",
+          "title": "收藏歌曲",
+          "subtitle": "",
+          "badge": "歌单 · 55",
+          "trackCountLabel": "55 首",
+          "hideable": true,
+          "special": "navidrome-favorites"
+        },
+        {
+          "key": "card:playlist:navi-pl-1",
+          "kind": "playlist",
+          "title": "Navi Playlist",
+          "subtitle": "",
+          "badge": "歌单 · 20",
+          "trackCountLabel": "20 首",
+          "hideable": true
+        }
+      ]
+    }
+  ],
+  "shortcutCases": [
+    {
+      "name": "online-with-hidden-cloud",
+      "source": "online",
+      "hiddenIds": [
+        "cloud-1"
+      ],
+      "output": [
+        {
+          "special": "liked",
+          "label": "我喜欢的音乐",
+          "itemKey": "card:playlist:liked-1",
+          "direct": false
+        },
+        {
+          "special": "personal-fm",
+          "label": "私人 FM",
+          "itemKey": "card:radio:personal_fm",
+          "direct": true
+        },
+        {
+          "special": "fm-station",
+          "label": "助眠电台",
+          "itemKey": "card:radio:station-1",
+          "direct": true
+        },
+        {
+          "special": "daily",
+          "label": "每日推荐",
+          "itemKey": "card:daily_recommendations:daily_recommendations",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "name": "local",
+      "source": "local",
+      "hiddenIds": [],
+      "output": [
+        {
+          "special": "all-songs",
+          "label": "全部歌曲",
+          "itemKey": "card:folder:folder-__all-songs__",
+          "direct": false
+        },
+        {
+          "special": "local-favorites",
+          "label": "我喜欢",
+          "itemKey": "card:playlist:local-fav",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "name": "navidrome-hide-favorites",
+      "source": "navidrome",
+      "hiddenIds": [
+        "__navi_favorites__"
+      ],
+      "output": [
+        {
+          "special": "navidrome-random",
+          "label": "随机歌曲",
+          "itemKey": "card:playlist:__navi_random__",
+          "direct": false
+        }
+      ]
+    }
+  ],
+  "directoryCases": [
+    {
+      "name": "flat-albums",
+      "output": {
+        "rows": [
+          {
+            "key": "item:a1",
+            "label": "Album A",
+            "detail": "9 首",
+            "depth": 0,
+            "selection": "all",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "ignored": false
+          },
+          {
+            "key": "item:a2",
+            "label": "Album B",
+            "detail": "Various",
+            "depth": 0,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "ignored": false
+          }
+        ],
+        "targets": {
+          "item:a1": {
+            "ids": [
+              "a1"
+            ],
+            "selected": false
+          },
+          "item:a2": {
+            "ids": [
+              "a2"
+            ],
+            "selected": true
+          }
+        }
+      }
+    },
+    {
+      "name": "tree-none-selected",
+      "output": {
+        "rows": [
+          {
+            "key": "item:folder-__all-songs__",
+            "label": "全部歌曲",
+            "detail": "25 首",
+            "depth": 0,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "ignored": false
+          },
+          {
+            "key": "node:root-music",
+            "label": "Music",
+            "detail": "25 首",
+            "depth": 0,
+            "selection": "none",
+            "selectable": true,
+            "expandable": true,
+            "expanded": true,
+            "nodeId": "root-music",
+            "ignored": false,
+            "rootPath": "D:\\Music"
+          },
+          {
+            "key": "item:f-jazz",
+            "label": "Lossless / Jazz",
+            "detail": "15 首",
+            "depth": 1,
+            "selection": "none",
+            "selectable": true,
+            "expandable": true,
+            "expanded": true,
+            "nodeId": "node-jazz",
+            "ignored": false
+          },
+          {
+            "key": "item:f-jazz-live",
+            "label": "Live",
+            "detail": "10 首",
+            "depth": 2,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-jazz-live",
+            "ignored": false
+          },
+          {
+            "key": "item:f-rock",
+            "label": "Rock",
+            "detail": "10 首",
+            "depth": 1,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-rock",
+            "ignored": false
+          },
+          {
+            "key": "node:node-ignored",
+            "label": "TempIgnore",
+            "detail": "已忽略",
+            "depth": 1,
+            "selection": "none",
+            "selectable": false,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-ignored",
+            "ignored": true,
+            "ignoredPath": "D:\\Music\\TempIgnore"
+          }
+        ],
+        "targets": {
+          "item:folder-__all-songs__": {
+            "ids": [
+              "folder-__all-songs__"
+            ],
+            "selected": true
+          },
+          "node:root-music": {
+            "ids": [
+              "f-jazz",
+              "f-jazz-live",
+              "f-rock"
+            ],
+            "selected": true
+          },
+          "item:f-jazz": {
+            "ids": [
+              "f-jazz"
+            ],
+            "selected": true
+          },
+          "item:f-jazz-live": {
+            "ids": [
+              "f-jazz-live"
+            ],
+            "selected": true
+          },
+          "item:f-rock": {
+            "ids": [
+              "f-rock"
+            ],
+            "selected": true
+          },
+          "node:node-ignored": {
+            "ids": [],
+            "selected": true
+          }
+        }
+      }
+    },
+    {
+      "name": "tree-direct-jazz",
+      "output": {
+        "rows": [
+          {
+            "key": "item:folder-__all-songs__",
+            "label": "全部歌曲",
+            "detail": "25 首",
+            "depth": 0,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "ignored": false
+          },
+          {
+            "key": "node:root-music",
+            "label": "Music",
+            "detail": "已选 1 / 3",
+            "depth": 0,
+            "selection": "partial",
+            "selectable": true,
+            "expandable": true,
+            "expanded": true,
+            "nodeId": "root-music",
+            "ignored": false,
+            "rootPath": "D:\\Music"
+          },
+          {
+            "key": "item:f-jazz",
+            "label": "Lossless / Jazz",
+            "detail": "仅本层 5 首",
+            "depth": 1,
+            "selection": "direct",
+            "selectable": true,
+            "expandable": true,
+            "expanded": true,
+            "nodeId": "node-jazz",
+            "ignored": false
+          },
+          {
+            "key": "item:f-jazz-live",
+            "label": "Live",
+            "detail": "10 首",
+            "depth": 2,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-jazz-live",
+            "ignored": false
+          },
+          {
+            "key": "item:f-rock",
+            "label": "Rock",
+            "detail": "10 首",
+            "depth": 1,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-rock",
+            "ignored": false
+          },
+          {
+            "key": "node:node-ignored",
+            "label": "TempIgnore",
+            "detail": "已忽略",
+            "depth": 1,
+            "selection": "none",
+            "selectable": false,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-ignored",
+            "ignored": true,
+            "ignoredPath": "D:\\Music\\TempIgnore"
+          }
+        ],
+        "targets": {
+          "item:folder-__all-songs__": {
+            "ids": [
+              "folder-__all-songs__"
+            ],
+            "selected": true
+          },
+          "node:root-music": {
+            "ids": [
+              "f-jazz",
+              "f-jazz-live",
+              "f-rock"
+            ],
+            "selected": true
+          },
+          "item:f-jazz": {
+            "ids": [
+              "f-jazz",
+              "f-jazz-live"
+            ],
+            "selected": true
+          },
+          "item:f-jazz-live": {
+            "ids": [
+              "f-jazz-live"
+            ],
+            "selected": true
+          },
+          "item:f-rock": {
+            "ids": [
+              "f-rock"
+            ],
+            "selected": true
+          },
+          "node:node-ignored": {
+            "ids": [],
+            "selected": true
+          }
+        }
+      }
+    },
+    {
+      "name": "tree-collapsed-and-partial",
+      "output": {
+        "rows": [
+          {
+            "key": "item:folder-__all-songs__",
+            "label": "全部歌曲",
+            "detail": "25 首",
+            "depth": 0,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "ignored": false
+          },
+          {
+            "key": "node:root-music",
+            "label": "Music",
+            "detail": "已选 2 / 3",
+            "depth": 0,
+            "selection": "partial",
+            "selectable": true,
+            "expandable": true,
+            "expanded": true,
+            "nodeId": "root-music",
+            "ignored": false,
+            "rootPath": "D:\\Music"
+          },
+          {
+            "key": "item:f-jazz",
+            "label": "Lossless / Jazz",
+            "detail": "已选 2 / 2",
+            "depth": 1,
+            "selection": "all",
+            "selectable": true,
+            "expandable": true,
+            "expanded": false,
+            "nodeId": "node-jazz",
+            "ignored": false
+          },
+          {
+            "key": "item:f-rock",
+            "label": "Rock",
+            "detail": "10 首",
+            "depth": 1,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-rock",
+            "ignored": false
+          },
+          {
+            "key": "node:node-ignored",
+            "label": "TempIgnore",
+            "detail": "已忽略",
+            "depth": 1,
+            "selection": "none",
+            "selectable": false,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-ignored",
+            "ignored": true,
+            "ignoredPath": "D:\\Music\\TempIgnore"
+          }
+        ],
+        "targets": {
+          "item:folder-__all-songs__": {
+            "ids": [
+              "folder-__all-songs__"
+            ],
+            "selected": true
+          },
+          "node:root-music": {
+            "ids": [
+              "f-jazz",
+              "f-jazz-live",
+              "f-rock"
+            ],
+            "selected": true
+          },
+          "item:f-jazz": {
+            "ids": [
+              "f-jazz",
+              "f-jazz-live"
+            ],
+            "selected": false
+          },
+          "item:f-rock": {
+            "ids": [
+              "f-rock"
+            ],
+            "selected": true
+          },
+          "node:node-ignored": {
+            "ids": [],
+            "selected": true
+          }
+        }
+      }
+    },
+    {
+      "name": "tree-query-ignored",
+      "output": {
+        "rows": [
+          {
+            "key": "node:root-music",
+            "label": "Music",
+            "detail": "25 首",
+            "depth": 0,
+            "selection": "none",
+            "selectable": true,
+            "expandable": true,
+            "expanded": true,
+            "nodeId": "root-music",
+            "ignored": false,
+            "rootPath": "D:\\Music"
+          },
+          {
+            "key": "item:f-jazz",
+            "label": "Lossless / Jazz",
+            "detail": "15 首",
+            "depth": 1,
+            "selection": "none",
+            "selectable": true,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-jazz",
+            "ignored": false
+          },
+          {
+            "key": "node:node-ignored",
+            "label": "TempIgnore",
+            "detail": "已忽略",
+            "depth": 1,
+            "selection": "none",
+            "selectable": false,
+            "expandable": false,
+            "expanded": false,
+            "nodeId": "node-ignored",
+            "ignored": true,
+            "ignoredPath": "D:\\Music\\TempIgnore"
+          }
+        ],
+        "targets": {
+          "node:root-music": {
+            "ids": [
+              "f-jazz"
+            ],
+            "selected": true
+          },
+          "item:f-jazz": {
+            "ids": [
+              "f-jazz"
+            ],
+            "selected": true
+          },
+          "node:node-ignored": {
+            "ids": [],
+            "selected": true
+          }
+        }
+      }
+    }
+  ],
+  "selectAllCases": [
+    {
+      "selectedCount": 0,
+      "displayCount": 0,
+      "output": "none"
+    },
+    {
+      "selectedCount": 0,
+      "displayCount": 5,
+      "output": "none"
+    },
+    {
+      "selectedCount": 2,
+      "displayCount": 5,
+      "output": "partial"
+    },
+    {
+      "selectedCount": 5,
+      "displayCount": 5,
+      "output": "all"
+    },
+    {
+      "selectedCount": 7,
+      "displayCount": 5,
+      "output": "all"
+    }
+  ],
+  "cycleTabCases": [
+    {
+      "active": "folia",
+      "delta": 1,
+      "output": "radio"
+    },
+    {
+      "active": "folia",
+      "delta": -1,
+      "output": "local"
+    },
+    {
+      "active": "local",
+      "delta": 1,
+      "output": "folia"
+    },
+    {
+      "active": "missing",
+      "delta": 1,
+      "output": "folia"
+    },
+    {
+      "active": "missing",
+      "delta": -1,
+      "output": "local"
+    },
+    {
+      "active": "only",
+      "delta": 1,
+      "output": null
+    }
+  ],
+  "seamGroupCases": [
+    {
+      "name": "no-extra",
+      "output": [
+        {
+          "key": "folia",
+          "label": "Folia",
+          "active": true,
+          "disabled": false
+        },
+        {
+          "key": "online",
+          "label": "Netease",
+          "active": false,
+          "disabled": true,
+          "title": "offline"
+        },
+        {
+          "key": "local",
+          "label": "Local",
+          "active": false,
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "name": "extra-inactive",
+      "output": [
+        {
+          "key": "folia",
+          "label": "Folia",
+          "active": true,
+          "disabled": false
+        },
+        {
+          "key": "online",
+          "label": "Netease",
+          "active": false,
+          "disabled": true,
+          "title": "offline"
+        },
+        {
+          "key": "local",
+          "label": "Local",
+          "active": false,
+          "disabled": false
+        },
+        {
+          "key": "ext-1",
+          "label": "Plugin",
+          "active": false,
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "name": "extra-active",
+      "output": [
+        {
+          "key": "folia",
+          "label": "Folia",
+          "active": false,
+          "disabled": false
+        },
+        {
+          "key": "online",
+          "label": "Netease",
+          "active": false,
+          "disabled": true,
+          "title": "offline"
+        },
+        {
+          "key": "local",
+          "label": "Local",
+          "active": false,
+          "disabled": false
+        },
+        {
+          "key": "ext-1",
+          "label": "Plugin",
+          "active": true,
+          "disabled": false
+        }
+      ]
+    }
+  ],
+  "cycleSeamTabCases": [
+    {
+      "active": "local",
+      "extraTabs": [
+        {
+          "id": "ext-1",
+          "active": false
+        }
+      ],
+      "delta": 1,
+      "output": "ext-1"
+    },
+    {
+      "active": "local",
+      "extraTabs": [
+        {
+          "id": "ext-1",
+          "active": true
+        }
+      ],
+      "delta": 1,
+      "output": "folia"
+    },
+    {
+      "active": "folia",
+      "extraTabs": [
+        {
+          "id": "ext-1",
+          "active": false
+        }
+      ],
+      "delta": -1,
+      "output": "ext-1"
+    }
+  ]
+}

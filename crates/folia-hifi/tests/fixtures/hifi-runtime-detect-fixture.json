@@ -1,0 +1,93 @@
+[
+  {
+    "label": "priorityManual",
+    "manualPath": "  /opt/manual/mpv  ",
+    "status": {
+      "available": true,
+      "path": "/opt/manual/mpv",
+      "version": "0.41.0",
+      "source": "manual",
+      "errorCode": null,
+      "manualPathRejected": false,
+      "dopCapable": false
+    }
+  },
+  {
+    "label": "priorityDownloaded",
+    "manualPath": null,
+    "status": {
+      "available": true,
+      "path": "/fixture/apps/Folia/hifi-runtime/mpv/0.41.0/mpv.app/Contents/MacOS/mpv",
+      "version": "0.41.0",
+      "source": "downloaded",
+      "errorCode": null,
+      "manualPathRejected": false,
+      "dopCapable": false
+    }
+  },
+  {
+    "label": "manualMissingFallsBack",
+    "manualPath": "/missing/mpv",
+    "status": {
+      "available": true,
+      "path": "/fixture/apps/Folia/hifi-runtime/mpv/0.41.0/mpv.app/Contents/MacOS/mpv",
+      "version": "0.41.0",
+      "source": "downloaded",
+      "errorCode": "MPV_NOT_FOUND",
+      "manualPathRejected": true,
+      "dopCapable": false
+    }
+  },
+  {
+    "label": "manualNotMpvFallsBack",
+    "manualPath": "/opt/not-mpv",
+    "status": {
+      "available": true,
+      "path": "/env/bin/mpv",
+      "version": "0.41.0",
+      "source": "system",
+      "errorCode": "MPV_NOT_FOUND",
+      "manualPathRejected": true,
+      "dopCapable": false
+    }
+  },
+  {
+    "label": "manualTooOldFallsBack",
+    "manualPath": "/opt/manual/mpv",
+    "status": {
+      "available": true,
+      "path": "/path/bin/mpv",
+      "version": "0.41.0",
+      "source": "system",
+      "errorCode": "MPV_TOO_OLD",
+      "manualPathRejected": true,
+      "dopCapable": false
+    }
+  },
+  {
+    "label": "onlyTooOld",
+    "manualPath": null,
+    "status": {
+      "available": false,
+      "path": "/opt/homebrew/bin/mpv",
+      "version": "0.38.0",
+      "source": "system",
+      "errorCode": "MPV_TOO_OLD",
+      "manualPathRejected": false,
+      "dopCapable": false
+    }
+  },
+  {
+    "label": "none",
+    "manualPath": null,
+    "status": {
+      "available": false,
+      "path": null,
+      "version": null,
+      "source": null,
+      "errorCode": "MPV_NOT_FOUND",
+      "manualPathRejected": false,
+      "dopCapable": false
+    }
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "label": "firstHold",
+      "result": true
+    },
+    {
+      "label": "sameModAgain",
+      "result": false
+    },
+    {
+      "label": "otherModSoon",
+      "result": false
+    },
+    {
+      "label": "otherModAfter",
+      "result": false
+    },
+    {
+      "label": "undoSuccess",
+      "held": true,
+      "result": true,
+      "after": {
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "undoAgain",
+      "result": false,
+      "after": {
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "undoRestoresFm",
+      "result": true,
+      "after": {
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": true
+      }
+    },
+    {
+      "label": "undoFmSongChanged",
+      "result": true,
+      "after": {
+        "queue": [
+          "a",
+          "b"
+        ],
+        "fm": false
+      }
+    },
+    {
+      "label": "undoChangedQueue",
+      "result": false,
+      "after": {
+        "queue": [
+          "c",
+          "b"
+        ],
+        "fm": false
+      }
+    }
+  ]
+}

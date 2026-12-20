@@ -1,0 +1,159 @@
+{
+  "positions": [
+    12.3,
+    0,
+    9.9,
+    5.4,
+    8.1,
+    0,
+    0
+  ],
+  "snapshot": {
+    "playbackContext": "normal-playback",
+    "current": {
+      "id": "42",
+      "source": "netease",
+      "title": "Online Song",
+      "artist": "A1, A2",
+      "album": "Album",
+      "durationMs": 123456,
+      "coverUrl": "fallback-cover"
+    },
+    "playerState": "PLAYING",
+    "positionMs": 1234,
+    "durationMs": 123456,
+    "sampledAtMs": 123456,
+    "updatedAt": 123456,
+    "controlCapabilities": {
+      "play": true,
+      "pause": true,
+      "resume": true,
+      "seek": true,
+      "previous": true,
+      "next": true
+    },
+    "queueCapabilities": {
+      "append": true,
+      "insertNext": true,
+      "remove": true,
+      "move": true,
+      "select": true,
+      "clear": true
+    },
+    "queue": {
+      "items": [
+        {
+          "queueItemId": "netease:42:0",
+          "id": "42",
+          "source": "netease",
+          "title": "Online Song",
+          "artist": "A1, A2",
+          "album": "Album",
+          "durationMs": 123456,
+          "coverUrl": "cover"
+        },
+        {
+          "queueItemId": "local:l1:1",
+          "id": "l1",
+          "source": "local",
+          "title": "Local",
+          "artist": "",
+          "album": "",
+          "durationMs": 5000,
+          "coverUrl": "fallback-cover"
+        },
+        {
+          "queueItemId": "stage-session:st1:2",
+          "id": "st1",
+          "source": "stage-session",
+          "title": "Stage",
+          "artist": "Singer",
+          "album": "",
+          "durationMs": 7000,
+          "coverUrl": "fallback-cover"
+        }
+      ],
+      "currentIndex": 0,
+      "length": 3
+    }
+  },
+  "externalSnapshot": {
+    "playbackContext": "external-playback-source",
+    "current": null,
+    "playerState": "PLAYING",
+    "positionMs": 1234,
+    "durationMs": 0,
+    "sampledAtMs": 123456,
+    "updatedAt": 123456,
+    "controlCapabilities": {
+      "play": false,
+      "pause": false,
+      "resume": false,
+      "seek": false,
+      "previous": false,
+      "next": false
+    },
+    "queueCapabilities": {
+      "append": false,
+      "insertNext": false,
+      "remove": false,
+      "move": false,
+      "select": false,
+      "clear": false
+    },
+    "queue": {
+      "items": [
+        {
+          "queueItemId": "netease:42:0",
+          "id": "42",
+          "source": "netease",
+          "title": "Online Song",
+          "artist": "A1, A2",
+          "album": "Album",
+          "durationMs": 123456,
+          "coverUrl": "cover"
+        },
+        {
+          "queueItemId": "local:l1:1",
+          "id": "l1",
+          "source": "local",
+          "title": "Local",
+          "artist": "",
+          "album": "",
+          "durationMs": 5000,
+          "coverUrl": "fallback-cover"
+        },
+        {
+          "queueItemId": "stage-session:st1:2",
+          "id": "st1",
+          "source": "stage-session",
+          "title": "Stage",
+          "artist": "Singer",
+          "album": "",
+          "durationMs": 7000,
+          "coverUrl": "fallback-cover"
+        }
+      ],
+      "currentIndex": -1,
+      "length": 3
+    }
+  },
+  "ids": [
+    "netease:42:0",
+    "local:l1:1",
+    "stage-session:st1:2"
+  ],
+  "queueResolutions": [
+    -1,
+    -1,
+    0,
+    1,
+    2,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ]
+}

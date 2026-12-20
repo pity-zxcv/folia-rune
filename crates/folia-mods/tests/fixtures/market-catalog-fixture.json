@@ -1,0 +1,721 @@
+{
+  "origin": "https://folium-compound.cielaniska.top",
+  "cases": [
+    {
+      "name": "full-catalog",
+      "raw": {
+        "format": "folium-market-catalog",
+        "version": 3,
+        "commit": "abc123",
+        "categories": [
+          {
+            "id": "lyrics",
+            "label": {
+              "zh": "歌词",
+              "en": "Lyrics"
+            }
+          },
+          {
+            "id": "bad space",
+            "label": {
+              "en": "Bad"
+            }
+          },
+          {
+            "id": "visual",
+            "label": {
+              "zh-CN": "视觉",
+              "en": "Visual"
+            }
+          }
+        ],
+        "mods": [
+          {
+            "id": "mod-a",
+            "name": " mod-a name ",
+            "version": "1.2.3",
+            "author": " Author ",
+            "description": " Description ",
+            "origin": "official",
+            "channel": "release",
+            "kind": "source",
+            "category": "lyrics",
+            "tags": [
+              "one",
+              "two",
+              "",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+            ],
+            "permissions": [
+              "net.fetch"
+            ],
+            "experimental": [
+              "omni.providers"
+            ],
+            "embedOrigins": [
+              "https://example.com"
+            ],
+            "depends": [
+              "dep-one"
+            ],
+            "folia": ">=1.0.0",
+            "hasMain": true,
+            "owners": [
+              "alice",
+              {
+                "login": "bob",
+                "url": "https://github.com/bob"
+              },
+              {
+                "login": "bad",
+                "url": "http://github.com/bad"
+              },
+              {}
+            ],
+            "source": "https://github.com/alice/mod-a",
+            "repository": "https://github.com/alice/mod-a",
+            "bugs": "https://github.com/alice/mod-a/issues",
+            "readme": "/readmes/mod-a-1.2.3.md",
+            "keyLabel": "Folium official",
+            "keyId": "folium-2026-1",
+            "signedAt": "2026-01-02T03:04:05Z",
+            "addedAt": "2026-01-01T00:00:00Z",
+            "updatedAt": "2026-01-03T00:00:00Z",
+            "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "download": {
+              "url": "/downloads/mod-a-1.2.3.zip",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "size": 12345
+            },
+            "preview": {
+              "url": "/previews/mod-a.png",
+              "width": 640,
+              "height": 360
+            }
+          },
+          {
+            "id": "mod-a",
+            "name": " mod-a name ",
+            "version": "2.0.0",
+            "author": " Author ",
+            "description": " Description ",
+            "origin": "official",
+            "channel": "release",
+            "kind": "source",
+            "category": "lyrics",
+            "tags": [
+              "one",
+              "two",
+              "",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+            ],
+            "permissions": [
+              "net.fetch"
+            ],
+            "experimental": [
+              "omni.providers"
+            ],
+            "embedOrigins": [
+              "https://example.com"
+            ],
+            "depends": [
+              "dep-one"
+            ],
+            "folia": ">=1.0.0",
+            "hasMain": true,
+            "owners": [
+              "alice",
+              {
+                "login": "bob",
+                "url": "https://github.com/bob"
+              },
+              {
+                "login": "bad",
+                "url": "http://github.com/bad"
+              },
+              {}
+            ],
+            "source": "https://github.com/alice/mod-a",
+            "repository": "https://github.com/alice/mod-a",
+            "bugs": "https://github.com/alice/mod-a/issues",
+            "readme": "/readmes/mod-a-1.2.3.md",
+            "keyLabel": "Folium official",
+            "keyId": "folium-2026-1",
+            "signedAt": "2026-01-02T03:04:05Z",
+            "addedAt": "2026-01-01T00:00:00Z",
+            "updatedAt": "2026-01-03T00:00:00Z",
+            "digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "download": {
+              "url": "/downloads/mod-a-2.0.0.zip",
+              "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "size": 2
+            },
+            "preview": {
+              "url": "/previews/mod-a.png",
+              "width": 640,
+              "height": 360
+            }
+          },
+          {
+            "id": "mod-beta",
+            "name": " mod-beta name ",
+            "version": "1.2.3",
+            "author": " Author ",
+            "description": " Description ",
+            "origin": "community",
+            "channel": "beta",
+            "kind": "standard",
+            "category": "lyrics",
+            "tags": [
+              "one",
+              "two",
+              "",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+            ],
+            "permissions": [
+              "net.fetch"
+            ],
+            "experimental": [
+              "omni.providers"
+            ],
+            "embedOrigins": [
+              "https://example.com"
+            ],
+            "depends": [
+              "dep-one"
+            ],
+            "folia": ">=1.0.0",
+            "hasMain": true,
+            "owners": [
+              "alice",
+              {
+                "login": "bob",
+                "url": "https://github.com/bob"
+              },
+              {
+                "login": "bad",
+                "url": "http://github.com/bad"
+              },
+              {}
+            ],
+            "source": "https://github.com/alice/mod-a",
+            "repository": "https://github.com/alice/mod-a",
+            "bugs": "https://github.com/alice/mod-a/issues",
+            "readme": "/readmes/mod-beta-1.2.3.md",
+            "keyLabel": "Folium official",
+            "keyId": "folium-2026-1",
+            "signedAt": "2026-01-02T03:04:05Z",
+            "addedAt": "2026-01-01T00:00:00Z",
+            "updatedAt": "2026-01-03T00:00:00Z",
+            "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "download": {
+              "url": "/downloads/mod-beta-1.2.3.zip",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "size": 12345
+            },
+            "preview": {
+              "url": "/previews/mod-beta.png",
+              "width": 640,
+              "height": 360
+            }
+          },
+          {
+            "id": "bad-digest",
+            "name": " bad-digest name ",
+            "version": "1.2.3",
+            "author": " Author ",
+            "description": " Description ",
+            "origin": "official",
+            "channel": "release",
+            "kind": "source",
+            "category": "lyrics",
+            "tags": [
+              "one",
+              "two",
+              "",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+            ],
+            "permissions": [
+              "net.fetch"
+            ],
+            "experimental": [
+              "omni.providers"
+            ],
+            "embedOrigins": [
+              "https://example.com"
+            ],
+            "depends": [
+              "dep-one"
+            ],
+            "folia": ">=1.0.0",
+            "hasMain": true,
+            "owners": [
+              "alice",
+              {
+                "login": "bob",
+                "url": "https://github.com/bob"
+              },
+              {
+                "login": "bad",
+                "url": "http://github.com/bad"
+              },
+              {}
+            ],
+            "source": "https://github.com/alice/mod-a",
+            "repository": "https://github.com/alice/mod-a",
+            "bugs": "https://github.com/alice/mod-a/issues",
+            "readme": "/readmes/bad-digest-1.2.3.md",
+            "keyLabel": "Folium official",
+            "keyId": "folium-2026-1",
+            "signedAt": "2026-01-02T03:04:05Z",
+            "addedAt": "2026-01-01T00:00:00Z",
+            "updatedAt": "2026-01-03T00:00:00Z",
+            "digest": "sha256:ABC",
+            "download": {
+              "url": "/downloads/bad-digest-1.2.3.zip",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "size": 12345
+            },
+            "preview": {
+              "url": "/previews/bad-digest.png",
+              "width": 640,
+              "height": 360
+            }
+          },
+          {
+            "id": "bad-download",
+            "name": " bad-download name ",
+            "version": "1.2.3",
+            "author": " Author ",
+            "description": " Description ",
+            "origin": "official",
+            "channel": "release",
+            "kind": "source",
+            "category": "lyrics",
+            "tags": [
+              "one",
+              "two",
+              "",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+            ],
+            "permissions": [
+              "net.fetch"
+            ],
+            "experimental": [
+              "omni.providers"
+            ],
+            "embedOrigins": [
+              "https://example.com"
+            ],
+            "depends": [
+              "dep-one"
+            ],
+            "folia": ">=1.0.0",
+            "hasMain": true,
+            "owners": [
+              "alice",
+              {
+                "login": "bob",
+                "url": "https://github.com/bob"
+              },
+              {
+                "login": "bad",
+                "url": "http://github.com/bad"
+              },
+              {}
+            ],
+            "source": "https://github.com/alice/mod-a",
+            "repository": "https://github.com/alice/mod-a",
+            "bugs": "https://github.com/alice/mod-a/issues",
+            "readme": "/readmes/bad-download-1.2.3.md",
+            "keyLabel": "Folium official",
+            "keyId": "folium-2026-1",
+            "signedAt": "2026-01-02T03:04:05Z",
+            "addedAt": "2026-01-01T00:00:00Z",
+            "updatedAt": "2026-01-03T00:00:00Z",
+            "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "download": {
+              "url": "https://evil.example/downloads/x.zip",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "size": 1
+            },
+            "preview": {
+              "url": "/previews/bad-download.png",
+              "width": 640,
+              "height": 360
+            }
+          }
+        ],
+        "awesome": [
+          {
+            "id": "awesome-a",
+            "name": " Awesome A ",
+            "kind": "source",
+            "category": "source",
+            "description": " Awesome description ",
+            "url": "https://github.com/octo/awesome-a",
+            "homepage": "https://example.com/home",
+            "bugs": "https://github.com/octo/awesome-a/issues",
+            "owners": [
+              {
+                "login": "octo",
+                "url": "https://github.com/octo"
+              }
+            ],
+            "tags": [
+              "music"
+            ],
+            "addedAt": "2025-12-01T00:00:00Z",
+            "updatedAt": "2025-12-02T00:00:00Z",
+            "download": {
+              "url": "https://github.com/octo/awesome-a/releases/download/v1.0.0/awesome-a-1.0.0.zip",
+              "version": "1.0.0",
+              "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "size": 999,
+              "tag": "v1.0.0",
+              "publishedAt": "2025-12-02T01:00:00Z"
+            }
+          },
+          {
+            "id": "awesome-bad-file",
+            "kind": "source",
+            "url": "https://github.com/octo/awesome-bad-file.git",
+            "download": {
+              "url": "https://github.com/octo/awesome-bad-file/releases/download/v2.0.0/not-the-name.zip",
+              "version": "2.0.0",
+              "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "size": 100
+            }
+          },
+          {
+            "id": "awesome-plugin",
+            "kind": "plugin",
+            "url": "https://github.com/octo/awesome-plugin",
+            "download": {
+              "url": "https://github.com/octo/awesome-plugin/releases/download/v1.0.0/awesome-plugin-1.0.0.zip",
+              "version": "1.0.0",
+              "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "size": 100
+            }
+          },
+          {
+            "id": "awesome-a",
+            "url": "https://github.com/octo/duplicate"
+          },
+          {
+            "id": "bad awesome",
+            "url": "https://github.com/octo/x"
+          }
+        ]
+      },
+      "expected": {
+        "version": 3,
+        "commit": "abc123",
+        "origin": "https://folium-compound.cielaniska.top",
+        "categories": [
+          {
+            "id": "lyrics",
+            "label": {
+              "zh-CN": "歌词",
+              "en": "Lyrics"
+            }
+          },
+          {
+            "id": "visual",
+            "label": {
+              "zh-CN": "视觉",
+              "en": "Visual"
+            }
+          }
+        ],
+        "mods": [
+          {
+            "id": "mod-a",
+            "name": "mod-a name",
+            "version": "1.2.3",
+            "author": "Author",
+            "description": "Description",
+            "origin": "official",
+            "channel": "release",
+            "kind": "source",
+            "category": "lyrics",
+            "tags": [
+              "one",
+              "two"
+            ],
+            "permissions": [
+              "net.fetch"
+            ],
+            "experimental": [
+              "omni.providers"
+            ],
+            "embedOrigins": [
+              "https://example.com"
+            ],
+            "depends": [
+              "dep-one"
+            ],
+            "folia": ">=1.0.0",
+            "hasMain": true,
+            "owners": [
+              {
+                "login": "alice",
+                "url": null
+              },
+              {
+                "login": "bob",
+                "url": "https://github.com/bob"
+              },
+              {
+                "login": "bad",
+                "url": null
+              }
+            ],
+            "source": "https://github.com/alice/mod-a",
+            "repository": "https://github.com/alice/mod-a",
+            "bugs": "https://github.com/alice/mod-a/issues",
+            "readmeUrl": "https://folium-compound.cielaniska.top/readmes/mod-a-1.2.3.md",
+            "keyLabel": "Folium official",
+            "keyId": "folium-2026-1",
+            "signedAt": "2026-01-02T03:04:05Z",
+            "addedAt": "2026-01-01T00:00:00Z",
+            "updatedAt": "2026-01-03T00:00:00Z",
+            "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "download": {
+              "url": "https://folium-compound.cielaniska.top/downloads/mod-a-1.2.3.zip",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "size": 12345
+            },
+            "preview": {
+              "url": "https://folium-compound.cielaniska.top/previews/mod-a.png",
+              "width": 640,
+              "height": 360
+            },
+            "page": "https://folium-compound.cielaniska.top/#mod-mod-a"
+          },
+          {
+            "id": "mod-beta",
+            "name": "mod-beta name",
+            "version": "1.2.3",
+            "author": "Author",
+            "description": "Description",
+            "origin": "community",
+            "channel": "beta",
+            "kind": "standard",
+            "category": "lyrics",
+            "tags": [
+              "one",
+              "two"
+            ],
+            "permissions": [
+              "net.fetch"
+            ],
+            "experimental": [
+              "omni.providers"
+            ],
+            "embedOrigins": [
+              "https://example.com"
+            ],
+            "depends": [
+              "dep-one"
+            ],
+            "folia": ">=1.0.0",
+            "hasMain": true,
+            "owners": [
+              {
+                "login": "alice",
+                "url": null
+              },
+              {
+                "login": "bob",
+                "url": "https://github.com/bob"
+              },
+              {
+                "login": "bad",
+                "url": null
+              }
+            ],
+            "source": "https://github.com/alice/mod-a",
+            "repository": "https://github.com/alice/mod-a",
+            "bugs": "https://github.com/alice/mod-a/issues",
+            "readmeUrl": "https://folium-compound.cielaniska.top/readmes/mod-beta-1.2.3.md",
+            "keyLabel": "Folium official",
+            "keyId": "folium-2026-1",
+            "signedAt": "2026-01-02T03:04:05Z",
+            "addedAt": "2026-01-01T00:00:00Z",
+            "updatedAt": "2026-01-03T00:00:00Z",
+            "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "download": {
+              "url": "https://folium-compound.cielaniska.top/downloads/mod-beta-1.2.3.zip",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "size": 12345
+            },
+            "preview": {
+              "url": "https://folium-compound.cielaniska.top/previews/mod-beta.png",
+              "width": 640,
+              "height": 360
+            },
+            "page": "https://folium-compound.cielaniska.top/#mod-mod-beta"
+          }
+        ],
+        "awesome": [
+          {
+            "id": "awesome-a",
+            "name": "Awesome A",
+            "kind": "source",
+            "category": "source",
+            "description": "Awesome description",
+            "url": "https://github.com/octo/awesome-a",
+            "homepage": "https://example.com/home",
+            "bugs": "https://github.com/octo/awesome-a/issues",
+            "owners": [
+              {
+                "login": "octo",
+                "url": "https://github.com/octo"
+              }
+            ],
+            "tags": [
+              "music"
+            ],
+            "addedAt": "2025-12-01T00:00:00Z",
+            "updatedAt": "2025-12-02T00:00:00Z",
+            "download": {
+              "url": "https://github.com/octo/awesome-a/releases/download/v1.0.0/awesome-a-1.0.0.zip",
+              "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "size": 999,
+              "version": "1.0.0",
+              "tag": "v1.0.0",
+              "publishedAt": "2025-12-02T01:00:00Z",
+              "releasePage": "https://github.com/octo/awesome-a/releases/tag/v1.0.0"
+            }
+          },
+          {
+            "id": "awesome-bad-file",
+            "name": "awesome-bad-file",
+            "kind": "source",
+            "category": null,
+            "description": null,
+            "url": "https://github.com/octo/awesome-bad-file.git",
+            "homepage": null,
+            "bugs": "https://github.com/octo/awesome-bad-file/issues",
+            "owners": [],
+            "tags": [],
+            "addedAt": null,
+            "updatedAt": null,
+            "download": null
+          },
+          {
+            "id": "awesome-plugin",
+            "name": "awesome-plugin",
+            "kind": "plugin",
+            "category": null,
+            "description": null,
+            "url": "https://github.com/octo/awesome-plugin",
+            "homepage": null,
+            "bugs": "https://github.com/octo/awesome-plugin/issues",
+            "owners": [],
+            "tags": [],
+            "addedAt": null,
+            "updatedAt": null,
+            "download": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty-valid",
+      "raw": {
+        "format": "folium-market-catalog",
+        "version": 2,
+        "mods": []
+      },
+      "expected": {
+        "version": 2,
+        "commit": null,
+        "origin": "https://folium-compound.cielaniska.top",
+        "categories": [],
+        "mods": [],
+        "awesome": []
+      }
+    },
+    {
+      "name": "wrong-format",
+      "raw": {
+        "format": "other",
+        "mods": []
+      },
+      "expected": null
+    },
+    {
+      "name": "mods-not-array",
+      "raw": {
+        "format": "folium-market-catalog",
+        "mods": {}
+      },
+      "expected": null
+    }
+  ],
+  "helpers": {
+    "githubRepository": [
+      {
+        "input": "https://github.com/octo/repo",
+        "expected": "octo/repo"
+      },
+      {
+        "input": "https://github.com/octo/repo.git/",
+        "expected": "octo/repo"
+      },
+      {
+        "input": "https://github.com/octo/repo/issues",
+        "expected": null
+      },
+      {
+        "input": "https://gitlab.com/octo/repo",
+        "expected": null
+      },
+      {
+        "input": "not a url",
+        "expected": null
+      }
+    ],
+    "issuesUrl": [
+      {
+        "input": "https://github.com/octo/repo",
+        "expected": "https://github.com/octo/repo/issues"
+      },
+      {
+        "input": "https://codeberg.org/octo/repo.git",
+        "expected": "https://codeberg.org/octo/repo/issues"
+      },
+      {
+        "input": "https://gitlab.com/octo/repo",
+        "expected": "https://gitlab.com/octo/repo/-/issues"
+      },
+      {
+        "input": "https://example.com/octo/repo",
+        "expected": null
+      }
+    ],
+    "feedbackUrl": [
+      {
+        "input": {
+          "bugs": "https://example.com/bugs",
+          "repository": "https://github.com/octo/repo"
+        },
+        "expected": "https://example.com/bugs"
+      },
+      {
+        "input": {
+          "repository": "https://github.com/octo/repo"
+        },
+        "expected": "https://github.com/octo/repo/issues"
+      },
+      {
+        "input": {
+          "repository": "https://example.com/octo/repo"
+        },
+        "expected": "https://example.com/octo/repo"
+      }
+    ]
+  }
+}

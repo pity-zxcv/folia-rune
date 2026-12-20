@@ -1,0 +1,82 @@
+{
+  "noAccount": [],
+  "noAdapterCount": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: its adapter has no count of the liked list short of reading it: the liked songs are not read"
+  ],
+  "nullCount": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the platform gave no count of the liked list: the liked songs are not read"
+  ],
+  "equalCount": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 3, 3 held: the liked songs are not read"
+  ],
+  "countedEmpty": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 0, 3 held: the liked songs are read whole",
+    "whole:read:42:true"
+  ],
+  "changedRead": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 7, 5 held: the liked songs are read whole",
+    "whole:read:42:false"
+  ],
+  "aheadAfterFoliaLike": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 7, 5 held: the liked songs are read whole",
+    "whole:read:42:false",
+    "--after-like-in-folia",
+    "count:ask:42",
+    "log:[Like] fixture: home-entered: the liked list counts 8, 6 held and 2 ahead at the last read: the liked songs are not read"
+  ],
+  "notAlikeFirst": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 7, 5 held: the liked songs are read whole",
+    "whole:read:42:false"
+  ],
+  "notAlikeSecond": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 7, 5 held: the liked songs are read whole",
+    "whole:read:42:false",
+    "count:ask:42",
+    "log:[Like] fixture: home-entered: the liked list counts 7, 5 held: the liked songs are read whole",
+    "whole:read:42:false"
+  ],
+  "countFailure": [
+    "count:ask:42",
+    "warn:[Like] fixture: window-returned: the count of the liked list could not be asked for, they stay as they were: count failed"
+  ],
+  "wholeFailure": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 7, 5 held: the liked songs are read whole",
+    "whole:read:42:false",
+    "warn:[Like] fixture: window-returned: the liked songs could not be read, they stay as they were: whole failed"
+  ],
+  "underwaySecond": [
+    "count:ask:42"
+  ],
+  "accountLeft": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: its account left while the count was asked for: the liked songs are not read"
+  ],
+  "userSwitched": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: its account left while the count was asked for: the liked songs are not read"
+  ],
+  "intervalFirst": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 5, 5 held: the liked songs are not read"
+  ],
+  "insideInterval": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 5, 5 held: the liked songs are not read"
+  ],
+  "atInterval": [
+    "count:ask:42",
+    "log:[Like] fixture: window-returned: the liked list counts 5, 5 held: the liked songs are not read",
+    "count:ask:42",
+    "log:[Like] fixture: home-entered: the liked list counts 6, 5 held: the liked songs are read whole",
+    "whole:read:42:false"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "word-timed-western": "[ti:Song Title]\n[ar:An Artist]\n[al:The Album]\n[length:03:54]\n[re:Folia]\n[00:01.00]<00:01.000>Hello <00:01.500><00:01.600>world <00:02.200><00:02.300>again<00:04.000>\n[00:01.00]你好世界\n[00:01.00]ni hao\n[00:05.00]<00:05.000>Second <00:05.500><00:05.600>line <00:06.000><00:06.200>here<00:08.500>\n",
+ "line-timed-cjk": "[re:Folia]\n[00:10.00]夜の歌を歌う\n[00:14.00]same tag collision\n",
+ "interlude-and-gap": "[length:01:00]\n[re:Folia]\n[00:00.00]<00:00.000>First<00:02.000>\n[00:10.00]<00:10.000>After <00:10.500><00:11.400>gap <00:11.800><00:11.900>words<00:12.000>\n",
+ "multiline-collapse": "[re:Folia]\n[00:01.00]one two three\n[00:01.00]trans lation\n",
+ "metadata-sanitize": "[ti:ti tle with]\n[ar:art ist]\n[re:Folia]\n[00:00.00]<00:00.000>x<00:01.000>\n",
+ "misaligned-words": "[re:Folia]\n[00:01.00]<00:01.000>Hello,  <00:01.500><00:01.600>world!<00:04.000>\n[00:05.00]<00:05.000>zzz<00:06.000>\n"
+}

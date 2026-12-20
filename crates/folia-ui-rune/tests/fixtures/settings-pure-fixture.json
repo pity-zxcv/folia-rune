@@ -1,0 +1,548 @@
+{
+  "kitMotion": {
+    "fast": 0.12,
+    "move": 0.22,
+    "unfold": 0.3,
+    "show": 0.48,
+    "flash": 2.2,
+    "tooltipDelay": 0.4,
+    "confirm": 1.6
+  },
+  "kitEase": {
+    "out": [
+      0.22,
+      1,
+      0.36,
+      1
+    ],
+    "standard": [
+      0.4,
+      0,
+      0.2,
+      1
+    ],
+    "inOut": [
+      0.65,
+      0,
+      0.35,
+      1
+    ]
+  },
+  "tokens": [
+    {
+      "reduced": false,
+      "out": {
+        "--st-dur-fast": "0.12s",
+        "--st-dur-move": "0.22s",
+        "--st-dur-unfold": "0.3s",
+        "--st-dur-show": "0.48s",
+        "--st-ease-out": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "--st-ease-standard": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "--st-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)"
+      }
+    },
+    {
+      "reduced": true,
+      "out": {
+        "--st-dur-fast": "0s",
+        "--st-dur-move": "0s",
+        "--st-dur-unfold": "0s",
+        "--st-dur-show": "0s",
+        "--st-ease-out": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "--st-ease-standard": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "--st-ease-in-out": "cubic-bezier(0.65, 0, 0.35, 1)"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "duration": "fast",
+      "reduced": false,
+      "out": {
+        "duration": 0.12,
+        "ease": [
+          0.22,
+          1,
+          0.36,
+          1
+        ]
+      }
+    },
+    {
+      "duration": "fast",
+      "reduced": true,
+      "out": {
+        "duration": 0,
+        "ease": [
+          0.22,
+          1,
+          0.36,
+          1
+        ]
+      }
+    },
+    {
+      "duration": "move",
+      "reduced": false,
+      "out": {
+        "duration": 0.22,
+        "ease": [
+          0.22,
+          1,
+          0.36,
+          1
+        ]
+      }
+    },
+    {
+      "duration": "move",
+      "reduced": true,
+      "out": {
+        "duration": 0,
+        "ease": [
+          0.22,
+          1,
+          0.36,
+          1
+        ]
+      }
+    },
+    {
+      "duration": "unfold",
+      "reduced": false,
+      "out": {
+        "duration": 0.3,
+        "ease": [
+          0.22,
+          1,
+          0.36,
+          1
+        ]
+      }
+    },
+    {
+      "duration": "unfold",
+      "reduced": true,
+      "out": {
+        "duration": 0,
+        "ease": [
+          0.22,
+          1,
+          0.36,
+          1
+        ]
+      }
+    }
+  ],
+  "navSpecs": [
+    {
+      "id": "interface",
+      "labelKey": "options.settingsGroupInterface",
+      "sections": [
+        {
+          "id": "appearance",
+          "labelKey": "options.settingsPageAppearance",
+          "electronOnly": false
+        },
+        {
+          "id": "player",
+          "labelKey": "options.settingsPagePlayer",
+          "electronOnly": false
+        },
+        {
+          "id": "home",
+          "labelKey": "options.settingsPageHome",
+          "electronOnly": false
+        },
+        {
+          "id": "graphics",
+          "labelKey": "options.settingsPageGraphics",
+          "electronOnly": false
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "labelKey": "options.settingsGroupMusic",
+      "sections": [
+        {
+          "id": "playback",
+          "labelKey": "options.settingsPagePlayback",
+          "electronOnly": false
+        },
+        {
+          "id": "lyrics",
+          "labelKey": "options.settingsPageLyrics",
+          "electronOnly": false
+        },
+        {
+          "id": "localLibrary",
+          "labelKey": "options.settingsPageLocalLibrary",
+          "electronOnly": false
+        },
+        {
+          "id": "sources",
+          "labelKey": "options.settingsPageSources",
+          "electronOnly": true
+        }
+      ]
+    },
+    {
+      "id": "app",
+      "labelKey": "options.settingsGroupApp",
+      "sections": [
+        {
+          "id": "general",
+          "labelKey": "options.settingsPageGeneral",
+          "electronOnly": false
+        },
+        {
+          "id": "interaction",
+          "labelKey": "options.settingsPageInteraction",
+          "electronOnly": false
+        },
+        {
+          "id": "integration",
+          "labelKey": "options.settingsPageIntegration",
+          "electronOnly": false
+        },
+        {
+          "id": "ai",
+          "labelKey": "options.settingsPageAi",
+          "electronOnly": true
+        },
+        {
+          "id": "storage",
+          "labelKey": "options.settingsPageStorage",
+          "electronOnly": false
+        },
+        {
+          "id": "desktop",
+          "labelKey": "options.settingsPageDesktop",
+          "electronOnly": true
+        },
+        {
+          "id": "remote",
+          "labelKey": "options.settingsPageRemote",
+          "electronOnly": true
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "labelKey": "options.settingsGroupAdvanced",
+      "sections": [
+        {
+          "id": "mods",
+          "labelKey": "options.settingsPageMods",
+          "electronOnly": true
+        },
+        {
+          "id": "developer",
+          "labelKey": "options.settingsPageDeveloper",
+          "electronOnly": false
+        }
+      ]
+    }
+  ],
+  "nav": [
+    {
+      "isElectron": false,
+      "groups": [
+        {
+          "id": "interface",
+          "label": "options.settingsGroupInterface",
+          "items": [
+            {
+              "id": "appearance",
+              "label": "options.settingsPageAppearance"
+            },
+            {
+              "id": "player",
+              "label": "options.settingsPagePlayer"
+            },
+            {
+              "id": "home",
+              "label": "options.settingsPageHome"
+            },
+            {
+              "id": "graphics",
+              "label": "options.settingsPageGraphics"
+            }
+          ]
+        },
+        {
+          "id": "music",
+          "label": "options.settingsGroupMusic",
+          "items": [
+            {
+              "id": "playback",
+              "label": "options.settingsPagePlayback"
+            },
+            {
+              "id": "lyrics",
+              "label": "options.settingsPageLyrics"
+            },
+            {
+              "id": "localLibrary",
+              "label": "options.settingsPageLocalLibrary"
+            }
+          ]
+        },
+        {
+          "id": "app",
+          "label": "options.settingsGroupApp",
+          "items": [
+            {
+              "id": "general",
+              "label": "options.settingsPageGeneral"
+            },
+            {
+              "id": "interaction",
+              "label": "options.settingsPageInteraction"
+            },
+            {
+              "id": "integration",
+              "label": "options.settingsPageIntegration"
+            },
+            {
+              "id": "storage",
+              "label": "options.settingsPageStorage"
+            }
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "options.settingsGroupAdvanced",
+          "items": [
+            {
+              "id": "developer",
+              "label": "options.settingsPageDeveloper"
+            }
+          ]
+        }
+      ],
+      "flat": [
+        {
+          "id": "appearance",
+          "label": "options.settingsPageAppearance"
+        },
+        {
+          "id": "player",
+          "label": "options.settingsPagePlayer"
+        },
+        {
+          "id": "home",
+          "label": "options.settingsPageHome"
+        },
+        {
+          "id": "graphics",
+          "label": "options.settingsPageGraphics"
+        },
+        {
+          "id": "playback",
+          "label": "options.settingsPagePlayback"
+        },
+        {
+          "id": "lyrics",
+          "label": "options.settingsPageLyrics"
+        },
+        {
+          "id": "localLibrary",
+          "label": "options.settingsPageLocalLibrary"
+        },
+        {
+          "id": "general",
+          "label": "options.settingsPageGeneral"
+        },
+        {
+          "id": "interaction",
+          "label": "options.settingsPageInteraction"
+        },
+        {
+          "id": "integration",
+          "label": "options.settingsPageIntegration"
+        },
+        {
+          "id": "storage",
+          "label": "options.settingsPageStorage"
+        },
+        {
+          "id": "developer",
+          "label": "options.settingsPageDeveloper"
+        }
+      ],
+      "foundLyrics": "options.settingsPageLyrics",
+      "foundMods": null
+    },
+    {
+      "isElectron": true,
+      "groups": [
+        {
+          "id": "interface",
+          "label": "options.settingsGroupInterface",
+          "items": [
+            {
+              "id": "appearance",
+              "label": "options.settingsPageAppearance"
+            },
+            {
+              "id": "player",
+              "label": "options.settingsPagePlayer"
+            },
+            {
+              "id": "home",
+              "label": "options.settingsPageHome"
+            },
+            {
+              "id": "graphics",
+              "label": "options.settingsPageGraphics"
+            }
+          ]
+        },
+        {
+          "id": "music",
+          "label": "options.settingsGroupMusic",
+          "items": [
+            {
+              "id": "playback",
+              "label": "options.settingsPagePlayback"
+            },
+            {
+              "id": "lyrics",
+              "label": "options.settingsPageLyrics"
+            },
+            {
+              "id": "localLibrary",
+              "label": "options.settingsPageLocalLibrary"
+            },
+            {
+              "id": "sources",
+              "label": "options.settingsPageSources"
+            }
+          ]
+        },
+        {
+          "id": "app",
+          "label": "options.settingsGroupApp",
+          "items": [
+            {
+              "id": "general",
+              "label": "options.settingsPageGeneral"
+            },
+            {
+              "id": "interaction",
+              "label": "options.settingsPageInteraction"
+            },
+            {
+              "id": "integration",
+              "label": "options.settingsPageIntegration"
+            },
+            {
+              "id": "ai",
+              "label": "options.settingsPageAi"
+            },
+            {
+              "id": "storage",
+              "label": "options.settingsPageStorage"
+            },
+            {
+              "id": "desktop",
+              "label": "options.settingsPageDesktop"
+            },
+            {
+              "id": "remote",
+              "label": "options.settingsPageRemote"
+            }
+          ]
+        },
+        {
+          "id": "advanced",
+          "label": "options.settingsGroupAdvanced",
+          "items": [
+            {
+              "id": "mods",
+              "label": "options.settingsPageMods"
+            },
+            {
+              "id": "developer",
+              "label": "options.settingsPageDeveloper"
+            }
+          ]
+        }
+      ],
+      "flat": [
+        {
+          "id": "appearance",
+          "label": "options.settingsPageAppearance"
+        },
+        {
+          "id": "player",
+          "label": "options.settingsPagePlayer"
+        },
+        {
+          "id": "home",
+          "label": "options.settingsPageHome"
+        },
+        {
+          "id": "graphics",
+          "label": "options.settingsPageGraphics"
+        },
+        {
+          "id": "playback",
+          "label": "options.settingsPagePlayback"
+        },
+        {
+          "id": "lyrics",
+          "label": "options.settingsPageLyrics"
+        },
+        {
+          "id": "localLibrary",
+          "label": "options.settingsPageLocalLibrary"
+        },
+        {
+          "id": "sources",
+          "label": "options.settingsPageSources"
+        },
+        {
+          "id": "general",
+          "label": "options.settingsPageGeneral"
+        },
+        {
+          "id": "interaction",
+          "label": "options.settingsPageInteraction"
+        },
+        {
+          "id": "integration",
+          "label": "options.settingsPageIntegration"
+        },
+        {
+          "id": "ai",
+          "label": "options.settingsPageAi"
+        },
+        {
+          "id": "storage",
+          "label": "options.settingsPageStorage"
+        },
+        {
+          "id": "desktop",
+          "label": "options.settingsPageDesktop"
+        },
+        {
+          "id": "remote",
+          "label": "options.settingsPageRemote"
+        },
+        {
+          "id": "mods",
+          "label": "options.settingsPageMods"
+        },
+        {
+          "id": "developer",
+          "label": "options.settingsPageDeveloper"
+        }
+      ],
+      "foundLyrics": "options.settingsPageLyrics",
+      "foundMods": "options.settingsPageMods"
+    }
+  ]
+}

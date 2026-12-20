@@ -1,0 +1,42 @@
+{
+  "canAdd": {
+    "full": true,
+    "hidden": false,
+    "none": false,
+    "missing": false
+  },
+  "likes": {
+    "sourceFull": true,
+    "sourcePartial": false,
+    "sourceNone": false,
+    "full": true,
+    "kindNo": false,
+    "hidden": false,
+    "none": false
+  },
+  "dislike": {
+    "songFull": true,
+    "songPartial": false,
+    "songNone": false,
+    "collectionFull": true,
+    "collectionNone": false
+  },
+  "edit": {
+    "playlist": true,
+    "liked": true,
+    "rank": false,
+    "artist": false,
+    "noedit": false,
+    "none": false
+  },
+  "subscribe": {
+    "playlist": true,
+    "album": true,
+    "owned": false,
+    "liked": false,
+    "rank": false,
+    "nosub": false,
+    "partial": false,
+    "none": false
+  }
+}

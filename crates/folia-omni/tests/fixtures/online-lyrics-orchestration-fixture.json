@@ -1,0 +1,377 @@
+{
+  "rows": [
+    {
+      "label": "authoritativeCached",
+      "events": [
+        [
+          "state",
+          {
+            "lyricsSource": "imported",
+            "matchedSongId": null,
+            "hasOnlineOverride": false,
+            "matchedLyricsSource": null,
+            "matchedIsPureMusic": null,
+            "onlineOverrideLyrics": null
+          }
+        ],
+        [
+          "pure",
+          false
+        ],
+        [
+          "lyrics",
+          {
+            "text": "cached words",
+            "word": false
+          }
+        ],
+        [
+          "done"
+        ]
+      ],
+      "providerCalls": 0,
+      "autoCalls": 0,
+      "saveStates": [],
+      "cacheWrites": []
+    },
+    {
+      "label": "prefetchedPureMusic",
+      "events": [
+        [
+          "state",
+          null
+        ],
+        [
+          "pure",
+          true
+        ],
+        [
+          "lyrics",
+          null
+        ],
+        [
+          "done"
+        ]
+      ],
+      "providerCalls": 0,
+      "autoCalls": 0,
+      "saveStates": [],
+      "cacheWrites": []
+    },
+    {
+      "label": "prefetchedNoAutoSetting",
+      "events": [
+        [
+          "state",
+          null
+        ],
+        [
+          "pure",
+          false
+        ],
+        [
+          "lyrics",
+          {
+            "text": "prefetched words",
+            "word": false
+          }
+        ],
+        [
+          "done"
+        ]
+      ],
+      "providerCalls": 0,
+      "autoCalls": 0,
+      "saveStates": [],
+      "cacheWrites": [
+        {
+          "text": "prefetched words",
+          "word": false
+        },
+        {
+          "unexpected": {
+            "title": "Song",
+            "album": "Album",
+            "durationMs": 1000,
+            "songId": "online-song"
+          }
+        }
+      ]
+    },
+    {
+      "label": "ownWordTimingKept",
+      "events": [
+        [
+          "state",
+          null
+        ],
+        [
+          "pure",
+          false
+        ],
+        [
+          "lyrics",
+          {
+            "text": "own words",
+            "word": true
+          }
+        ],
+        [
+          "done"
+        ]
+      ],
+      "providerCalls": 1,
+      "autoCalls": 0,
+      "saveStates": [],
+      "cacheWrites": [
+        {
+          "text": "own words",
+          "word": true
+        },
+        {
+          "unexpected": {
+            "title": "Song",
+            "album": "Album",
+            "durationMs": 1000,
+            "songId": "online-song"
+          }
+        }
+      ]
+    },
+    {
+      "label": "autoMatchOther",
+      "events": [
+        [
+          "state",
+          null
+        ],
+        [
+          "lyrics",
+          {
+            "text": "own words",
+            "word": true
+          }
+        ],
+        [
+          "done"
+        ],
+        [
+          "autoStart"
+        ],
+        [
+          "state",
+          {
+            "lyricsSource": "online",
+            "matchedSongId": "other",
+            "hasOnlineOverride": true,
+            "matchedLyricsSource": "qq",
+            "matchedIsPureMusic": null,
+            "onlineOverrideLyrics": {
+              "text": "replacement words",
+              "word": false
+            }
+          }
+        ],
+        [
+          "pure",
+          false
+        ],
+        [
+          "lyrics",
+          {
+            "text": "replacement words",
+            "word": false
+          }
+        ],
+        [
+          "done"
+        ]
+      ],
+      "providerCalls": 1,
+      "autoCalls": 1,
+      "saveStates": [
+        {
+          "lyricsSource": "online",
+          "matchedSongId": "other",
+          "hasOnlineOverride": true,
+          "matchedLyricsSource": "qq",
+          "matchedIsPureMusic": null,
+          "onlineOverrideLyrics": {
+            "text": "replacement words",
+            "word": false
+          }
+        }
+      ],
+      "cacheWrites": [
+        {
+          "text": "replacement words",
+          "word": false
+        },
+        {
+          "unexpected": {
+            "title": "Song",
+            "album": "Album",
+            "durationMs": 1000,
+            "songId": "online-song"
+          }
+        }
+      ]
+    },
+    {
+      "label": "autoMatchPureMusic",
+      "events": [
+        [
+          "state",
+          null
+        ],
+        [
+          "lyrics",
+          {
+            "text": "own words",
+            "word": true
+          }
+        ],
+        [
+          "done"
+        ],
+        [
+          "autoStart"
+        ],
+        [
+          "state",
+          {
+            "lyricsSource": "online",
+            "matchedSongId": null,
+            "hasOnlineOverride": true,
+            "matchedLyricsSource": null,
+            "matchedIsPureMusic": true,
+            "onlineOverrideLyrics": null
+          }
+        ],
+        [
+          "pure",
+          true
+        ],
+        [
+          "lyrics",
+          null
+        ],
+        [
+          "done"
+        ]
+      ],
+      "providerCalls": 1,
+      "autoCalls": 1,
+      "saveStates": [
+        {
+          "lyricsSource": "online",
+          "matchedSongId": null,
+          "hasOnlineOverride": true,
+          "matchedLyricsSource": null,
+          "matchedIsPureMusic": true,
+          "onlineOverrideLyrics": null
+        }
+      ],
+      "cacheWrites": []
+    },
+    {
+      "label": "autoMatchThrows",
+      "events": [
+        [
+          "state",
+          null
+        ],
+        [
+          "lyrics",
+          {
+            "text": "own words",
+            "word": true
+          }
+        ],
+        [
+          "done"
+        ],
+        [
+          "autoStart"
+        ],
+        [
+          "autoError"
+        ],
+        [
+          "pure",
+          false
+        ],
+        [
+          "lyrics",
+          {
+            "text": "own words",
+            "word": true
+          }
+        ],
+        [
+          "done"
+        ]
+      ],
+      "providerCalls": 1,
+      "autoCalls": 1,
+      "saveStates": [],
+      "cacheWrites": [
+        {
+          "text": "own words",
+          "word": true
+        },
+        {
+          "unexpected": {
+            "title": "Song",
+            "album": "Album",
+            "durationMs": 1000,
+            "songId": "online-song"
+          }
+        }
+      ]
+    },
+    {
+      "label": "ownPureMusicNoMatch",
+      "events": [
+        [
+          "state",
+          null
+        ],
+        [
+          "done"
+        ],
+        [
+          "autoStart"
+        ],
+        [
+          "pure",
+          true
+        ],
+        [
+          "lyrics",
+          null
+        ],
+        [
+          "done"
+        ]
+      ],
+      "providerCalls": 1,
+      "autoCalls": 1,
+      "saveStates": [],
+      "cacheWrites": []
+    },
+    {
+      "label": "staleAfterProvider",
+      "events": [
+        [
+          "state",
+          null
+        ]
+      ],
+      "providerCalls": 1,
+      "autoCalls": 0,
+      "saveStates": [],
+      "cacheWrites": []
+    }
+  ]
+}

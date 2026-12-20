@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "plain",
+    "problem": null
+  },
+  {
+    "mode": "mod:missing:nope",
+    "problem": "export-mod-style-not-started"
+  },
+  {
+    "mode": "mod:",
+    "problem": "export-mod-style-not-started"
+  },
+  {
+    "mode": "mod:x:y",
+    "problem": "export-mod-style-not-started"
+  },
+  {
+    "mode": "tune",
+    "problem": null
+  }
+]

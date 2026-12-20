@@ -1,0 +1,95 @@
+{
+  "keys": {
+    "cache": "online_provider_netease_thing",
+    "session": "online_provider:netease:token",
+    "snapshot": "online_provider_qq_user_home_snapshot"
+  },
+  "cacheCurrent": {
+    "current": 1
+  },
+  "cacheLegacy": {
+    "migrated": true
+  },
+  "cacheDbLog": [
+    [
+      "read",
+      "online_provider_qq_thing"
+    ],
+    [
+      "read",
+      "legacy-null"
+    ],
+    [
+      "read",
+      "legacy-one"
+    ],
+    [
+      "write",
+      "online_provider_qq_thing",
+      {
+        "migrated": true
+      }
+    ]
+  ],
+  "cacheMissing": null,
+  "cacheMissingLog": [
+    [
+      "read",
+      "online_provider_kugou_thing"
+    ],
+    [
+      "read",
+      "legacy-missing"
+    ]
+  ],
+  "sessionInitial": null,
+  "sessionWritten": "abc",
+  "sessionLegacy": "legacy-value",
+  "sessionAfterLegacy": "legacy-value",
+  "sessionRemoved": [
+    null,
+    null
+  ],
+  "invalidSnapshots": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "validSnapshot": {
+    "version": 1,
+    "savedAt": 2,
+    "user": {
+      "id": "u"
+    },
+    "collections": [
+      {
+        "id": "c"
+      }
+    ],
+    "likedSongIds": [
+      "ok",
+      0,
+      1.5,
+      "x"
+    ]
+  },
+  "savedSnapshot": {
+    "version": 1,
+    "savedAt": 123456789,
+    "user": {
+      "id": "u"
+    },
+    "collections": [],
+    "likedSongIds": [
+      "one"
+    ]
+  },
+  "clearLog": [
+    [
+      "remove",
+      "online_provider_netease_user_home_snapshot"
+    ]
+  ]
+}

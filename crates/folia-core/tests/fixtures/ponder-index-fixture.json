@@ -1,0 +1,185 @@
+[
+  {
+    "input": {
+      "filter": "all",
+      "query": "",
+      "seen": []
+    },
+    "result": [
+      {
+        "category": "player",
+        "targets": [
+          {
+            "id": "a",
+            "text": "Play Control"
+          },
+          {
+            "id": "b",
+            "text": "Queue List"
+          }
+        ]
+      },
+      {
+        "category": "home",
+        "targets": [
+          {
+            "id": "c",
+            "text": "Wall Cards"
+          },
+          {
+            "id": "d",
+            "text": "Search Field"
+          }
+        ]
+      },
+      {
+        "category": "settings",
+        "targets": [
+          {
+            "id": "e",
+            "text": "Other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "filter": "unseen",
+      "query": "",
+      "seen": [
+        "a",
+        "c",
+        "e"
+      ]
+    },
+    "result": [
+      {
+        "category": "player",
+        "targets": [
+          {
+            "id": "b",
+            "text": "Queue List"
+          }
+        ]
+      },
+      {
+        "category": "home",
+        "targets": [
+          {
+            "id": "d",
+            "text": "Search Field"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "filter": "unseen",
+      "query": "",
+      "seen": [
+        "a"
+      ]
+    },
+    "result": [
+      {
+        "category": "player",
+        "targets": [
+          {
+            "id": "b",
+            "text": "Queue List"
+          }
+        ]
+      },
+      {
+        "category": "home",
+        "targets": [
+          {
+            "id": "c",
+            "text": "Wall Cards"
+          },
+          {
+            "id": "d",
+            "text": "Search Field"
+          }
+        ]
+      },
+      {
+        "category": "settings",
+        "targets": [
+          {
+            "id": "e",
+            "text": "Other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "filter": "home",
+      "query": "",
+      "seen": []
+    },
+    "result": [
+      {
+        "category": "home",
+        "targets": [
+          {
+            "id": "c",
+            "text": "Wall Cards"
+          },
+          {
+            "id": "d",
+            "text": "Search Field"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "filter": "all",
+      "query": " search ",
+      "seen": []
+    },
+    "result": [
+      {
+        "category": "home",
+        "targets": [
+          {
+            "id": "d",
+            "text": "Search Field"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "filter": "all",
+      "query": "PLAY",
+      "seen": []
+    },
+    "result": [
+      {
+        "category": "player",
+        "targets": [
+          {
+            "id": "a",
+            "text": "Play Control"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "filter": "home",
+      "query": "zz",
+      "seen": []
+    },
+    "result": []
+  }
+]

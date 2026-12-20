@@ -1,0 +1,850 @@
+{
+  "cases": [
+    {
+      "name": "null_lyrics",
+      "lyrics": null,
+      "rules": [],
+      "staff": {
+        "policy": "smart",
+        "absorbMode": "off",
+        "minDwellSeconds": 1.5
+      },
+      "expected": {
+        "totalCount": 0,
+        "removedCount": 0,
+        "verdict": "none",
+        "staffIndexes": [],
+        "memberIndexes": [],
+        "absorbedIndexes": [],
+        "rows": []
+      }
+    },
+    {
+      "name": "keep_with_rules",
+      "lyrics": {
+        "title": "Test Song",
+        "artist": "Test Artist",
+        "lines": [
+          {
+            "startTime": 0,
+            "endTime": 0.5,
+            "text": "作词：张三"
+          },
+          {
+            "startTime": 0.5,
+            "endTime": 0.8,
+            "text": "---"
+          },
+          {
+            "startTime": 0.8,
+            "endTime": 1.2,
+            "text": "作曲：李四"
+          },
+          {
+            "startTime": 1.2,
+            "endTime": 1.6,
+            "text": "编曲：王五"
+          },
+          {
+            "startTime": 2,
+            "endTime": 4,
+            "text": "版权所有 翻版必究"
+          },
+          {
+            "startTime": 10,
+            "endTime": 14,
+            "text": "第一句歌词开始唱"
+          },
+          {
+            "startTime": 14,
+            "endTime": 18,
+            "text": "第二句歌词继续"
+          },
+          {
+            "startTime": 18,
+            "endTime": 22,
+            "text": "第三句歌词中段"
+          },
+          {
+            "startTime": 22,
+            "endTime": 26,
+            "text": "第四句歌词尾声"
+          },
+          {
+            "startTime": 26,
+            "endTime": 30,
+            "text": "制作：某工作室"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "id": "r-copy",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        },
+        {
+          "id": "r-edge",
+          "on": true,
+          "shape": "starts",
+          "text": "制作",
+          "colon": true,
+          "edgesOnly": true
+        }
+      ],
+      "staff": {
+        "policy": "keep",
+        "absorbMode": "off",
+        "minDwellSeconds": 1.5
+      },
+      "expected": {
+        "totalCount": 10,
+        "removedCount": 2,
+        "verdict": "none",
+        "staffIndexes": [],
+        "memberIndexes": [],
+        "absorbedIndexes": [],
+        "rows": [
+          {
+            "index": 0,
+            "text": "作词：张三",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 0,
+            "timeMoved": false
+          },
+          {
+            "index": 1,
+            "text": "---",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 0.5,
+            "timeMoved": false
+          },
+          {
+            "index": 2,
+            "text": "作曲：李四",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 0.8,
+            "timeMoved": false
+          },
+          {
+            "index": 3,
+            "text": "编曲：王五",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 1.2,
+            "timeMoved": false
+          },
+          {
+            "index": 4,
+            "text": "版权所有 翻版必究",
+            "removedByFilter": true,
+            "ruleId": "r-copy",
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 2,
+            "timeMoved": false
+          },
+          {
+            "index": 5,
+            "text": "第一句歌词开始唱",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 10,
+            "timeMoved": false
+          },
+          {
+            "index": 6,
+            "text": "第二句歌词继续",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 14,
+            "timeMoved": false
+          },
+          {
+            "index": 7,
+            "text": "第三句歌词中段",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 18,
+            "timeMoved": false
+          },
+          {
+            "index": 8,
+            "text": "第四句歌词尾声",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 22,
+            "timeMoved": false
+          },
+          {
+            "index": 9,
+            "text": "制作：某工作室",
+            "removedByFilter": true,
+            "ruleId": "r-edge",
+            "midSong": false,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 26,
+            "timeMoved": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "hide_with_rules",
+      "lyrics": {
+        "title": "Test Song",
+        "artist": "Test Artist",
+        "lines": [
+          {
+            "startTime": 0,
+            "endTime": 0.5,
+            "text": "作词：张三"
+          },
+          {
+            "startTime": 0.5,
+            "endTime": 0.8,
+            "text": "---"
+          },
+          {
+            "startTime": 0.8,
+            "endTime": 1.2,
+            "text": "作曲：李四"
+          },
+          {
+            "startTime": 1.2,
+            "endTime": 1.6,
+            "text": "编曲：王五"
+          },
+          {
+            "startTime": 2,
+            "endTime": 4,
+            "text": "版权所有 翻版必究"
+          },
+          {
+            "startTime": 10,
+            "endTime": 14,
+            "text": "第一句歌词开始唱"
+          },
+          {
+            "startTime": 14,
+            "endTime": 18,
+            "text": "第二句歌词继续"
+          },
+          {
+            "startTime": 18,
+            "endTime": 22,
+            "text": "第三句歌词中段"
+          },
+          {
+            "startTime": 22,
+            "endTime": 26,
+            "text": "第四句歌词尾声"
+          },
+          {
+            "startTime": 26,
+            "endTime": 30,
+            "text": "制作：某工作室"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "id": "r-copy",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        },
+        {
+          "id": "r-edge",
+          "on": true,
+          "shape": "starts",
+          "text": "制作",
+          "colon": true,
+          "edgesOnly": true
+        }
+      ],
+      "staff": {
+        "policy": "hide",
+        "absorbMode": "off",
+        "minDwellSeconds": 1.5
+      },
+      "expected": {
+        "totalCount": 10,
+        "removedCount": 6,
+        "verdict": "hide",
+        "staffIndexes": [
+          0,
+          2,
+          3
+        ],
+        "memberIndexes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "absorbedIndexes": [],
+        "rows": [
+          {
+            "index": 0,
+            "text": "作词：张三",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 0,
+            "timeMoved": false
+          },
+          {
+            "index": 1,
+            "text": "---",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 0.5,
+            "timeMoved": false
+          },
+          {
+            "index": 2,
+            "text": "作曲：李四",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 0.8,
+            "timeMoved": false
+          },
+          {
+            "index": 3,
+            "text": "编曲：王五",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 1.2,
+            "timeMoved": false
+          },
+          {
+            "index": 4,
+            "text": "版权所有 翻版必究",
+            "removedByFilter": true,
+            "ruleId": "r-copy",
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 2,
+            "timeMoved": false
+          },
+          {
+            "index": 5,
+            "text": "第一句歌词开始唱",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 10,
+            "timeMoved": false
+          },
+          {
+            "index": 6,
+            "text": "第二句歌词继续",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 14,
+            "timeMoved": false
+          },
+          {
+            "index": 7,
+            "text": "第三句歌词中段",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 18,
+            "timeMoved": false
+          },
+          {
+            "index": 8,
+            "text": "第四句歌词尾声",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 22,
+            "timeMoved": false
+          },
+          {
+            "index": 9,
+            "text": "制作：某工作室",
+            "removedByFilter": true,
+            "ruleId": "r-edge",
+            "midSong": false,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 26,
+            "timeMoved": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "smart_retime",
+      "lyrics": {
+        "title": "Test Song",
+        "artist": "Test Artist",
+        "lines": [
+          {
+            "startTime": 0,
+            "endTime": 0.5,
+            "text": "作词：张三"
+          },
+          {
+            "startTime": 0.5,
+            "endTime": 0.8,
+            "text": "---"
+          },
+          {
+            "startTime": 0.8,
+            "endTime": 1.2,
+            "text": "作曲：李四"
+          },
+          {
+            "startTime": 1.2,
+            "endTime": 1.6,
+            "text": "编曲：王五"
+          },
+          {
+            "startTime": 2,
+            "endTime": 4,
+            "text": "版权所有 翻版必究"
+          },
+          {
+            "startTime": 10,
+            "endTime": 14,
+            "text": "第一句歌词开始唱"
+          },
+          {
+            "startTime": 14,
+            "endTime": 18,
+            "text": "第二句歌词继续"
+          },
+          {
+            "startTime": 18,
+            "endTime": 22,
+            "text": "第三句歌词中段"
+          },
+          {
+            "startTime": 22,
+            "endTime": 26,
+            "text": "第四句歌词尾声"
+          },
+          {
+            "startTime": 26,
+            "endTime": 30,
+            "text": "制作：某工作室"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "id": "r-copy",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        },
+        {
+          "id": "r-edge",
+          "on": true,
+          "shape": "starts",
+          "text": "制作",
+          "colon": true,
+          "edgesOnly": true
+        }
+      ],
+      "staff": {
+        "policy": "smart",
+        "absorbMode": "off",
+        "minDwellSeconds": 1.5
+      },
+      "expected": {
+        "totalCount": 10,
+        "removedCount": 3,
+        "verdict": "retime",
+        "staffIndexes": [
+          0,
+          2,
+          3
+        ],
+        "memberIndexes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "absorbedIndexes": [],
+        "rows": [
+          {
+            "index": 0,
+            "text": "作词：张三",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": false,
+            "startTime": 0,
+            "timeMoved": false
+          },
+          {
+            "index": 1,
+            "text": "---",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 0.5,
+            "timeMoved": false
+          },
+          {
+            "index": 2,
+            "text": "作曲：李四",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": false,
+            "startTime": 3,
+            "timeMoved": true
+          },
+          {
+            "index": 3,
+            "text": "编曲：王五",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": true,
+            "removedByStaff": false,
+            "startTime": 6,
+            "timeMoved": true
+          },
+          {
+            "index": 4,
+            "text": "版权所有 翻版必究",
+            "removedByFilter": true,
+            "ruleId": "r-copy",
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 2,
+            "timeMoved": false
+          },
+          {
+            "index": 5,
+            "text": "第一句歌词开始唱",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 10,
+            "timeMoved": false
+          },
+          {
+            "index": 6,
+            "text": "第二句歌词继续",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 14,
+            "timeMoved": false
+          },
+          {
+            "index": 7,
+            "text": "第三句歌词中段",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 18,
+            "timeMoved": false
+          },
+          {
+            "index": 8,
+            "text": "第四句歌词尾声",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 22,
+            "timeMoved": false
+          },
+          {
+            "index": 9,
+            "text": "制作：某工作室",
+            "removedByFilter": true,
+            "ruleId": "r-edge",
+            "midSong": false,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 26,
+            "timeMoved": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "smart_tight_hide",
+      "lyrics": {
+        "title": "Test Song",
+        "artist": "Test Artist",
+        "lines": [
+          {
+            "startTime": 0,
+            "endTime": 0.5,
+            "text": "作词：张三"
+          },
+          {
+            "startTime": 0.5,
+            "endTime": 0.8,
+            "text": "---"
+          },
+          {
+            "startTime": 0.8,
+            "endTime": 1.2,
+            "text": "作曲：李四"
+          },
+          {
+            "startTime": 1.2,
+            "endTime": 1.6,
+            "text": "编曲：王五"
+          },
+          {
+            "startTime": 2,
+            "endTime": 4,
+            "text": "版权所有 翻版必究"
+          },
+          {
+            "startTime": 10,
+            "endTime": 14,
+            "text": "第一句歌词开始唱"
+          },
+          {
+            "startTime": 14,
+            "endTime": 18,
+            "text": "第二句歌词继续"
+          },
+          {
+            "startTime": 18,
+            "endTime": 22,
+            "text": "第三句歌词中段"
+          },
+          {
+            "startTime": 22,
+            "endTime": 26,
+            "text": "第四句歌词尾声"
+          },
+          {
+            "startTime": 26,
+            "endTime": 30,
+            "text": "制作：某工作室"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "id": "r-copy",
+          "on": true,
+          "shape": "preset",
+          "text": "copyright"
+        },
+        {
+          "id": "r-edge",
+          "on": true,
+          "shape": "starts",
+          "text": "制作",
+          "colon": true,
+          "edgesOnly": true
+        }
+      ],
+      "staff": {
+        "policy": "smart",
+        "absorbMode": "off",
+        "minDwellSeconds": 4
+      },
+      "expected": {
+        "totalCount": 10,
+        "removedCount": 6,
+        "verdict": "hide",
+        "staffIndexes": [
+          0,
+          2,
+          3
+        ],
+        "memberIndexes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "absorbedIndexes": [],
+        "rows": [
+          {
+            "index": 0,
+            "text": "作词：张三",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 0,
+            "timeMoved": false
+          },
+          {
+            "index": 1,
+            "text": "---",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 0.5,
+            "timeMoved": false
+          },
+          {
+            "index": 2,
+            "text": "作曲：李四",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": false,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 0.8,
+            "timeMoved": false
+          },
+          {
+            "index": 3,
+            "text": "编曲：王五",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": true,
+            "removedByStaff": true,
+            "startTime": 1.2,
+            "timeMoved": false
+          },
+          {
+            "index": 4,
+            "text": "版权所有 翻版必究",
+            "removedByFilter": true,
+            "ruleId": "r-copy",
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 2,
+            "timeMoved": false
+          },
+          {
+            "index": 5,
+            "text": "第一句歌词开始唱",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 10,
+            "timeMoved": false
+          },
+          {
+            "index": 6,
+            "text": "第二句歌词继续",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 14,
+            "timeMoved": false
+          },
+          {
+            "index": 7,
+            "text": "第三句歌词中段",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 18,
+            "timeMoved": false
+          },
+          {
+            "index": 8,
+            "text": "第四句歌词尾声",
+            "removedByFilter": false,
+            "ruleId": null,
+            "midSong": true,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 22,
+            "timeMoved": false
+          },
+          {
+            "index": 9,
+            "text": "制作：某工作室",
+            "removedByFilter": true,
+            "ruleId": "r-edge",
+            "midSong": false,
+            "inStaffBlock": false,
+            "removedByStaff": false,
+            "startTime": 26,
+            "timeMoved": false
+          }
+        ]
+      }
+    }
+  ]
+}

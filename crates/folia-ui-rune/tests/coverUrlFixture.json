@@ -1,0 +1,533 @@
+{
+ "sized": [
+  {
+   "url": "https://p1.music.126.net/abc123/12345.jpg?param=300x300",
+   "size": 100,
+   "result": "https://p1.music.126.net/abc123/12345.jpg?param=300x300"
+  },
+  {
+   "url": "https://p1.music.126.net/abc123/12345.jpg?param=300x300",
+   "size": 512,
+   "result": "https://p1.music.126.net/abc123/12345.jpg?param=300x300"
+  },
+  {
+   "url": "https://p1.music.126.net/abc123/12345.jpg?param=300x300",
+   "size": 1024,
+   "result": "https://p1.music.126.net/abc123/12345.jpg?param=300x300"
+  },
+  {
+   "url": "http://p2.music.126.net/abc123/12345.jpg?param=700x700",
+   "size": 100,
+   "result": "http://p2.music.126.net/abc123/12345.jpg?param=700x700"
+  },
+  {
+   "url": "http://p2.music.126.net/abc123/12345.jpg?param=700x700",
+   "size": 512,
+   "result": "http://p2.music.126.net/abc123/12345.jpg?param=700x700"
+  },
+  {
+   "url": "http://p2.music.126.net/abc123/12345.jpg?param=700x700",
+   "size": 1024,
+   "result": "http://p2.music.126.net/abc123/12345.jpg?param=700x700"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/512x512bb.jpg",
+   "size": 100,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/100x100bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/512x512bb.jpg",
+   "size": 512,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/512x512bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/512x512bb.jpg",
+   "size": 1024,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/1024x1024bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/300x300bb.jpg",
+   "size": 100,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/100x100bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/300x300bb.jpg",
+   "size": 512,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/512x512bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/300x300bb.jpg",
+   "size": 1024,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/1024x1024bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg",
+   "size": 100,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg",
+   "size": 512,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg",
+   "size": 1024,
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w226-h226-l90-rj",
+   "size": 100,
+   "result": "https://lh3.googleusercontent.com/abcdefg=w100-h100-l90-rj"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w226-h226-l90-rj",
+   "size": 512,
+   "result": "https://lh3.googleusercontent.com/abcdefg=w512-h512-l90-rj"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w226-h226-l90-rj",
+   "size": 1024,
+   "result": "https://lh3.googleusercontent.com/abcdefg=w1024-h1024-l90-rj"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w512-h512-l90-rj",
+   "size": 100,
+   "result": "https://lh3.googleusercontent.com/abcdefg=w100-h100-l90-rj"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w512-h512-l90-rj",
+   "size": 512,
+   "result": "https://lh3.googleusercontent.com/abcdefg=w512-h512-l90-rj"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w512-h512-l90-rj",
+   "size": 1024,
+   "result": "https://lh3.googleusercontent.com/abcdefg=w1024-h1024-l90-rj"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=s576",
+   "size": 100,
+   "result": "https://lh3.googleusercontent.com/abcdefg=s576"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=s576",
+   "size": 512,
+   "result": "https://lh3.googleusercontent.com/abcdefg=s576"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=s576",
+   "size": 1024,
+   "result": "https://lh3.googleusercontent.com/abcdefg=s576"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg",
+   "size": 100,
+   "result": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg",
+   "size": 512,
+   "result": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg",
+   "size": 1024,
+   "result": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg"
+  },
+  {
+   "url": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp",
+   "size": 100,
+   "result": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp"
+  },
+  {
+   "url": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp",
+   "size": 512,
+   "result": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp"
+  },
+  {
+   "url": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp",
+   "size": 1024,
+   "result": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg",
+   "size": 100,
+   "result": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg",
+   "size": 512,
+   "result": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg",
+   "size": 1024,
+   "result": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg"
+  },
+  {
+   "url": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=300&u=x",
+   "size": 100,
+   "result": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=100&u=x"
+  },
+  {
+   "url": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=300&u=x",
+   "size": 512,
+   "result": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=512&u=x"
+  },
+  {
+   "url": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=300&u=x",
+   "size": 1024,
+   "result": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=1024&u=x"
+  },
+  {
+   "url": "https://example.com/plain-cover.jpg",
+   "size": 100,
+   "result": "https://example.com/plain-cover.jpg"
+  },
+  {
+   "url": "https://example.com/plain-cover.jpg",
+   "size": 512,
+   "result": "https://example.com/plain-cover.jpg"
+  },
+  {
+   "url": "https://example.com/plain-cover.jpg",
+   "size": 1024,
+   "result": "https://example.com/plain-cover.jpg"
+  },
+  {
+   "url": "blob:https://app.example/uuid-string",
+   "size": 100,
+   "result": "blob:https://app.example/uuid-string"
+  },
+  {
+   "url": "blob:https://app.example/uuid-string",
+   "size": 512,
+   "result": "blob:https://app.example/uuid-string"
+  },
+  {
+   "url": "blob:https://app.example/uuid-string",
+   "size": 1024,
+   "result": "blob:https://app.example/uuid-string"
+  },
+  {
+   "url": "data:image/png;base64,xyz",
+   "size": 100,
+   "result": "data:image/png;base64,xyz"
+  },
+  {
+   "url": "data:image/png;base64,xyz",
+   "size": 512,
+   "result": "data:image/png;base64,xyz"
+  },
+  {
+   "url": "data:image/png;base64,xyz",
+   "size": 1024,
+   "result": "data:image/png;base64,xyz"
+  },
+  {
+   "url": "/__folia_cover/local-cover.jpg?size=512",
+   "size": 100,
+   "result": "/__folia_cover/local-cover.jpg?size=512"
+  },
+  {
+   "url": "/__folia_cover/local-cover.jpg?size=512",
+   "size": 512,
+   "result": "/__folia_cover/local-cover.jpg?size=512"
+  },
+  {
+   "url": "/__folia_cover/local-cover.jpg?size=512",
+   "size": 1024,
+   "result": "/__folia_cover/local-cover.jpg?size=1024"
+  },
+  {
+   "url": "folia-cover:track-123",
+   "size": 100,
+   "result": "folia-cover:track-123?size=512"
+  },
+  {
+   "url": "folia-cover:track-123",
+   "size": 512,
+   "result": "folia-cover:track-123?size=512"
+  },
+  {
+   "url": "folia-cover:track-123",
+   "size": 1024,
+   "result": "folia-cover:track-123?size=1024"
+  },
+  {
+   "url": "",
+   "size": 100,
+   "result": ""
+  },
+  {
+   "url": "",
+   "size": 512,
+   "result": ""
+  },
+  {
+   "url": "",
+   "size": 1024,
+   "result": ""
+  },
+  {
+   "url": "  ",
+   "size": 100,
+   "result": ""
+  },
+  {
+   "url": "  ",
+   "size": 512,
+   "result": ""
+  },
+  {
+   "url": "  ",
+   "size": 1024,
+   "result": ""
+  }
+ ],
+ "identity": [
+  {
+   "url": "https://p1.music.126.net/abc123/12345.jpg?param=300x300",
+   "result": "https://p1.music.126.net/abc123/12345.jpg"
+  },
+  {
+   "url": "http://p2.music.126.net/abc123/12345.jpg?param=700x700",
+   "result": "http://p2.music.126.net/abc123/12345.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/512x512bb.jpg",
+   "result": "apple:/image/thumb/Music122/v4/abc/*"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/300x300bb.jpg",
+   "result": "apple:/image/thumb/Music122/v4/abc/*"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg",
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w226-h226-l90-rj",
+   "result": "google:/abcdefg"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w512-h512-l90-rj",
+   "result": "google:/abcdefg"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=s576",
+   "result": "https://lh3.googleusercontent.com/abcdefg=s576"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg",
+   "result": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg"
+  },
+  {
+   "url": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp",
+   "result": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg",
+   "result": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg"
+  },
+  {
+   "url": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=300&u=x",
+   "result": "https://navidrome.example.com/rest/getCoverArt"
+  },
+  {
+   "url": "https://example.com/plain-cover.jpg",
+   "result": "https://example.com/plain-cover.jpg"
+  },
+  {
+   "url": "blob:https://app.example/uuid-string",
+   "result": "blob:https://app.example/uuid-string"
+  },
+  {
+   "url": "data:image/png;base64,xyz",
+   "result": "data:image/png;base64,xyz"
+  },
+  {
+   "url": "/__folia_cover/local-cover.jpg?size=512",
+   "result": "/__folia_cover/local-cover.jpg"
+  },
+  {
+   "url": "folia-cover:track-123",
+   "result": "folia-cover:track-123"
+  },
+  {
+   "url": "",
+   "result": ""
+  },
+  {
+   "url": "  ",
+   "result": ""
+  }
+ ],
+ "original": [
+  {
+   "url": "https://p1.music.126.net/abc123/12345.jpg?param=300x300",
+   "result": "https://p1.music.126.net/abc123/12345.jpg?param=300x300"
+  },
+  {
+   "url": "http://p2.music.126.net/abc123/12345.jpg?param=700x700",
+   "result": "http://p2.music.126.net/abc123/12345.jpg?param=700x700"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/512x512bb.jpg",
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/5000x5000bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/300x300bb.jpg",
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/5000x5000bb.jpg"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg",
+   "result": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/abc/600x300bb.jpg"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w226-h226-l90-rj",
+   "result": "https://lh3.googleusercontent.com/abcdefg=s0"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=w512-h512-l90-rj",
+   "result": "https://lh3.googleusercontent.com/abcdefg=s0"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/abcdefg=s576",
+   "result": "https://lh3.googleusercontent.com/abcdefg=s576"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg",
+   "result": "https://i.ytimg.com/vi/VIDEO123/hqdefault.jpg"
+  },
+  {
+   "url": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp",
+   "result": "https://i2.ytimg.com/vi_webp/VIDEO123/mqdefault.webp"
+  },
+  {
+   "url": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg",
+   "result": "https://i.ytimg.com/vi/VIDEO123/maxresdefault.jpg"
+  },
+  {
+   "url": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=300&u=x",
+   "result": "https://navidrome.example.com/rest/getCoverArt?id=abc&size=300&u=x"
+  },
+  {
+   "url": "https://example.com/plain-cover.jpg",
+   "result": "https://example.com/plain-cover.jpg"
+  },
+  {
+   "url": "blob:https://app.example/uuid-string",
+   "result": "blob:https://app.example/uuid-string"
+  },
+  {
+   "url": "data:image/png;base64,xyz",
+   "result": "data:image/png;base64,xyz"
+  },
+  {
+   "url": "/__folia_cover/local-cover.jpg?size=512",
+   "result": "/__folia_cover/local-cover.jpg?size=512"
+  },
+  {
+   "url": "folia-cover:track-123",
+   "result": "folia-cover:track-123"
+  },
+  {
+   "url": "",
+   "result": ""
+  },
+  {
+   "url": "  ",
+   "result": ""
+  }
+ ],
+ "steps": [
+  {
+   "size": 1,
+   "result": "256"
+  },
+  {
+   "size": 100,
+   "result": "256"
+  },
+  {
+   "size": 256,
+   "result": "256"
+  },
+  {
+   "size": 257,
+   "result": "512"
+  },
+  {
+   "size": 512,
+   "result": "512"
+  },
+  {
+   "size": 513,
+   "result": "1024"
+  },
+  {
+   "size": 1024,
+   "result": "1024"
+  },
+  {
+   "size": 1025,
+   "result": "Infinity"
+  },
+  {
+   "size": 3000,
+   "result": "Infinity"
+  }
+ ],
+ "same": [
+  {
+   "a": "https://p1.music.126.net/abc/x.jpg?param=300x300",
+   "b": "https://p2.music.126.net/abc/x.jpg?param=700x700",
+   "result": false
+  },
+  {
+   "a": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/abc/300x300bb.jpg",
+   "b": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/abc/512x512bb.jpg",
+   "result": true
+  },
+  {
+   "a": "https://lh3.googleusercontent.com/xyz=w226-h226-l90-rj",
+   "b": "https://lh3.googleusercontent.com/xyz=w512-h512-l90-rj",
+   "result": true
+  },
+  {
+   "a": "https://lh3.googleusercontent.com/xyz=w226-h226-l90-rj",
+   "b": "https://lh3.googleusercontent.com/other=w226-h226-l90-rj",
+   "result": false
+  },
+  {
+   "a": "https://i.ytimg.com/vi/VID/hqdefault.jpg",
+   "b": "https://i.ytimg.com/vi/VID/maxresdefault.jpg",
+   "result": true
+  },
+  {
+   "a": "https://i.ytimg.com/vi/VID/hqdefault.jpg",
+   "b": "https://i.ytimg.com/vi/OTHER/hqdefault.jpg",
+   "result": false
+  },
+  {
+   "a": null,
+   "b": "https://example.com/x.jpg",
+   "result": false
+  },
+  {
+   "a": "https://example.com/x.jpg",
+   "b": "https://example.com/x.jpg",
+   "result": true
+  }
+ ],
+ "constants": {
+  "steps": [
+   256,
+   512,
+   1024
+  ],
+  "max": 1200
+ }
+}

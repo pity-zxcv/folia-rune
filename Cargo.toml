@@ -1,0 +1,187 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "crates/folia-player/wasapi"]
+default-members = ["crates/folia-app-rune"]
+exclude = ["vendor/rune"]
+
+[workspace.package]
+version = "0.1.3"
+edition = "2024"
+rust-version = "1.99"
+license = "AGPL-3.0-only"
+repository = "https://github.com/pity-zxcv/folia-rune"
+
+[workspace.dependencies]
+bytes = "1.12.1"
+chrono = { version = "0.4.45", default-features = false, features = ["clock"] }
+futures-util = { version = "0.3.34", features = ["sink"] }
+http-body-util = "=0.1.5"
+hyper = { version = "=1.12.0", default-features = false, features = ["http1", "server"] }
+hyper-util = { version = "=0.1.21", default-features = false, features = ["tokio"] }
+rumqttc = { version = "=0.25.1", default-features = false }
+ctor = "=1.0.14"
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-platform-verifier = "=0.7.1"
+tokio-util = { version = "=0.7.20", default-features = false }
+tokio-tungstenite = { version = "=0.30.0", default-features = false, features = ["connect", "rustls-tls-native-roots"] }
+unicode-script = "0.5.8"
+cosmic-text = "0.15"
+icu_properties = "2.4.0"
+icu_normalizer = "2.4.0"
+unicode-vo = "0.1.0"
+folia-core = { path = "crates/folia-core" }
+folia-appearance = { path = "crates/folia-appearance" }
+folia-recognition = { path = "crates/folia-recognition" }
+folia-media = { path = "crates/folia-media" }
+folia-ai = { path = "crates/folia-ai" }
+folia-acoustics = { path = "crates/folia-acoustics" }
+folia-stage = { path = "crates/folia-stage" }
+folia-mods = { path = "crates/folia-mods" }
+folia-mods-runtime = { path = "crates/folia-mods-runtime" }
+folia-store = { path = "crates/folia-store" }
+folia-i18n = { path = "crates/folia-i18n" }
+folia-jam = { path = "crates/folia-jam" }
+folia-lyrics = { path = "crates/folia-lyrics" }
+folia-library = { path = "crates/folia-library" }
+folia-omni = { path = "crates/folia-omni" }
+folia-player = { path = "crates/folia-player" }
+folia-hifi = { path = "crates/folia-hifi" }
+folia-casting = { path = "crates/folia-casting" }
+folia-presence = { path = "crates/folia-presence" }
+folia-visualizer = { path = "crates/folia-visualizer", default-features = false }
+folia-render = { path = "crates/folia-render" }
+folia-render-text = { path = "crates/folia-render-text" }
+folia-shell-rune = { path = "crates/folia-shell-rune" }
+folia-visualizer-core = { path = "crates/folia-visualizer-core" }
+folia-analysis = { path = "crates/folia-analysis" }
+folia-update = { path = "crates/folia-update" }
+
+aes = "=0.8.4"
+chacha20 = "=0.10.2"
+anyhow = "1.0.104"
+base64 = "0.23.1"
+bytemuck = "1.25.2"
+parking_lot = "0.12.5"
+wgpu = "27.0.1"
+cpal = "0.18.2"
+directories = "6.0.0"
+encoding_rs = "0.8.44"
+flate2 = "=1.1.10"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp"] }
+icu_segmenter = { version = "2.4.0", default-features = false, features = ["compiled_data", "auto"] }
+glam = "0.25.0"
+lyon = "1.0.19"
+lyon_path = "1.0.19"
+lyon_tessellation = "1.0.19"
+svgtypes = "0.16.2"
+keyring = "=4.2.0"
+librespot-audio = { version = "=0.8.0", default-features = false, features = ["rustls-tls-webpki-roots"] }
+librespot-core = { version = "=0.8.0", default-features = false, features = ["rustls-tls-webpki-roots"] }
+librespot-metadata = { version = "=0.8.0", default-features = false, features = ["rustls-tls-webpki-roots"] }
+lofty = "0.25.5"
+libloading = "0.9.1"
+libm = "0.2.16"
+lucide-static-svg = "1.65.0"
+md-5 = "=0.10.6"
+mdns-sd = "=0.22.0"
+oxicast = { version = "=0.0.5", default-features = false }
+num-bigint = "=0.4.8"
+objc2-app-kit = { version = "0.3.2", default-features = false, features = ["std", "NSApplication", "NSMenu", "NSMenuItem", "NSResponder"] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["std", "NSString"] }
+open = "=5.3.2"
+qrcode = { version = "=0.14.1", default-features = false }
+quick-xml = "0.42.0"
+regex = "1.11"
+fancy-regex = "0.14"
+rayon = "1.12.0"
+realfft = "3.5.1"
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls-no-provider", "json", "form", "gzip", "deflate"] }
+rquickjs = "=0.14.0"
+rsa = "=0.9.10"
+rfd = "0.17.2"
+ring = "=0.17.14"
+rtrb = "0.4.1"
+rubato = "5.0.1"
+rusqlite = { version = "0.41.1", features = ["bundled"] }
+serde = { version = "1.0.229", features = ["derive"] }
+semver = "=1.0.28"
+serde_json = { version = "1.0.154", features = ["float_roundtrip", "preserve_order"] }
+symphonia = { version = "0.6.1", features = ["all"] }
+sys-locale = "0.3.2"
+sysinfo = { version = "=0.36.1", default-features = false, features = ["system"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", default-features = false, features = ["sync", "rt", "time", "net", "macros", "fs", "io-util", "process"] }
+url = "2.5.8"
+zbus = { version = "5.19.0", default-features = false, features = ["tokio"] }
+toml = "1.1.8"
+tracing = "0.1.44"
+# Windows/macOS tray icon; Linux stays outside the dependency because gtk/appindicator is a system requirement.
+tray-icon = "=0.21.3"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+walkdir = "2.5.0"
+winresource = { version = "0.1.34", default-features = false }
+vergen-gitcl = "=1.0.8"
+winit = "=0.30.13"
+yaml-rust2 = "=0.13.0"
+global-hotkey = "=0.10.0"
+souvlaki = { version = "=0.9.3", default-features = false }
+tauri-winrt-notification = "=0.8.1"
+windows = { version = "=0.62.2", default-features = false, features = ["Foundation", "Data_Xml_Dom", "UI_Notifications", "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Graphics_Dwm", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Memory", "Win32_System_Power", "Win32_System_Threading", "Win32_System_ProcessStatus", "Win32_Security_Cryptography", "Win32_UI_HiDpi", "Win32_UI_Accessibility", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+x11rb = "0.13.2"
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_System_Threading", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+zhconv = "0.4.2"
+# Rune UI framework, vendored from pity-zxcv/rune 50c9bf8a060a6b6d925dea7e2e6ba120e05acac3
+# (anomalyco/rune afd6ec07e892747bbc90e80b55fab338f8ec15ee plus the Win32 minimize fix).
+rune = { path = "vendor/rune/crates/rune", features = ["frame-profile"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+dbg_macro = "deny"
+print_stdout = "deny"
+print_stderr = "deny"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+# Fast capture builds for visual parity work: identical rendering/optimization
+# semantics for the app, without the release profile's whole-program LTO link cost.
+[profile.parity]
+inherits = "release"
+lto = false
+codegen-units = 16
+incremental = true
+debug = false
+
+[patch.crates-io]
+librespot-core = { path = "vendor/librespot-core" }
+# Rune must be built against its vendored crates (wgpu-hal DX12 fixes, naga
+# constant-fold fix, forked winit with the occlusion sighted() path). A
+# dependency's [patch] does not apply to the workspace that depends on it, so
+# the array is repeated here against the vendored copies.
+wgpu-hal = { path = "vendor/rune/vendor/wgpu-hal" }
+naga = { path = "vendor/rune/vendor/naga" }
+winit = { path = "vendor/rune/vendor/winit" }
+sctk-adwaita = { path = "vendor/rune/vendor/sctk-adwaita" }
+parley_engine = { path = "vendor/rune/vendor/parley_engine" }
+accesskit_windows = { path = "vendor/rune/vendor/accesskit_windows" }
+accesskit_atspi_common = { path = "vendor/rune/vendor/accesskit_atspi_common" }
+accesskit_unix = { path = "vendor/rune/vendor/accesskit_unix" }
+accesskit_macos = { path = "vendor/rune/vendor/accesskit_macos" }
+
+# The workspace is large enough that even line-table debug info overflows MSVC's PDB writer
+# when linking the application and shell examples. Keep dev builds linkable; use release
+# profiling or a narrower binary when detailed local debugging is needed.
+[profile.dev]
+debug = 0
+
+# Keep dependency code optimized during dev iterations; the visual/audio hot path is mostly
+# in crates we do not edit every compile, while local workspace crates remain fast to build.
+[profile.dev.package."*"]
+opt-level = 2

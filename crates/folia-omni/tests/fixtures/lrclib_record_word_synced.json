@@ -1,0 +1,12 @@
+{
+  "id": 102,
+  "trackName": "Word Song",
+  "artistName": "Fixture Artist",
+  "albumName": "Fixture Album",
+  "duration": 12.0,
+  "instrumental": false,
+  "hasWordSync": true,
+  "plainLyrics": "Hello world\nSecond line\n",
+  "syncedLyrics": "[00:01.00]Hello world\n[00:03.00]Second line\n",
+  "lyricsfile": "version: '1.0'\nmetadata:\n  title: Word Song\n  artist: Fixture Artist\n  album: Fixture Album\n  duration_ms: 12000\n  instrumental: false\n  language: en\nlines:\n- text: Hello world\n  start_ms: 1000\n  end_ms: 2000\n  words:\n  - text: 'Hello '\n    start_ms: 1000\n  - text: world\n    start_ms: 1200\n- text: Second line\n  start_ms: 3000\n  end_ms: 4200\n  words:\n  - text: 'Second '\n    start_ms: 3000\n  - text: line\n    start_ms: 3600\n"
+}

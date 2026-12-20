@@ -1,0 +1,219 @@
+{
+  "rows": [
+    {
+      "label": "sourceOff",
+      "result": {
+        "kind": "unavailable",
+        "failure": {
+          "case": "no-audio",
+          "operation": "audio",
+          "providerId": "kugou",
+          "facts": {
+            "case": "no-audio"
+          }
+        }
+      },
+      "cacheCalls": 0,
+      "providerCalls": 0,
+      "updateCalls": 0,
+      "deleteCalls": 0
+    },
+    {
+      "label": "cacheHit",
+      "result": {
+        "kind": "ok",
+        "audioSrc": "blob:test",
+        "blobUrl": "blob:test",
+        "replayGain": null,
+        "preview": false
+      },
+      "cacheCalls": 1,
+      "providerCalls": 0,
+      "updateCalls": 0,
+      "deleteCalls": 0
+    },
+    {
+      "label": "clipDeletedThenProvider",
+      "result": {
+        "kind": "ok",
+        "audioSrc": "https://audio.test/new.mp3",
+        "blobUrl": null,
+        "replayGain": null,
+        "preview": false
+      },
+      "cacheCalls": 1,
+      "providerCalls": 1,
+      "updateCalls": 1,
+      "deleteCalls": 1
+    },
+    {
+      "label": "bypassCache",
+      "result": {
+        "kind": "ok",
+        "audioSrc": "https://audio.test/bypass.mp3",
+        "blobUrl": null,
+        "replayGain": null,
+        "preview": false
+      },
+      "cacheCalls": 0,
+      "providerCalls": 1,
+      "updateCalls": 1,
+      "deleteCalls": 0
+    },
+    {
+      "label": "prefetchHit",
+      "result": {
+        "kind": "ok",
+        "audioSrc": "https://audio.test/prefetch.mp3",
+        "blobUrl": null,
+        "replayGain": {
+          "trackGain": -2
+        },
+        "preview": false
+      },
+      "cacheCalls": 1,
+      "providerCalls": 0,
+      "updateCalls": 0,
+      "deleteCalls": 0
+    },
+    {
+      "label": "providerOk",
+      "result": {
+        "kind": "ok",
+        "audioSrc": "https://audio.test/ok.mp3",
+        "blobUrl": null,
+        "replayGain": {
+          "trackGain": -8
+        },
+        "preview": false
+      },
+      "cacheCalls": 1,
+      "providerCalls": 1,
+      "updateCalls": 1,
+      "deleteCalls": 0,
+      "updateArgs": [
+        [
+          "https://audio.test/ok.mp3",
+          "high",
+          {
+            "trackGain": -8
+          }
+        ]
+      ]
+    },
+    {
+      "label": "failureFallbackOtherLevel",
+      "result": {
+        "kind": "ok",
+        "audioSrc": "blob:test",
+        "blobUrl": "blob:test",
+        "replayGain": null,
+        "preview": false
+      },
+      "cacheCalls": 2,
+      "providerCalls": 1,
+      "updateCalls": 0,
+      "deleteCalls": 0
+    },
+    {
+      "label": "retryThenOk",
+      "result": {
+        "kind": "ok",
+        "audioSrc": "https://audio.test/retry.mp3",
+        "blobUrl": null,
+        "replayGain": null,
+        "preview": false
+      },
+      "cacheCalls": 1,
+      "providerCalls": 2,
+      "updateCalls": 1,
+      "deleteCalls": 0,
+      "sleeps": [
+        1000
+      ],
+      "retrying": [
+        [
+          "unreachable",
+          1
+        ]
+      ]
+    },
+    {
+      "label": "retryExhausted",
+      "result": {
+        "kind": "unavailable",
+        "failure": {
+          "case": "unreachable",
+          "operation": "audio",
+          "providerId": "kugou",
+          "facts": {
+            "errorCode": "network"
+          }
+        }
+      },
+      "cacheCalls": 2,
+      "providerCalls": 3,
+      "updateCalls": 0,
+      "deleteCalls": 0,
+      "sleeps": [
+        1000,
+        3000
+      ]
+    },
+    {
+      "label": "staleAfterSleep",
+      "result": {
+        "kind": "unavailable",
+        "failure": {
+          "case": "unreachable",
+          "operation": "audio",
+          "providerId": "kugou",
+          "facts": {
+            "errorCode": "network"
+          }
+        }
+      },
+      "cacheCalls": 1,
+      "providerCalls": 1,
+      "updateCalls": 0,
+      "deleteCalls": 0
+    },
+    {
+      "label": "staleBeforeRetry",
+      "result": {
+        "kind": "unavailable",
+        "failure": {
+          "case": "unreachable",
+          "operation": "audio",
+          "providerId": "kugou",
+          "facts": {
+            "errorCode": "network"
+          }
+        }
+      },
+      "cacheCalls": 2,
+      "providerCalls": 1,
+      "updateCalls": 0,
+      "deleteCalls": 0
+    },
+    {
+      "label": "cooldownSecond",
+      "result": {
+        "kind": "unavailable",
+        "failure": {
+          "case": "retry-later",
+          "operation": "audio",
+          "providerId": "kugou",
+          "facts": {
+            "case": "retry-later",
+            "retryAfterMs": 25000
+          }
+        }
+      },
+      "cacheCalls": 2,
+      "providerCalls": 0,
+      "updateCalls": 0,
+      "deleteCalls": 0
+    }
+  ]
+}

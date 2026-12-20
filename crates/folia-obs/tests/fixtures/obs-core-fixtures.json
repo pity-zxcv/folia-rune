@@ -1,0 +1,247 @@
+{
+  "cfgCases": [
+    {
+      "search": "",
+      "hash": "",
+      "output": null
+    },
+    {
+      "search": "?cfg=abc",
+      "hash": "",
+      "output": "abc"
+    },
+    {
+      "search": "",
+      "hash": "#cfg=abc",
+      "output": "abc"
+    },
+    {
+      "search": "?cfg=query",
+      "hash": "#cfg=hash",
+      "output": "hash"
+    },
+    {
+      "search": "?cfg=query",
+      "hash": "#other=1",
+      "output": "query"
+    },
+    {
+      "search": "?x=1&cfg=a+b%20c",
+      "hash": "#cfg=%E6%97%A5%E6%9C%AC%E8%AA%9E",
+      "output": "日本語"
+    },
+    {
+      "search": "?cfg=",
+      "hash": "#cfg=",
+      "output": ""
+    },
+    {
+      "search": "?cfg=query",
+      "hash": "#cfg=",
+      "output": "query"
+    },
+    {
+      "search": "cfg=noquestion",
+      "hash": "#cfg=hash",
+      "output": "hash"
+    },
+    {
+      "search": "?cfg=first&cfg=second",
+      "hash": "",
+      "output": "first"
+    }
+  ],
+  "extractCases": [
+    {
+      "input": "plain-code",
+      "output": "plain-code"
+    },
+    {
+      "input": "  plain-code  ",
+      "output": "plain-code"
+    },
+    {
+      "input": "https://example.com/app?obs=1&cfg=querycode#cfg=hashcode",
+      "output": "hashcode"
+    },
+    {
+      "input": "https://example.com/app?obs=1&cfg=querycode",
+      "output": "querycode"
+    },
+    {
+      "input": "https://example.com/app#cfg=hashcode",
+      "output": "hashcode"
+    },
+    {
+      "input": "not a url",
+      "output": "not a url"
+    },
+    {
+      "input": "http://[::1]/x?cfg=a+b%20c",
+      "output": "a b c"
+    }
+  ],
+  "buildCases": [
+    {
+      "source": "now-playing",
+      "cfg": "",
+      "host": "",
+      "output": "/?obs=1&obsSource=now-playing",
+      "extraEntries": []
+    },
+    {
+      "source": "now-playing",
+      "cfg": "abc",
+      "host": "localhost:8765",
+      "output": "/?obs=1&obsSource=now-playing&host=localhost%3A8765#cfg=abc",
+      "extraEntries": []
+    },
+    {
+      "source": "playercap",
+      "cfg": "a b+日本",
+      "host": "host:1",
+      "extra": {
+        "nxpcPlayer": "mp v",
+        "nxpcBasis": "timestamp",
+        "nxpcSticky": "0",
+        "weird": "~*._-[]"
+      },
+      "output": "/?obs=1&obsSource=playercap&host=host%3A1&nxpcPlayer=mp+v&nxpcBasis=timestamp&nxpcSticky=0&weird=%7E*._-%5B%5D#cfg=a+b%2B%E6%97%A5%E6%9C%AC",
+      "extraEntries": [
+        [
+          "nxpcPlayer",
+          "mp v"
+        ],
+        [
+          "nxpcBasis",
+          "timestamp"
+        ],
+        [
+          "nxpcSticky",
+          "0"
+        ],
+        [
+          "weird",
+          "~*._-[]"
+        ]
+      ]
+    },
+    {
+      "source": "x",
+      "cfg": "",
+      "host": "",
+      "extra": {
+        "empty": "",
+        "unicode": "日本語 🚀"
+      },
+      "output": "/?obs=1&obsSource=x&empty=&unicode=%E6%97%A5%E6%9C%AC%E8%AA%9E+%F0%9F%9A%80",
+      "extraEntries": [
+        [
+          "empty",
+          ""
+        ],
+        [
+          "unicode",
+          "日本語 🚀"
+        ]
+      ]
+    }
+  ],
+  "paramsCases": [
+    {
+      "search": "?obs=1&host=localhost:8765&daylight=1&transparent=1&visualizer=tune&lang=ja",
+      "hash": "",
+      "output": {
+        "host": "localhost:8765",
+        "cfg": null,
+        "isDaylight": true,
+        "transparent": true,
+        "visualizer": "tune",
+        "themeMode": null,
+        "language": "ja"
+      }
+    },
+    {
+      "search": "?host=bad host#x&daylight=0&transparent=0&visualizer=  tune  &obsTheme=static&lang=  ",
+      "hash": "#cfg=abc",
+      "output": {
+        "host": "badhostx",
+        "cfg": "abc",
+        "isDaylight": false,
+        "transparent": false,
+        "visualizer": "tune",
+        "themeMode": "static",
+        "language": null
+      }
+    },
+    {
+      "search": "?host=%E3%81%82&obsTheme=bogus",
+      "hash": "",
+      "output": {
+        "host": "",
+        "cfg": null,
+        "isDaylight": false,
+        "transparent": false,
+        "visualizer": "",
+        "themeMode": null,
+        "language": null
+      }
+    },
+    {
+      "search": "",
+      "hash": "",
+      "output": {
+        "host": "",
+        "cfg": null,
+        "isDaylight": false,
+        "transparent": false,
+        "visualizer": "",
+        "themeMode": null,
+        "language": null
+      }
+    },
+    {
+      "search": "?host=[::1]:4443&obsTheme=ai",
+      "hash": "",
+      "output": {
+        "host": "[::1]:4443",
+        "cfg": null,
+        "isDaylight": false,
+        "transparent": false,
+        "visualizer": "",
+        "themeMode": "ai",
+        "language": null
+      }
+    }
+  ],
+  "webSourceCases": [
+    [
+      {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": false
+      },
+      null
+    ],
+    [
+      {
+        "enableNowPlayingStage": true,
+        "enablePlayerCapStage": false
+      },
+      "now-playing"
+    ],
+    [
+      {
+        "enableNowPlayingStage": false,
+        "enablePlayerCapStage": true
+      },
+      "playercap"
+    ],
+    [
+      {
+        "enableNowPlayingStage": true,
+        "enablePlayerCapStage": true
+      },
+      "playercap"
+    ]
+  ]
+}

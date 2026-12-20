@@ -1,0 +1,45 @@
+//! Per-window input and frame-stage observability hooks.
+//!
+//! Pure stage-observability machinery lives in `rune-present`; this module wires Rune's text
+//! profiling hook installation and `frame::profile::Phase -> FrameStage` emission.
+
+pub use rune_present::timing::stage::{
+    FrameGate, FrameObservation, FrameStage, FrameStageEvent, StageBoundary, WindowFocusEvent,
+    WindowKeyEvent,
+};
+#[allow(unused_imports)]
+pub(crate) use rune_present::timing::stage::{
+    FrameStageScope, HostObservability, ObservationRegistration, ObservationSlot,
+    OnFrameObservation, OnFrameStage, OnWindowFocus, OnWindowKey, StageGuard, StageRegistration,
+    StageScopeGuard, WindowObservability, active, emit, mask_outer_scope,
+};
+
+/// Creates a `HostObservability` and installs Rune's text-stage hook whenever stage or
+/// observation callbacks are registered.
+#[inline]
+pub(crate) fn new_host_observability(
+    obs: WindowObservability,
+    window: Option<&str>,
+) -> HostObservability {
+    HostObservability::new_with_hook(obs, window, crate::frame::profile::install_text_hook)
+}
+
+#[inline(always)]
+pub(crate) fn emit_phase(phase: crate::frame::profile::Phase, boundary: StageBoundary) {
+    if !active() {
+        return;
+    }
+    let stage = match phase {
+        crate::frame::profile::Phase::View => FrameStage::View,
+        crate::frame::profile::Phase::Commit => FrameStage::Commit,
+        crate::frame::profile::Phase::Layout => FrameStage::Layout,
+        crate::frame::profile::Phase::Text => FrameStage::Text,
+        crate::frame::profile::Phase::Paint => FrameStage::Paint,
+        crate::frame::profile::Phase::Apply => FrameStage::Apply,
+    };
+    emit(stage, boundary);
+}
+
+#[cfg(test)]
+#[path = "stage_tests.rs"]
+mod tests;

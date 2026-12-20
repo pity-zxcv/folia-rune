@@ -1,0 +1,346 @@
+{
+  "cases": [
+    {
+      "label": "forced",
+      "path": {
+        "system": {
+          "forceRate": 48000,
+          "deviceRate": 48000,
+          "allowedRates": [
+            44100
+          ],
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "output",
+            "format": {
+              "sampleRate": 44100
+            }
+          },
+          {
+            "id": "system",
+            "detail": "Virtual Sink"
+          }
+        ],
+        "verdict": "shared-mixer"
+      },
+      "out": [
+        {
+          "id": "forced",
+          "text": "hifi.signal.system.hintForced|{\"forced\":\"hifi.signal.sampleRate|{\\\"value\\\":\\\"48\\\"}\",\"rate\":\"hifi.signal.sampleRate|{\\\"value\\\":\\\"44.1\\\"}\"}",
+          "snippet": null,
+          "command": "pw-metadata -n settings 0 clock.force-rate 0"
+        }
+      ]
+    },
+    {
+      "label": "notAllowed",
+      "path": {
+        "system": {
+          "forceRate": null,
+          "deviceRate": 48000,
+          "allowedRates": [
+            48000
+          ],
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "output",
+            "format": {
+              "sampleRate": 44100
+            }
+          },
+          {
+            "id": "system",
+            "detail": "Virtual Sink"
+          }
+        ],
+        "verdict": "shared-mixer"
+      },
+      "out": [
+        {
+          "id": "notAllowed",
+          "text": "hifi.signal.system.hintNotAllowed|{\"rate\":\"hifi.signal.sampleRate|{\\\"value\\\":\\\"44.1\\\"}\"}",
+          "snippet": "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }",
+          "command": null
+        }
+      ]
+    },
+    {
+      "label": "busy",
+      "path": {
+        "system": {
+          "forceRate": null,
+          "deviceRate": 48000,
+          "allowedRates": [
+            44100
+          ],
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": false,
+              "detail": "Music, Zoom"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "output",
+            "format": {
+              "sampleRate": 44100
+            }
+          },
+          {
+            "id": "system",
+            "detail": "Virtual Sink"
+          }
+        ],
+        "verdict": "shared-mixer"
+      },
+      "out": [
+        {
+          "id": "busy",
+          "text": "hifi.signal.system.hintBusy|{\"names\":\"Music, Zoom\"}",
+          "snippet": null,
+          "command": null
+        }
+      ]
+    },
+    {
+      "label": "busyOwn",
+      "path": {
+        "system": {
+          "forceRate": null,
+          "deviceRate": 48000,
+          "allowedRates": [
+            44100
+          ],
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": false,
+              "detail": "Music, Chromium (Folia)"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "output",
+            "format": {
+              "sampleRate": 44100
+            }
+          },
+          {
+            "id": "system",
+            "detail": "Virtual Sink"
+          }
+        ],
+        "verdict": "shared-mixer"
+      },
+      "out": [
+        {
+          "id": "busy",
+          "text": "hifi.signal.system.hintJoin|{\"first\":\"hifi.signal.system.hintBusy|{\\\"names\\\":\\\"Music, hifi.signal.system.ownStream|{\\\\\\\"name\\\\\\\":\\\\\\\"Chromium\\\\\\\"}\\\"}\",\"second\":\"hifi.signal.system.hintBusyOwn|{}\"}",
+          "snippet": null,
+          "command": null
+        }
+      ]
+    },
+    {
+      "label": "noSwitch",
+      "path": {
+        "system": {
+          "forceRate": null,
+          "deviceRate": 48000,
+          "allowedRates": [
+            44100
+          ],
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "output",
+            "format": {
+              "sampleRate": 44100
+            }
+          },
+          {
+            "id": "system",
+            "detail": "Virtual Sink"
+          }
+        ],
+        "verdict": "shared-mixer"
+      },
+      "out": [
+        {
+          "id": "noSwitch",
+          "text": "hifi.signal.system.hintNoSwitch|{\"rate\":\"hifi.signal.sampleRate|{\\\"value\\\":\\\"44.1\\\"}\"}",
+          "snippet": null,
+          "command": null
+        }
+      ]
+    },
+    {
+      "label": "noSwitchNoAllowed",
+      "path": {
+        "system": {
+          "forceRate": null,
+          "deviceRate": 48000,
+          "allowedRates": [],
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "output",
+            "format": {
+              "sampleRate": 44100
+            }
+          },
+          {
+            "id": "system",
+            "detail": "Virtual Sink"
+          }
+        ],
+        "verdict": "shared-mixer"
+      },
+      "out": [
+        {
+          "id": "noSwitch",
+          "text": "hifi.signal.system.hintNoSwitch|{\"rate\":\"hifi.signal.sampleRate|{\\\"value\\\":\\\"44.1\\\"}\"}",
+          "snippet": "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }",
+          "command": null
+        }
+      ]
+    },
+    {
+      "label": "virtualUnknown",
+      "path": {
+        "system": {
+          "forceRate": null,
+          "deviceRate": null,
+          "allowedRates": [
+            44100
+          ],
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": "unknown"
+            }
+          ]
+        },
+        "stages": [
+          {
+            "id": "output",
+            "format": {
+              "sampleRate": 44100
+            }
+          },
+          {
+            "id": "system",
+            "detail": "Virtual Sink"
+          }
+        ],
+        "verdict": "shared-mixer"
+      },
+      "out": []
+    },
+    {
+      "label": "ok",
+      "path": {
+        "system": {
+          "forceRate": null,
+          "deviceRate": 48000,
+          "allowedRates": [
+            44100
+          ],
+          "checks": [
+            {
+              "id": "rate",
+              "ok": false,
+              "detail": null
+            },
+            {
+              "id": "otherStreams",
+              "ok": true,
+              "detail": null
+            }
+          ]
+        },
+        "stages": [],
+        "verdict": "x"
+      },
+      "out": [
+        {
+          "id": "noSwitch",
+          "text": "hifi.signal.system.hintNoSwitch|{\"rate\":\"\"}",
+          "snippet": null,
+          "command": null
+        }
+      ]
+    }
+  ],
+  "snippets": [
+    "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }",
+    "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 768000 ] }",
+    "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }",
+    "context.properties = { default.clock.allowed-rates = [ 44100 48000 88200 96000 176400 192000 ] }"
+  ],
+  "command": "pw-metadata -n settings 0 clock.force-rate 0"
+}

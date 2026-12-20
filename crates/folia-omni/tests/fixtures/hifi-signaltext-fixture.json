@@ -1,0 +1,749 @@
+{
+  "labels": [
+    {
+      "input": "bit-perfect",
+      "label": "{\"key\":\"hifi.signal.verdictShort.bitPerfect\"}",
+      "title": "{\"key\":\"hifi.signal.verdict.bitPerfect\"}"
+    },
+    {
+      "input": "dop",
+      "label": "{\"key\":\"hifi.signal.verdictShort.dop\"}",
+      "title": "{\"key\":\"hifi.signal.verdict.dop\"}"
+    },
+    {
+      "input": "rate-passthrough",
+      "label": "{\"key\":\"hifi.signal.verdictShort.ratePassthrough\"}",
+      "title": "{\"key\":\"hifi.signal.verdict.ratePassthrough\"}"
+    },
+    {
+      "input": "converted",
+      "label": "{\"key\":\"hifi.signal.verdictShort.converted\"}",
+      "title": "{\"key\":\"hifi.signal.verdict.converted\"}"
+    },
+    {
+      "input": "shared-mixer",
+      "label": "{\"key\":\"hifi.signal.verdictShort.sharedMixer\"}",
+      "title": "{\"key\":\"hifi.signal.verdict.sharedMixer\"}"
+    },
+    {
+      "input": "unknown",
+      "label": "{\"key\":\"hifi.signal.verdictShort.unknown\"}",
+      "title": "{\"key\":\"hifi.signal.verdict.unknown\"}"
+    }
+  ],
+  "stageLabels": [
+    {
+      "input": "source",
+      "out": "{\"key\":\"hifi.signal.stage.source\"}"
+    },
+    {
+      "input": "transport",
+      "out": "{\"key\":\"hifi.signal.stage.transport\"}"
+    },
+    {
+      "input": "decode",
+      "out": "{\"key\":\"hifi.signal.stage.decode\"}"
+    },
+    {
+      "input": "process",
+      "out": "{\"key\":\"hifi.signal.stage.process\"}"
+    },
+    {
+      "input": "output",
+      "out": "{\"key\":\"hifi.signal.stage.output\"}"
+    },
+    {
+      "input": "system",
+      "out": "{\"key\":\"hifi.signal.stage.system\"}"
+    }
+  ],
+  "statusLabels": [
+    {
+      "input": "passthrough",
+      "out": "{\"key\":\"hifi.signal.status.passthrough\"}"
+    },
+    {
+      "input": "converted",
+      "out": "{\"key\":\"hifi.signal.status.converted\"}"
+    },
+    {
+      "input": "bypassed",
+      "out": "{\"key\":\"hifi.signal.status.bypassed\"}"
+    },
+    {
+      "input": "unknown",
+      "out": "{\"key\":\"hifi.signal.status.unknown\"}"
+    }
+  ],
+  "descriptions": [
+    {
+      "name": "normal",
+      "platform": null,
+      "out": "{\"key\":\"hifi.signal.verdictDesc.converted\"}"
+    },
+    {
+      "name": "normal",
+      "platform": "linux",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.converted\"}"
+    },
+    {
+      "name": "normal",
+      "platform": "win32",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.converted\"}"
+    },
+    {
+      "name": "normal",
+      "platform": "darwin",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.converted\"}"
+    },
+    {
+      "name": "value",
+      "platform": null,
+      "out": "{\"key\":\"hifi.signal.verdictDesc.convertedFloatToInt\"}"
+    },
+    {
+      "name": "value",
+      "platform": "linux",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.convertedFloatToInt\"}"
+    },
+    {
+      "name": "value",
+      "platform": "win32",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.convertedFloatToInt\"}"
+    },
+    {
+      "name": "value",
+      "platform": "darwin",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.convertedFloatToInt\"}"
+    },
+    {
+      "name": "sharedVirtual",
+      "platform": null,
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerVirtual\"}"
+    },
+    {
+      "name": "sharedVirtual",
+      "platform": "linux",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerVirtual\"}"
+    },
+    {
+      "name": "sharedVirtual",
+      "platform": "win32",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerVirtual\"}"
+    },
+    {
+      "name": "sharedVirtual",
+      "platform": "darwin",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerVirtual\"}"
+    },
+    {
+      "name": "sharedPipewire",
+      "platform": null,
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerPipewire\"}"
+    },
+    {
+      "name": "sharedPipewire",
+      "platform": "linux",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerPipewire\"}"
+    },
+    {
+      "name": "sharedPipewire",
+      "platform": "win32",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerPipewire\"}"
+    },
+    {
+      "name": "sharedPipewire",
+      "platform": "darwin",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerPipewire\"}"
+    },
+    {
+      "name": "unknownRate",
+      "platform": null,
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerUnknownRate\"}"
+    },
+    {
+      "name": "unknownRate",
+      "platform": "linux",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerUnknownRate\"}"
+    },
+    {
+      "name": "unknownRate",
+      "platform": "win32",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerUnknownRate\"}"
+    },
+    {
+      "name": "unknownRate",
+      "platform": "darwin",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.sharedMixerUnknownRate\"}"
+    },
+    {
+      "name": "dop",
+      "platform": null,
+      "out": "{\"key\":\"hifi.signal.verdictDesc.dop\"}"
+    },
+    {
+      "name": "dop",
+      "platform": "linux",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.dop\"}"
+    },
+    {
+      "name": "dop",
+      "platform": "win32",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.dop\"}"
+    },
+    {
+      "name": "dop",
+      "platform": "darwin",
+      "out": "{\"key\":\"hifi.signal.verdictDesc.dop\"}"
+    }
+  ],
+  "badges": [
+    {
+      "name": "normal",
+      "options": {},
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeWithFormat\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.converted\\\"}\",\"format\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}} / s32\"}}",
+        "shortText": "{\"key\":\"hifi.player.badge\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.converted\\\"}\"}}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "normal",
+      "options": {
+        "deferred": true
+      },
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeChip\"}",
+        "shortText": "{\"key\":\"hifi.player.badgeChip\"}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "value",
+      "options": {},
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeWithFormat\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.converted\\\"}\",\"format\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}} / s32\"}}",
+        "shortText": "{\"key\":\"hifi.player.badge\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.converted\\\"}\"}}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "value",
+      "options": {
+        "deferred": true
+      },
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeChip\"}",
+        "shortText": "{\"key\":\"hifi.player.badgeChip\"}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "sharedVirtual",
+      "options": {},
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeWithFormat\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.sharedMixer\\\"}\",\"format\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}}\"}}",
+        "shortText": "{\"key\":\"hifi.player.badge\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.sharedMixer\\\"}\"}}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "sharedVirtual",
+      "options": {
+        "deferred": true
+      },
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeChip\"}",
+        "shortText": "{\"key\":\"hifi.player.badgeChip\"}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "sharedPipewire",
+      "options": {},
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeWithFormat\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.sharedMixer\\\"}\",\"format\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}}\"}}",
+        "shortText": "{\"key\":\"hifi.player.badge\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.sharedMixer\\\"}\"}}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "sharedPipewire",
+      "options": {
+        "deferred": true
+      },
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeChip\"}",
+        "shortText": "{\"key\":\"hifi.player.badgeChip\"}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "unknownRate",
+      "options": {},
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeWithFormat\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.sharedMixer\\\"}\",\"format\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}}\"}}",
+        "shortText": "{\"key\":\"hifi.player.badge\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.sharedMixer\\\"}\"}}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "unknownRate",
+      "options": {
+        "deferred": true
+      },
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeChip\"}",
+        "shortText": "{\"key\":\"hifi.player.badgeChip\"}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "dop",
+      "options": {},
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeWithFormat\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.dop\\\"}\",\"format\":\"{\\\"key\\\":\\\"hifi.signal.dsdRate\\\",\\\"params\\\":{\\\"multiple\\\":64}}\"}}",
+        "shortText": "{\"key\":\"hifi.player.badge\",\"params\":{\"verdict\":\"{\\\"key\\\":\\\"hifi.signal.verdictShort.dop\\\"}\"}}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    },
+    {
+      "name": "dop",
+      "options": {
+        "deferred": true
+      },
+      "out": {
+        "text": "{\"key\":\"hifi.player.badgeChip\"}",
+        "shortText": "{\"key\":\"hifi.player.badgeChip\"}",
+        "chipText": "{\"key\":\"hifi.player.badgeChip\"}"
+      }
+    }
+  ],
+  "conversions": [
+    {
+      "conversion": "resample",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.resamplePlain\"}"
+    },
+    {
+      "conversion": "resample",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.resamplePlain\"}"
+    },
+    {
+      "conversion": "resample",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.resamplePlain\"}"
+    },
+    {
+      "conversion": "format",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.formatPlain\"}"
+    },
+    {
+      "conversion": "format",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.formatPlain\"}"
+    },
+    {
+      "conversion": "format",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.formatPlain\"}"
+    },
+    {
+      "conversion": "float-to-int",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.floatToInt\"}"
+    },
+    {
+      "conversion": "float-to-int",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.floatToInt\"}"
+    },
+    {
+      "conversion": "float-to-int",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.floatToInt\"}"
+    },
+    {
+      "conversion": "to-float",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.toFloatPlain\"}"
+    },
+    {
+      "conversion": "to-float",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.toFloatPlain\"}"
+    },
+    {
+      "conversion": "to-float",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.toFloatPlain\"}"
+    },
+    {
+      "conversion": "channels",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.channelsPlain\"}"
+    },
+    {
+      "conversion": "channels",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.channelsPlain\"}"
+    },
+    {
+      "conversion": "channels",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.channelsPlain\"}"
+    },
+    {
+      "conversion": "dsd-to-pcm",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.dsdToPcm\"}"
+    },
+    {
+      "conversion": "dsd-to-pcm",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.dsdToPcm\"}"
+    },
+    {
+      "conversion": "dsd-to-pcm",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.dsdToPcm\"}"
+    },
+    {
+      "conversion": "dop",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.dop\"}"
+    },
+    {
+      "conversion": "dop",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.dop\"}"
+    },
+    {
+      "conversion": "dop",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.dop\"}"
+    },
+    {
+      "conversion": "volume",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.volumePlain\"}"
+    },
+    {
+      "conversion": "volume",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.volumePipewire\",\"params\":{\"volume\":\"87%\"}}"
+    },
+    {
+      "conversion": "volume",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.volumePlain\"}"
+    },
+    {
+      "conversion": "shared-mixer",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.sharedMixer\"}"
+    },
+    {
+      "conversion": "shared-mixer",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.sharedMixer\"}"
+    },
+    {
+      "conversion": "shared-mixer",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.sharedMixer\"}"
+    },
+    {
+      "conversion": "filter",
+      "stageId": null,
+      "out": "{\"key\":\"hifi.signal.conversion.filter\",\"params\":{\"names\":\"EasyEffects\"}}"
+    },
+    {
+      "conversion": "filter",
+      "stageId": "system",
+      "out": "{\"key\":\"hifi.signal.conversion.filter\",\"params\":{\"names\":\"EasyEffects\"}}"
+    },
+    {
+      "conversion": "filter",
+      "stageId": "output",
+      "out": "{\"key\":\"hifi.signal.conversion.filter\",\"params\":{\"names\":\"EasyEffects\"}}"
+    }
+  ],
+  "conversionNormal": [
+    {
+      "conversion": "resample",
+      "out": "{\"key\":\"hifi.signal.conversion.resample\",\"params\":{\"from\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}}\",\"to\":\"{\\\"key\\\":\\\"hifi.signal.sampleRate\\\",\\\"params\\\":{\\\"value\\\":\\\"44.1\\\"}}\"}}"
+    },
+    {
+      "conversion": "format",
+      "out": "{\"key\":\"hifi.signal.conversion.format\",\"params\":{\"from\":\"s32\",\"to\":\"s32\"}}"
+    },
+    {
+      "conversion": "float-to-int",
+      "out": "{\"key\":\"hifi.signal.conversion.floatToInt\"}"
+    },
+    {
+      "conversion": "to-float",
+      "out": "{\"key\":\"hifi.signal.conversion.toFloat\",\"params\":{\"from\":\"s32\",\"to\":\"s32\"}}"
+    },
+    {
+      "conversion": "channels",
+      "out": "{\"key\":\"hifi.signal.conversion.channels\",\"params\":{\"from\":\"{\\\"key\\\":\\\"hifi.signal.channelsStereo\\\"}\",\"to\":\"{\\\"key\\\":\\\"hifi.signal.channelsStereo\\\"}\"}}"
+    },
+    {
+      "conversion": "dsd-to-pcm",
+      "out": "{\"key\":\"hifi.signal.conversion.dsdToPcm\"}"
+    },
+    {
+      "conversion": "dop",
+      "out": "{\"key\":\"hifi.signal.conversion.dop\"}"
+    },
+    {
+      "conversion": "volume",
+      "out": "{\"key\":\"hifi.signal.conversion.volume\",\"params\":{\"volume\":\"93%\"}}"
+    },
+    {
+      "conversion": "shared-mixer",
+      "out": "{\"key\":\"hifi.signal.conversion.sharedMixer\"}"
+    },
+    {
+      "conversion": "filter",
+      "out": "{\"key\":\"hifi.signal.conversion.filterPlain\"}"
+    }
+  ],
+  "stages": [
+    {
+      "name": "normal",
+      "stage": "source",
+      "status": "passthrough",
+      "origin": null,
+      "out": null
+    },
+    {
+      "name": "normal",
+      "stage": "source",
+      "status": "passthrough",
+      "origin": "local",
+      "out": null
+    },
+    {
+      "name": "normal",
+      "stage": "source",
+      "status": "passthrough",
+      "origin": "navidrome",
+      "out": null
+    },
+    {
+      "name": "normal",
+      "stage": "decode",
+      "status": "converted",
+      "origin": null,
+      "out": null
+    },
+    {
+      "name": "normal",
+      "stage": "decode",
+      "status": "converted",
+      "origin": "local",
+      "out": null
+    },
+    {
+      "name": "normal",
+      "stage": "decode",
+      "status": "converted",
+      "origin": "navidrome",
+      "out": null
+    },
+    {
+      "name": "normal",
+      "stage": "process",
+      "status": "bypassed",
+      "origin": null,
+      "out": "{\"key\":\"hifi.signal.processBypassed\"}"
+    },
+    {
+      "name": "normal",
+      "stage": "process",
+      "status": "bypassed",
+      "origin": "local",
+      "out": "{\"key\":\"hifi.signal.processBypassed\"}"
+    },
+    {
+      "name": "normal",
+      "stage": "process",
+      "status": "bypassed",
+      "origin": "navidrome",
+      "out": "{\"key\":\"hifi.signal.processBypassed\"}"
+    },
+    {
+      "name": "normal",
+      "stage": "output",
+      "status": "converted",
+      "origin": null,
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    },
+    {
+      "name": "normal",
+      "stage": "output",
+      "status": "converted",
+      "origin": "local",
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    },
+    {
+      "name": "normal",
+      "stage": "output",
+      "status": "converted",
+      "origin": "navidrome",
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    },
+    {
+      "name": "value",
+      "stage": "decode",
+      "status": "converted",
+      "origin": null,
+      "out": null
+    },
+    {
+      "name": "value",
+      "stage": "decode",
+      "status": "converted",
+      "origin": "local",
+      "out": null
+    },
+    {
+      "name": "value",
+      "stage": "decode",
+      "status": "converted",
+      "origin": "navidrome",
+      "out": null
+    },
+    {
+      "name": "value",
+      "stage": "output",
+      "status": "converted",
+      "origin": null,
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    },
+    {
+      "name": "value",
+      "stage": "output",
+      "status": "converted",
+      "origin": "local",
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    },
+    {
+      "name": "value",
+      "stage": "output",
+      "status": "converted",
+      "origin": "navidrome",
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    },
+    {
+      "name": "sharedVirtual",
+      "stage": "output",
+      "status": "converted",
+      "origin": null,
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "sharedVirtual",
+      "stage": "output",
+      "status": "converted",
+      "origin": "local",
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "sharedVirtual",
+      "stage": "output",
+      "status": "converted",
+      "origin": "navidrome",
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "sharedPipewire",
+      "stage": "output",
+      "status": "converted",
+      "origin": null,
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "sharedPipewire",
+      "stage": "output",
+      "status": "converted",
+      "origin": "local",
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "sharedPipewire",
+      "stage": "output",
+      "status": "converted",
+      "origin": "navidrome",
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "unknownRate",
+      "stage": "output",
+      "status": "converted",
+      "origin": null,
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "unknownRate",
+      "stage": "output",
+      "status": "converted",
+      "origin": "local",
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "unknownRate",
+      "stage": "output",
+      "status": "converted",
+      "origin": "navidrome",
+      "out": "{\"key\":\"hifi.signal.outputShared\"}"
+    },
+    {
+      "name": "dop",
+      "stage": "source",
+      "status": "passthrough",
+      "origin": null,
+      "out": null
+    },
+    {
+      "name": "dop",
+      "stage": "source",
+      "status": "passthrough",
+      "origin": "local",
+      "out": null
+    },
+    {
+      "name": "dop",
+      "stage": "source",
+      "status": "passthrough",
+      "origin": "navidrome",
+      "out": null
+    },
+    {
+      "name": "dop",
+      "stage": "output",
+      "status": "converted",
+      "origin": null,
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    },
+    {
+      "name": "dop",
+      "stage": "output",
+      "status": "converted",
+      "origin": "local",
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    },
+    {
+      "name": "dop",
+      "stage": "output",
+      "status": "converted",
+      "origin": "navidrome",
+      "out": "{\"key\":\"hifi.signal.outputDirect\"}"
+    }
+  ]
+}

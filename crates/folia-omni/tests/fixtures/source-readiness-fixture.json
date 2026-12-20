@@ -1,0 +1,45 @@
+{
+  "constants": {
+    "sourceRegisterWaitMs": 10000
+  },
+  "initial": true,
+  "waits": {
+    "afterSet": false,
+    "afterFirstResolve": {
+      "now": true,
+      "wait": "first"
+    },
+    "afterOldResolve": false,
+    "afterNewResolve": {
+      "now": true,
+      "wait": "replacement"
+    },
+    "afterAdds": false,
+    "afterOneAdd": false,
+    "afterBothAdds": {
+      "now": true,
+      "wait": "added"
+    },
+    "afterReject": {
+      "now": true,
+      "wait": "rejected"
+    },
+    "heard": [
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true
+    ]
+  },
+  "registration": {
+    "enabledPredicateBefore": false,
+    "switchedOff": true,
+    "matchingBefore": false,
+    "enabledPredicateAfter": true,
+    "matchingAfter": false
+  }
+}

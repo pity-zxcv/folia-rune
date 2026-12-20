@@ -1,0 +1,284 @@
+{
+  "refs": {
+    "explicit": {
+      "kind": "online",
+      "providerId": "qq",
+      "mediaId": "explicit"
+    },
+    "explicitEmpty": {},
+    "stage": {
+      "kind": "stage",
+      "mediaId": "7"
+    },
+    "local": {
+      "kind": "local",
+      "mediaId": "local-1"
+    },
+    "localRefOnly": {
+      "kind": "local",
+      "mediaId": "local-2"
+    },
+    "navidrome": {
+      "kind": "navidrome",
+      "mediaId": "n-1"
+    },
+    "nestedNavidrome": {
+      "kind": "online",
+      "providerId": "netease",
+      "mediaId": "outer"
+    },
+    "online": {
+      "kind": "online",
+      "providerId": "netease",
+      "mediaId": "123"
+    },
+    "emptyProvider": {
+      "kind": "online",
+      "providerId": "netease",
+      "mediaId": "124"
+    },
+    "cloud": {
+      "kind": "online",
+      "providerId": "netease",
+      "mediaId": "125",
+      "variant": "cloud"
+    },
+    "typedCloud": {
+      "kind": "online",
+      "providerId": "netease",
+      "mediaId": "126",
+      "variant": "cloud"
+    },
+    "nullSourceRef": {
+      "kind": "online",
+      "providerId": "netease",
+      "mediaId": "127"
+    }
+  },
+  "keys": {
+    "explicit": "online:qq:explicit",
+    "explicitEmpty": "undefined:undefined",
+    "stage": "stage:7",
+    "local": "local:local-1",
+    "localRefOnly": "local:local-2",
+    "navidrome": "navidrome:n-1",
+    "nestedNavidrome": "online:netease:outer",
+    "online": "online:netease:123",
+    "emptyProvider": "online:netease:124",
+    "cloud": "online:netease:125",
+    "typedCloud": "online:netease:126",
+    "nullSourceRef": "online:netease:127"
+  },
+  "predicates": {
+    "explicit": {
+      "local": false,
+      "navidrome": false,
+      "stage": false,
+      "online": true,
+      "provider": "qq",
+      "source": "qq"
+    },
+    "explicitEmpty": {
+      "local": false,
+      "navidrome": false,
+      "stage": false,
+      "online": false,
+      "provider": null
+    },
+    "stage": {
+      "local": false,
+      "navidrome": false,
+      "stage": true,
+      "online": false,
+      "provider": null,
+      "source": "stage"
+    },
+    "local": {
+      "local": true,
+      "navidrome": false,
+      "stage": false,
+      "online": false,
+      "provider": null,
+      "source": "local"
+    },
+    "localRefOnly": {
+      "local": true,
+      "navidrome": false,
+      "stage": false,
+      "online": false,
+      "provider": null,
+      "source": "local"
+    },
+    "navidrome": {
+      "local": false,
+      "navidrome": true,
+      "stage": false,
+      "online": false,
+      "provider": null,
+      "source": "navidrome"
+    },
+    "nestedNavidrome": {
+      "local": false,
+      "navidrome": false,
+      "stage": false,
+      "online": true,
+      "provider": "netease",
+      "source": "netease"
+    },
+    "online": {
+      "local": false,
+      "navidrome": false,
+      "stage": false,
+      "online": true,
+      "provider": "netease",
+      "source": "netease"
+    },
+    "emptyProvider": {
+      "local": false,
+      "navidrome": false,
+      "stage": false,
+      "online": true,
+      "provider": "netease",
+      "source": "netease"
+    },
+    "cloud": {
+      "local": false,
+      "navidrome": false,
+      "stage": false,
+      "online": true,
+      "provider": "netease",
+      "source": "netease"
+    },
+    "typedCloud": {
+      "local": false,
+      "navidrome": false,
+      "stage": false,
+      "online": true,
+      "provider": "netease",
+      "source": "netease"
+    },
+    "nullSourceRef": {
+      "local": false,
+      "navidrome": false,
+      "stage": false,
+      "online": true,
+      "provider": "netease",
+      "source": "netease"
+    }
+  },
+  "resources": {
+    "online": {
+      "audio": "audio_online:netease:123",
+      "lyric": "lyric_online:netease:123",
+      "cover": "cover_online:netease:123",
+      "replayGain": "replayGain_online:netease:123"
+    },
+    "kugou": {
+      "audio": "audio_online:kugou:55",
+      "lyric": "lyric_online:kugou:55",
+      "cover": "cover_v2_online:kugou:55",
+      "replayGain": "replayGain_online:kugou:55"
+    },
+    "local": {
+      "audio": "audio_local:local-1",
+      "lyric": "lyric_local:local-1",
+      "cover": "cover_local:local-1",
+      "replayGain": "replayGain_local:local-1"
+    },
+    "legacyNetease": [
+      "audio_123"
+    ],
+    "legacyCloud": [
+      "cover_cloud_125",
+      "cover_125"
+    ],
+    "legacyKugou": []
+  },
+  "normalization": {
+    "online": {
+      "id": 123,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "netease",
+        "mediaId": "123"
+      }
+    },
+    "explicit": {
+      "id": 1,
+      "sourceRef": {
+        "kind": "online",
+        "providerId": "qq",
+        "mediaId": "explicit"
+      }
+    }
+  },
+  "equality": {
+    "sameCopy": true,
+    "sameIdOtherProvider": false,
+    "nullLeft": false,
+    "sequenceSame": true,
+    "sequenceOrder": false,
+    "sequenceSameArray": true,
+    "mixed": true,
+    "mixedSame": false
+  },
+  "queue": {
+    "replace": [
+      {
+        "id": 123,
+        "title": "replacement"
+      },
+      {
+        "id": 8,
+        "isLocal": true,
+        "localRef": {
+          "songId": "local-1"
+        }
+      },
+      {
+        "id": 125,
+        "providerId": "netease",
+        "sourceType": "cloud"
+      }
+    ],
+    "replaceMissing": [
+      {
+        "id": 999
+      },
+      {
+        "id": 123
+      },
+      {
+        "id": 8,
+        "isLocal": true,
+        "localRef": {
+          "songId": "local-1"
+        }
+      },
+      {
+        "id": 125,
+        "providerId": "netease",
+        "sourceType": "cloud"
+      }
+    ],
+    "replaceWhere": [
+      {
+        "id": 123,
+        "title": "replacement"
+      },
+      {
+        "id": 8,
+        "isLocal": true,
+        "localRef": {
+          "songId": "local-1"
+        }
+      },
+      {
+        "id": 125,
+        "providerId": "netease",
+        "sourceType": "cloud"
+      }
+    ],
+    "replaceWhereMissing": null
+  }
+}
