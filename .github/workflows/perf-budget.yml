@@ -57,12 +57,12 @@ jobs:
       # The script launches the real release binary with an isolated profile
       # (FOLIA_HOME), locale en, the debug API on a loopback port and
       # RUNE_FRAME_LOG for frame timings. It exits non-zero when any budget in
-      # perf-budgets.toml is exceeded. -GpuOptional only marks GPU metrics as
+      # perf-budgets.ci.toml (WARP-adjusted cold start) is exceeded. -GpuOptional only marks GPU metrics as
       # optional (and skips the GPU counter provider probe); they never gate.
       - name: Run performance budget bench
         shell: cmd
         run: |
-          powershell -NoProfile -ExecutionPolicy Bypass -File tools\perfbench\perfbench.ps1 -Exe target\release\folia-rune.exe -BudgetsPath perf-budgets.toml -OutDir perf-results -Runs 3 -GpuOptional -WorkRoot "%RUNNER_TEMP%\folia-perfbench"
+          powershell -NoProfile -ExecutionPolicy Bypass -File tools\perfbench\perfbench.ps1 -Exe target\release\folia-rune.exe -BudgetsPath perf-budgets.ci.toml -OutDir perf-results -Runs 3 -GpuOptional -WorkRoot "%RUNNER_TEMP%\folia-perfbench"
 
       - name: Upload performance report
         if: always()

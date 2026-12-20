@@ -1,0 +1,21 @@
+# CI variant of perf-budgets.toml for GitHub-hosted windows-latest runners.
+#
+# Those runners have no hardware GPU, so the app renders through WARP (software
+# Direct3D). Memory, CPU and leak budgets are identical to perf-budgets.toml.
+# Only cold_start_ms is relaxed: WARP shader/pipeline creation alone measured
+# ~3.7s on the first public CI run, versus ~0.3-0.4s on a real GPU. The 1500ms
+# budget in perf-budgets.toml remains the acceptance gate on GPU hardware.
+
+[budgets]
+idle_private_mb = 200
+playing_private_mb = 220
+idle_cpu_pct = 0.5
+leak_growth_mb = 10
+cold_start_ms = 6000
+
+[optional]
+# GPU memory and frame timings are recorded in the report but never gate a
+# run: CI runners may expose no GPU, WARP software rendering, or no
+# "GPU Process Memory" performance counters at all.
+gpu_memory = true
+frame_times = true
