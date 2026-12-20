@@ -1,23 +1,23 @@
 # perfbench
 
 `perfbench.ps1` is Folia's performance-budget measurement harness. It launches
-the real release Rune app (`folia-app-rune.exe`) and samples the OS from the
+the real release Rune app (`folia-rune.exe`) and samples the OS from the
 outside while driving the app through its existing loopback debug API.
 
 ## Run
 
 ```powershell
 # from the repository root, after a release build
-cargo build --release --locked -p folia-app-rune --bin folia-app-rune
+cargo build --release --locked -p folia-app-rune --bin folia-rune
 
 # 3 runs, full 60s scenarios, gate against perf-budgets.toml
 powershell -NoProfile -ExecutionPolicy Bypass -File tools/perfbench/perfbench.ps1 `
-  -Exe target/release/folia-app-rune.exe `
+  -Exe target/release/folia-rune.exe `
   -OutDir docs/perf/results
 ```
 
-`-Exe` defaults to `$env:CARGO_TARGET_DIR/release/folia-app-rune.exe` or
-`target/release/folia-app-rune.exe`; `-BudgetsPath` defaults to
+`-Exe` defaults to `$env:CARGO_TARGET_DIR/release/folia-rune.exe` or
+`target/release/folia-rune.exe`; `-BudgetsPath` defaults to
 `perf-budgets.toml` at the repo root; `-OutDir` defaults to `perf-results/`.
 
 The tool writes `perf-<timestamp>.json` and `perf-<timestamp>.md` (plus
@@ -160,7 +160,7 @@ the environment variable is set (no extra threads or per-frame work):
   Compare these with rune's own `RUNE_FRAME_LOG` first frame line to separate
   app-owned work from rune/wgpu/window startup and first-frame rendering.
 * **Heap histogram.** Build with
-  `cargo build --release --locked -p folia-app-rune --bin folia-app-rune --features alloc-count`
+  `cargo build --release --locked -p folia-app-rune --bin folia-rune --features alloc-count`
   and run with `FOLIA_ALLOC_STATS=<path>`. A counting `#[global_allocator]`
   overwrites `<path>` every 2s with JSON containing live requested bytes,
   peak requested bytes, allocation/free/realloc counts and a live-bytes

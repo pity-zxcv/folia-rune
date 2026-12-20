@@ -7,7 +7,7 @@ if ([string]::IsNullOrWhiteSpace($RepoRoot)) {
     $RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path
 }
 if ([string]::IsNullOrWhiteSpace($Exe)) {
-    $Exe = Join-Path $env:LOCALAPPDATA "cargo-targets\folia-d3\release\folia-app-rune.exe"
+    $Exe = Join-Path $env:LOCALAPPDATA "cargo-targets\folia-d3\release\folia-rune.exe"
 }
 $debugToken = [Guid]::NewGuid().ToString("N")
 $stamp = [Guid]::NewGuid().ToString("N").Substring(0, 8)
@@ -149,7 +149,7 @@ $updaterScript = Join-Path $env:TEMP "folia-updater-$stamp.cjs"
 $updaterLog = Join-Path $env:TEMP "folia-updater-$stamp.log"
 $committedHead = (& git -C $RepoRoot rev-parse --short HEAD 2>$null)
 try {
-    Get-Process -Name "folia-app-rune" -ErrorAction SilentlyContinue | ForEach-Object {
+    Get-Process -Name "folia-rune" -ErrorAction SilentlyContinue | ForEach-Object {
         try { $_.Kill() } catch { }
     }
     Start-Sleep -Milliseconds 400
@@ -506,7 +506,7 @@ finally {
     }
     Remove-Item -LiteralPath $updaterScript, $updaterLog -ErrorAction SilentlyContinue
     # Kill any lingering app process launched from this exact build path.
-    Get-Process -Name "folia-app-rune", "folia-rune-w3" -ErrorAction SilentlyContinue | ForEach-Object {
+    Get-Process -Name "folia-rune", "folia-rune-w3" -ErrorAction SilentlyContinue | ForEach-Object {
         try { $_.Kill() } catch { }
     }
     Start-Sleep -Milliseconds 300

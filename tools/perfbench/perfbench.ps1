@@ -2,7 +2,7 @@
 <#
 Folia performance budget bench (Phase 5, task D2).
 
-Launches the release Rune app (folia-app-rune.exe) once per run with:
+Launches the release Rune app (folia-rune.exe) once per run with:
   * an isolated profile root through FOLIA_HOME (config/data/cache under it)
   * locale en seeded in general.toml (and the startup update check off)
   * FOLIA_DEBUG_API=1 on a loopback port picked for this invocation
@@ -1812,13 +1812,13 @@ $outMd = $null
 try {
     if ([string]::IsNullOrWhiteSpace($script:ExePath)) {
         if ($env:CARGO_TARGET_DIR) {
-            $script:ExePath = Join-Path $env:CARGO_TARGET_DIR 'release\folia-app-rune.exe'
+            $script:ExePath = Join-Path $env:CARGO_TARGET_DIR 'release\folia-rune.exe'
         } else {
-            $script:ExePath = Join-Path $script:RepoRoot 'target\release\folia-app-rune.exe'
+            $script:ExePath = Join-Path $script:RepoRoot 'target\release\folia-rune.exe'
         }
     }
     if (-not (Test-Path -LiteralPath $script:ExePath)) {
-        throw "release executable not found: $($script:ExePath). Build it with: cargo build --release -p folia-app-rune --bin folia-app-rune"
+        throw "release executable not found: $($script:ExePath). Build it with: cargo build --release -p folia-app-rune --bin folia-rune"
     }
     $script:ExePath = (Resolve-Path -LiteralPath $script:ExePath).Path
 

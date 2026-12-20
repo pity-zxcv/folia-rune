@@ -41,7 +41,7 @@ jobs:
           cache-on-failure: true
 
       - name: Build release Rune app
-        run: cargo build --release --locked -p folia-app-rune --bin folia-app-rune
+        run: cargo build --release --locked -p folia-app-rune --bin folia-rune
 
       # perfbench.ps1 uses only stock windows-latest facilities: Windows
       # PowerShell 5.1, its built-in Add-Type C# compiler for Win32 P/Invoke
@@ -62,7 +62,7 @@ jobs:
       - name: Run performance budget bench
         shell: cmd
         run: |
-          powershell -NoProfile -ExecutionPolicy Bypass -File tools\perfbench\perfbench.ps1 -Exe target\release\folia-app-rune.exe -BudgetsPath perf-budgets.toml -OutDir perf-results -Runs 3 -GpuOptional -WorkRoot "%RUNNER_TEMP%\folia-perfbench"
+          powershell -NoProfile -ExecutionPolicy Bypass -File tools\perfbench\perfbench.ps1 -Exe target\release\folia-rune.exe -BudgetsPath perf-budgets.toml -OutDir perf-results -Runs 3 -GpuOptional -WorkRoot "%RUNNER_TEMP%\folia-perfbench"
 
       - name: Upload performance report
         if: always()
