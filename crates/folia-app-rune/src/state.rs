@@ -4293,11 +4293,19 @@ impl AppState {
         }
     }
 
-    /// The seam menu's delete pick. Deviation documented: upstream confirms in
-    /// a dialog; the port has no confirmation chrome, the delete runs directly.
+    /// The seam menu's delete pick. Nothing is deleted before the question has been answered.
     pub fn online_delete_open_collection(&mut self) {
         let Some(key) = crate::library_nav::current_group_id(&self.library_nav) else { return };
         let Some(collection) = self.online_library.collection_for_key(&key).cloned() else { return };
+        let answer = rfd::MessageDialog::new()
+            .set_level(rfd::MessageLevel::Warning)
+            .set_title("Folia")
+            .set_description(self.i18n.format("libraryTui.confirmDelete", &[("name", &collection.name)]))
+            .set_buttons(rfd::MessageButtons::YesNo)
+            .show();
+        if !matches!(answer, rfd::MessageDialogResult::Yes) {
+            return;
+        }
         if let Some(host) = self.online.as_mut() {
             host.start_delete_mutation(&collection);
         }
