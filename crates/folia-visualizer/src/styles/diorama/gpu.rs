@@ -979,7 +979,7 @@ mod tests {
             flag.store(true, std::sync::atomic::Ordering::SeqCst);
         });
         for _ in 0..10_000 {
-            let _ = device.poll(wgpu::PollType::Poll);
+            let _ = device.poll(wgpu::PollType::wait_indefinitely());
             if mapped.load(std::sync::atomic::Ordering::SeqCst) {
                 break;
             }

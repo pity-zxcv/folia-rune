@@ -50,6 +50,11 @@ fn activation_and_listener_costs_reach_the_cost_book() {
     assert!(start["ms"].as_f64().unwrap() >= 0.0);
 
     // A listener that works: counted in calls and in listenerMs, one distinct second.
+    // Both calls have to fall in one second of the clock: begin early in one.
+    let into = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().subsec_millis();
+    if into > 200 {
+        std::thread::sleep(std::time::Duration::from_millis(u64::from(1005 - into)));
+    }
     runtime.emit("playback.songChanged", json!({})).unwrap();
     runtime.emit("playback.songChanged", json!({})).unwrap();
     let stats = cost.client_stats_json("costfix").expect("client stats recorded");
